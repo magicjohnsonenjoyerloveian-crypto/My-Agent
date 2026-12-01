@@ -2,6 +2,7 @@
 
 三层结构：
 
+- `types.yaml` — 13 类类型注册表（目录成立的唯一凭据；不构成实例许可）
 - `units/` — 知识元（默认 13 类）
 - `structure/` — 结构节点（domain / dimension / theme / topic）
 - `quality/` — 断言与证据（claim / evidence）

@@ -1,0 +1,25 @@
+version: 1
+id_format: "{prefix}-{seq:04d}"        # 例：fam-0001
+instance_source: step-3                 # 实例统一由第三步提供；本表不构成实例许可
+
+types:
+  - {name: civilization, dir: civilizations/, prefix: civ, fields: undefined}
+  - {name: family,       dir: families/,      prefix: fam, fields: envelope-only}
+  - {name: person,       dir: persons/,       prefix: per, fields: envelope-only}
+  - {name: institution,  dir: institutions/,  prefix: ins, fields: envelope-only}
+  - {name: polity,       dir: polities/,      prefix: pol, fields: envelope-only}
+  - {name: place,        dir: places/,        prefix: plc, fields: envelope-only}
+  - {name: architecture, dir: architectures/, prefix: ach, fields: envelope-only}
+  - {name: archive,      dir: archives/,      prefix: arv, fields: envelope-only}
+  - {name: work,         dir: works/,         prefix: wrk, fields: envelope-only}
+  - {name: publication,  dir: publications/,  prefix: pub, fields: envelope-only}
+  - {name: term,         dir: terms/,         prefix: trm, fields: envelope-only}
+  - {name: procedure,    dir: procedures/,    prefix: prc, fields: envelope-only}
+  - {name: event,        dir: events/,        prefix: evt, fields: envelope-only}
+
+reserved_prefixes:
+  - {prefix: arc, reason: "与 arv- 近形，禁用"}
+  - {prefix: bld, reason: "已废弃，architecture 改用 ach-"}
+  - {prefix: ku,  reason: "缩写不统一，统一为 unit"}
+
+fields_enum: [undefined, envelope-only, defined]

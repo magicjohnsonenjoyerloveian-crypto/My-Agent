@@ -1,15 +1,18 @@
-# 命名规范 v0.1
+# 命名规范 v0.2
+
+> 标识、字段与 unit 命名以 `01-domain/contract-v2.md`（§0 v2）与 `04-knowledge/types.yaml` 为准；本文件只保留文件命名、结构节点代码与 claim/evidence ID 规则。冲突时以 §0 v2 为准。
 
 ## 一、文件与目录
 
 - 目录、文件名用英文 kebab-case：`maria-montessori.md`。
-- 中文显示名写在 frontmatter 的 `title_zh`。
+- 中文显示名写在 `label`（§0 v2）；不再使用 `title_zh`。
 - 日期用 ISO 8601：`2026-12-01`。
 
 ## 二、知识元 ID
 
-- 格式：`<type>-<slug>`，例如 `person-maria-montessori`。
-- 一旦写入正式知识，ID 不复用、不改名；改名走 merge / migration。
+- 由 `04-knowledge/types.yaml` 的 `id_format: {prefix}-{seq:04d}` 决定，例如 `fam-0001`。
+- 旧 `<type>-<slug>` 规则废止。
+- 一旦分配不改、不复用；改名走 merge / migration。
 
 ## 三、结构节点代码
 

@@ -1,5 +1,14 @@
 # 系统升级日志
 
+## v0.8 — 2026-12-01
+
+- 落地 §0 v2 的 12 项裁决。
+- 新增 `01-domain/contract-v2.md`、`04-knowledge/types.yaml`、`§0-v2-directory-reconciliation.md`、`§0-v2-field-migration.md`、`§0-v2-validation-report.md`。
+- 字段契约 v3.0：信封层 / 追踪层 / 类型层；`title` / `type` / `status` / `sources` 退役；`label` / `label_alt`；`provenance`；`_refs`；容器改名；时间区间；叙述白名单；`null` / `[]` 三态；`derived_from` map。
+- 目录对账：13 注册 = 13 目录，均仅 `.gitkeep`；无实例。
+- 校验：22 项通过，0 失败；`body-template.md` 未改。
+- 已知遗留：`body-template.md` 待第 2 批；`verify` 旧枚举待第 3 步工作流批次。
+
 ## v0.7 — 2026-12-01
 
 - 第②步开始：新增 `01-domain/ku-field-spec.md` 字段规范草稿。

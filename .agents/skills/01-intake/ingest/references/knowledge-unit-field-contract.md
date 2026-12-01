@@ -1,132 +1,240 @@
-# Knowledge Unit 字段与存储契约 v2.0
+# Knowledge Unit 字段与存储契约 v3.0（§0 v2）
 
-本文件是 `04-knowledge/units/**/*.md` 的唯一字段与 frontmatter 存储权威。默认 13 类 KU 为 `person`、`family`、`institution`、`place`、`polity`、`civilization`、`work`、`architecture`、`publication`、`archive`、`term`、`procedure`、`event`；**类型集以 `01-domain/taxonomy-registry.md` 为准，可随领域调整**。structure node、claim 和 Cluster 不使用 KU `type`。
+本文件是 `04-knowledge/units/**/*.md` 的唯一字段与 frontmatter 存储权威。
+命名与结构以 `01-domain/contract-v2.md`（§0 v2）为准；类型与前缀以 `04-knowledge/types.yaml` 为准。
+默认 13 类 unit 为 `person`、`family`、`institution`、`place`、`polity`、`civilization`、`work`、`architecture`、`publication`、`archive`、`term`、`procedure`、`event`；structure node、claim 和 Cluster 不使用 unit 类型。
+本版本按 §0 v2 的 12 项裁决改写；`body-template.md` 本批不改（待第 2 批之后）。
 
-## 一、机械必需字段
+## 一、三层结构与必填字段
 
-以下字段与 `scripts/audit_repo.py` 的 `REQUIRED_FIELDS` 一致，缺失属于结构错误：
+本契约按 §0 v2 把 unit 分为三层：
 
-```yaml
-title: 中文名（English Name）
-name_en: English Name
-type: person | family | institution | place | polity | civilization | work | architecture | publication | archive | term | procedure | event
-sources:
-  - <source-record>
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-confidence: low | medium | high
-consensus: confirmed | disputed | tentative
-source_count: 1
-last_verified: YYYY-MM-DD
-review_due: YYYY-MM-DD
-version: 1
-```
+| 层 | 字段 | 必填 |
+|---|---|---|
+| 信封层 | `unit_id` / `label` / `label_alt` / `provenance` | `unit_id`、`label`、`provenance` |
+| 追踪层 | `evidence_status` / `confidence` / `consensus` / `last_verified` / `review_due` / `version` | 全可选 |
+| 类型层 | 各类型专有字段 | 按类型定义；当前 `04-knowledge/types.yaml` 为 `envelope-only` 或 `undefined` |
 
-推荐字段为 `sub_type`、`tags` 和 `evidence_status`。`verification_level` 在 `consensus != tentative` 时必须存在。`primary_domain`、`primary_dimension`、`primary_theme` 与 `topic_memberships` 是五级层级的目标字段，但历史未回填属于研究债务，不冒充 P0 schema error。
+- `unit_type` 由目录与 `04-knowledge/types.yaml` 推导，不写入正文。
+- `status` 已废弃，不写入正文。
+- `title` 已删除，不得出现。
+- `type` 已删除，不得出现。
+- `sources` 已由 `provenance` 取代。
 
-## 二、可选字段组
+## 二、信封层
 
-可选字段只在有真实内容时写入；不得用空占位制造"完整"。空数组在 schema 明确允许集合值时合法。
+### 2.1 unit_id
 
-```yaml
-sub_type:
-tags: []
-disambiguation:
-doc_id:
+- 格式：`{prefix}-{seq:04d}`，例如 `fam-0001`。
+- 前缀来自 `04-knowledge/types.yaml`；13 类全部纳入。
+- 稳定标识，一经分配不改、不复用。
+- 禁用 `arc-` / `bld-` / `ku-`。
 
-name_original:
-language_original:
-script_original:
-name_latinized:
-name_ascii:
-name_zh:
-aliases: []
-authority_sources: []
-translation_status:
-translation_note:
+### 2.2 label
 
-evidence_status: unverified | source_backed | partially_verified | externally_verified | model_supported
-verification_level: L1 | L2 | L3 | L4 | L5 | L6 | L7
-verification_methods: []
+- 全库唯一名称字段，替代 `title`、`name_en`、`name_zh`、`name_original`、`aliases`、`historical_names`。
+- 必填，字符串；允许重名，不作唯一键。
 
-primary_domain:
-secondary_domains: []
-primary_dimension:
-secondary_dimensions: []
-primary_theme:
-secondary_themes: []
-role_in_theme:
-topic_memberships: []
-hierarchy_scope_note:
+### 2.3 label_alt
 
-relations: []
-weak_associations: []
-related: []              # 只作历史兼容，不是正式 relation 权威
-conflicts: []            # 只作历史兼容；现行冲突记录在 work package
-```
+- 可选数组，每项 `{value, script, kind}`。
+- `kind` 六项：`别名 / 异写 / 外文 / 旧称 / 副题 / 原名`。
+- `script` 为语言标记字符串：`zh / en / la / zh-Hant / ja …`，未知写 `unknown`。
+- 映射与去重见第四节。
 
-层级值与 membership role 见 `hierarchy-field.md`；正式 relation 类型见 `relation-types.md`。验证状态的晋级与写回只遵循 `.agents/skills/03-verification/verify/SKILL.md`，本文件不建立第二套状态裁决。
+### 2.4 provenance
 
-## 三、来源结构
+- 必填数组，至少 1 条。
+- 每项五键：`citation` / `locator` / `quote` / `paraphrase` / `evidence_ref`。
+- `quote` 与 `paraphrase` 至少一项非 `null`；两者皆 `null` 的条目无效，删除。
+- 旧 `sources` 字段映射见第三节。
 
-`sources` 是来源绑定列表，`source_count` 必须等于实际去重后绑定的条目数，不使用增量猜测：
+## 三、provenance 结构与旧 sources 映射
 
 ```yaml
-sources:
+provenance:
   - citation: "Chicago 17th 可引用条目"
-    location: "chapter / page / figure / source span"
+    locator: "章节 / 印刷页 / 行段 / 网页小节"
+    quote: "原书摘录；无则 null"
+    paraphrase: "句意摘要；无则 null"
     evidence_ref:
       doc_id: "YYYY-creator-keyword"
       source_file: "02-sources/YYYY-creator-keyword/original.md"
-      chapter_id: null
-      chunk_id: null
+      source_span: "lines / page / section"
 ```
 
+| 旧 `sources` 键 | 新 `provenance` 键 | 说明 |
+|---|---|---|
+| `citation` | `citation` | 不变 |
+| `location` | `citation` + `locator` | 出处属性并入 `citation`，可定位部分拆入 `locator` |
+| `original_quotes` | `quote` | 数组拆为多条 `provenance` 条目 |
+| `sentence_summary` | `paraphrase` | 改名 |
+| `evidence_ref` | `evidence_ref` | 不变 |
+
+- 一条目 = 一处引用；多处引用即多条目。
+- `quote` 与 `paraphrase` 至少一项非 `null`；两者皆 `null` 的条目无效。
+- `provenance` 至少 1 条。
 - `evidence_ref.doc_id` 必须对应真实来源目录。
-- `evidence_ref.source_file` 只能写真实存在的仓库路径，不得假设固定 `original.md`。
-- 无法精确定位时不写伪路径，使用 `source_file_status: needs_precise_source_file` 并记录原因。
+- `evidence_ref.source_file` 只能写真实存在的仓库路径。
+- 无法精确定位时使用 `source_file_status: needs_precise_source_file` 并记录原因。
 - citation 格式见 `citation.md`；文件路径不是来源主标识。
 
-## 四、名称与身份
+## 四、label / label_alt 名称收口
 
-- `name_en` 优先取自原始来源或可审查权威来源；不得只根据 slug 静默推断。
-- 来源确无英文名时，可由 Agent 明确转写，并在 `translation_note` 或工作包 decision 中记录依据与不确定性。
-- `type` 是对象类别，不是唯一性依据；同一现实对象不得因类型标签差异重复建档。
-- 地理区域归 `place`，政权归 `polity`，长期文明体归 `civilization`；建筑本体归 `architecture`，非建筑类创作对象归 `work`；家族归 `family`；已出版书目文本归 `publication`，未刊档案 / 手稿 / 书信归 `archive`。同一名称确指不同对象时分别建档并用 relation 关联。
-- 文件命名、同名消歧和类型判断见 `taxonomy.md`。
+| 旧字段 | 去向 | `script` | `kind` |
+|---|---|---|---|
+| `name_zh` | `label`（若 `label` 未定）；否则 → `label_alt` | `zh` | `别名` |
+| `name_en` | `label_alt` | `en` | `外文` |
+| `name_original` | `label_alt` | 原语种标记 | `原名` |
+| `aliases[]` | `label_alt`（逐项展开） | 按值判定 | `别名` |
+| `historical_names[]` | `label_alt`（逐项展开） | 按值判定 | `旧称` |
 
-## 五、类型专有内容
+- 五个旧字段全部删除；不保留任何类型的名称例外。
+- 去重：
+  - 两字段值完全相同：只保留一条，`kind` 取优先级高者：`原名 > 外文 > 旧称 > 别名 > 异写 > 副题`。
+  - 值不同但同源（繁简、异体）：两条都保留，`kind` 分别为 `原名` 与 `异写`。
+  - `label` 与 `name_zh` 值不同：`label` 不动，`name_zh` → `label_alt[kind: 别名]`。
+  - `aliases` 内含与 `label` 同值项：丢弃该项，不写入 `label_alt`。
+  - 字段为空数组或空字符串：不产生 `label_alt` 项（按 #10：未处理则省略，已核无则 `[]`）。
 
-下列字段是语义建构提示，不是全库统一必需字段。只有来源支持时才写入；缺失默认是内容债务，不是机械结构故障。若领域新增 KU 类型，应在本表补充对应字段建议。
+类型边界见 `01-domain/taxonomy-registry.md` 与 `taxonomy.md`；本文件不复制第二套类型边界。
 
-| 类型 | 优先字段 |
+## 五、追踪层
+
+追踪层字段全部可选：
+
+| 字段 | 枚举 / 类型 | 说明 |
+|---|---|---|
+| `evidence_status` | `原始 / 转录 / 二次 / 存疑` | 该 unit 的证据层级 |
+| `confidence` | `高 / 中 / 低` | 本库对该条目的确信度；三档，不用 0–1 |
+| `consensus` | `定论 / 主流 / 分歧 / 孤证` | 学界共识状态 |
+| `last_verified` | date | |
+| `review_due` | date | |
+| `version` | int | |
+
+`confidence` 与 `consensus` 是两个独立维度，可同时存在「高确信 + 学界分歧」。
+
+## 六、类型层与 types.yaml
+
+- 类型专有字段当前未落定；`04-knowledge/types.yaml` 的 `fields` 值为 `envelope-only`（civilization 为 `undefined`）。
+- 不得在类型字段落定前自行增补任何类型专有字段。
+- `unit_type` 由目录与 `types.yaml` 推导，不写入正文。
+- 类型边界见 `01-domain/taxonomy-registry.md` 与 `taxonomy.md`。
+- `fields: defined` 只在类型字段真正落定后使用；当前不得写成 `defined`。
+
+## 七、引用字段与容器命名
+
+判定标准：
+
+- 只装 id → 必须 `_ref` / `_refs` 结尾。
+- 装带属性对象 → 复数容器名；容器内叶子带 `_ref`。
+
+| 现有 | 改为 |
 |---|---|
-| person | `birth_death`、`nationality`、`occupation`、`contribution_scope`、`representative_works`、`associated_institutions` |
-| institution | `official_name`、`institution_type`、`location`、`active_period`、`parent_institution`、`collections` |
-| place | `modern_name`、`historical_names`、`coordinates`、`spatial_scope`、`administrative_context`、`related_events` |
-| work | `title_original`、`creator`、`year`、`medium`、`format`、`collection`、`visual_features`、`content_features` |
-| publication | `title_original`、`author`、`publication_year`、`publisher`、`doi`、`isbn`、`archive_url`、`edition` |
-| term | `term_original`、`term_zh`、`definition`、`scope_note`、`broader_terms`、`narrower_terms`、`related_terms` |
-| procedure | `action_name`、`steps`、`inputs`、`outputs`、`constraints`、`example_works`、`historical_context` |
-| event | `date`、`location`、`participants`、`cause`、`result`、`associated_works`、`source_basis` |
+| `associated_persons` | `associated_person_refs` |
+| `associated_works` | `associated_work_refs` |
+| `representative_works` | `representative_work_refs` |
+| `key_publications` | `key_publication_refs` |
+| `members`（仅 id 列表处） | `member_refs` |
+| `participants` | `participant_refs` |
+| `related_ku` | `related_unit_refs` |
 
-> `polity`、`civilization`、`architecture`、`family`、`archive` 的专有字段待**第②步（知识元内容与字段调试）**定义。当前只登记类型，不预设字段。
+容器改名：
 
-## 六、文件与正文边界
+| 现有 | 改为 | 理由 |
+|---|---|---|
+| `marriages[]` | `alliances[]` | 含盟约、过继、入赘；`union_kind` 区分婚姻与盟约 |
+| `transcriptions_and_citations[]` | `records[]` | 即「刊录」组 |
+| `related_research[]` | 不设容器，改 `related_unit_refs` | 外部研究引用，指向 publication / work |
 
-1. 每个 KU 只有一组起止 `---` frontmatter，文件编码为 UTF-8。
-2. 字段推荐顺序为身份 -> 分类 -> 来源 -> 层级 -> relation -> 生命周期 -> 验证；不得为了重排而制造无语义 diff。
-3. 正文从 `## 描述`、`## 定义` 或 `body-template.md` 允许的类型章节开始，不残留第二段 YAML。
-4. 正文与 frontmatter 的验证状态不得冲突；`## 相关知识元` 不能覆盖 relation index 的权威口径。
+- `ku` 缩写全库废弃，统一 `unit`。
+- 唯一例外：`family.members` 是容器，每项含 `person_ref / role / generation / lineage_status / period / evidence`，不改名。
+- `records` 不扩大到保管物；保管物走 `holdings[]`。
+- 所有 `_ref` 必须可解析到本库内 unit；解析不到时显式写 `unresolved:<原文>`，禁止把原文直接当 id 写入。
+
+## 八、时间字段
+
+- 值一律 `{from, to}` 区间对象，禁止扁平单值。
+- `_at`：时刻（生、卒、始建、刊刻、发送）；`from = to`；精度不足则 `from ≠ to`。
+- `_period` / `period`：时段（任职、活跃、存续、在族）。
+
+| 现有 | 改为 |
+|---|---|
+| `birth_death` | 拆为 `birth_at` / `death_at` |
+| `creation_time` | `created_at` |
+| `sending_time` | `sent_at` |
+| `active_period` | `active_period`，值为 `{from, to}` |
+| `date_range` | 按语义归入 `_at` 或 `_period` |
+| `period` | 保留，值 `{from, to}` |
+
+- `from` 与 `to` 同时为 `null` 的区间对象无意义，整体置 `null`。
+- 不把「约」「前后」「左右」写入值；精度说明放 `_note`。
+
+## 九、叙述字段
+
+每类型至多一个主叙述出口：
+
+| 类型 | 字段 | 上限（字） |
+|---|---|---|
+| `term` | `definition` | 300 |
+| `publication` | `abstract` | 500 |
+| `work / person / event / institution / polity / family / place / architecture / archive` | `summary` | 300 |
+| `civilization` | 未定义 | — |
+
+白名单之外全部不进字段：
+
+| 原字段 | 去向 |
+|---|---|
+| `academic_significance` / `impact` / `significance` | 属评价，由 publication 承载 |
+| `historical_context` | 由 `related_unit_refs` + event 承载 |
+| `core_arguments` | 并入 `publication.abstract` |
+| `process` / `result` / `cause` | event 的结构化字段：`cause_refs` / `outcome_refs` |
+| `content_summary` | 并入 `summary` |
+
+迁移约束：删除叙述字段时，其原文依据必须在 `provenance.quote` 中已有对应条目；若无，则直接丢弃，并在迁移清单中标注「无出处叙述，已删」，不得倒推出处。
+
+## 十、null / [] 三态
+
+| 写法 | 含义 |
+|---|---|
+| 字段省略 | 尚未处理 |
+| `null` | 已核，材料未载 |
+| `[]` | 已核，材料明示无 |
+
+- 逐字段遵守；不要求写满所有字段。
+- 不适用即省略；不以 `null` 占位。
+- 批量改写时不自动补 `null`。
+
+## 十一、derived_from
+
+- `derived_from` 是对象（map），不是数组。
+- 键必须是本 unit 实际存在的字段；引用不存在的字段视为错误。
+- `source_type` 必须是 `04-knowledge/types.yaml` 中登记的类型名，不得写自由文本。
+
+## 十二、文件与正文边界
+
+1. 每个 unit 只有一组起止 `---` frontmatter，文件编码为 UTF-8。
+2. 正文从 `## 描述`、`## 定义` 或 `body-template.md` 允许的类型章节开始，不残留第二段 YAML。
+3. `body-template.md` 本批不改，待第 2 批之后；当前正文模板与 §0 v2 的字段差异按已知遗留处理，不得据此回填实例。
+4. 正文与 frontmatter 的追踪状态不得冲突；`## 相关知识元` 不能覆盖 relation index 的权威口径。
 5. 字段、来源路径和 relation 涉及不同语义，不使用通用 normalize writer 猜测；正式修订先形成 exact change-set，再跑最近邻门禁。
 
-## 七、状态诚实
+## 十三、状态诚实
 
-无人工工作流下，新建 KU 不得直接写为 `confirmed` 或 `externally_verified`。推荐初始状态为 `confidence: medium`、`consensus: tentative`、`evidence_status: source_backed`；证据不足时保留 `needs_evidence`、`external_not_found`、`unresolved` 或 `deferred`。单一来源、标识符或脚本分数不得自动晋级。
+- 无人工工作流下，新建 unit 不得直接写为 `定论` 或 `原始`。
+- 证据不足时保留 `null` 或省略字段，不得伪造确定状态。
+- 单一来源、标识符或脚本分数不得自动晋级。
 
-## 八、验收
+## 十四、验收
 
-- 必需字段、枚举、type / 目录与 source path 通过 `python scripts/audit_repo.py --summary`。
-- `source_count` 与真实绑定来源一致。
-- `required_field_missing` 不新增；推荐字段和类型专有内容缺口进入研究债务。
-- 层级映射、relation mirror 和验证正文不与各自权威索引冲突。
+- 必需字段：`unit_id`、`label`、`provenance`。
+- `title`、`type`、`status`、`sources`、`name_en`、`name_zh`、`name_original`、`aliases`、`historical_names` 不得出现。
+- `unit_id` 前缀来自 `04-knowledge/types.yaml`；禁用 `arc-` / `bld-` / `ku-`。
+- `provenance` 至少 1 条；`quote` / `paraphrase` 至少一项非 `null`。
+- `label_alt` 的 `kind` 六项枚举；`script` 为语言标记或 `unknown`。
+- 时间字段为 `{from, to}`。
+- 叙述字段只允许白名单出口。
+- `null` / `[]` / 省略三态不得混用。
+- `derived_from` 为 map，键存在，`source_type` 在 `types.yaml` 中。
+- `body-template.md` 本批不改；其字段差异作为已知遗留记录。
+- 机械校验通过不等于语义验收；`audit_repo` 等脚本待第 3 步落地。

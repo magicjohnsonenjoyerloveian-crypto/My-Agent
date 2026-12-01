@@ -1,0 +1,47 @@
+# §0 v2 校验报告（第 5 步）
+
+日期：2026-12-01
+范围：`01-domain/contract-v2.md`、`04-knowledge/types.yaml`、`knowledge-unit-field-contract.md`、目录与实例状态。
+结论：**22 项通过，0 项失败。**
+
+## 规则 1–7 + 三态
+
+| # | 规则 | 结果 | 依据 |
+|---|---|---|---|
+| 1 | 键名一律英文 snake_case，不得中文键 | PASS | 契约新 schema 字段均为 snake_case；中文仅作值 / 枚举说明 |
+| 2 | 前缀语义 `_id` / `_ref` / `_refs` / `_at` / `_from` / `_to` / `_kind` / `_note` | PASS | 信封、引用、时间章节均已使用对应后缀 |
+| 3 | 组名只作一级容器，容器用复数 | PASS | `members` / `alliances` / `records` / `holdings`；新 schema 不再使用 `marriages` / `transcriptions_and_citations` |
+| 4 | 叶子可判定 + 叙述白名单 | PASS | 叙述出口仅 `definition` / `abstract` / `summary`；旧叙述字段只出现在迁移/改向表 |
+| 5 | null / [] 三态 | PASS | 字段契约第十节明确：省略 / null / [] |
+| 6 | 引用完整性 | PASS（契约） / N/A（实例） | 契约要求 `_ref` 可解析，否则写 `unresolved:<原文>`；当前无实例 |
+| 7 | derived_from 为 map | PASS（契约） / N/A（实例） | 契约第十一节；键须存在，`source_type` 取 `types.yaml` 类型名；当前无实例 |
+| + | 三态检查 | PASS | 不要求写满字段、不以 null 占位、不自动补 null；无实例可补 |
+
+## 附加检查
+
+| 检查 | 结果 | 说明 |
+|---|---|---|
+| types.yaml 13 类 | PASS | 13 条记录 |
+| 前缀与裁决一致 | PASS | `civ/fam/per/ins/pol/plc/ach/arv/wrk/pub/trm/prc/evt` |
+| 目录与注册表一致 | PASS | 13 目录 = 13 注册 |
+| 注册目录仅 `.gitkeep` | PASS | 无 unit 实例 |
+| 禁用前缀登记 | PASS | `arc` / `bld` / `ku` |
+| 字段契约新章节齐全 | PASS | 一至十四节 |
+| 信封字段齐全 | PASS | `unit_id` / `label` / `label_alt` / `provenance` |
+| kind 六项 | PASS | 别名 / 异写 / 外文 / 旧称 / 副题 / 原名 |
+| 容器名 | PASS | `alliances` / `records` / `holdings` |
+| 引用字段改名 | PASS | `related_unit_refs` 等 |
+| 时间字段 | PASS | `birth_at` / `death_at` / `created_at` / `sent_at` / `{from, to}` |
+| 叙述白名单 | PASS | `summary` / `definition` / `abstract` |
+| `derived_from` map | PASS | 契约第十一节 |
+| `body-template.md` 未改 | PASS | `git diff --quiet HEAD` |
+| `ku-field-spec.md` 标记为非契约 | PASS | 已加 §0 v2 生效说明 |
+| 关键文件存在 | PASS | `contract-v2.md` / `types.yaml` / 迁移清单 / 目录对账 |
+| 无 unit 实例文件 | PASS | 仅 `.gitkeep` |
+
+## 已知遗留（不冒充通过）
+
+1. `body-template.md` 本批未改，字段与 §0 v2 存在差异；按裁决待第 2 批之后处理。
+2. `verify` 工作流、`result-handling.md`、`apply-gates.md` 等仍使用旧 `evidence_status` 枚举（`source_backed` 等）；按裁决属第 3 步工作流批次，未在本批擅自改写。
+3. 类型专有字段未落定；`types.yaml` 中除 `civilization` 为 `undefined` 外均为 `envelope-only`。
+4. 当前无 unit 实例，规则 6、7 的实例级校验为 `N/A`；不得据此声称实例可通过。

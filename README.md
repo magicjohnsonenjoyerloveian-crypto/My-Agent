@@ -48,6 +48,7 @@ My-Agent/
 ├── 02-sources/                只读来源
 ├── 03-processing/             摄入覆盖证明与中间产物
 ├── 04-knowledge/
+│   ├── types.yaml             13 类类型注册表（唯一凭据）
 │   ├── units/                 十三类知识元
 │   ├── structure/             四级结构节点
 │   ├── quality/               claim / evidence
@@ -122,6 +123,16 @@ My-Agent/
 - 覆盖 13 类：person / family / institution / place / polity / civilization / work / architecture / publication / archive / term / procedure / event。
 - `family` / `archive` 的逐字段名为**建议**；`polity` / `architecture` 为**派生**；`civilization` 无源材料，标记**待定，不编造**。
 - 草稿尚未写入 `knowledge-unit-field-contract.md` 与 `body-template.md`；等待确认。
+
+### 2026-12-01 · §0 v2 落地（Step 2.6）
+
+- 落地 §0 v2 的 12 项裁决：`01-domain/contract-v2.md`、`04-knowledge/types.yaml`、字段契约 v3.0。
+- 信封层：`unit_id` / `label` / `label_alt` / `provenance`；追踪层：`evidence_status` / `confidence` / `consensus` / `last_verified` / `review_due` / `version`。
+- `title` / `type` / `status` / `sources` 退役；五类名称字段并入 `label` / `label_alt`。
+- 引用字段加 `_refs`；`marriages` → `alliances`、`transcriptions_and_citations` → `records`；时间改 `{from, to}`；叙述字段收口；`null` / `[]` / 省略三态；`derived_from` 改 map。
+- 目录对账：13 注册 = 13 目录，均仅 `.gitkeep`；无实例。
+- 校验：22 项通过，0 失败；`body-template.md` 未改。
+- 已知遗留：`body-template.md` 待第 2 批；`verify` 旧枚举待第 3 步工作流批次。
 
 ## 怎么开始用
 

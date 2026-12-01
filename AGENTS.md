@@ -83,6 +83,7 @@ Layer 2b - Assertion & Evidence 断言与证据
 | 系统契约 | `.agents/skills/01-intake/ingest/references/distillation-system-contract.md` |
 | KU 字段与存储 | `.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md` |
 | 类型体系 | `01-domain/taxonomy-registry.md` |
+| unit 命名与字段结构 | `01-domain/contract-v2.md`；`04-knowledge/types.yaml` |
 | 领域定义 | `01-domain/domain-registry.md` |
 | 命名规范 | `01-domain/naming-conventions.md` |
 | 验证级联 | `.agents/skills/03-verification/verify/SKILL.md` |
@@ -124,6 +125,8 @@ Layer 2b - Assertion & Evidence 断言与证据
 ### 领域与类型
 
 - `01-domain/taxonomy-registry.md`
+- `01-domain/contract-v2.md`
+- `04-knowledge/types.yaml`
 - `01-domain/domain-registry.md`
 - `01-domain/dimension-registry.md`
 - `01-domain/naming-conventions.md`
