@@ -90,3 +90,20 @@
 | 无实例、`body-template.md` 未改 | PASS |
 
 结论：第 2 批补丁 **13 项 PASS / 0 FAIL**。
+
+## 第 3 批：polity / architecture 字段校验
+
+| 检查 | 结果 |
+|---|---|
+| `types.yaml` polity / architecture `fields: defined` | PASS |
+| `00-naming-and-envelope.md` 类型表同步 | PASS |
+| polity 顶层字段齐全（authority_bearer_refs / legitimation / succession_rule / jurisdiction_* / fiscal_basis / seat_ref / related_unit_refs / summary / derived_from） | PASS |
+| architecture 顶层字段齐全（site_ref / footprint_area / storeys / function_primary / condition / related_unit_refs / summary / derived_from） | PASS |
+| 无嵌套 `jurisdiction` / `footprint` 对象 | PASS |
+| `procedure[]` 容器与「只记规则、不记事件」约束 | PASS |
+| P1–P5 / R1–R6 | PASS |
+| 跨源边单向（seat_ref / sponsor_ref） | PASS |
+| 无 `polity_refs` 反查 | PASS |
+| 无实例、`body-template.md` 未改 | PASS |
+
+结论：第 3 批 **19 项 PASS / 0 FAIL**。

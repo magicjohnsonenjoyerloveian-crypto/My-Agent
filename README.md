@@ -148,6 +148,12 @@ My-Agent/
 - 容器叙述统一 `note`（≤120）；类型顶层 `summary`（≤300）；`scope` 删除；`entry_title` 取代 `title`；`evidence_ref` 统一。
 - `types.yaml` 中 family / archive 改为 `fields: defined`；无实例；`body-template.md` 未改。
 
+### 2026-12-01 · 第 3 批：polity / architecture（Step 2.9）
+
+- `polity`：`authority_bearer_refs` / `legitimation` / `succession_rule` / `jurisdiction_territory_refs` / `jurisdiction_note` / `fiscal_basis` / `seat_ref` / `related_unit_refs` / `summary` / `derived_from`；`procedure[]`。
+- `architecture`：`site_ref` / `footprint_area` / `storeys` / `function_primary` / `condition` / `related_unit_refs` / `summary` / `derived_from`；`construction_phases[]` / `function_history[]`。
+- 全部平铺，无 `jurisdiction` / `footprint` 嵌套；跨源边单向；无实例；`body-template.md` 未改。
+
 ## 怎么开始用
 
 在 Step 1 阶段，这套系统还只是"规则骨架"，没有可执行的技能和脚本。可以先读：

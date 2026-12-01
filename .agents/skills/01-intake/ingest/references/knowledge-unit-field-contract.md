@@ -120,12 +120,12 @@ provenance:
 
 ## 六、类型层与 types.yaml
 
-- `family` / `archive` 的类型专有字段已落定；其余类型仍为 `envelope-only`（civilization 为 `undefined`）。
+- `family` / `archive` / `polity` / `architecture` 的类型专有字段已落定；其余类型仍为 `envelope-only`（civilization 为 `undefined`）。
 - civilization 定稿前只允许信封字段（`unit_id` / `label` / `label_alt` / `provenance`）；不得写追踪层或类型层字段，不得使用 TODO 占位字段名，不得从其他类型反推字段。
-- 不得在类型字段落定前自行增补任何类型专有字段（family / archive 已落定，其余未落定）。
+- 不得在类型字段落定前自行增补任何类型专有字段（family / archive / polity / architecture 已落定，其余未落定）。
 - `unit_type` 由目录与 `types.yaml` 推导，不写入正文。
 - 类型边界见 `01-domain/taxonomy-registry.md` 与 `taxonomy.md`。
-- `fields: defined` 当前只用于 `family` / `archive`；其余类型不得写成 `defined`。
+- `fields: defined` 当前只用于 `family` / `archive` / `polity` / `architecture`；其余类型不得写成 `defined`。
 
 ### 6.1 family（家族）
 
@@ -294,6 +294,116 @@ derived_from: {}
 ```
 
 > 空串 / 空数组仅为占位示意，不得作为实际条目内容。
+
+### 6.3 polity（政治实体）
+
+类型层顶层：
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `authority_bearer_refs` | ref[] | 是 | 持有统治权的主体。持不出即尚未达到可建 unit 的程度 |
+| `legitimation` | enum | 是 | 世袭 / 受命 / 推举 / 征服 / 契约 / 混合 |
+| `succession_rule` | enum \| null | 否 | 父死子继 / 兄终弟及 / 选举 / 指定 / 无定制 |
+| `jurisdiction_territory_refs` | ref[] | 否 | 辖域。材料未载则省略，不得填 `[]`（`[]` = 明示无辖域） |
+| `jurisdiction_note` | text (≤120) | 否 | 辖域的人口 / 范围补充。仅陈述事实，不得评价 |
+| `fiscal_basis` | enum[] | 否 | 田赋 / 户税 / 商税 / 贡纳 / 役 |
+| `seat_ref` | ref \| null | 否 | 治所 → `ach-`（architecture） |
+| `related_unit_refs` | ref[] | 否 | 跨类型关联 |
+| `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
+| `derived_from` | map | 否 | 按 #11 + 补丁 1 |
+
+已删除的字段及理由：
+
+| 原字段 | 处置 | 理由 |
+|---|---|---|
+| `legitimation_note` | 删除 | 属叙述。#9 规定每类型只有一个叙述出口，`legitimation` 已由枚举定性，细节并入 `summary` |
+| `jurisdiction`（对象） | 拆为 `jurisdiction_territory_refs` + `jurisdiction_note` | 见 3.1 平铺裁决 |
+
+#### `procedure[]` — 议事 / 任免 / 审议规则
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `kind` | enum | 是 | 议事 / 任免 / 审议 / 征发 / 司法 |
+| `actor_refs` | ref[] | 是 | 参与者，至少 1 项 |
+| `note` | text (≤120) | 是 | 规则本身。原 `rule_note` 改名，统一为容器内 `note` |
+| `evidence_ref` | ref | 是 | |
+
+约束：`procedure[]` 只记录规则，不记录某一次具体议事的过程。具体事件属 event，用 `related_unit_refs` 关联。
+
+#### polity 类型级校验
+
+| # | 规则 |
+|---|---|
+| P1 | `authority_bearer_refs` 至少 1 项 |
+| P2 | `jurisdiction_territory_refs` 与 `jurisdiction_note` 若同时省略，表示辖域未载，合法；若填 `[]`，必须同时给出 `jurisdiction_note` 说明「明示无辖域」的依据 |
+| P3 | `seat_ref` 必须解析至 `ach-`，或用 `unresolved:` |
+| P4 | `procedure[].actor_refs` 至少 1 项 |
+| P5 | `procedure[]` 中不得出现单次事件的日期字段（如 `occurred_at`），出现即判 FAIL——事件应入 event |
+
+### 6.4 architecture（建筑）
+
+类型层顶层：
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `site_ref` | ref | 是 | 所在地点 → `plc-`。无地点即非建筑 |
+| `footprint_area` | number \| null | 否 | 占地，单位平方米；缺失 `null`，不填 0 |
+| `storeys` | int \| null | 否 | 层数；缺失 `null`，不填 0 |
+| `function_primary` | enum | 是 | 居住 / 祭祀 / 行政 / 仓储 / 防御 / 生产 / 交通 |
+| `condition` | enum | 是 | 存 / 残 / 毁 / 改建 / 仅存基址 |
+| `related_unit_refs` | ref[] | 否 | 跨类型关联 |
+| `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
+| `derived_from` | map | 否 | 按 #11 + 补丁 1 |
+
+已删除的字段及理由：
+
+| 原字段 | 处置 | 理由 |
+|---|---|---|
+| `footprint`（对象） | 拆为 `footprint_area` + `storeys`，朝向等形制信息放弃 | 朝向缺乏可靠枚举（坐北朝南 / 南北向 / 面南…），做成文本即变成第二个叙述出口，与 #9 冲突；形制细节并入 `summary` |
+| `function_history` | 保留为容器（见下），不设顶层 | 功能变更本质是序列，必须有 `period` |
+
+#### `construction_phases[]` — 营建分期
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `period` | `{from, to}` | 是 | 该期起讫（#8 时段型） |
+| `change_kind` | enum | 是 | 始建 / 扩建 / 重修 / 改建 / 废毁 |
+| `sponsor_ref` | ref \| null | 否 | 营建主体 → `pol-` / `ins-` |
+| `note` | text (≤120) | 否 | |
+| `evidence_ref` | ref | 是 | |
+
+约束：`construction_phases` 至少 1 项。营建分期是建筑的核心信息，缺失即该 unit 不成立。
+
+#### `function_history[]` — 功能变更
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `period` | `{from, to}` | 是 | |
+| `function` | enum | 是 | 同 `function_primary` 枚举 |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+约束：`function_history` 中不得出现与 `function_primary` 完全重复的首项；`function_primary` 即当前或最晚一次功能。
+
+#### architecture 类型级校验
+
+| # | 规则 |
+|---|---|
+| R1 | `site_ref` 必须解析至 `plc-`，或用 `unresolved:` |
+| R2 | `construction_phases` 至少 1 项 |
+| R3 | `construction_phases[].sponsor_ref` 必须解析至 `pol-` / `ins-`，或用 `unresolved:` |
+| R4 | `construction_phases` 按 `period.from` 升序；存在无法排序项（`from` 为 `null`）时须置于末尾并不得多于 1 项 |
+| R5 | `footprint_area` 与 `storeys` 不得为 0（0 只用于「材料明载为零」，建筑学上无意义） |
+| R6 | `function_history[].function` 不得与 `function_primary` 同值 |
+
+#### 跨源边（第 3 批正式落定）
+
+| 边 | 方向 | 语义 | 校验 |
+|---|---|---|---|
+| `polity.seat_ref` | polity → architecture | 该政体设于何处 | P3 |
+| `architecture.construction_phases[].sponsor_ref` | architecture → polity / institution | 谁营建 | R3 |
+
+两条边均单向，反查由索引生成，禁止双写。不得因存在 `seat_ref` 而自动补 `sponsor_ref`。
 
 ## 七、引用字段与容器命名
 

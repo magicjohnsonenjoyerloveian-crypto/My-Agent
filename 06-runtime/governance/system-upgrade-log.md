@@ -1,5 +1,14 @@
 # 系统升级日志
 
+## v0.11 — 2026-12-01
+
+- 第 3 批：`polity` / `architecture` 类型字段落定。
+- `polity`：`authority_bearer_refs` / `legitimation` / `succession_rule` / `jurisdiction_territory_refs` / `jurisdiction_note` / `fiscal_basis` / `seat_ref` / `related_unit_refs` / `summary` / `derived_from`；`procedure[]`。
+- `architecture`：`site_ref` / `footprint_area` / `storeys` / `function_primary` / `condition` / `related_unit_refs` / `summary` / `derived_from`；`construction_phases[]` / `function_history[]`。
+- 全部平铺，无 `jurisdiction` / `footprint` 嵌套；跨源边单向；`types.yaml` polity / architecture 改为 `fields: defined`。
+- 无实例；`body-template.md` 未改。
+- 第 3 批校验：19 项 PASS / 0 FAIL。
+
 ## v0.10 — 2026-12-01
 
 - 第 2 批：`family` / `archive` 类型字段落定。
