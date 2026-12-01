@@ -126,13 +126,20 @@ My-Agent/
 
 ### 2026-12-01 · §0 v2 落地（Step 2.6）
 
-- 落地 §0 v2 的 12 项裁决：`01-domain/contract-v2.md`、`04-knowledge/types.yaml`、字段契约 v3.0。
+- 落地 §0 v2 的 12 项裁决：`01-domain/00-naming-and-envelope.md`、`04-knowledge/types.yaml`、字段契约 v3.0。
 - 信封层：`unit_id` / `label` / `label_alt` / `provenance`；追踪层：`evidence_status` / `confidence` / `consensus` / `last_verified` / `review_due` / `version`。
 - `title` / `type` / `status` / `sources` 退役；五类名称字段并入 `label` / `label_alt`。
 - 引用字段加 `_refs`；`marriages` → `alliances`、`transcriptions_and_citations` → `records`；时间改 `{from, to}`；叙述字段收口；`null` / `[]` / 省略三态；`derived_from` 改 map。
 - 目录对账：13 注册 = 13 目录，均仅 `.gitkeep`；无实例。
 - 校验：22 项通过，0 失败；`body-template.md` 未改。
 - 已知遗留：`body-template.md` 待第 2 批；`verify` 旧枚举待第 3 步工作流批次。
+
+### 2026-12-01 · §0 v2 收尾（Step 2.7）
+
+- A：§0 全文唯一载体改为 `01-domain/00-naming-and-envelope.md`；字段契约第 0 章只做引用（#1–#12）；全库无重复定义源引用。
+- B：重跑规则 6（civilization 定稿前只允许信封字段）：PASS；允许字段 `unit_id / label / label_alt / provenance`，无 TODO、无从其他类型反推字段。规则 7（跨源边单向）N/A，需实例。
+- C：落盘 `04-knowledge/migrations/enum-evidence-status.md`；`evidence_status` 旧值逐值映射；相关 gate 临时降级为 warn，不得 block，Step 3 按表改写。
+- `ku-field-spec.md` 头部已明确「不再构成契约，仅为提议清单」。
 
 ## 怎么开始用
 

@@ -15,6 +15,8 @@ description: >
 # verify 技能 v3.1
 
 > 验证的目标不是"尽快改状态"，而是让证据和写回解耦，让每次状态提升都可回溯。
+>
+> **临时规则（§0 v2 枚举迁移）**：`evidence_status` 正从旧枚举迁移到 `原始 / 转录 / 二次 / 存疑 / 推测`；在 Step 3 改写前，相关 gate 降级为 **warn**，不得 **block**。映射见 `04-knowledge/migrations/enum-evidence-status.md`。
 
 ## 工作流
 

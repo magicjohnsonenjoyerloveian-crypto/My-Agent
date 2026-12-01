@@ -1,9 +1,13 @@
 # Knowledge Unit 字段与存储契约 v3.0（§0 v2）
 
 本文件是 `04-knowledge/units/**/*.md` 的唯一字段与 frontmatter 存储权威。
-命名与结构以 `01-domain/contract-v2.md`（§0 v2）为准；类型与前缀以 `04-knowledge/types.yaml` 为准。
+命名与结构以 `01-domain/00-naming-and-envelope.md`（§0 v2 全文）为准；类型与前缀以 `04-knowledge/types.yaml` 为准。
 默认 13 类 unit 为 `person`、`family`、`institution`、`place`、`polity`、`civilization`、`work`、`architecture`、`publication`、`archive`、`term`、`procedure`、`event`；structure node、claim 和 Cluster 不使用 unit 类型。
 本版本按 §0 v2 的 12 项裁决改写；`body-template.md` 本批不改（待第 2 批之后）。
+
+## 第 0 章 §0 命名与结构契约（引用）
+
+本节以 `01-domain/00-naming-and-envelope.md` #1–#12 为准；本文件不重复 §0 条文。
 
 ## 一、三层结构与必填字段
 
@@ -105,7 +109,7 @@ provenance:
 
 | 字段 | 枚举 / 类型 | 说明 |
 |---|---|---|
-| `evidence_status` | `原始 / 转录 / 二次 / 存疑` | 该 unit 的证据层级 |
+| `evidence_status` | `原始 / 转录 / 二次 / 存疑 / 推测` | 该 unit 的证据层级；`推测` = 无直接证据，由模型推断或逻辑推演 |
 | `confidence` | `高 / 中 / 低` | 本库对该条目的确信度；三档，不用 0–1 |
 | `consensus` | `定论 / 主流 / 分歧 / 孤证` | 学界共识状态 |
 | `last_verified` | date | |
@@ -117,6 +121,7 @@ provenance:
 ## 六、类型层与 types.yaml
 
 - 类型专有字段当前未落定；`04-knowledge/types.yaml` 的 `fields` 值为 `envelope-only`（civilization 为 `undefined`）。
+- civilization 定稿前只允许信封字段（`unit_id` / `label` / `label_alt` / `provenance`）；不得写追踪层或类型层字段，不得使用 TODO 占位字段名，不得从其他类型反推字段。
 - 不得在类型字段落定前自行增补任何类型专有字段。
 - `unit_type` 由目录与 `types.yaml` 推导，不写入正文。
 - 类型边界见 `01-domain/taxonomy-registry.md` 与 `taxonomy.md`。
@@ -228,6 +233,7 @@ provenance:
 ## 十四、验收
 
 - 必需字段：`unit_id`、`label`、`provenance`。
+- `evidence_status` 枚举为 `原始 / 转录 / 二次 / 存疑 / 推测`；`推测` 表示无直接证据、由模型推断或逻辑推演。
 - `title`、`type`、`status`、`sources`、`name_en`、`name_zh`、`name_original`、`aliases`、`historical_names` 不得出现。
 - `unit_id` 前缀来自 `04-knowledge/types.yaml`；禁用 `arc-` / `bld-` / `ku-`。
 - `provenance` 至少 1 条；`quote` / `paraphrase` 至少一项非 `null`。

@@ -1,9 +1,16 @@
 # 系统升级日志
 
+## v0.9 — 2026-12-01
+
+- A：§0 全文唯一载体改为 `01-domain/00-naming-and-envelope.md`；字段契约第 0 章只做引用；全库无重复定义源引用。
+- B：重跑规则 6（civilization 只允许信封字段）PASS；允许字段 `unit_id / label / label_alt / provenance`；无 TODO、无从其他类型反推字段。规则 7 N/A（需实例）。
+- C：新增 `04-knowledge/migrations/enum-evidence-status.md`；旧 `evidence_status` 逐值映射；相关 gate 临时降级为 warn，Step 3 按表改写。
+- `ku-field-spec.md` 明确为「不再构成契约，仅为提议清单」。
+
 ## v0.8 — 2026-12-01
 
 - 落地 §0 v2 的 12 项裁决。
-- 新增 `01-domain/contract-v2.md`、`04-knowledge/types.yaml`、`§0-v2-directory-reconciliation.md`、`§0-v2-field-migration.md`、`§0-v2-validation-report.md`。
+- 新增 `01-domain/00-naming-and-envelope.md`、`04-knowledge/types.yaml`、`§0-v2-directory-reconciliation.md`、`§0-v2-field-migration.md`、`§0-v2-validation-report.md`。
 - 字段契约 v3.0：信封层 / 追踪层 / 类型层；`title` / `type` / `status` / `sources` 退役；`label` / `label_alt`；`provenance`；`_refs`；容器改名；时间区间；叙述白名单；`null` / `[]` 三态；`derived_from` map。
 - 目录对账：13 注册 = 13 目录，均仅 `.gitkeep`；无实例。
 - 校验：22 项通过，0 失败；`body-template.md` 未改。

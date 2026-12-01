@@ -1,6 +1,8 @@
 # Apply Gates v0.1
 
 > 本文件定义 knowledge unit / claim / relation / evidence / automation 写回前的强制门禁。
+>
+> **临时规则（§0 v2 枚举迁移）**：在 Step 3 按 `04-knowledge/migrations/enum-evidence-status.md` 改写前，任何依赖 `evidence_status` 的 gate 降级为 **warn**，不得 **block**。旧值不会报错，只会永远不命中。
 
 ## 一、KU 入库 Gate
 

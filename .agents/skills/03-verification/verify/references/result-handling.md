@@ -2,6 +2,8 @@
 
 本文件以当前两阶段验证模型为准，替代旧的单阶段结果写法。
 
+> **临时规则（§0 v2 枚举迁移）**：旧 `evidence_status` 枚举正在映射；在 Step 3 改写前，相关 gate 降级为 **warn**，不得 **block**。映射见 `04-knowledge/migrations/enum-evidence-status.md`。
+
 ## 一、结果处理与状态裁决原则
 
 1. 任何外部验证都先进入 evidence JSONL。

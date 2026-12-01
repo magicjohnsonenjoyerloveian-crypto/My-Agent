@@ -1,8 +1,8 @@
 # §0 v2 校验报告（第 5 步）
 
 日期：2026-12-01
-范围：`01-domain/contract-v2.md`、`04-knowledge/types.yaml`、`knowledge-unit-field-contract.md`、目录与实例状态。
-结论：**22 项通过，0 项失败。**
+范围：`01-domain/00-naming-and-envelope.md`、`04-knowledge/types.yaml`、`knowledge-unit-field-contract.md`、目录与实例状态。
+结论：规则 1–6 **PASS**；规则 7 **N/A（需实例）**；附加检查全部通过。
 
 ## 规则 1–7 + 三态
 
@@ -13,9 +13,21 @@
 | 3 | 组名只作一级容器，容器用复数 | PASS | `members` / `alliances` / `records` / `holdings`；新 schema 不再使用 `marriages` / `transcriptions_and_citations` |
 | 4 | 叶子可判定 + 叙述白名单 | PASS | 叙述出口仅 `definition` / `abstract` / `summary`；旧叙述字段只出现在迁移/改向表 |
 | 5 | null / [] 三态 | PASS | 字段契约第十节明确：省略 / null / [] |
-| 6 | 引用完整性 | PASS（契约） / N/A（实例） | 契约要求 `_ref` 可解析，否则写 `unresolved:<原文>`；当前无实例 |
-| 7 | derived_from 为 map | PASS（契约） / N/A（实例） | 契约第十一节；键须存在，`source_type` 取 `types.yaml` 类型名；当前无实例 |
+| 6 | civilization 定稿前只允许信封字段 | PASS | 实际字段：`unit_id` / `label` / `label_alt` / `provenance`；`types.yaml` 为 `fields: undefined`；无 TODO 占位；无从其他类型反推字段 |
+| 7 | 跨源边单向 | N/A | 需实例才能验证；当前无 unit 实例 |
 | + | 三态检查 | PASS | 不要求写满字段、不以 null 占位、不自动补 null；无实例可补 |
+
+## 规则 6 重跑明细（文本级，不依赖实例）
+
+| 检查 | 结果 |
+|---|---|
+| `types.yaml` civilization 记录 | `{name: civilization, dir: civilizations/, prefix: civ, fields: undefined}` |
+| 契约 civilization 允许字段 | `unit_id` / `label` / `label_alt` / `provenance` |
+| 追踪层字段是否允许 | 不允许（civilization 定稿前只允许信封字段） |
+| 类型层字段是否允许 | 不允许 |
+| TODO 占位字段名 | 无（唯一出现是禁止性条款「不得使用 TODO 占位字段名」） |
+| 从其他类型反推的字段 | 无 |
+| 结论 | **PASS** |
 
 ## 附加检查
 
@@ -33,15 +45,17 @@
 | 引用字段改名 | PASS | `related_unit_refs` 等 |
 | 时间字段 | PASS | `birth_at` / `death_at` / `created_at` / `sent_at` / `{from, to}` |
 | 叙述白名单 | PASS | `summary` / `definition` / `abstract` |
-| `derived_from` map | PASS | 契约第十一节 |
+| evidence_status 五值 | PASS | `原始 / 转录 / 二次 / 存疑 / 推测`；映射表已更新 |
+| 引用完整性（契约） | PASS | `_ref` 可解析，否则 `unresolved:<原文>`；实例级 N/A |
+| `derived_from` map | PASS | 契约第十一节；键须存在，`source_type` 取 `types.yaml` 类型名；实例级 N/A |
 | `body-template.md` 未改 | PASS | `git diff --quiet HEAD` |
 | `ku-field-spec.md` 标记为非契约 | PASS | 已加 §0 v2 生效说明 |
-| 关键文件存在 | PASS | `contract-v2.md` / `types.yaml` / 迁移清单 / 目录对账 |
+| 关键文件存在 | PASS | `00-naming-and-envelope.md` / `types.yaml` / 迁移清单 / 目录对账 |
 | 无 unit 实例文件 | PASS | 仅 `.gitkeep` |
 
 ## 已知遗留（不冒充通过）
 
 1. `body-template.md` 本批未改，字段与 §0 v2 存在差异；按裁决待第 2 批之后处理。
-2. `verify` 工作流、`result-handling.md`、`apply-gates.md` 等仍使用旧 `evidence_status` 枚举（`source_backed` 等）；按裁决属第 3 步工作流批次，未在本批擅自改写。
+2. `verify` / `result-handling.md` / `apply-gates.md` 仍使用旧 `evidence_status` 枚举；映射表已落盘 `04-knowledge/migrations/enum-evidence-status.md`，相关 gate 已临时降级为 **warn**，Step 3 按表改写。
 3. 类型专有字段未落定；`types.yaml` 中除 `civilization` 为 `undefined` 外均为 `envelope-only`。
 4. 当前无 unit 实例，规则 6、7 的实例级校验为 `N/A`；不得据此声称实例可通过。

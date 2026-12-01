@@ -1,6 +1,6 @@
 # 命名规范 v0.2
 
-> 标识、字段与 unit 命名以 `01-domain/contract-v2.md`（§0 v2）与 `04-knowledge/types.yaml` 为准；本文件只保留文件命名、结构节点代码与 claim/evidence ID 规则。冲突时以 §0 v2 为准。
+> 标识、字段与 unit 命名以 `01-domain/00-naming-and-envelope.md`（§0 v2 全文，#2–#12）与 `04-knowledge/types.yaml` 为准；本文件只保留文件命名、结构节点代码与 claim/evidence ID 规则。冲突时以 §0 v2 为准。
 
 ## 一、文件与目录
 
@@ -10,7 +10,7 @@
 
 ## 二、知识元 ID
 
-- 由 `04-knowledge/types.yaml` 的 `id_format: {prefix}-{seq:04d}` 决定，例如 `fam-0001`。
+- 由 `04-knowledge/types.yaml` 的 `id_format: {prefix}-{seq:04d}` 决定，例如 `fam-0001`（§0 v2 #12）。
 - 旧 `<type>-<slug>` 规则废止。
 - 一旦分配不改、不复用；改名走 merge / migration。
 
