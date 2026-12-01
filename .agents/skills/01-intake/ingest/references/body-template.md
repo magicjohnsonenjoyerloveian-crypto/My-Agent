@@ -1,196 +1,231 @@
-# 知识元正文模板 v4.0
+# body-template
 
-> 当前正文模板适用于默认 13 类 KU：person / family / institution / place / polity / civilization / work / architecture / publication / archive / term / procedure / event。
-> 若 `01-domain/taxonomy-registry.md` 新增或调整类型，应同步扩展本模板。
->
-> `polity` / `civilization` / `architecture` / `family` / `archive` 的正文模板待**第②步（知识元内容与字段调试）**定义；本步骤只调整类型。
+本文件是 unit 正文的抄写骨架，不是数据。
 
-## 一、通用结构
+使用规则：
+1. 复制对应类型的节，删掉所有注释行，只保留实际填写的字段。
+2. 不使用的字段直接删除整行，不要留 null / [] / "" 占位
+   （省略 = 尚未处理；null = 已核无载；[] = 已核明示无，三者不同）。
+3. 注释中的 enum 值域即该字段允许的全部取值，不得增补。
+4. 本文件不含示例数据，也不得添加示例数据。
+5. civilization 类型未定义，本文件不提供其骨架（见 5.6）。
 
-所有 KU 正文至少包含：
+## 5.3 通用块
 
-1. `## 描述` 或 `## 定义`
-2. `## 核心内容`
-3. `## 在层级体系中的位置`
-4. `## 相关知识元`
-5. `## 验证状态`
-6. `## 参考文献`
+### 信封层（所有类型必填）
 
-`## 相关知识元` 是兼容展示章节；正式关系以 `relation-index.yml` 与 frontmatter `relations` 镜像为准。
+unit_id:            # 必填 · string · 前缀见 types.yaml（fam-/arv-/pol-/ach-/per-/ins-/plc-/wrk-/pub-/trm-/prc-/evt-）
+label:              # 必填 · string · 主名，允许重名
+label_alt:          # 可选 · array<{value: string, script: string, kind: enum}>；kind ∈ 别名|异写|外文|旧称|副题|原名
+provenance:         # 必填 · array，至少 1 条；每条: citation(必填 string) / locator(可选 string) / quote(可选 string) / paraphrase(可选 string) / evidence_ref(可选 ref)；quote 与 paraphrase 至少一项非空
 
-## 二、通用模板
+### 追踪层（六项全可选；仅在通过核验后填，未核验则整块省略）
 
-```markdown
-## 描述
+evidence_status:    # 可选 · enum · 原始|转录|二次|存疑|推测
+confidence:         # 可选 · enum · 高|中|低
+consensus:          # 可选 · enum · 定论|主流|分歧|孤证
+last_verified:      # 可选 · date
+review_due:         # 可选 · date
+version:            # 可选 · int
 
-<1-3 句中文精确描述，说明对象边界与本体系相关性。>
+## 5.4 十二类骨架
 
-## 核心内容
+### family
 
-<按类型填写专有字段；不得用空泛摘要替代对象内容。>
+unit_id:            # 必填 · fam-
+label:              # 必填
+label_alt:          # 可选 · 同 5.3
+provenance:         # 必填 · 同 5.3
+members:            # 可选 · array ← 成员；每条: person_ref(必填 ref→per-) / role(必填 enum 主支|旁支|配偶|附籍|仆从|客) / generation(可选 int|null) / lineage_status(必填 enum 在籍|出籍|绝嗣) / period(可选 {from,to}) / evidence_ref(必填 ref) / note(可选 ≤120)
+alliances:          # 可选 · array ← 联姻；每条: counterpart_ref(必填 ref→fam-) / union_kind(必填 enum 初婚|再婚|纳妾|入赘|盟约) / person_refs(必填 ref[] 至少1) / direction(必填 enum 嫁出|娶入|对等) / period(可选 {from,to}) / terms_note(可选 text|null) / evidence_ref(必填 ref) / note(可选 ≤120)
+custody:            # 可选 · array ← 保管；每条: object_ref(必填 ref→arv-/wrk- 或 unresolved:) / object_kind(必填 enum 谱牒|契书|器物|田产|牌位|其他) / custody_kind(必填 enum 自管|代管|寄管|失管) / holder_ref(必填 ref) / place_ref(可选 ref|null→plc-) / period(可选 {from,to}) / evidence_ref(必填 ref) / note(可选 ≤120)
+records:            # 可选 · array ← 刊录；每条: entry_ref(必填 ref→arv-) / medium(必填 enum 谱|志|碑|契|册|其他) / issued_at(可选 {from,to}) / issuer_ref(可选 ref|null) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map · 键为点路径，如 custody.place_ref
 
-## 在层级体系中的位置
+### archive
 
-- primary_domain:
-- primary_dimension:
-- primary_theme:
-- topic_memberships:
-- role_in_theme:
-- scope_note:
+unit_id:            # 必填 · arv-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+custodian_ref:      # 必填 · ref
+custody_kind:       # 必填 · enum 自管|代管|寄管|失管
+holdings:           # 可选 · array ← 保管；每条: item_ref(必填 ref→arv-/wrk- 或 unresolved:) / item_kind(必填 enum 卷|册|单件|拓片|抄本) / period(可选 {from,to}) / condition(必填 enum 完整|残缺|佚存目录) / note(可选 ≤120)
+entries:            # 可选 · array ← 刊录；每条: entry_ref(必填 ref) / entry_title(必填 text) / medium(必填 enum 谱|志|碑|契|册|其他) / issued_at(可选 {from,to}) / issuer_ref(可选 ref|null) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
-## 相关知识元
+### polity
 
-- [中文名（关系说明）](../<type>/<slug>.md)
+unit_id:            # 必填 · pol-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+authority_bearer_refs:      # 必填 · ref[] 至少 1
+legitimation:               # 必填 · enum 世袭|受命|推举|征服|契约|混合
+succession_rule:            # 可选 · enum|null 父死子继|兄终弟及|选举|指定|无定制
+jurisdiction_territory_refs:# 可选 · ref[]
+jurisdiction_note:          # 可选 · text ≤120
+fiscal_basis:               # 可选 · enum[] 田赋|户税|商税|贡纳|役
+seat_ref:                   # 可选 · ref|null → ach-
+procedure:          # 可选 · array ← 内嵌规则要点，不建 unit；每条: kind(必填 enum 议事|任免|审议|征发|司法) / actor_refs(必填 ref[] 至少1) / note(必填 ≤120) / evidence_ref(必填 ref)
+procedure_unit_refs:# 可选 · ref[] → prc-；规则已规范化时用，且须删除对应 procedure 内嵌条目
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
-## 验证状态
+### architecture
 
-- evidence_status:
-- verification_level:
-- last_verified:
-- no-data / external_lookup:
-- limits:
-
-## 参考文献
-
-1. <Chicago 17th citation>
-```
-
-## 三、类型专有内容提示
+unit_id:            # 必填 · ach-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+site_ref:           # 必填 · ref → plc-
+footprint_area:     # 可选 · number|null · 平方米，不得为 0
+storeys:            # 可选 · int|null，不得为 0
+function_primary:   # 必填 · enum 居住|祭祀|行政|仓储|防御|生产|交通
+condition:          # 必填 · enum 存|残|毁|改建|仅存基址
+construction_phases:# 必填 · array 至少 1；每条: period(必填 {from,to}) / change_kind(必填 enum 始建|扩建|重修|改建|废毁) / sponsor_ref(可选 ref|null→pol-/ins-) / note(可选 ≤120) / evidence_ref(必填 ref)
+function_history:   # 可选 · array；每条: period(必填 {from,to}) / function(必填 enum 同 function_primary) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
 ### person
 
-```markdown
-## 核心内容
-
-- **name_original**:
-- **language_original**:
-- **name_zh**:
-- **birth_death**:
-- **occupation**:
-- **nationality**:
-- **contribution_scope**:
-- **representative_works**:
-- **authority_sources**:
-```
+unit_id:            # 必填 · per-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+birth_at:           # 可选 · {from,to}
+death_at:           # 可选 · {from,to}
+gender:             # 可选 · enum 男|女（不可判定则省略）
+origin_place_ref:   # 可选 · ref|null → plc-
+affiliations:       # 可选 · array；每条: org_ref(必填 ref→ins-/pol-) / role(必填 enum 任职|受学|隶属|寄居) / period(可选 {from,to}) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
 ### institution
 
-```markdown
-## 核心内容
-
-- **official_name**:
-- **institution_type**:
-- **location**:
-- **active_period**:
-- **parent_institution**:
-- **collections**:
-- **publishing_roles**:
-```
+unit_id:            # 必填 · ins-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+kind:               # 必填 · enum 官署|书院|寺院|行会|军府|其他
+founded_at:         # 可选 · {from,to}
+dissolved_at:       # 可选 · {from,to}
+seat_ref:           # 可选 · ref|null → plc-
+parent_ref:         # 可选 · ref|null → ins-（自引用，单向）
+offices:            # 可选 · array；每条: office_name(必填 text，不得用 title) / holder_refs(可选 ref[]→per-) / period(可选 {from,to}) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
 ### place
 
-```markdown
-## 核心内容
-
-- **modern_name**:
-- **historical_names**:
-- **coordinates**:
-- **spatial_scope**:
-- **administrative_context**:
-- **related_events**:
-```
+unit_id:            # 必填 · plc-
+label:              # 必填
+label_alt:          # 可选（历史地名、别称、旧称一律放此处）
+provenance:         # 必填
+place_kind:         # 必填 · enum 城|镇|村|山川|道路|区域|其他
+admin_parent_ref:   # 可选 · ref|null → plc-（自引用，单向）
+coord_lat:          # 可选 · number|null · 十进制度 WGS84
+coord_lng:          # 可选 · number|null · 十进制度 WGS84；经纬须同时给或同时省略
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
 ### work
 
-```markdown
-## 核心内容
-
-- **title_original**:
-- **creator**:
-- **year**:
-- **medium**:
-- **format**:
-- **collection**:
-- **image_assets**:
-- **content_features**:
-```
+unit_id:            # 必填 · wrk-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+work_kind:          # 必填 · enum 史书|文集|方志|谱牒|碑铭|图|其他
+creator_refs:       # 可选 · ref[] → per-（著者不明则省略，不写"佚名"）
+composed_at:        # 可选 · {from,to}
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
+# 本类型不设 publication_refs（反查由索引生成）
 
 ### publication
 
-```markdown
-## 核心内容
-
-- **title_original**:
-- **author**:
-- **publication_year**:
-- **publisher**:
-- **doi**:
-- **isbn**:
-- **archive_url**:
-- **edition**:
-```
+unit_id:            # 必填 · pub-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+work_ref:           # 必填 · ref → wrk-（不得用 unresolved:）
+medium:             # 必填 · enum 刻本|抄本|活字|石印|影印|数字
+issued_at:          # 可选 · {from,to}
+publisher_ref:      # 可选 · ref|null → ins-/per-
+abstract:           # 可选 · text ≤500（本类型叙述出口，非 summary）
+related_unit_refs:  # 可选 · ref[]
+derived_from:       # 可选 · map
 
 ### term
 
-```markdown
-## 定义
-
-<术语定义、适用边界与本领域语境。>
-
-## 核心内容
-
-- **term_original**:
-- **term_zh**:
-- **definition**:
-- **scope_note**:
-- **broader_terms**:
-- **narrower_terms**:
-- **related_terms**:
-- **translation_status**:
-```
+unit_id:            # 必填 · trm-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+definition:         # 必填 · text ≤300（本类型叙述出口；不得写"见某书"代替）
+term_kind:          # 必填 · enum 官名|地名|制度名|器物名|概念|其他
+parent_term_ref:    # 可选 · ref|null → trm-（自引用，单向）
+related_unit_refs:  # 可选 · ref[]
+derived_from:       # 可选 · map
 
 ### procedure
 
-```markdown
-## 描述
-
-<说明这是可执行、可复用或可传授的操作性知识。>
-
-## 核心内容
-
-- **action_name**:
-- **steps**:
-- **inputs**:
-- **outputs**:
-- **constraints**:
-- **example_works**:
-- **historical_context**:
-```
+unit_id:            # 必填 · prc-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+procedure_kind:     # 必填 · enum 礼仪|科举|司法|赋役|军事|其他
+performer_refs:     # 可选 · ref[] → ins-/pol-/per-
+period:             # 可选 · {from,to}
+steps:              # 可选 · array；每条: seq(必填 int，从1起连续不跳号) / action(必填 text ≤120) / actor_refs(可选 ref[]) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
+# 本类型不记录单次举行的日期与参与者（那是 event）
 
 ### event
 
-```markdown
-## 描述
+unit_id:            # 必填 · evt-
+label:              # 必填
+label_alt:          # 可选
+provenance:         # 必填
+event_kind:         # 必填 · enum 战争|灾异|政变|营建|迁徙|制度变更|其他
+occurred_at:        # 必填 · {from,to}（from 与 to 不得同时为 null）
+place_ref:          # 可选 · ref|null → plc-
+cause_refs:         # 可选 · ref[]
+outcome_refs:       # 可选 · ref[]
+participants:       # 可选 · array；每条: actor_ref(必填 ref→per-/ins-/pol-) / role(必填 enum 主使|参与|受害|旁观) / evidence_ref(必填 ref) / note(可选 ≤120)
+related_unit_refs:  # 可选 · ref[]
+summary:            # 可选 · text ≤300
+derived_from:       # 可选 · map
 
-<说明时间、地点、参与者与发生项边界。>
+## 5.5 填写顺序
 
-## 核心内容
+1. unit_id        按 types.yaml 前缀 + 全局递增序号，作废号不回收
+2. label / label_alt
+3. provenance     先做：后续每个字段的 evidence_ref 都要指向它
+4. 类型层必填字段
+5. 容器条目（每条必须有 evidence_ref）
+6. related_unit_refs
+7. derived_from   若有取自 institution / place 材料的字段
+8. summary / abstract / definition  最后写：承接前面无法结构化的事实
+9. 追踪层         仅在通过核验后填，未核验则整块省略
 
-- **date**:
-- **location**:
-- **participants**:
-- **cause**:
-- **result**:
-- **associated_works**:
-- **source_basis**:
-```
+## 5.6 civilization 未定义说明
 
-## 四、易错清单
+civilization: 未定义
 
-1. 禁止使用未在 taxonomy 登记的旧类型。
-2. 禁止把 claim 写成 KU 正文。
-3. 禁止把 structure node 写成 KU 正文。
-4. 禁止将 `related` 当作正式关系证据。
-5. 禁止因外部检索无结果删除或否定 KU。
-6. 禁止输出中的解释性概括直接回填为 KU 事实。
-7. 禁止把政权写成 `place`，或把长期文明体写成 `polity`；禁止把建筑本体写成 `work` 或 `place`；禁止把家族写成 `person` 或 `institution`；禁止把未刊档案写成 `publication`。边界见 `taxonomy.md`。
+本类型当前 fields: undefined，契约仅允许信封字段 unit_id / label / label_alt / provenance。
+不提供骨架，不得据此创建 civ- 前缀 unit。
+定义前提（三者齐备才动）：对象边界声明、至少 2 个实例、与其余 12 类的包含/并列/正交关系。

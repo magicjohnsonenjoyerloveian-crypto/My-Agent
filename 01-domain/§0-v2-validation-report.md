@@ -123,3 +123,18 @@
 | 无实例、`body-template.md` 未改 | PASS |
 
 结论：第 4 批 **25 项 PASS / 0 FAIL**（含 2 项误报复核：`member_refs` 只在禁止表/通用映射，`summary` 只在「非 summary」说明中）。
+
+## 第 5 批：body-template 同步校验（V1–V5）
+
+| 检查 | 结果 |
+|---|---|
+| V1 模板与契约字段集双向相等（12 类） | PASS |
+| V2 无预填 `null` / `[]` / `""` | PASS |
+| V3 字段行无非注释值 | PASS |
+| V4 无已删字段（title / name_en / name_zh / sources / scope / legitimation_note / type / status / rule_note） | PASS |
+| V5 无 civilization 骨架节 | PASS |
+| 12 类骨架齐全，单文件，无示例数据 | PASS |
+| 无实例、`body-template.md` 已按 5.2–5.6 重写 | PASS |
+
+结论：V1–V5 **PASS**。校验脚本：`scripts/validate_body_template.py`；CI：`.github/workflows/quality.yml`。
+说明：当前仓库此前无既有校验脚本；本批新增该脚本并接入 CI。Step 3 汇总校验时应并入同一次运行。

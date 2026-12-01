@@ -1,5 +1,12 @@
 # 系统升级日志
 
+## v0.13 — 2026-12-01
+
+- 第 5 批：按 5.2–5.6 重写 `body-template.md`，同步 12 类骨架。
+- 模板只写字段名与规格注释，不预填 `null` / `[]` / `""`，无示例数据，无 civilization 骨架。
+- 新增 `scripts/validate_body_template.py`（V1–V5）与 `.github/workflows/quality.yml`。
+- V1–V5 全部 PASS；无实例。
+
 ## v0.12 — 2026-12-01
 
 - 第 4 批：`person` / `institution` / `place` / `work` / `publication` / `term` / `procedure` / `event` 字段落定。

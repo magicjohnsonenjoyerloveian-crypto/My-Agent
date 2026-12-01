@@ -161,6 +161,13 @@ My-Agent/
 - `work` / `publication` FRBR 边界；单向边清单；`civilization` 仍 `undefined`。
 - `types.yaml` 除 civilization 外 12 类 `defined`；无实例；`body-template.md` 未改。
 
+### 2026-12-01 · 第 5 批：body-template 同步（Step 2.11）
+
+- 按 5.2–5.6 重写 `body-template.md`：头部声明、通用块、12 类骨架、填写顺序、civilization 未定义说明。
+- 模板只写字段名与规格注释，不预填 `null` / `[]` / `""`，无示例数据，无 civilization 骨架。
+- 新增 `scripts/validate_body_template.py`（V1–V5）与 `.github/workflows/quality.yml`。
+- V1–V5 全部 PASS；无实例。
+
 ## 怎么开始用
 
 在 Step 1 阶段，这套系统还只是"规则骨架"，没有可执行的技能和脚本。可以先读：
