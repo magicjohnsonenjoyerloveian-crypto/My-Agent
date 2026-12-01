@@ -120,12 +120,12 @@ provenance:
 
 ## 六、类型层与 types.yaml
 
-- `family` / `archive` / `polity` / `architecture` 的类型专有字段已落定；其余类型仍为 `envelope-only`（civilization 为 `undefined`）。
+- 除 `civilization` 为 `undefined` 外，其余 12 类均已 `defined`。
 - civilization 定稿前只允许信封字段（`unit_id` / `label` / `label_alt` / `provenance`）；不得写追踪层或类型层字段，不得使用 TODO 占位字段名，不得从其他类型反推字段。
-- 不得在类型字段落定前自行增补任何类型专有字段（family / archive / polity / architecture 已落定，其余未落定）。
+- 不得在类型字段落定前自行增补任何类型专有字段（civilization 仍为 `undefined`，不得为其增补字段）。
 - `unit_type` 由目录与 `types.yaml` 推导，不写入正文。
 - 类型边界见 `01-domain/taxonomy-registry.md` 与 `taxonomy.md`。
-- `fields: defined` 当前只用于 `family` / `archive` / `polity` / `architecture`；其余类型不得写成 `defined`。
+- `fields: defined` 当前用于除 `civilization` 外的 12 类；`civilization` 为 `undefined`，不得写成 `defined`。
 
 ### 6.1 family（家族）
 
@@ -308,6 +308,7 @@ derived_from: {}
 | `jurisdiction_note` | text (≤120) | 否 | 辖域的人口 / 范围补充。仅陈述事实，不得评价 |
 | `fiscal_basis` | enum[] | 否 | 田赋 / 户税 / 商税 / 贡纳 / 役 |
 | `seat_ref` | ref \| null | 否 | 治所 → `ach-`（architecture） |
+| `procedure_unit_refs` | ref[] | 否 | 已规范化的程序 unit → `prc-`；与内嵌 `procedure[]` 不得并存同一规则 |
 | `related_unit_refs` | ref[] | 否 | 跨类型关联 |
 | `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
 | `derived_from` | map | 否 | 按 #11 + 补丁 1 |
@@ -330,6 +331,13 @@ derived_from: {}
 
 约束：`procedure[]` 只记录规则，不记录某一次具体议事的过程。具体事件属 event，用 `related_unit_refs` 关联。
 
+#### procedure 容器与 procedure 类型的边界
+
+- `polity.procedure[]`（内嵌）：材料直接给出、尚未规范化的规则要点；建库初期快速记录，不建 unit。
+- `procedure` 类型（`prc-`）：需独立标识、被多个 unit 引用的规范程序；要跨政体复用，或被 event / institution 引用时。
+- `polity.procedure_unit_refs`：指向已规范化的 `prc-` unit；上者建立后使用。
+- 迁移规则（强制）：一旦某内嵌条目建立对应的 `prc-` unit，该内嵌条目必须删除，改由 `procedure_unit_refs` 指向。不得两侧并存同一规则。
+
 #### polity 类型级校验
 
 | # | 规则 |
@@ -339,6 +347,8 @@ derived_from: {}
 | P3 | `seat_ref` 必须解析至 `ach-`，或用 `unresolved:` |
 | P4 | `procedure[].actor_refs` 至少 1 项 |
 | P5 | `procedure[]` 中不得出现单次事件的日期字段（如 `occurred_at`），出现即判 FAIL——事件应入 event |
+| W2 | 同一 polity 的 `procedure[].note` 与 `procedure_unit_refs` 所指 unit 的 `summary` 高度重合（表述同一规则）→ FAIL，要求删除内嵌条目 |
+| W3 | `procedure_unit_refs` 必须解析至 `prc-`，或用 `unresolved:` |
 
 ### 6.4 architecture（建筑）
 
@@ -404,6 +414,234 @@ derived_from: {}
 | `architecture.construction_phases[].sponsor_ref` | architecture → polity / institution | 谁营建 | R3 |
 
 两条边均单向，反查由索引生成，禁止双写。不得因存在 `seat_ref` 而自动补 `sponsor_ref`。
+
+### 6.5 person（per-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `birth_at` | `{from, to}` | 否 | 时刻型（#8）。只知生年不知月日时 `from = to` |
+| `death_at` | `{from, to}` | 否 | 同上 |
+| `gender` | enum | 否 | `男` / `女`。不可判定则省略，不得写「不详」 |
+| `origin_place_ref` | ref \| null | 否 | 籍贯 / 出身地 → `plc-` |
+| `summary` | text (≤300) | 否 | |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+#### `affiliations[]` — 隶属 / 任职
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `org_ref` | ref | 是 | → `ins-` / `pol-` |
+| `role` | enum | 是 | `任职` / `受学` / `隶属` / `寄居` |
+| `period` | `{from, to}` | 否 | |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+#### person 类型级校验
+
+| # | 规则 |
+|---|---|
+| N1 | `birth_at` 与 `death_at` 同时存在时，`birth_at.from` 不得晚于 `death_at.to` |
+| N2 | `affiliations[].org_ref` 必须解析至 `ins-` / `pol-`，或用 `unresolved:` |
+| N3 | `gender` 不得作为筛选默认条件出现在任何自动流程中（本库不做性别推断，缺失即缺失） |
+
+### 6.6 institution（ins-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `kind` | enum | 是 | `官署` / `书院` / `寺院` / `行会` / `军府` / `其他` |
+| `founded_at` | `{from, to}` | 否 | |
+| `dissolved_at` | `{from, to}` | 否 | |
+| `seat_ref` | ref \| null | 否 | 驻地 → `plc-` |
+| `parent_ref` | ref \| null | 否 | 上级机构 → `ins-`。自引用，单向 |
+| `summary` | text (≤300) | 否 | |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+#### `offices[]` — 职官设置
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `office_name` | text | 是 | 职名。**不得用 `title`**（#3 该键全库退役） |
+| `holder_refs` | ref[] | 否 | → `per-`。职名可先建、任职者后补 |
+| `period` | `{from, to}` | 否 | 该职设置存续期 |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+#### institution 类型级校验
+
+| # | 规则 |
+|---|---|
+| I1 | `parent_ref` 不得指向自身；链路不得成环 |
+| I2 | `offices[].holder_refs` 中每项必须解析至 `per-`，或用 `unresolved:` |
+| I3 | `founded_at` / `dissolved_at` 同时存在时先后不得颠倒 |
+
+### 6.7 place（plc-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `place_kind` | enum | 是 | `城` / `镇` / `村` / `山川` / `道路` / `区域` / `其他` |
+| `admin_parent_ref` | ref \| null | 否 | 上级行政区 → `plc-`。自引用，单向 |
+| `coord_lat` | number \| null | 否 | 十进制度，WGS84 |
+| `coord_lng` | number \| null | 否 | 同上 |
+| `summary` | text (≤300) | 否 | |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+不设 `name_history` 容器：历史地名、别称、旧称一律走 `label_alt`（#3）。地名沿革若需时间维度，写 `summary`，不新开字段。
+
+#### place 类型级校验
+
+| # | 规则 |
+|---|---|
+| L1 | `coord_lat` 与 `coord_lng` 必须同时存在或同时省略，不得只填一项 |
+| L2 | `coord_lat` ∈ [-90, 90]，`coord_lng` ∈ [-180, 180]，越界判 FAIL |
+| L3 | `admin_parent_ref` 不得指向自身，链路不得成环 |
+| L4 | 坐标不得由古籍里程反算后直接写入，须标 `unresolved:` 或省略——反算坐标是研究结论，不是材料记载 |
+
+### 6.8 work（wrk-）与 publication（pub-）的边界
+
+边界（FRBR 式，一句话）：
+
+- `work` = 著作本身（抽象文本实体，《资治通鉴》）
+- `publication` = 具体版本 / 刊本（某年某坊刻本、某影印本）
+
+判断标准：**「这东西会不会有两个内容相同但版本不同的东西？」** 会 → 上层是 work，下层是 publication。
+
+### 6.9 work（wrk-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `work_kind` | enum | 是 | `史书` / `文集` / `方志` / `谱牒` / `碑铭` / `图` / `其他` |
+| `creator_refs` | ref[] | 否 | → `per-`。著者不明则省略，不写「佚名」 |
+| `composed_at` | `{from, to}` | 否 | 成书时段 |
+| `summary` | text (≤300) | 否 | |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+不设 `publication_refs`。work ← publication 单向，反查由索引生成（见 6.14 单向边清单）。
+
+### 6.10 publication（pub-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `work_ref` | ref | 是 | 所属著作 → `wrk-` |
+| `medium` | enum | 是 | `刻本` / `抄本` / `活字` / `石印` / `影印` / `数字` |
+| `issued_at` | `{from, to}` | 否 | 刊行时刻 |
+| `publisher_ref` | ref \| null | 否 | → `ins-` / `per-` |
+| `abstract` | text (≤500) | 否 | **本类型唯一叙述出口**（#9 白名单指定为 `abstract`，非 `summary`） |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+#### publication 类型级校验
+
+| # | 规则 |
+|---|---|
+| K1 | `work_ref` 必须解析至 `wrk-`，不得用 `unresolved:` 绕过（版本必有著作归属） |
+| K2 | `medium` 必填；不得以「未知」占位，未载则整条不成立 |
+| B1 | `publisher_ref` 必须解析至 `ins-` / `per-`，或用 `unresolved:` |
+
+### 6.11 term（trm-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `definition` | text (≤300) | 是 | **本类型唯一叙述出口**（#9） |
+| `term_kind` | enum | 是 | `官名` / `地名` / `制度名` / `器物名` / `概念` / `其他` |
+| `parent_term_ref` | ref \| null | 否 | 上位 / 相关术语 → `trm-`。自引用，单向 |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+注意：term 是唯一以 `definition` 必填的类型。理由：术语没有定义即不构成术语 unit，这与「禁止编造」不冲突——定义来自材料，无材料则不建 unit。
+
+#### term 类型级校验
+
+| # | 规则 |
+|---|---|
+| T1 | `definition` 必填且非空；不得写「见某书」代替定义 |
+| T2 | `parent_term_ref` 不得指向自身，链路不得成环 |
+
+### 6.12 procedure（prc-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `procedure_kind` | enum | 是 | `礼仪` / `科举` / `司法` / `赋役` / `军事` / `其他` |
+| `performer_refs` | ref[] | 否 | 执行主体 → `ins-` / `pol-` / `per-` |
+| `period` | `{from, to}` | 否 | 该程序施行时段 |
+| `summary` | text (≤300) | 否 | |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+#### `steps[]` — 步骤
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `seq` | int | 是 | 步骤序号，从 1 起，连续不跳号 |
+| `action` | text (≤120) | 是 | 该步做什么 |
+| `actor_refs` | ref[] | 否 | 该步执行者 |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+#### procedure 类型级校验
+
+| # | 规则 |
+|---|---|
+| C1 | `steps[].seq` 从 1 起连续，缺号或重号判 FAIL |
+| C2 | `procedure_kind` 必填 |
+| C3 | 本类型不得记录单次举行的日期与参与者名单——那是 event。本类型只记程序本身 |
+
+### 6.13 event（evt-）
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `event_kind` | enum | 是 | `战争` / `灾异` / `政变` / `营建` / `迁徙` / `制度变更` / `其他` |
+| `occurred_at` | `{from, to}` | 是 | 发生时刻（#8）。**必填**，无时间即不构成事件 unit |
+| `place_ref` | ref \| null | 否 | → `plc-` |
+| `cause_refs` | ref[] | 否 | 起因指向，任意类型（原 `cause` 字段的结构化替代，#9） |
+| `outcome_refs` | ref[] | 否 | 结果指向（原 `result`，#9） |
+| `summary` | text (≤300) | 否 | |
+| `related_unit_refs` | ref[] | 否 | |
+| `derived_from` | map | 否 | |
+
+#### `participants[]` — 参与者
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `actor_ref` | ref | 是 | → `per-` / `ins-` / `pol-` |
+| `role` | enum | 是 | `主使` / `参与` / `受害` / `旁观` |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+#### event 类型级校验
+
+| # | 规则 |
+|---|---|
+| E1 | `occurred_at` 必填；`from` 与 `to` 同时为 `null` 判 FAIL |
+| E2 | `cause_refs` / `outcome_refs` 中每项须可解析，或用 `unresolved:` |
+| E3 | `participants[].role` 为 `主使` 者不得多于 2 项（多方交战除外，需在 `summary` 说明） |
+
+event 与 procedure 的边界：procedure 是「怎么办这件事」，event 是「这件事发生了一次」。同一制度性活动，规则入 procedure，单次举行入 event，二者用 `related_unit_refs` 关联，不合并。
+
+### 6.14 单向边清单（全库，禁止反向字段）
+
+| 边 | 方向 | 禁止的反向字段 |
+|---|---|---|
+| `publication.work_ref` → work | 多对一 | work 不设 `publication_refs` |
+| `person.affiliations[].org_ref` → institution / polity | 多对一 | institution 不设 `member_refs` |
+| `institution.parent_ref` → institution | 自引用 | 不设 `children_refs` |
+| `place.admin_parent_ref` → place | 自引用 | 不设 `children_refs` |
+| `term.parent_term_ref` → term | 自引用 | 不设 `children_refs` |
+| `event.place_ref` → place | 多对一 | place 不设 `event_refs` |
+| `family.records[].entry_ref` → archive | 已在第 2 批 | archive 不设 `family_refs` |
+| `polity.seat_ref` → architecture | 已在第 3 批 | architecture 不设 `polity_refs` |
+| `architecture.construction_phases[].sponsor_ref` → polity / institution | 已在第 3 批 | — |
+
+统一理由：原则 A。反查一律由索引生成，字段层不双写。
+
+### 6.15 civilization
+
+本批不动：`civilization` 维持 `fields: undefined`，只允许信封字段。本批不定义、不推测、不建 `civ-` unit。
+
+第③步交付三件事后才定字段：对象边界声明、至少 2 个实例、与其余 12 类的包含 / 并列 / 正交关系。
 
 ## 七、引用字段与容器命名
 

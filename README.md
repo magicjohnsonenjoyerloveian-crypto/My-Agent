@@ -154,6 +154,13 @@ My-Agent/
 - `architecture`：`site_ref` / `footprint_area` / `storeys` / `function_primary` / `condition` / `related_unit_refs` / `summary` / `derived_from`；`construction_phases[]` / `function_history[]`。
 - 全部平铺，无 `jurisdiction` / `footprint` 嵌套；跨源边单向；无实例；`body-template.md` 未改。
 
+### 2026-12-01 · 第 4 批：8 类字段（Step 2.10）
+
+- `person` / `institution` / `place` / `work` / `publication` / `term` / `procedure` / `event` 字段落定。
+- `procedure` 类型 vs `polity.procedure[]` 冲突：内嵌条目迁移到 `procedure_unit_refs`，W2/W3 校验。
+- `work` / `publication` FRBR 边界；单向边清单；`civilization` 仍 `undefined`。
+- `types.yaml` 除 civilization 外 12 类 `defined`；无实例；`body-template.md` 未改。
+
 ## 怎么开始用
 
 在 Step 1 阶段，这套系统还只是"规则骨架"，没有可执行的技能和脚本。可以先读：

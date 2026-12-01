@@ -1,5 +1,13 @@
 # 系统升级日志
 
+## v0.12 — 2026-12-01
+
+- 第 4 批：`person` / `institution` / `place` / `work` / `publication` / `term` / `procedure` / `event` 字段落定。
+- `procedure` 类型 vs `polity.procedure[]` 冲突：新增 `polity.procedure_unit_refs`；W2/W3；内嵌条目建立 `prc-` 后必须删除。
+- `work` / `publication` FRBR 边界；全库单向边清单；`civilization` 仍 `undefined`。
+- `types.yaml` 除 civilization 外 12 类 `defined`；无实例；`body-template.md` 未改。
+- 第 4 批校验：25 项 PASS / 0 FAIL（含 2 项误报复核）。
+
 ## v0.11 — 2026-12-01
 
 - 第 3 批：`polity` / `architecture` 类型字段落定。

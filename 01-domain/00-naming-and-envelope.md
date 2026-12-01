@@ -260,17 +260,17 @@ instance_source: step-3                 # 实例统一由第三步提供；本�
 types:
   - {name: civilization, dir: civilizations/, prefix: civ, fields: undefined}
   - {name: family,       dir: families/,      prefix: fam, fields: defined}
-  - {name: person,       dir: persons/,       prefix: per, fields: envelope-only}
-  - {name: institution,  dir: institutions/,  prefix: ins, fields: envelope-only}
+  - {name: person,       dir: persons/,       prefix: per, fields: defined}
+  - {name: institution,  dir: institutions/,  prefix: ins, fields: defined}
   - {name: polity,       dir: polities/,      prefix: pol, fields: defined}
-  - {name: place,        dir: places/,        prefix: plc, fields: envelope-only}
+  - {name: place,        dir: places/,        prefix: plc, fields: defined}
   - {name: architecture, dir: architectures/, prefix: ach, fields: defined}
   - {name: archive,      dir: archives/,      prefix: arv, fields: defined}
-  - {name: work,         dir: works/,         prefix: wrk, fields: envelope-only}
-  - {name: publication,  dir: publications/,  prefix: pub, fields: envelope-only}
-  - {name: term,         dir: terms/,         prefix: trm, fields: envelope-only}
-  - {name: procedure,    dir: procedures/,    prefix: prc, fields: envelope-only}
-  - {name: event,        dir: events/,        prefix: evt, fields: envelope-only}
+  - {name: work,         dir: works/,         prefix: wrk, fields: defined}
+  - {name: publication,  dir: publications/,  prefix: pub, fields: defined}
+  - {name: term,         dir: terms/,         prefix: trm, fields: defined}
+  - {name: procedure,    dir: procedures/,    prefix: prc, fields: defined}
+  - {name: event,        dir: events/,        prefix: evt, fields: defined}
 
 reserved_prefixes:
   - {prefix: arc, reason: "与 arv- 近形，禁用"}
@@ -280,7 +280,7 @@ reserved_prefixes:
 fields_enum: [undefined, envelope-only, defined]
 ```
 
-`fields: defined` 表示类型专有字段已落定（family / archive / polity / architecture）；`envelope-only` 表示尚未落定（其余类型）；`civilization` 为 `undefined`。
+`fields: defined` 表示类型专有字段已落定（除 civilization 外的 12 类）；`civilization` 为 `undefined`；`envelope-only` 当前无类型使用。
 
 ---
 

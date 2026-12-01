@@ -107,3 +107,19 @@
 | 无实例、`body-template.md` 未改 | PASS |
 
 结论：第 3 批 **19 项 PASS / 0 FAIL**。
+
+## 第 4 批：8 类字段校验
+
+| 检查 | 结果 |
+|---|---|
+| `types.yaml` 除 civilization 外 12 类 `defined`；civilization `undefined` | PASS |
+| `00-naming-and-envelope.md` 类型表同步 | PASS |
+| 6.5–6.13 八类章节齐全 | PASS |
+| 8 类字段齐全（person / institution / place / work / publication / term / procedure / event） | PASS |
+| N1–N3 / I1–I3 / L1–L4 / K1–K2 / B1 / T1–T2 / C1–C3 / E1–E3 / W2–W3 | PASS |
+| polity `procedure_unit_refs` 与 W2/W3 | PASS |
+| 单向边清单；无 `publication_refs` / `children_refs` / `member_refs` / `event_refs` 字段行 | PASS |
+| publication 用 `abstract`、term 用 `definition`、event 用 `occurred_at` | PASS |
+| 无实例、`body-template.md` 未改 | PASS |
+
+结论：第 4 批 **25 项 PASS / 0 FAIL**（含 2 项误报复核：`member_refs` 只在禁止表/通用映射，`summary` 只在「非 summary」说明中）。
