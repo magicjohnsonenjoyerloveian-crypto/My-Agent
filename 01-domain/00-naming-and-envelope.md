@@ -240,6 +240,7 @@
 
 - `derived_from` 是对象（map），不是数组。
 - 键必须是本 unit 实际存在的字段；引用不存在的字段视为错误。
+- 键使用点路径（`container.field`），不带 `[]` 或序号；字段级映射对所有容器条目生效。
 - `source_type` 必须是 `04-knowledge/types.yaml` 中登记的类型名，不得写自由文本。
 
 ## #12 类型注册目录与 types.yaml

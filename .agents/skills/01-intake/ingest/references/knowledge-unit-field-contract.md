@@ -133,8 +133,11 @@ provenance:
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
+| `related_unit_refs` | ref[] | 否 | 跨类型关联，任意类型均可，不得用于替代 members / alliances 等专用关系 |
 | `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
 | `derived_from` | map | 否 | 仅当字段值取自 place(building) / institution 时登记（#11） |
+
+约束：`related_unit_refs` 只承载无法归入本类型专用关系字段的关联。人物关系必须走 `members[].person_ref`，联姻必须走 `alliances[]`，不得图省事一律塞 `related_unit_refs`。
 
 #### `members[]` — 成员
 
@@ -165,7 +168,7 @@ provenance:
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `object_ref` | ref | 是 | 被保管物 unit |
+| `object_ref` | ref | 是 | 被保管物 unit；目标限 `arv-` / `wrk-`，实物无 unit 写 `unresolved:<原文>` |
 | `object_kind` | enum | 是 | 谱牒 / 契书 / 器物 / 田产 / 牌位 / 其他 |
 | `custody_kind` | enum | 是 | 自管 / 代管 / 寄管 / 失管 |
 | `holder_ref` | ref | 是 | 实际保管方，可跨家族 / 机构 |
@@ -178,10 +181,12 @@ provenance:
 
 ```yaml
 derived_from:
-  custody[].place_ref:
+  custody.place_ref:
     source_type: place
     source_field: <原字段名>
 ```
+
+字段级映射，对该字段在所有容器条目中生效；若某一条目的来源位置不同，不得为该条目单开第二条映射，而应在该条目 `note` 中说明差异。
 
 #### `records[]` — 刊录
 
@@ -214,7 +219,7 @@ archive 是实体档案单位，不是家族。只按 PNP「保管 / 刊录」�
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `item_ref` | ref | 是 | 条目 unit |
+| `item_ref` | ref | 是 | 条目 unit；目标限 `arv-` / `wrk-`，实物无 unit 写 `unresolved:<原文>` |
 | `item_kind` | enum | 是 | 卷 / 册 / 单件 / 拓片 / 抄本 |
 | `period` | `{from, to}` | 否 | 该批材料年代跨度 |
 | `condition` | enum | 是 | 完整 / 残缺 / 佚存目录 |
@@ -243,10 +248,18 @@ archive 是实体档案单位，不是家族。只按 PNP「保管 / 刊录」�
 | F3 | `alliances[].counterpart_ref` 不得等于本 unit 的 `unit_id`（自婚） |
 | F4 | `custody[].holder_ref` 必填，不得为 `null`（「不知道谁在管」应整条省略，不是留空引用） |
 | F5 | `records[].entry_ref` 必须可解析至 `arv-` |
+| F6 | `custody[].object_ref` 必须解析至 `arv-` / `wrk-`，或以 `unresolved:` 开头 |
+| F7 | `holdings[].item_ref` 必须解析至 `arv-` / `wrk-`，或以 `unresolved:` 开头 |
+| W1 | `related_unit_refs` 含 `per-` 且同一人物已在 `members` 内 → WARN |
 | A1 | `entries[].entry_title` 必填，禁止用 `label` 填充（`label` 是 unit 名，条目名不是 unit 名） |
 | A2 | `holdings[].item_ref` 与 `entries[].entry_ref` 是两类不同引用，不得互相顶替 |
 | A3 | 全类型：容器内 `note` 与类型顶层 `summary` 不得重复同一内容（重复时保留 `summary`，容器 `note` 删） |
+| D1 | `derived_from` 的键必须能解析到本 unit 的顶层字段，或容器内字段的点路径（`container.field`） |
+| D2 | 键中出现 `[ ]` 或数字序号的，判 FAIL |
+| D3 | `derived_from` 的键所指字段若本 unit 不存在，判 FAIL |
 | G1 | 任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串 |
+
+> D1–D3 适用于所有 unit，不限于 family / archive。
 
 #### 骨架（仅字段名，无值）
 
@@ -261,6 +274,7 @@ members: []
 alliances: []
 custody: []
 records: []
+related_unit_refs: []
 summary: null
 derived_from: {}
 

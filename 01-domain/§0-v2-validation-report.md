@@ -75,3 +75,18 @@
 | `body-template.md` 未改 | PASS |
 
 结论：第 2 批 **16 项 PASS / 0 FAIL**。
+
+## 第 2 批补丁校验
+
+| 检查 | 结果 |
+|---|---|
+| `derived_from` 使用点路径 `custody.place_ref`，无 `[]` | PASS |
+| `00-naming-and-envelope.md` #11 加入点路径规则 | PASS |
+| D1–D3（derived_from 键解析） | PASS |
+| F6–F7（object_ref / item_ref 目标类型） | PASS |
+| W1（family.related_unit_refs 与 members 重复 → WARN） | PASS |
+| `known-gaps.md` 记录 object 类型缺口 | PASS |
+| family 顶层与骨架含 `related_unit_refs` | PASS |
+| 无实例、`body-template.md` 未改 | PASS |
+
+结论：第 2 批补丁 **13 项 PASS / 0 FAIL**。
