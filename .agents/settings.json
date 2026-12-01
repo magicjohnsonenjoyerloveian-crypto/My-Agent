@@ -1,0 +1,33 @@
+{
+  "description": "Repository safety policy for agent_guard.py. Markdown guards explain intent; this file is the machine-readable policy surface.",
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(python scripts/audit_repo.py *)",
+      "Bash(python scripts/agent_guard.py *)",
+      "Bash(python scripts/skill_registry.py *)",
+      "Bash(python scripts/build_runtime_index.py *)"
+    ],
+    "confirm": [
+      "Bash(python scripts/verify_apply_evidence.py *)",
+      "Bash(python scripts/evidence_batch_runner.py *)",
+      "Bash(python scripts/run_sync_closure.py *)",
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "Bash(git reset *)",
+      "Bash(git rm *)",
+      "Bash(curl *)",
+      "Bash(rm -rf *)",
+      "Bash(python scripts/legacy_*.py *)",
+      "Bash(python scripts/migration_*.py *)",
+      "Bash(python scripts/repair_*.py *)",
+      "Bash(python scripts/backfill_*.py *)",
+      "Bash(python scripts/apply_*.py *)",
+      "Bash(python scripts/bulk_update_*.py *)",
+      "Bash(python scripts/rebuild_*.py *)"
+    ]
+  }
+}
