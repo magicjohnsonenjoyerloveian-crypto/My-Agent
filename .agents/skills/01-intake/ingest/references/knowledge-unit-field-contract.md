@@ -120,12 +120,166 @@ provenance:
 
 ## 六、类型层与 types.yaml
 
-- 类型专有字段当前未落定；`04-knowledge/types.yaml` 的 `fields` 值为 `envelope-only`（civilization 为 `undefined`）。
+- `family` / `archive` 的类型专有字段已落定；其余类型仍为 `envelope-only`（civilization 为 `undefined`）。
 - civilization 定稿前只允许信封字段（`unit_id` / `label` / `label_alt` / `provenance`）；不得写追踪层或类型层字段，不得使用 TODO 占位字段名，不得从其他类型反推字段。
-- 不得在类型字段落定前自行增补任何类型专有字段。
+- 不得在类型字段落定前自行增补任何类型专有字段（family / archive 已落定，其余未落定）。
 - `unit_type` 由目录与 `types.yaml` 推导，不写入正文。
 - 类型边界见 `01-domain/taxonomy-registry.md` 与 `taxonomy.md`。
-- `fields: defined` 只在类型字段真正落定后使用；当前不得写成 `defined`。
+- `fields: defined` 当前只用于 `family` / `archive`；其余类型不得写成 `defined`。
+
+### 6.1 family（家族）
+
+类型层顶层：
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
+| `derived_from` | map | 否 | 仅当字段值取自 place(building) / institution 时登记（#11） |
+
+#### `members[]` — 成员
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `person_ref` | ref | 是 | 指向 person unit |
+| `role` | enum | 是 | 主支 / 旁支 / 配偶 / 附籍 / 仆从 / 客 |
+| `generation` | int \| null | 否 | 相对始祖代数；不明 `null`，不填 0 |
+| `lineage_status` | enum | 是 | 在籍 / 出籍 / 绝嗣 |
+| `period` | `{from, to}` | 否 | 在族时段（#8 时段型） |
+| `evidence_ref` | ref | 是 | 该条成员关系的直接依据 |
+| `note` | text (≤120) | 否 | |
+
+#### `alliances[]` — 联姻
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `counterpart_ref` | ref | 是 | 对方家族 unit |
+| `union_kind` | enum | 是 | 初婚 / 再婚 / 纳妾 / 入赘 / 盟约 |
+| `person_refs` | ref[] | 是 | 涉及人物，至少 1 项 |
+| `direction` | enum | 是 | 嫁出 / 娶入 / 对等 |
+| `period` | `{from, to}` | 否 | |
+| `terms_note` | text \| null | 否 | 聘财、附加约定；无则 `null` |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+#### `custody[]` — 保管
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `object_ref` | ref | 是 | 被保管物 unit |
+| `object_kind` | enum | 是 | 谱牒 / 契书 / 器物 / 田产 / 牌位 / 其他 |
+| `custody_kind` | enum | 是 | 自管 / 代管 / 寄管 / 失管 |
+| `holder_ref` | ref | 是 | 实际保管方，可跨家族 / 机构 |
+| `place_ref` | ref \| null | 否 | 存置地点 → place unit |
+| `period` | `{from, to}` | 否 | |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+派生登记要求：`place_ref` 若取自 place(building) 材料，须在 `derived_from` 登记：
+
+```yaml
+derived_from:
+  custody[].place_ref:
+    source_type: place
+    source_field: <原字段名>
+```
+
+#### `records[]` — 刊录
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `entry_ref` | ref | 是 | 指向 archive unit（前缀 `arv-`） |
+| `medium` | enum | 是 | 谱 / 志 / 碑 / 契 / 册 / 其他 |
+| `issued_at` | `{from, to}` | 否 | 刊录时刻（#8 时刻型） |
+| `issuer_ref` | ref \| null | 否 | 刊录主体 |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | 取代原 `abstract` |
+
+连接方向（强制）：`family.records[].entry_ref` 单向指向 archive。archive 侧不设 `family_refs` 反查字段；反查由索引生成，禁止双写。
+
+### 6.2 archive（文献与档案）
+
+archive 是实体档案单位，不是家族。只按 PNP「保管 / 刊录」两组建，不设第三组。
+
+类型层顶层：
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `custodian_ref` | ref | 是 | 保管方（人 / 机构 / 家族） |
+| `custody_kind` | enum | 是 | 自管 / 代管 / 寄管 / 失管 |
+| `summary` | text (≤300) | 否 | 本类型唯一叙述出口（原 `scope` 并入此处） |
+| `related_unit_refs` | ref[] | 否 | 外部研究引用 → publication / work（原 `related_research`，按 #7 不设容器） |
+| `derived_from` | map | 否 | 按 #11 |
+
+#### `holdings[]` — 保管
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `item_ref` | ref | 是 | 条目 unit |
+| `item_kind` | enum | 是 | 卷 / 册 / 单件 / 拓片 / 抄本 |
+| `period` | `{from, to}` | 否 | 该批材料年代跨度 |
+| `condition` | enum | 是 | 完整 / 残缺 / 佚存目录 |
+| `note` | text (≤120) | 否 | |
+
+#### `entries[]` — 刊录
+
+| 字段 | 类型 | 必填 | 说明 |
+|---|---|---|---|
+| `entry_ref` | ref | 是 | 著录条目 |
+| `entry_title` | text | 是 | 原 `title`，按 #3 改名 |
+| `medium` | enum | 是 | 同 `family.records.medium` |
+| `issued_at` | `{from, to}` | 否 | |
+| `issuer_ref` | ref \| null | 否 | |
+| `evidence_ref` | ref | 是 | |
+| `note` | text (≤120) | 否 | |
+
+不设 `scope`。收录范围由 `holdings` + `entries` 实际内容推导；需声明边界时写 `summary`。
+
+#### 类型级校验规则
+
+| # | 规则 |
+|---|---|
+| F1 | `members[].person_ref` 必须可解析至 `per-` |
+| F2 | `alliances[].person_refs` 至少 1 项，且每项可解析至 `per-` |
+| F3 | `alliances[].counterpart_ref` 不得等于本 unit 的 `unit_id`（自婚） |
+| F4 | `custody[].holder_ref` 必填，不得为 `null`（「不知道谁在管」应整条省略，不是留空引用） |
+| F5 | `records[].entry_ref` 必须可解析至 `arv-` |
+| A1 | `entries[].entry_title` 必填，禁止用 `label` 填充（`label` 是 unit 名，条目名不是 unit 名） |
+| A2 | `holdings[].item_ref` 与 `entries[].entry_ref` 是两类不同引用，不得互相顶替 |
+| A3 | 全类型：容器内 `note` 与类型顶层 `summary` 不得重复同一内容（重复时保留 `summary`，容器 `note` 删） |
+| G1 | 任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串 |
+
+#### 骨架（仅字段名，无值）
+
+```yaml
+# family
+unit_id: ""
+label: ""
+label_alt: []
+provenance: []
+# 追踪层（可选）
+members: []
+alliances: []
+custody: []
+records: []
+summary: null
+derived_from: {}
+
+# archive
+unit_id: ""
+label: ""
+label_alt: []
+provenance: []
+# 追踪层（可选）
+custodian_ref: ""
+custody_kind: ""
+holdings: []
+entries: []
+related_unit_refs: []
+summary: null
+derived_from: {}
+```
+
+> 空串 / 空数组仅为占位示意，不得作为实际条目内容。
 
 ## 七、引用字段与容器命名
 

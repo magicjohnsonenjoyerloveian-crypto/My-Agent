@@ -258,13 +258,13 @@ instance_source: step-3                 # 实例统一由第三步提供；本�
 
 types:
   - {name: civilization, dir: civilizations/, prefix: civ, fields: undefined}
-  - {name: family,       dir: families/,      prefix: fam, fields: envelope-only}
+  - {name: family,       dir: families/,      prefix: fam, fields: defined}
   - {name: person,       dir: persons/,       prefix: per, fields: envelope-only}
   - {name: institution,  dir: institutions/,  prefix: ins, fields: envelope-only}
   - {name: polity,       dir: polities/,      prefix: pol, fields: envelope-only}
   - {name: place,        dir: places/,        prefix: plc, fields: envelope-only}
   - {name: architecture, dir: architectures/, prefix: ach, fields: envelope-only}
-  - {name: archive,      dir: archives/,      prefix: arv, fields: envelope-only}
+  - {name: archive,      dir: archives/,      prefix: arv, fields: defined}
   - {name: work,         dir: works/,         prefix: wrk, fields: envelope-only}
   - {name: publication,  dir: publications/,  prefix: pub, fields: envelope-only}
   - {name: term,         dir: terms/,         prefix: trm, fields: envelope-only}
@@ -279,7 +279,7 @@ reserved_prefixes:
 fields_enum: [undefined, envelope-only, defined]
 ```
 
-`fields: envelope-only` 表示信封层已定、类型专有字段尚未落定；不得写成 `defined`。`civilization` 为 `undefined`。
+`fields: defined` 表示类型专有字段已落定（family / archive）；`envelope-only` 表示尚未落定（其余类型）；`civilization` 为 `undefined`。
 
 ---
 

@@ -1,5 +1,14 @@
 # 系统升级日志
 
+## v0.10 — 2026-12-01
+
+- 第 2 批：`family` / `archive` 类型字段落定。
+- `family`：`members` / `alliances` / `custody` / `records` + `summary` / `derived_from`；`records[].entry_ref` 单向指向 archive，不设 `family_refs` 反查。
+- `archive`：`custodian_ref` / `custody_kind` / `holdings` / `entries` / `related_unit_refs` + `summary` / `derived_from`；不设 `scope`。
+- 容器叙述统一 `note`（≤120）；类型顶层 `summary`（≤300）；`entry_title` 取代 `title`；`evidence_ref` 统一。
+- `types.yaml` family / archive 改为 `fields: defined`；无实例；`body-template.md` 未改。
+- 第 2 批校验：16 项 PASS / 0 FAIL。
+
 ## v0.9 — 2026-12-01
 
 - A：§0 全文唯一载体改为 `01-domain/00-naming-and-envelope.md`；字段契约第 0 章只做引用；全库无重复定义源引用。

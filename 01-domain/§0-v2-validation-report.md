@@ -59,3 +59,19 @@
 2. `verify` / `result-handling.md` / `apply-gates.md` 仍使用旧 `evidence_status` 枚举；映射表已落盘 `04-knowledge/migrations/enum-evidence-status.md`，相关 gate 已临时降级为 **warn**，Step 3 按表改写。
 3. 类型专有字段未落定；`types.yaml` 中除 `civilization` 为 `undefined` 外均为 `envelope-only`。
 4. 当前无 unit 实例，规则 6、7 的实例级校验为 `N/A`；不得据此声称实例可通过。
+
+## 第 2 批：family / archive 字段校验
+
+| 检查 | 结果 |
+|---|---|
+| `types.yaml` family / archive `fields: defined` | PASS |
+| `00-naming-and-envelope.md` 类型表同步 | PASS |
+| family 字段齐全（members / alliances / custody / records / summary / derived_from） | PASS |
+| archive 字段齐全（custodian_ref / custody_kind / holdings / entries / related_unit_refs / summary / derived_from） | PASS |
+| 类型级校验规则 F1–F5 / A1–A3 / G1 | PASS |
+| 无 `scope` / `abstract` / `title` 容器键 | PASS |
+| 骨架仅字段名、无值 | PASS |
+| 无 unit 实例 | PASS |
+| `body-template.md` 未改 | PASS |
+
+结论：第 2 批 **16 项 PASS / 0 FAIL**。
