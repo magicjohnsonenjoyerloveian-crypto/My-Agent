@@ -23,6 +23,7 @@
 - place 缺「位于某地理区域内」关系（admin_parent_ref 仅限行政区）— 待第③步评估
 - term_kind 无「考古学文化」值，且 term 无 summary 兜底 — 待第③步评估
 - 「补卡」操作未定义（已有 unit 再次被扫到时的处置）— 待第③步
+- ownership 问返回值域未定义（pass / fail 之外存在 existing_target）— 待第③步
 
 ## 待第④步评估
 

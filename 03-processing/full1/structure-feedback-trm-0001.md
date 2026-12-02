@@ -62,6 +62,14 @@
 - `summary`：`term` 无此字段。
 - 追踪层六项：验证未定义，本卡不填。
 
+## 第五轮重复检测
+
+- 同一输入再次扫描，命中已建 `trm-0001`；`knowledge_match.status` = `existing_target`。
+- `ownership` 问出现 pass / fail 之外的第三值；按「挂起」处理，`state` = `duplicate_skipped`，未建卡。
+- `ownership` 返回值域未定义，已记 known-gaps：`ownership 问返回值域未定义（pass / fail 之外存在 existing_target）— 待第③步`。
+- 注：`duplicate_skipped` 为本次已办状态，未写入候选状态词表；词表更新待第③步。
+- 契约原文（`model-semantic-processing.md:31`）：`status` 只能是 `novel`、`existing_target`、`potential_duplicate`、`potential_conflict` 或 `undetermined`。
+
 ## 准入四问
 
 - 来源 pass / 类型 pass / 字段 pass / 归属 pass。
