@@ -11,7 +11,7 @@
 
 ## 书目信息不全
 
-- `citation` 仅有 `full1.md`。
+- `citation` 仅有 `full1/full1.md`。
 - 来源未载题名 / 作者 / 版本。
 - 不编造出版项。
 
