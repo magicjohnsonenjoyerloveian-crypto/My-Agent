@@ -17,6 +17,7 @@
   - `undetermined` = 无法判断
 - 不进 `04-knowledge/fields.yaml`；不建 `field-gaps.md`。
 - `候选` 是 candidate-ledger 的 `state`（`candidate`），不是本节的 `knowledge_match.status`；两者不合并。
+- `knowledge_match.status` 为 `undetermined` 时等同挂起，不得建卡；挂起须记入 ledger 并注明未定原因，不得静默跳过。
 - 字段清单中类型层各行的「判角色/类型」对 unit 字段读作「判类型」；「判角色」使用 candidate-ledger，不在 unit 字段清单内。
 
 ## 1. 准入四问
@@ -42,14 +43,14 @@
 | 1. 切分 | `02-sources/<doc-id>/` 来源资产 | `03-processing/<doc-id>/source-map.jsonl`（`block_id` / `source_file` / `line_start` / `line_end` / `read_status`） | `read_status: needs_review` 或无法切分 → 停工并记录缺口；不得进入下一步 |
 | 2. 逐段读 | `source-map.jsonl` 的 blocks | `03-processing/<doc-id>/semantic-units.jsonl`（`semantic_unit_id` / `source_block_refs` / `semantic_type` / `summary` / `uncertainty`） | 存在未读 block（`unread > 0`）→ 停工；不得进入候选构造 |
 | 3. 发现对象 | `semantic-units.jsonl` | `03-processing/<doc-id>/candidate-ledger.jsonl`（`candidate_id` / `origin_type` / `origin_ref` / `candidate_type` / `payload` / `state`） | 无对象 → `no_candidate_reason`；不确定 → `deferred` 或 `undetermined` |
-| 4. 判角色 / 类型 | candidate + 现有 unit 索引 + `04-knowledge/types.yaml` | `payload.knowledge_match.status`（`novel` / `existing_target` / `potential_duplicate` / `potential_conflict` / `undetermined`）；目标目录 `04-knowledge/units/<type>/` | 角色为 `potential_duplicate` / `potential_conflict` / `undetermined` → 挂起并登记，不建卡；类型为 `civilization` → 挂起；不在 13 类 → 进入 `04-knowledge/other-pool/other-pool.jsonl`，不建卡 |
+| 4. 判角色 / 类型 | candidate + 现有 unit 索引 + `04-knowledge/types.yaml` | `payload.knowledge_match.status`（`novel` / `existing_target` / `potential_duplicate` / `potential_conflict` / `undetermined`）；目标目录 `04-knowledge/<types.yaml dir>/` | 角色为 `potential_duplicate` / `potential_conflict` / `undetermined` → 挂起并登记，不建卡；类型为 `civilization` → 挂起；不在 13 类 → 进入 `04-knowledge/other-pool/other-pool.jsonl`，不建卡 |
 | 5. 准入四问 | candidate + 字段白名单 + `types.yaml` | `candidate-ledger.jsonl` 的 `decision.status` 与 `decision.reason`；记录卡在第几问 | 任一问不过 → 挂起，记录 `decision.reason`；不得建卡 |
-| 6. 建卡 / 补卡 / 挂起 | 通过四问的 candidate | `04-knowledge/units/<type>/` 下的 unit 文件（文件名规则待定，见第 3 节）；`candidate-ledger.jsonl` 的 `state` 更新为 `applied` / `deferred` / `blocked` | 建卡失败 → 不得标 `applied`；保留 `deferred` / `blocked`；不得静默丢弃 |
+| 6. 建卡 / 补卡 / 挂起 | 通过四问的 candidate | `04-knowledge/<types.yaml dir>/<unit_id>.yaml`（命名与存放以 §0「unit 文件命名与存放」为准）；`candidate-ledger.jsonl` 的 `state` 更新为 `applied` / `deferred` / `blocked` | 建卡失败 → 不得标 `applied`；保留 `deferred` / `blocked`；不得静默丢弃 |
 | 7. 记 provenance | 来源 blocks / quotes | 该 unit 的 `provenance` 字段（`citation` / `locator` / `quote` / `paraphrase` / `evidence_ref`） | `provenance` 不成立（无 `citation`）→ 不建卡；挂起并记录 |
 
 ## 3. 缺口
 
-- **unit 文件名规则未定义**：契约只定义 `04-knowledge/units/<type>/` 目录与 `unit_id`，未定义目录下的文件名。本规格只写目录，不发明文件名；建卡步骤在此缺口裁定前停工。
+- 无（unit 文件命名与存放以 §0「unit 文件命名与存放」为准；本规格不重复定义）。
 - 本步骤不新增字段；若发现字段不足，只能进入 `04-knowledge/migrations/field-gaps.md`，不得就地发明。
 
 ## 4. 未定义的四项

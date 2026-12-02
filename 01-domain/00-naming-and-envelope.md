@@ -78,6 +78,17 @@
 `unit_type` 由目录结构与 `04-knowledge/types.yaml` 推导，不写入 unit 正文。
 `status` 按 #5 彻底废弃；`type` 按 #5 删除。
 
+### 0.5 unit 文件命名与存放
+
+- 目录以 `04-knowledge/types.yaml` 的 `dir` 为准，不引入 `04-knowledge/units/` 中间层。
+  例：`dir: families/` → `04-knowledge/families/fam-0001.yaml`。
+- 文件名：`<unit_id>.yaml`。
+- `unit_id` 按 `04-knowledge/types.yaml` 的 `id_format` 生成，全局递增，作废号不回收。
+- 不得用 `label` 作文件名（可改、允许重名）。
+- 不得在文件名中重复类型名（目录已表达类型）。
+- 一文件一 unit，不得合并、不得单文件多条。
+- 不采用 `.md` + front-matter。
+
 ---
 
 ## #1 类型名与前缀
