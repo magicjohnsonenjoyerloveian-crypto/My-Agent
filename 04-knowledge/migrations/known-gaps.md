@@ -19,7 +19,14 @@
 - 归属判定表 — 待第③步评估
 - 反查索引机制 — 待第③步评估
 - civilization 定义 — 待第③步评估
+- place 无结构化时间字段 — 待第③步评估
+- place 缺「位于某地理区域内」关系（admin_parent_ref 仅限行政区）— 待第③步评估
+- term_kind 无「考古学文化」值，且 term 无 summary 兜底 — 待第③步评估
 
 ## 待第④步评估
 
 - place 建卡门槛过低（仅 place_kind 必填）— 待第④步评估
+
+## 待第④步边界审查
+
+- 生产场地类对象（采石场 / 矿场 / 工场）place 与 architecture 均不合身 — 待第④步边界审查
