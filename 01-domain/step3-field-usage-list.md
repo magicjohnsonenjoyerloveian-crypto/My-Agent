@@ -14,9 +14,6 @@
 | `provenance.quote` | §三 | 逐段读；记 provenance |
 | `provenance.paraphrase` | §三 | 逐段读；记 provenance |
 | `provenance.evidence_ref` | §三 | 逐段读；记 provenance |
-| `provenance.evidence_ref.doc_id` | §三 | 逐段读；记 provenance |
-| `provenance.evidence_ref.source_file` | §三 | 逐段读；记 provenance |
-| `provenance.evidence_ref.source_span` | §三 | 逐段读；记 provenance |
 | `evidence_status` | §五 | 验证（本步不定义） |
 | `confidence` | §五 | 验证（本步不定义） |
 | `consensus` | §五 | 验证（本步不定义） |
