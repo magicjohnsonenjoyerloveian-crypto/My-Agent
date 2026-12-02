@@ -16,7 +16,7 @@ description: >
 
 > 验证的目标不是"尽快改状态"，而是让证据和写回解耦，让每次状态提升都可回溯。
 >
-> **临时规则（§0 v2 枚举迁移）**：`evidence_status` 正从旧枚举迁移到 `原始 / 转录 / 二次 / 存疑 / 推测`；在 Step 3 改写前，相关 gate 降级为 **warn**，不得 **block**。映射见 `04-knowledge/migrations/enum-evidence-status.md`。
+> **过渡规则（§0 v2 五值已落地）**：本文件保持 **warn**，不恢复 **block**。恢复条件：库中存在至少 1 个走完整链路的真实 unit，且该 unit 在 block 模式下不被误拦。warn 输出必须显式区分「枚举不匹配」与「证据不足」两类原因。映射见 `04-knowledge/migrations/enum-evidence-status.md`。
 
 ## 工作流
 
@@ -39,35 +39,33 @@ apply
 ## 级联顺序
 
 ```text
-L1 开放百科 REST API
-L2 结构化知识库 / 权威标识
-L3 浏览器与开放网页核验
-L4 搜索引擎
-L5 学术检索 / 引文索引
-L6 档案 / 图书 / 馆藏
-L7 模型内部知识兜底
+开放百科 REST API
+结构化知识库 / 权威标识
+浏览器与开放网页核验
+搜索引擎
+学术检索 / 引文索引
+档案 / 图书 / 馆藏
+模型内部知识兜底
 ```
 
 ## 强制规则
 
 1. collect 阶段只产出 evidence，禁止直接写知识元。
-2. apply 阶段才允许更新 `last_verified`、`updated`、`evidence_status`、`verification_level` 和正文"验证状态"区块。
+2. apply 阶段才允许更新 `last_verified`、`updated`、`evidence_status` 和正文"验证状态"区块。
 3. 单一 evidence 不能把 `confidence` 提升到 `high`。
-4. `entity_identity_only` 的证据不能单独把 `consensus` 提升到 `confirmed`。
+4. `entity_identity_only` 的证据不能单独把 `consensus` 提升到 `定论`。
 5. `source_count` 不得自动递增。
-6. `L7` 只能作为 `source_backed` 或 `model_supported` 级别证据，不等于 external verification。
-7. 百科 / 结构化知识库命中必须先判断 `claim_scope`；单一 `entity_identity_only`、`term_existence`、`event_identity_only` 或 `bibliographic_hint` evidence 最高只能推荐 `partially_verified`。
+6. 模型内部知识只能作为 `推测` 级别证据，不等于外部验证。
+7. 百科 / 结构化知识库命中必须先判断 `claim_scope`；单一有限范围 evidence 不得自动提升 `evidence_status`。
 
 ## 结果字段
 
 - `evidence_status`
-  - `unverified`
-  - `source_backed`
-  - `partially_verified`
-  - `externally_verified`
-  - `model_supported`
-- `verification_level`
-  - `L1` ~ `L7`
+  - `原始`
+  - `转录`
+  - `二次`
+  - `存疑`
+  - `推测`
 - 正文区块统一使用 `## 验证状态`
 
 ## 多来源交叉验证模式
@@ -78,7 +76,7 @@ L7 模型内部知识兜底
 2. 区分独立来源、转引来源、身份锚点和语义证据；标识符默认只证明身份锚点。
 3. 通过 collector 或受控浏览写入 evidence JSONL，标记支持、局部支持、冲突、无关或身份消歧。
 4. `source_count` 从实际绑定且去重的来源派生，不使用 `+= 1`；来源数增加不自动提升 confidence、consensus 或 verification。
-5. 冲突路由 `reconcile`，新对象路由 `ingest`；证据不足保留 `needs_evidence`、`deferred` 或冲突状态。
+5. 冲突路由 `reconcile`，新对象路由 `ingest`；证据不足保留 `deferred` 或冲突状态。
 
 多来源验证没有独立 writer、状态机或运行目录，因此不是单独 Skill。
 
