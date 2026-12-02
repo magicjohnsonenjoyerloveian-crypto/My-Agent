@@ -11,10 +11,13 @@ import re
 import sys
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / ".agents/skills/01-intake/ingest/references/body-template.md"
 CONTRACT = ROOT / ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md"
 FIELD_LIST = ROOT / "01-domain/step3-field-usage-list.md"
+KNOWLEDGE = ROOT / "04-knowledge"
 
 TYPES = [
     "family", "archive", "polity", "architecture", "person", "institution",
@@ -216,6 +219,19 @@ def main() -> int:
                 f"2.3 {typ}: missing_in_list={missing_in_list} extra_in_list={extra_in_list}"
             )
 
+    # Card YAML parse assertion: every unit file under 04-knowledge/<type>/.
+    card_files = sorted(KNOWLEDGE.glob("*/*.yaml"))
+    for path in card_files:
+        try:
+            data = yaml.safe_load(path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            failures.append(f"YAML parse {path}: {exc}")
+            continue
+        if not isinstance(data, dict):
+            failures.append(f"YAML root not mapping: {path}")
+        elif "unit_id" not in data:
+            failures.append(f"YAML missing unit_id: {path}")
+
     if failures:
         print("FAIL")
         for item in failures:
@@ -225,6 +241,7 @@ def main() -> int:
     print("PASS: body-template V1-V5")
     print(f"PASS: nullable field existence ({nullable_ok}/{len(NULLABLE_FIELDS)})")
     print("PASS: field list vs template (12 types)")
+    print(f"PASS: card YAML parse ({len(card_files)} files)")
     return 0
 
 

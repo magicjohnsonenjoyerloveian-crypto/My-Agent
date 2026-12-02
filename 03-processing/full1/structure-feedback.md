@@ -25,7 +25,8 @@
 
 - `unit_id` / `label` / `provenance` / `place_kind` / `summary`
 - `place_kind` = `区域`
-- `summary` 依据行 29 的「走出非洲」论述。
+- `summary` 只写地点的直接陈述；`paraphrase` 保留原文句意；两者分工不同。
+- `provenance.quote` 为 `行 29` 完整原文；两项论断（约 10 万年前起源于非洲 / 10 万至 5 万年前迁出）同处行 29。
 
 ## 省略字段（来源未载）
 
@@ -33,6 +34,25 @@
 - `admin_parent_ref` / `coord_lat` / `coord_lng`（来源未载）
 - `related_unit_refs` / `derived_from`（未使用）
 - 追踪层六项（验证未定义，本卡不填）
+
+## 准入四问
+
+- 来源准入：PASS（provenance 至少 1 条，citation 非空）
+- 类型准入：PASS（place，13 类之一）
+- 字段准入：PASS（place_kind 必填；summary 可选）
+- 归属准入：PASS（无既有 place，knowledge_match.status = novel）
+- 候选账本：`03-processing/full1/candidate-ledger.jsonl`
+
+## YAML 断言
+
+- 命令：`python -c "import yaml;d=yaml.safe_load(open('04-knowledge/places/plc-0001.yaml',encoding='utf-8'));print(type(d),list(d))"`
+- 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'place_kind', 'summary']`
+- 结论：PASS
+
+## 材料观察
+
+- 材料对「非洲」本身几乎无独立描述；`place` 仅要求 `place_kind`，建卡门槛偏低。
+- 已在 `04-knowledge/migrations/known-gaps.md` 记一行，待第④步评估。
 
 ## 卡点
 
