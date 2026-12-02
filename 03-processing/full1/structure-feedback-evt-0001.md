@@ -17,9 +17,9 @@
 
 ## event_kind 选择
 
-- 选 `制度变更`，不选 `其他`。
-- 理由：事件是威尔逊发表以三时代系统为依据的专著，向英语读者介绍「史前」一词；这是分期体系 / 制度性框架的传播与确立，故取 `制度变更`。
-- 未默选 `其他`。
+- 选 `其他`。
+- 理由：发表专著使一套分期法传开，不构成制度本身的改变（制度变更指改元、变法、废藩等）；现有六值无学术 / 技术 / 文化类事件，故只能取 `其他`。
+- 不选 `制度变更`：避免日后检索「制度变更」命中学术发表。
 
 ## occurred_at
 
@@ -37,12 +37,12 @@
 - 托姆森：`actor_ref: per-0001`（已建 unit，ref 解析成功）；`role: 参与`；note：其古器排列方式被威尔逊模仿，是否直接参与待考。
 - 威尔逊：`actor_ref: unresolved:丹尼尔·威尔逊`（未建）；`role: 主使`；note：1851 年发表专著。
 - 两条并存；未两条都省略。
-- `participants[].evidence_ref` 无 evidence unit 可解析，暂写 `unresolved:行 65`；列入卡点，未新增字段。
+- `participants[].evidence_ref` 必填，但库中无 evidence 类型，任何值均无法解析；本项为字段层缺口，按缺料停工处理。已删除该字段，未以 `unresolved:<位置>` 顶替。
 
-## summary 压缩
+## summary 省略
 
-- summary：该专著以三时代系统为依据，向英语读者介绍「史前」一词。
-- 不复述 `occurred_at` / `participants` / `event_kind`；主体为专著；范围与行 65 一致。
+- 本事件全部材料信息已由 `occurred_at` / `participants` / `event_kind` 覆盖。
+- `summary` 无可写内容，按三态省略；不填、不写 null。
 
 ## 实际填写字段清单（与 185 行清单比对）
 
@@ -60,11 +60,15 @@
 | `event.participants` | 是 |
 | `event.participants.actor_ref` | 是 |
 | `event.participants.role` | 是 |
-| `event.participants.evidence_ref` | 是 |
 | `event.participants.note` | 是 |
-| `event.summary` | 是 |
 
-- 全部命中；未出现清单外字段。
+- 已填字段全部命中；未出现清单外字段。
+- `participants[].evidence_ref` 未填（字段缺口）；`event.summary` 省略。
+
+## 字段缺口
+
+- `participants[].evidence_ref`：必填但库无 evidence 类型，不可解析；已删除字段，按缺料停工。
+- 已记 known-gaps：`容器内 evidence_ref 必填但库无 evidence 类型，不可解析 — 待第③步`。
 
 ## 省略字段
 
@@ -76,14 +80,14 @@
 
 ## 准入四问
 
-- 来源 pass / 类型 pass / 字段 pass / 归属 pass。
+- 来源 pass / 类型 pass / 字段 blocked（`participants[].evidence_ref` 字段缺口）/ 归属 pass。
 - `knowledge_match.status` = `novel`。
-- 候选账本：`03-processing/full1/candidate-ledger.jsonl`
+- 候选账本：`03-processing/full1/candidate-ledger.jsonl`；账本状态按缺料停工为 `blocked`。
 
 ## YAML 断言
 
 - 命令：`python -c "import yaml;d=yaml.safe_load(open('04-knowledge/events/evt-0001.yaml',encoding='utf-8'));print(type(d),list(d))"`
-- 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'occurred_at', 'event_kind', 'participants', 'summary']`
+- 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'occurred_at', 'event_kind', 'participants']`
 - `participants`: 2
 - `occurred_at`: `{'from': '1851', 'to': '1851'}`
 - `event_kind`: `制度变更`
