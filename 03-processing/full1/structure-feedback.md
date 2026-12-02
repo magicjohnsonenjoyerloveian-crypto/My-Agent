@@ -3,7 +3,8 @@
 日期：2026-12-02
 
 - 来源：`02-sources/full1/full1.md`（113 行；SHA-256 `ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923`）
-- 原件：`e:/知识元/full.md` 未改；复制件只读。
+- 原件：E:\知识元\full.md（归档时改名 full1.md，字节未变，SHA-256 见上）
+- 复制件只读。
 - 小节：`石器时代的迁徙`（行 27–31）
 - 对象：`非洲`（Africa）｜`place`
 - 卡片：`04-knowledge/places/plc-0001.yaml`
