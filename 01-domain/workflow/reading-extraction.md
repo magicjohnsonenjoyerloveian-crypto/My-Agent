@@ -48,6 +48,16 @@
 | 6. 建卡 / 补卡 / 挂起 | 通过四问的 candidate | `04-knowledge/<types.yaml dir>/<unit_id>.yaml`（命名与存放以 §0「unit 文件命名与存放」为准）；`candidate-ledger.jsonl` 的 `state` 更新为 `applied` / `deferred` / `blocked` | 建卡失败 → 不得标 `applied`；保留 `deferred` / `blocked`；不得静默丢弃 |
 | 7. 记 provenance | 来源 blocks / quotes | 该 unit 的 `provenance` 字段（`citation` / `locator` / `quote` / `paraphrase` / `evidence_ref`） | `provenance` 不成立（无 `citation`）→ 不建卡；挂起并记录 |
 
+## 2.1 provenance 取值规则
+
+一条原文行内含多个对象时：
+
+- `quote` 全行逐字照抄，不得截取（截取即篡改原文边界）。
+- `paraphrase` 只摘与本 unit 相关的语句，不概括整行。
+- 该行内其他对象不入本卡的任何字段。
+
+> 与 §0.2「时间值格式」并列：均为取值级规则，不新增字段。
+
 ## 3. 缺口
 
 - 无（unit 文件命名与存放以 §0「unit 文件命名与存放」为准；本规格不重复定义）。
