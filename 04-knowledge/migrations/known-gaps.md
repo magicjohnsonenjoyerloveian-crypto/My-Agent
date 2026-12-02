@@ -24,6 +24,7 @@
 - term_kind 无「考古学文化」值，且 term 无 summary 兜底 — 待第③步评估
 - 「补卡」操作未定义（已有 unit 再次被扫到时的处置）— 待第③步
 - ownership 问返回值域未定义（pass / fail 之外存在 existing_target）— 待第③步
+- 容器内 evidence_ref 必填但库无 evidence 类型，不可解析 — 待第③步
 
 ## 待第④步评估
 
@@ -33,3 +34,5 @@
 
 - 生产场地类对象（采石场 / 矿场 / 工场）place 与 architecture 均不合身 — 待第④步边界审查
 - 关系层无谓词，"前驱/后继"等语义关系只能进 related_unit_refs（无类型）— 待第④步
+- event_kind 六值全为政治史/自然史事件，无学术·技术·文化类 — 待第④步
+- summary 与结构化字段重叠时无自动判定，仅靠人工 — 待第④步
