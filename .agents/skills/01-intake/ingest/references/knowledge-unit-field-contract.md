@@ -229,7 +229,7 @@ archive 是实体档案单位，不是家族。只按 PNP「保管 / 刊录」�
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `entry_ref` | ref | 是 | 著录条目 |
+| `entry_ref` | ref | 否 | 著录条目；有对应 unit 时填，目标 `wrk-` / `arv-`；未建 unit 时省略，不得写 `unresolved:` 或空字符串 |
 | `entry_title` | text | 是 | 原 `title`，按 #3 改名 |
 | `medium` | enum | 是 | 同 `family.records.medium` |
 | `issued_at` | `{from, to}` | 否 | |
@@ -342,10 +342,10 @@ derived_from: {}
 
 | # | 规则 |
 |---|---|
-| P1 | `authority_bearer_refs` 至少 1 项 |
+| P1 | `authority_bearer_refs` 至少 1 项，且每项必须解析至 `per-` / `ins-` / `fam-` / `pol-`，或用 `unresolved:` |
 | P2 | `jurisdiction_territory_refs` 与 `jurisdiction_note` 若同时省略，表示辖域未载，合法；若填 `[]`，必须同时给出 `jurisdiction_note` 说明「明示无辖域」的依据 |
 | P3 | `seat_ref` 必须解析至 `ach-`，或用 `unresolved:` |
-| P4 | `procedure[].actor_refs` 至少 1 项 |
+| P4 | `procedure[].actor_refs` 至少 1 项，且每项必须解析至 `per-` / `ins-` / `pol-`，或用 `unresolved:` |
 | P5 | `procedure[]` 中不得出现单次事件的日期字段（如 `occurred_at`），出现即判 FAIL——事件应入 event |
 | W2 | 同一 polity 的 `procedure[].note` 与 `procedure_unit_refs` 所指 unit 的 `summary` 高度重合（表述同一规则）→ FAIL，要求删除内嵌条目 |
 | W3 | `procedure_unit_refs` 必须解析至 `prc-`，或用 `unresolved:` |
@@ -358,9 +358,9 @@ derived_from: {}
 |---|---|---|---|
 | `site_ref` | ref | 是 | 所在地点 → `plc-`。无地点即非建筑 |
 | `footprint_area` | number \| null | 否 | 占地，单位平方米；缺失 `null`，不填 0 |
-| `storeys` | int \| null | 否 | 层数；缺失 `null`，不填 0 |
+| `storey_count` | int \| null | 否 | 层数；缺失 `null`，不填 0 |
 | `function_primary` | enum | 是 | 居住 / 祭祀 / 行政 / 仓储 / 防御 / 生产 / 交通 |
-| `condition` | enum | 是 | 存 / 残 / 毁 / 改建 / 仅存基址 |
+| `condition` | enum | 是 | 存 / 残 / 毁 / 已改建 / 仅存基址 |
 | `related_unit_refs` | ref[] | 否 | 跨类型关联 |
 | `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
 | `derived_from` | map | 否 | 按 #11 + 补丁 1 |
@@ -369,7 +369,7 @@ derived_from: {}
 
 | 原字段 | 处置 | 理由 |
 |---|---|---|
-| `footprint`（对象） | 拆为 `footprint_area` + `storeys`，朝向等形制信息放弃 | 朝向缺乏可靠枚举（坐北朝南 / 南北向 / 面南…），做成文本即变成第二个叙述出口，与 #9 冲突；形制细节并入 `summary` |
+| `footprint`（对象） | 拆为 `footprint_area` + `storey_count`，朝向等形制信息放弃 | 朝向缺乏可靠枚举（坐北朝南 / 南北向 / 面南…），做成文本即变成第二个叙述出口，与 #9 冲突；形制细节并入 `summary` |
 | `function_history` | 保留为容器（见下），不设顶层 | 功能变更本质是序列，必须有 `period` |
 
 #### `construction_phases[]` — 营建分期
@@ -403,7 +403,7 @@ derived_from: {}
 | R2 | `construction_phases` 至少 1 项 |
 | R3 | `construction_phases[].sponsor_ref` 必须解析至 `pol-` / `ins-`，或用 `unresolved:` |
 | R4 | `construction_phases` 按 `period.from` 升序；存在无法排序项（`from` 为 `null`）时须置于末尾并不得多于 1 项 |
-| R5 | `footprint_area` 与 `storeys` 不得为 0（0 只用于「材料明载为零」，建筑学上无意义） |
+| R5 | `footprint_area` 与 `storey_count` 不得为 0（0 只用于「材料明载为零」，建筑学上无意义） |
 | R6 | `function_history[].function` 不得与 `function_primary` 同值 |
 
 #### 跨源边（第 3 批正式落定）
@@ -449,7 +449,7 @@ derived_from: {}
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `kind` | enum | 是 | `官署` / `书院` / `寺院` / `行会` / `军府` / `其他` |
+| `institution_kind` | enum | 是 | `官署` / `书院` / `寺院` / `行会` / `军府` / `其他` |
 | `founded_at` | `{from, to}` | 否 | |
 | `dissolved_at` | `{from, to}` | 否 | |
 | `seat_ref` | ref \| null | 否 | 驻地 → `plc-` |
@@ -674,6 +674,8 @@ event 与 procedure 的边界：procedure 是「怎么办这件事」，event �
 - 所有 `_ref` 必须可解析到本库内 unit；解析不到时显式写 `unresolved:<原文>`，禁止把原文直接当 id 写入。
 
 ## 八、时间字段
+
+时间值字符串格式见 `01-domain/00-naming-and-envelope.md` §0.2「时间值格式」。
 
 - 值一律 `{from, to}` 区间对象，禁止扁平单值。
 - `_at`：时刻（生、卒、始建、刊刻、发送）；`from = to`；精度不足则 `from ≠ to`。

@@ -53,7 +53,7 @@ provenance:         # 必填
 custodian_ref:      # 必填 · ref
 custody_kind:       # 必填 · enum 自管|代管|寄管|失管
 holdings:           # 可选 · array ← 保管；每条: item_ref(必填 ref→arv-/wrk- 或 unresolved:) / item_kind(必填 enum 卷|册|单件|拓片|抄本) / period(可选 {from,to}) / condition(必填 enum 完整|残缺|佚存目录) / note(可选 ≤120)
-entries:            # 可选 · array ← 刊录；每条: entry_ref(必填 ref) / entry_title(必填 text) / medium(必填 enum 谱|志|碑|契|册|其他) / issued_at(可选 {from,to}) / issuer_ref(可选 ref|null) / evidence_ref(必填 ref) / note(可选 ≤120)
+entries:            # 可选 · array ← 刊录；每条: entry_ref(可选 ref→wrk-/arv-；未建 unit 时省略) / entry_title(必填 text) / medium(必填 enum 谱|志|碑|契|册|其他) / issued_at(可选 {from,to}) / issuer_ref(可选 ref|null) / evidence_ref(必填 ref) / note(可选 ≤120)
 related_unit_refs:  # 可选 · ref[]
 summary:            # 可选 · text ≤300
 derived_from:       # 可选 · map
@@ -85,9 +85,9 @@ label_alt:          # 可选
 provenance:         # 必填
 site_ref:           # 必填 · ref → plc-
 footprint_area:     # 可选 · number|null · 平方米，不得为 0
-storeys:            # 可选 · int|null，不得为 0
+storey_count:       # 可选 · int|null，不得为 0
 function_primary:   # 必填 · enum 居住|祭祀|行政|仓储|防御|生产|交通
-condition:          # 必填 · enum 存|残|毁|改建|仅存基址
+condition:          # 必填 · enum 存|残|毁|已改建|仅存基址
 construction_phases:# 必填 · array 至少 1；每条: period(必填 {from,to}) / change_kind(必填 enum 始建|扩建|重修|改建|废毁) / sponsor_ref(可选 ref|null→pol-/ins-) / note(可选 ≤120) / evidence_ref(必填 ref)
 function_history:   # 可选 · array；每条: period(必填 {from,to}) / function(必填 enum 同 function_primary) / evidence_ref(必填 ref) / note(可选 ≤120)
 related_unit_refs:  # 可选 · ref[]
@@ -115,7 +115,7 @@ unit_id:            # 必填 · ins-
 label:              # 必填
 label_alt:          # 可选
 provenance:         # 必填
-kind:               # 必填 · enum 官署|书院|寺院|行会|军府|其他
+institution_kind:   # 必填 · enum 官署|书院|寺院|行会|军府|其他
 founded_at:         # 可选 · {from,to}
 dissolved_at:       # 可选 · {from,to}
 seat_ref:           # 可选 · ref|null → plc-
