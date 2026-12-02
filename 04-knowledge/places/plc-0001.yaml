@@ -1,0 +1,8 @@
+unit_id: plc-0001
+label: 非洲
+provenance:
+  - citation: full1.md
+    locator: "行 29"
+    paraphrase: "该小节称现代人类约在 10 万多年前起源于非洲，并在 10 万至 5 万年前迁出非洲。"
+place_kind: 区域
+summary: "非洲是本章所述“走出非洲”理论的起源地：现代人类约在 10 万多年前起源于非洲，并在约 10 万至 5 万年前迁出非洲。"
