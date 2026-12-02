@@ -90,7 +90,7 @@
 - 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'occurred_at', 'event_kind', 'participants']`
 - `participants`: 2
 - `occurred_at`: `{'from': '1851', 'to': '1851'}`
-- `event_kind`: `制度变更`
+- `event_kind`: `其他`
 - 结论：PASS
 
 ## 边界
