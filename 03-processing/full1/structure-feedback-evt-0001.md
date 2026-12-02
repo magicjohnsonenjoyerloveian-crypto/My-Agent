@@ -1,0 +1,96 @@
+# 结构反馈 — full1 / evt-0001
+
+日期：2026-12-02
+
+- 来源：`02-sources/full1/full1.md`（113 行；SHA-256 `ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923`）
+- 原件：E:\知识元\full.md（归档时改名 full1.md，字节未变，SHA-256 见上）
+- 复制件只读。
+- 范围：行 65（整段）
+- 对象：1851 年威尔逊发表三时代体系｜`event`
+- 卡片：`04-knowledge/events/evt-0001.yaml`
+
+## 书目信息不全
+
+- `citation` 仅有 `full1/full1.md`。
+- 来源未载题名 / 作者 / 版本。
+- 不编造出版项。
+
+## event_kind 选择
+
+- 选 `制度变更`，不选 `其他`。
+- 理由：事件是威尔逊发表以三时代系统为依据的专著，向英语读者介绍「史前」一词；这是分期体系 / 制度性框架的传播与确立，故取 `制度变更`。
+- 未默选 `其他`。
+
+## occurred_at
+
+- 行 65 明载 1851 年。
+- `{from: "1851", to: "1851"}`，单点。
+- 未用「19 世纪中叶」。
+
+## place_ref
+
+- 材料未载事件发生地；省略。
+- 丹麦国家博物馆是威尔逊模仿托姆森排列方式的地点语境，不是本事件发生地；苏格兰是人物国籍 / 活动语境；均不顶替。
+
+## participants
+
+- 托姆森：`actor_ref: per-0001`（已建 unit，ref 解析成功）；`role: 参与`；note：其古器排列方式被威尔逊模仿，是否直接参与待考。
+- 威尔逊：`actor_ref: unresolved:丹尼尔·威尔逊`（未建）；`role: 主使`；note：1851 年发表专著。
+- 两条并存；未两条都省略。
+- `participants[].evidence_ref` 无 evidence unit 可解析，暂写 `unresolved:行 65`；列入卡点，未新增字段。
+
+## summary 压缩
+
+- summary：该专著以三时代系统为依据，向英语读者介绍「史前」一词。
+- 不复述 `occurred_at` / `participants` / `event_kind`；主体为专著；范围与行 65 一致。
+
+## 实际填写字段清单（与 185 行清单比对）
+
+| 字段 | 是否在 185 行清单 |
+|---|---|
+| `unit_id` | 是 |
+| `label` | 是 |
+| `provenance` | 是 |
+| `provenance.citation` | 是 |
+| `provenance.locator` | 是 |
+| `provenance.quote` | 是 |
+| `provenance.paraphrase` | 是 |
+| `event.occurred_at` | 是 |
+| `event.event_kind` | 是 |
+| `event.participants` | 是 |
+| `event.participants.actor_ref` | 是 |
+| `event.participants.role` | 是 |
+| `event.participants.evidence_ref` | 是 |
+| `event.participants.note` | 是 |
+| `event.summary` | 是 |
+
+- 全部命中；未出现清单外字段。
+
+## 省略字段
+
+- `label_alt`：来源无英文事件名。
+- `place_ref`：来源未载事件发生地。
+- `cause_refs` / `outcome_refs`：行 65 未载。
+- `related_unit_refs` / `derived_from`：未使用。
+- 追踪层六项：验证未定义，本卡不填。
+
+## 准入四问
+
+- 来源 pass / 类型 pass / 字段 pass / 归属 pass。
+- `knowledge_match.status` = `novel`。
+- 候选账本：`03-processing/full1/candidate-ledger.jsonl`
+
+## YAML 断言
+
+- 命令：`python -c "import yaml;d=yaml.safe_load(open('04-knowledge/events/evt-0001.yaml',encoding='utf-8'));print(type(d),list(d))"`
+- 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'occurred_at', 'event_kind', 'participants', 'summary']`
+- `participants`: 2
+- `occurred_at`: `{'from': '1851', 'to': '1851'}`
+- `event_kind`: `制度变更`
+- 结论：PASS
+
+## 边界
+
+- 只建这一张 event；丹尼尔·威尔逊、丹麦国家博物馆未建卡。
+- 托姆森仅以 `per-0001` 引用，未新建。
+- 未改契约、未补字段。
