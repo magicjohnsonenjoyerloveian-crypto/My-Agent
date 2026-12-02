@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Validate body-template.md against knowledge-unit-field-contract.md (V1-V5)."""
+"""Validate body-template.md against the field contract and the field usage list.
+
+Checks:
+- V1-V5: template <-> contract alignment and template hygiene.
+- 2.2: direct existence assertions for the 19 nullable fields.
+- 2.3: independent cross-check: template fields vs
+  01-domain/step3-field-usage-list.md (same-type field sets).
+"""
 import re
 import sys
 from pathlib import Path
@@ -7,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / ".agents/skills/01-intake/ingest/references/body-template.md"
 CONTRACT = ROOT / ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md"
+FIELD_LIST = ROOT / "01-domain/step3-field-usage-list.md"
 
 TYPES = [
     "family", "archive", "polity", "architecture", "person", "institution",
@@ -34,6 +42,29 @@ NON_FIELDS = {
     "enum", "array", "bool", "null", "from", "to", "unresolved",
 }
 
+# Fields with nullable types that a naive "type cell" parser can drop.
+NULLABLE_FIELDS = [
+    "family.members.generation",
+    "family.alliances.terms_note",
+    "family.custody.place_ref",
+    "family.records.issuer_ref",
+    "archive.entries.issuer_ref",
+    "polity.succession_rule",
+    "polity.seat_ref",
+    "architecture.footprint_area",
+    "architecture.storey_count",
+    "architecture.construction_phases.sponsor_ref",
+    "person.origin_place_ref",
+    "institution.seat_ref",
+    "institution.parent_ref",
+    "place.admin_parent_ref",
+    "place.coord_lat",
+    "place.coord_lng",
+    "publication.publisher_ref",
+    "term.parent_term_ref",
+    "event.place_ref",
+]
+
 
 def section(text: str, heading: str) -> str | None:
     start = text.find(heading)
@@ -43,6 +74,11 @@ def section(text: str, heading: str) -> str | None:
     match = re.search(r"^#{2,3} ", rest, re.M)
     end = start + len(heading) + (match.start() if match else len(rest))
     return text[start:end]
+
+
+def split_table_row(line: str) -> list[str]:
+    """Split a Markdown table row without breaking on escaped pipes (\\|)."""
+    return [cell.strip() for cell in line.replace(r"\|", "\x00").split("|")]
 
 
 def contract_fields(text: str, heading: str) -> set[str] | None:
@@ -63,10 +99,13 @@ def contract_fields(text: str, heading: str) -> set[str] | None:
         m = re.match(r"^####\s*`([a-z][a-z0-9_]*)\[\]`", line)
         if m:
             fields.add(m.group(1))
-        # table first-column leaf fields
-        m = re.match(r"^\|\s*`([a-z][a-z0-9_]*)`\s*\|", line)
-        if m:
-            fields.add(m.group(1))
+        # table first-column leaf fields; safe against escaped pipes
+        if line.startswith("|"):
+            cells = split_table_row(line)
+            if len(cells) >= 2:
+                m = re.match(r"^`([a-z][a-z0-9_]*)`$", cells[1])
+                if m:
+                    fields.add(m.group(1))
     return fields
 
 
@@ -84,9 +123,21 @@ def template_fields(text: str, type_name: str) -> set[str] | None:
     return fields - ENVELOPE - NON_FIELDS
 
 
+def list_fields(text: str, type_name: str) -> set[str]:
+    """Independent parser: field list rows, not the contract parser."""
+    fields: set[str] = set()
+    pattern = re.compile(rf"^\|\s*`{re.escape(type_name)}\.([^`]+)`\s*\|")
+    for line in text.splitlines():
+        m = pattern.match(line)
+        if m:
+            fields.add(m.group(1).split(".")[-1])
+    return fields
+
+
 def main() -> int:
     template = TEMPLATE.read_text(encoding="utf-8")
     contract = CONTRACT.read_text(encoding="utf-8")
+    field_list = FIELD_LIST.read_text(encoding="utf-8")
     failures: list[str] = []
 
     # V1: bidirectional field-set equality per type
@@ -131,6 +182,40 @@ def main() -> int:
     if re.search(r"^###\s+civilization\b", template, re.M):
         failures.append("V5 civilization skeleton section found")
 
+    # 2.2: direct existence assertions for nullable fields
+    nullable_ok = 0
+    for path in NULLABLE_FIELDS:
+        typ, rest = path.split(".", 1)
+        leaf = rest.split(".")[-1]
+        cf = contract_fields(contract, CONTRACT_HEADINGS[typ])
+        tf = template_fields(template, typ)
+        if cf is None:
+            failures.append(f"2.2 {path}: contract section not found")
+            continue
+        if tf is None:
+            failures.append(f"2.2 {path}: template section not found")
+            continue
+        if leaf not in cf:
+            failures.append(f"2.2 {path}: missing in contract")
+        if leaf not in tf:
+            failures.append(f"2.2 {path}: missing in template")
+        if leaf in cf and leaf in tf:
+            nullable_ok += 1
+
+    # 2.3: independent cross-check, template fields vs field usage list
+    for typ in TYPES:
+        tf = template_fields(template, typ)
+        lf = list_fields(field_list, typ)
+        if tf is None:
+            failures.append(f"2.3 {typ}: template section not found")
+            continue
+        missing_in_list = sorted(tf - lf)
+        extra_in_list = sorted(lf - tf)
+        if missing_in_list or extra_in_list:
+            failures.append(
+                f"2.3 {typ}: missing_in_list={missing_in_list} extra_in_list={extra_in_list}"
+            )
+
     if failures:
         print("FAIL")
         for item in failures:
@@ -138,6 +223,8 @@ def main() -> int:
         return 1
 
     print("PASS: body-template V1-V5")
+    print(f"PASS: nullable field existence ({nullable_ok}/{len(NULLABLE_FIELDS)})")
+    print("PASS: field list vs template (12 types)")
     return 0
 
 
