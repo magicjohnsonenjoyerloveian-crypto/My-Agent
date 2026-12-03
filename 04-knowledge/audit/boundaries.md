@@ -10,7 +10,7 @@
 |---|---|---|---|
 | S01-K1 | `pub-0001` publication — `work_ref` | 模型缺口 | B1a：work 卡不存在；G1 允许 `unresolved:`，K1 禁止 `unresolved:`，条文互斥 |
 | S01-K2 | `pub-0001` publication — `medium` | 模型缺口 | B3a：必填值域无现代排印本适用值，阻断建卡 |
-| S02 | `evt-0001` event — `participants[].evidence_ref` | 模型缺口 | B1b 必填字段长期空置；B12 必填与三态省略冲突 |
+| S02 | `evt-0001` event — `participants[].evidence_ref` | 模型缺口 | B1b 目标类型不存在；B12 必填与三态省略冲突（该键缺失） |
 | S03 | `trm-0001` 重复测试 | 执行误判 | state 初选 `deferred`，后改 `duplicate_skipped`；已修正 |
 | S04 | full3「非洲北部」 | 模型缺口 | B2：part-of 无谓词；并暴露 B4 |
 | S05 | 补卡机制 | 模型缺口 | B6：未定义、未实测 |
@@ -37,7 +37,7 @@
 | 编号 | 层 | 断点类型 | 断点 | 触发条件 |
 |---|---|---|---|---|
 | B1a | 引用层 | 引用缺口 | 条文冲突 / 降级路径被禁 | work 卡不存在，而 publication 的 `work_ref` 必填；G1 允许 `unresolved:`，K1 禁止 `unresolved:`，两条条文互斥，无合法写法。 |
-| B1b | 引用层 | 引用缺口 | 必填 evidence_ref 长期空置 | 容器要求 `evidence_ref`，库无 evidence 类型；实际卡片未填该键，V1–V5 仍 PASS，形成长期空置。 |
+| B1b | 引用层 | 引用缺口 | evidence_ref 目标类型不存在 | `evidence_ref` 要求指向 evidence 类型，但 13 类中无 evidence；目标类型本身不存在。 |
 | B2 | 引用层 | 引用缺口 | 无关系谓词 | 同一对象以部分 / 异名关系出现时，ref 只能指向 unit，不能记录关系类型与方向。 |
 | B3a | 值域层 | 值域缺口 | 必填值域无适用值 | `publication.medium` 遇到六值之外的介质时，必填缺失，阻断建卡。 |
 | B3b | 值域层 | 值域缺口 | 兜底值缺原文承载 | 有 `其他` 兜底的枚举只能落 `其他` 时，没有 `other_label` 一类字段承载原文术语，落值即不可检索。 |
@@ -59,7 +59,10 @@
 ### 第④步裁决注记
 
 - **Q1**：来源准入改为「来源对该对象作出超出名字的陈述」；`provenance` / `citation` 非空只是形式条件。6 张复核：`per-0001` / `plc-0002` / `trm-0001` / `evt-0001` / `per-0002` 通过；`plc-0001` 不过（存疑，行 29），B8 复活。现有卡不回溯；plc-0001 卡上标记待复核。
-- **B1b / B12**：`evt-0001.yaml` participants 行 10–16 没有 `evidence_ref` 键（不是 `null`、不是空字符串、不是 `unresolved:`）；V1–V5 仍 PASS。B1b 定性为「必填字段长期空置」；B12 改名为「必填与三态省略约定冲突，优先级未定义」，不再只是「校验器漏检」。ref 可解析性仍未检，作为 B12 的伴随项。`provenance.evidence_ref` 无必填标记，按可选处理；`person.affiliations[].evidence_ref` 仅在 affiliation 条目存在时必填；`event.participants[].evidence_ref` 必填。
+- **B1b**：保持原义——`evidence_ref` 指向 13 类中不存在的 evidence 类型，是目标类型缺口。与 B12 不是一件事，不合并。
+- **B12**：`evt-0001.yaml` participants 行 10–16 没有 `evidence_ref` 键（不是 `null`、不是空字符串、不是 `unresolved:`）；V1–V5 仍 PASS。B12 是「必填与三态省略约定冲突，优先级未定义」；ref 可解析性仍未检，作为伴随项。必填优先级表是**提案**，待确认；B12 保留，断点 13。`provenance.evidence_ref` 无必填标记，按可选处理；`person.affiliations[].evidence_ref` 仅在 affiliation 条目存在时必填；`event.participants[].evidence_ref` 必填。
+- **B1a**：已裁 K1 优先：`work_ref` 禁 `unresolved:`；G1 改为「除 `work_ref` 等硬约束字段外」；无 `wrk-` 的 publication 记 `pending`、不建卡。已裁未落地，见 `2026-12-03-b1a-k1-priority-decision.md`。
+- **B5**：已裁时间格式统一、字段按类型；不加信封层时间字段；place 增加候选 `existed_period`，语义为「该地点被使用或存在的时期」；`plc-0002` 的 `-3500` / `-2100` 迁入，provenance 只留出处。已裁未落地，见 `2026-12-03-b5-time-field-decision.md`。
 - **B4**：新增内容阈值仍待材料；仅新增独立来源不算补卡，记 provenance 追加并重算 tracking，不动字段。
 - **B6 顺序**：补卡判 Q1 → Q2 → Q4 → 字段差异 → Q3。新建卡是 Q1 → Q2 → Q3 → Q4；补卡先确认命中目标和归属，再做字段差异，最后判字段准入，避免在未确认目标卡上误判字段。补卡动作已实测（per-0002）；冲突路径未测。
 - **B9**：拆两半。规则半边已闭环：`label` 必须是 `quote` 的子串，照原文写法；`label` 不在 `quote` 即 FAIL。值域半边：`规范名` 不在 §0 #3 六值内，入 `value-domain-candidates.md`，与 B4 共用入池机制；断点 B9 移除，字段层归零。per-0002 的 `label_alt` 继续空，理由改为「`kind` 缺规范名一档」。

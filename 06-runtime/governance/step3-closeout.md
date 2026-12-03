@@ -19,7 +19,7 @@
 ## Q1 复核（2026-12-03）
 
 - 原「5 张卡合格」结论作废。按新 Q1 复核：`per-0001`、`plc-0002`、`trm-0001`、`evt-0001`、`per-0002` 通过；`plc-0001` 不过（存疑），卡上标记待复核。
-- 统计口径：**合格卡 5，待复核卡 1**（见 `04-knowledge/migrations/review-queue.md`）。
+- 统计口径：**Q1 合格 5；必填完整 0；Q1 不合格 1（plc-0001）；必填缺失 12**（见 `04-knowledge/migrations/review-queue.md`）。
 
 ## Tracking 现状
 

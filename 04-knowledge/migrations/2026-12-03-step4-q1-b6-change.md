@@ -34,12 +34,12 @@ B6 只闭环「补卡动作」；冲突路径未测。
 |---|---|---|
 | `per-0001` | pass | 行 65：丹麦考古学家、1788—1865、系统总结三时代 |
 | `plc-0001` | 不过（存疑） | 行 29：只把非洲作为人类起源 / 迁出地点，未对非洲本身作超出名字的陈述 |
-| `plc-0002` | pass | 行 70：兰代尔派克斧头工场产品，图注可用（B10 甲） |
+| `plc-0002` | pass | 行 70（图注）：兰代尔派克斧头工场产品，图注可用（B10 甲） |
 | `trm-0001` | pass | 行 37 / 39：奥杜韦文化的定义、原料与技术特征、Mode 1 别名 |
 | `evt-0001` | pass | 行 65：1851 年发表专著、向英语读者介绍「史前」 |
 | `per-0002` | pass | 行 65：苏格兰考古学家、1816—1892、模仿托姆森排列、1851 年发表专著 |
 
-`plc-0001` 不回溯改卡，只标记待复核。统计口径：**合格卡 5，待复核卡 1**（见 `review-queue.md`）。原「5 张卡合格」结论作废。
+`plc-0001` 不回溯改卡，只标记待复核。统计口径：**Q1 合格 5；必填完整 0；Q1 不合格 1（plc-0001）；必填缺失 12**（见 `review-queue.md`）。原「5 张卡合格」结论作废。
 
 ## 5. Tracking 现状
 
@@ -77,7 +77,7 @@ B6 只闭环「补卡动作」；冲突路径未测。
 - V1–V5、nullable 断言、字段清单比对、YAML parse 均 PASS，说明校验器不查必填性与 ref 可解析性。
 - B12 改名为「必填与三态省略约定冲突，优先级未定义」：省略在三态里是「未处理」，在必填规则里是「缺失」，契约没有写谁优先。
 - ref 可解析性仍未检，作为 B12 的伴随项；待必填优先级表确认后再定 FAIL / 跳过。
-- B1b 定性由「无类型可指」升级为「必填字段长期空置并过检」；与 B12 合并看。
+- B1b 保持原义：`evidence_ref` 指向 13 类中不存在的 evidence 类型，是目标类型缺口；与 B12 不是一件事，不合并。
 - `provenance.evidence_ref` 无必填标记，按可选；`person.affiliations[].evidence_ref` 仅在 affiliation 条目存在时必填；`event.participants[].evidence_ref` 必填。
 
 ## 8. B9 / B10 / B11 记录
@@ -90,3 +90,8 @@ B6 只闭环「补卡动作」；冲突路径未测。
 
 - 必填字段优先级表：`04-knowledge/migrations/required-field-priority.md`。
 - 待复核卡清单：`04-knowledge/migrations/review-queue.md`。
+
+## 10. 已裁未落地
+
+- **B5**：时间格式统一、字段按类型；`place` 增加候选字段 `existed_period`，语义为「该地点被使用或存在的时期」；`plc-0002` 的 `-3500` / `-2100` 迁入，provenance 只留出处。见 `2026-12-03-b5-time-field-decision.md`。
+- **B1a**：K1 优先，`work_ref` 禁 `unresolved:`；G1 改为「除 `work_ref` 等硬约束字段外」；无 `wrk-` 的 publication 记 `pending`、不建卡。卡内 `unresolved:` 扫描 0 条。见 `2026-12-03-b1a-k1-priority-decision.md`。

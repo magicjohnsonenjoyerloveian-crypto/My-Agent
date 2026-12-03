@@ -156,11 +156,29 @@
 |---|---|---|
 | 类型层字段 | 不适用 | `fields: undefined`，仅信封层 |
 
-## 计数
+## 规则项计数（不是 6 张卡的实际缺失数）
 
 - **缺失（FAIL）**：69
 - **未处理（跳过）**：12 个容器整体
 - **不适用**：1（civilization）
 - 合计：82 行必填 / 容器判定项。
+
+> B12 保留，断点仍为 13。本表是**提案，待确认**；确认后 B12 关闭。
+
+## 6 张卡实际缺失
+
+| 卡 | 本卡必填字段 | 省略的必填字段 | 省略判定 | 本卡 FAIL |
+|---|---|---|---|---:|
+| `per-0001` | `unit_id` / `label` / `provenance` / `provenance.citation` / `provenance.quote` 或 `paraphrase` / `version` / `evidence_status` | `version` / `evidence_status` | 缺失 | 2 |
+| `plc-0001` | 同上 + `place.place_kind` | `version` / `evidence_status` | 缺失 | 2 |
+| `plc-0002` | 同上 + `place.place_kind` | `version` / `evidence_status` | 缺失 | 2 |
+| `trm-0001` | 同上 + `term.definition` / `term.term_kind` | `version` / `evidence_status` | 缺失 | 2 |
+| `evt-0001` | 同上 + `event.event_kind` / `event.occurred_at` / `participants[].actor_ref` / `participants[].role` / `participants[].evidence_ref` | `evidence_status`；`participants[0].evidence_ref`；`participants[1].evidence_ref` | 缺失 | 3 |
+| `per-0002` | 同上（`version` 已有） | `evidence_status` | 缺失 | 1 |
+| **合计** | — | — | — | **12** |
+
+对照你的推算：`version` 缺 4（per-0001 / plc-0001 / plc-0002 / trm-0001）+ `evidence_status` 缺 6（全部 6 张）+ evt-0001 `participants[].evidence_ref` 缺 2 = **12**，一致。
+
+本表没有「跳过」项：6 张卡里的可选容器（如 affiliations、holdings 等）均未出现；evt 的 participants 容器已存在，所以其 `evidence_ref` 缺失按 FAIL 计。
 
 > 待确认后再改校验脚本。本轮不改脚本、不改卡内容。
