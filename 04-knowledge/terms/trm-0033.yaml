@@ -1,4 +1,4 @@
-unit_id: wrk-0004
+unit_id: trm-0033
 label: 吕底亚金币
 provenance:
   - citation: full2/full2.md
@@ -11,9 +11,9 @@ provenance:
     quote: |-
       图2.04：吕底亚金币，公元前560—公元前546年。  
     paraphrase: "行 67 图注称图 2.04 为吕底亚金币，年代为公元前560—公元前546年。"
-work_kind: 其他
-summary: "吕底亚金币铸造于公元前560—公元前546年吕底亚国王克利萨斯统治时期，描绘一头牛和一头狮子面对面；狮子可能是克利萨斯的象征。 依据：行 58"
+term_kind: 器物名
+definition: "吕底亚金币铸造于公元前560—公元前546年吕底亚国王克利萨斯统治时期，描绘一头牛和一头狮子面对面；狮子可能是克利萨斯的象征。"
 related_unit_refs:
   - per-0004
-version: 1
+version: 2
 evidence_status: 二次
