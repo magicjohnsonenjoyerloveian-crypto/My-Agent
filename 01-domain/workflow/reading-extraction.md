@@ -24,7 +24,8 @@
 
 四问为「与」关系；全部通过才建卡。任一不过即挂起，并在 `candidate-ledger.jsonl` 记录卡在第几问。
 
-1. **来源准入**：是否有至少 1 条 `provenance`，且 `citation` 非空？
+1. **来源准入**：来源是否对该对象作出超出名字的陈述？
+   须有至少 1 条 `provenance`，`citation` 非空，且 `quote` / `paraphrase` 含名字之外的实质陈述。
    `locator` 为可选字段，不表述为「可定位」。
 2. **类型准入**：对象是否属于 `04-knowledge/types.yaml` 的 13 类之一？
    `civilization` 挂起：判到即挂起，不建 unit、不定义字段。
@@ -99,3 +100,58 @@ summary 压缩三不：
 
 - 能独立建卡 → 先建被引用者，再建引用者（分两卡、两次提交）
 - 不能独立建卡（材料仅出现名称）→ 写 `unresolved:<原文>`，卡照建
+
+## 7. 补卡
+
+补卡是既有 unit 被新材料再次命中后的更新，不是新建 unit。
+
+### 7.1 触发条件
+
+同时满足：
+
+1. `knowledge_match.status = existing_target`，命中既有 unit。
+2. 新材料至少含一项「可由该类型现有字段承载、且旧卡未记录」的事实。
+3. 该事实与旧卡不冲突。
+
+不触发：
+
+- 只有名字 / 提及，无新增事实 → 按 B4 记提及无更新，不补卡。
+- 新事实无字段承载 → 字段缺口，记 `blocked`，不补卡。
+- 与旧卡同字段值矛盾 → 走 7.5。
+- 仅新增独立来源、无新事实 → 不算补卡；记 provenance 追加，按 7.6 重算 tracking，不改字段。
+
+### 7.2 判定顺序
+
+Q1 来源 → Q2 类型 → Q4 归属 → 字段差异 → Q3 字段。
+
+与新建卡的 Q1 → Q2 → Q3 → Q4 不同：补卡先确认命中目标和归属，再做字段差异，最后判字段准入；否则会在未确认目标卡上判字段。
+
+### 7.3 写在哪里
+
+- `03-processing/<doc-id>/candidate-ledger.jsonl`：记 `target_ref`、`knowledge_match.status: existing_target`、`decision.reason`（补了哪些字段、依据哪些行）；成功记 `applied`。
+- `03-processing/<doc-id>/structure-feedback-<unit_id>.md`：逐项记旧值、新值、来源行、冲突与否。
+- `04-knowledge/<types.yaml dir>/<unit_id>.yaml`：原地更新；`unit_id` 不变；不新建文件、目录，不合并卡。
+- `version`：字段或 provenance 每次变更 +1；无 `version` 的卡首次补卡记 1。
+
+### 7.4 单向引用
+
+- 先建被引用 unit，再回到引用方把 `unresolved:<原文>` 替换为真实 `unit_id`。
+- 只改当前引用方；不在被引用 unit 上新增反向字段。
+- 不保留「占位 + 真 id」并存；原文留在 provenance / feedback。
+- 全库替换待反查索引定义后再做；本次只改当前工作包内的精确占位。
+
+### 7.5 冲突
+
+- 同字段旧值与新值矛盾：记 `blocked`，详情写 feedback；不新增 `potential_conflict`，不覆盖、不合并、不删除、不改 `unit_id`。
+- 多值容器 / `_refs` 可追加，不视为冲突；单值字段值不同即冲突。
+- 只补空字段：正常补卡。
+- 新材料指向另一对象：不补卡，另立候选。
+- B1a 不因补卡解决：K1 禁止 `unresolved:` 的 `work_ref` 仍无合法降级。
+
+### 7.6 provenance 追加与 tracking
+
+- 独立来源按 `citation` 的 doc-id 去重；同一 doc-id 的多个条目算一个来源。
+- `consensus` 重算（草案，阈值待裁）：1 源=孤证；≥2 源且无矛盾=主流；≥3 源且无矛盾=定论；有矛盾=分歧。
+- `confidence` 重算（草案，阈值待裁）：原始+≥2 独立源=高；原始+1=中；转录 / 二次=中；存疑 / 推测=低。
+- 时机：追加 / 删除 provenance 的同一提交，写卡前重算。
+- 结果：写卡片 tracking 字段；旧值、新值、独立来源数记入 feedback。卡片尚无 tracking 字段时，先在 feedback 记拟算值，待该卡下次补卡一并落卡。
