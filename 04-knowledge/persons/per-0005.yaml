@@ -1,0 +1,15 @@
+unit_id: per-0005
+label: 居鲁士大帝
+label_alt:
+  - value: "Cyrus the Great"
+    script: en
+    kind: 外文
+provenance:
+  - citation: full2/full2.md
+    locator: "行 72"
+    quote: |-
+      公元前539年，居鲁士大帝（Cyrus the Great）发动战争，波斯人征服了巴比伦。这一时期中，该地区历代民族已经建立起一种初级的市场经济。这种市场经济的基础是农业产品生产的富余、一系列初级工艺品的制造、文字的发明以及以钱币作为财富象征的符号体系。尽管这种经济并不会持续发展，其组成元素仍然是波斯和埃及等相关文明的一部分，并且将会在希腊和罗马时期再次扩张。
+    paraphrase: "行 72 称公元前539年，居鲁士大帝发动战争，波斯人征服巴比伦。"
+summary: "居鲁士大帝于公元前539年发动战争，波斯人由此征服巴比伦。 依据：行 72"
+version: 1
+evidence_status: 二次
