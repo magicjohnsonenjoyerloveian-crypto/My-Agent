@@ -89,6 +89,31 @@
 - 一文件一 unit，不得合并、不得单文件多条。
 - 不采用 `.md` + front-matter。
 
+### 0.6 处理工件值域（非 unit 字段）
+
+以下值域用于 `03-processing/<doc-id>/candidate-ledger.jsonl` 与准入记录，不写入 unit 正文。
+
+#### candidate-ledger.state（五值）
+
+| 值 | 含义 |
+|---|---|
+| `pending` | 未处理（默认） |
+| `applied` | 已建卡并落盘 |
+| `blocked` | 字段准入未过，未建卡 |
+| `deferred` | 可建但须先建被引用者，或补卡机制未定 |
+| `duplicate_skipped` | 与已处理输入完全重复，跳过 |
+
+#### 准入四问结果（四值）
+
+| 值 | 含义 |
+|---|---|
+| `pass` | 通过 |
+| `fail` | 对象不属 13 类，或无 provenance |
+| `blocked` | 必填字段无法满足 |
+| `existing_target` | 命中已建 unit（第三值，不视为 fail） |
+
+两值域均封闭。新增值须走裁决，不得在账本中就地使用新词。
+
 ---
 
 ## #1 类型名与前缀

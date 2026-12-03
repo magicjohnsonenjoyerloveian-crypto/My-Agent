@@ -16,7 +16,7 @@
   - `potential_conflict` = 冲突
   - `undetermined` = 无法判断
 - 不进 `04-knowledge/fields.yaml`；不建 `field-gaps.md`。
-- `候选` 是 candidate-ledger 的 `state`（`candidate`），不是本节的 `knowledge_match.status`；两者不合并。
+- `候选` 是 candidate-ledger 的 `state`（值域见 `01-domain/00-naming-and-envelope.md` §0.6），不是本节的 `knowledge_match.status`；两者不合并。
 - `knowledge_match.status` 为 `undetermined` 时等同挂起，不得建卡；挂起须记入 ledger 并注明未定原因，不得静默跳过。
 - 字段清单中类型层各行的「判角色/类型」对 unit 字段读作「判类型」；「判角色」使用 candidate-ledger，不在 unit 字段清单内。
 

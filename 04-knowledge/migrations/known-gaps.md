@@ -25,8 +25,6 @@
 - 「补卡」操作未定义（已有 unit 再次被扫到时的处置）— 待第③步
 - ownership 问返回值域未定义（pass / fail 之外存在 existing_target）— 待第③步
 - 容器内 evidence_ref 必填但库无 evidence 类型，不可解析 — 待第③步
-- candidate-ledger.state 值域未定义（applied/deferred/duplicate_skipped/blocked）— 待第③步
-- 准入四问结果值域未定义（pass/fail/blocked/existing_target）— 待第③步
 
 ## 待第④步评估
 
