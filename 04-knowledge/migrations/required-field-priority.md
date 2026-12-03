@@ -170,19 +170,19 @@
 | 卡 | 本卡必填字段 | 省略的必填字段 | 省略判定 | 本卡 FAIL |
 |---|---|---|---|---:|
 | `per-0001` | `unit_id` / `label` / `provenance` / `provenance.citation` / `provenance.quote` 或 `paraphrase` / `version` / `evidence_status` | 无 | — | 0 |
-| `plc-0001` | 同上 + `place.place_kind` | `evidence_status`（Q1 待处置，留空） | 待处置 | 1 |
+| `plc-0001` | 同上 + `place.place_kind` | —（已移出校验范围） | 不计数 | 0 |
 | `plc-0002` | 同上 + `place.place_kind` | 无 | — | 0 |
 | `trm-0001` | 同上 + `term.definition` / `term.term_kind` | 无 | — | 0 |
 | `evt-0001` | 同上 + `event.event_kind` / `event.occurred_at` / `participants[].actor_ref` / `participants[].role` / `participants[].evidence_ref` | `participants[0].evidence_ref` / `participants[1].evidence_ref`（2 可省，B1b 已裁） | 缺失（待字段清单更新） | 2 |
 | `per-0002` | 同上（`version` 已有） | 无 | — | 0 |
-| **合计** | — | — | — | **3** |
+| **合计** | — | — | — | **2** |
 
-批 1 时为 12（10 真缺 + 2 B1b）；批 2 补完 `version` ×4、`evidence_status` ×6、summary 依据行 ×4 后，`plc-0001` 的 `evidence_status` 因 Q1 待处置被留空，因此当前为 **3**：1 待处置 + 2 B1b 可省。
+批 1 时为 12（10 真缺 + 2 B1b）；批 2 补完 `version` ×4、`evidence_status` ×6、summary 依据行 ×4 后，`plc-0001` 因 Q1 待处置移出校验范围，当前为 **2**：仅 evt-0001 的 2 处 B1b 可省。
 
-### 缺失拆分：9 已补 + 1 待处置 + 2 可省
+### 缺失拆分：9 已补 + 1 移出 + 2 可省
 
 - **已补 9**：`version` ×4 + `evidence_status` ×5。
-- **待处置 1**：`plc-0001.evidence_status`；Q1 不过、准入未过，留空按「尚未处理」，不得用 `evidence_status` 表示准入失败。
+- **移出 1**：`plc-0001` 整卡移入 `04-knowledge/_quarantine/`，不再计入必填校验。
 - **可省 2**：`evt-0001` 的 `participants[0].evidence_ref` / `participants[1].evidence_ref`。
   - B1b 已裁：`participants[].evidence_ref` 改为可选；需要证据时改用 `{doc_id, locator}`。
   - 字段清单未更新，本轮校验仍报 FAIL，并标注「B1b 已裁 · 待字段清单更新后消失」。
