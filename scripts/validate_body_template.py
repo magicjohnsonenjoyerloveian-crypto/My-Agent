@@ -44,6 +44,12 @@ CONTRACT_HEADINGS = {
 }
 
 ENVELOPE = {"unit_id", "label", "label_alt", "provenance"}
+TRACKING = {
+    "evidence_status", "confidence", "consensus",
+    "last_verified", "review_due", "version",
+}
+PROVENANCE_KEYS = {"citation", "locator", "quote", "paraphrase", "evidence_ref"}
+LABEL_ALT_KEYS = {"value", "script", "kind"}
 NON_FIELDS = {
     "ref", "refs", "string", "text", "map", "int", "number", "date",
     "enum", "array", "bool", "null", "from", "to", "unresolved",
@@ -116,6 +122,47 @@ def contract_fields(text: str, heading: str) -> set[str] | None:
     return fields
 
 
+def contract_top_fields(text: str, heading: str) -> set[str]:
+    sec = section(text, heading)
+    if sec is None:
+        return set()
+    top = sec.split("####", 1)[0]
+    fields: set[str] = set()
+    for line in top.splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = split_table_row(line)
+        if len(cells) >= 2:
+            m = re.match(r"^`([a-z][a-z0-9_]*)`$", cells[1])
+            if m:
+                fields.add(m.group(1))
+    return fields
+
+
+def contract_container_fields(text: str, heading: str) -> dict[str, set[str]]:
+    sec = section(text, heading)
+    if sec is None:
+        return {}
+    containers: dict[str, set[str]] = {}
+    current: str | None = None
+    for line in sec.splitlines():
+        m = re.match(r"^####\s*`([a-z][a-z0-9_]*)\[\]`", line)
+        if m:
+            current = m.group(1)
+            containers.setdefault(current, set())
+            continue
+        if re.match(r"^####\s+", line):
+            current = None
+            continue
+        if current and line.startswith("|"):
+            cells = split_table_row(line)
+            if len(cells) >= 2:
+                m = re.match(r"^`([a-z][a-z0-9_]*)`$", cells[1])
+                if m:
+                    containers[current].add(m.group(1))
+    return containers
+
+
 def template_fields(text: str, type_name: str) -> set[str] | None:
     sec = section(text, f"### {type_name}")
     if sec is None:
@@ -142,7 +189,7 @@ def list_fields(text: str, type_name: str) -> set[str]:
 
 
 COVERAGE = (
-    "本校验覆盖：必填键存在性、ref 可解析、label ⊆ quote、"
+    "本校验覆盖：必填键存在性、卡内字段越界、ref 可解析、label ⊆ quote、"
     "locator 前缀、summary 长度。"
 )
 NOT_COVERED = (
@@ -396,6 +443,49 @@ def summary_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]
     return failures, warnings
 
 
+def card_field_issues(doc: dict, contract: str, type_name: str, rel: str) -> list[str]:
+    issues: list[str] = []
+    heading = CONTRACT_HEADINGS.get(type_name)
+    if heading is None:
+        return issues
+    containers = contract_container_fields(contract, heading)
+    top_allowed = ENVELOPE | TRACKING | contract_top_fields(contract, heading) | set(containers)
+    extra_top = sorted(set(doc) - top_allowed)
+    if extra_top:
+        issues.append(f"field-boundary {rel}: extra top-level field(s) {extra_top}")
+
+
+    for container, allowed in containers.items():
+        value = doc.get(container)
+        if not isinstance(value, list):
+            continue
+        for index, item in enumerate(value):
+            if not isinstance(item, dict):
+                continue
+            extra = sorted(set(item) - allowed)
+            if extra:
+                issues.append(
+                    f"field-boundary {rel}: extra field(s) {extra} in {container}[{index}]"
+                )
+
+    for index, item in enumerate(doc.get("label_alt") or []):
+        if isinstance(item, dict):
+            extra = sorted(set(item) - LABEL_ALT_KEYS)
+            if extra:
+                issues.append(
+                    f"field-boundary {rel}: extra field(s) {extra} in label_alt[{index}]"
+                )
+
+    for index, item in enumerate(doc.get("provenance") or []):
+        if isinstance(item, dict):
+            extra = sorted(set(item) - PROVENANCE_KEYS)
+            if extra:
+                issues.append(
+                    f"field-boundary {rel}: extra field(s) {extra} in provenance[{index}]"
+                )
+    return issues
+
+
 def required_mirror_issues(text: str) -> list[str]:
     """Compare validator requiredness with required-field-priority.md."""
     issues: list[str] = []
@@ -587,6 +677,7 @@ def main() -> int:
     ref_failures: list[str] = []
     locator_failures: list[str] = []
     summary_failures: list[str] = []
+    field_boundary_failures: list[str] = []
     warnings: list[str] = []
 
     for path, data, text in card_records:
@@ -607,12 +698,14 @@ def main() -> int:
         sf, sw = summary_issues(data, text, rel)
         summary_failures.extend(sf)
         warnings.extend(sw)
+        field_boundary_failures.extend(card_field_issues(data, contract, type_name, rel))
 
     failures.extend(required_failures)
     failures.extend(label_failures)
     failures.extend(ref_failures)
     failures.extend(locator_failures)
     failures.extend(summary_failures)
+    failures.extend(field_boundary_failures)
 
     print(COVERAGE)
     print(NOT_COVERED)
@@ -627,7 +720,8 @@ def main() -> int:
             "FAIL counts: "
             f"required={len(required_failures)}, label={len(label_failures)}, "
             f"ref={len(ref_failures)}, locator={len(locator_failures)}, "
-            f"summary={len(summary_failures)}"
+            f"summary={len(summary_failures)}, "
+            f"field_boundary={len(field_boundary_failures)}"
         )
         if warnings:
             print("WARN")
@@ -639,6 +733,7 @@ def main() -> int:
     print("PASS: body-template V1-V5")
     print(f"PASS: nullable field existence ({nullable_ok}/{len(NULLABLE_FIELDS)})")
     print("PASS: field list vs template (12 types)")
+    print(f"PASS: card field boundary ({len(card_files)} cards)")
     print(f"PASS: card YAML parse ({len(card_files)} files)")
     if warnings:
         print("WARN")
