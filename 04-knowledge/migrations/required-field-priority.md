@@ -1,4 +1,4 @@
-# 必填字段优先级表（提案，待确认）
+# 必填字段优先级表（已定）
 
 日期：2026-12-03
 
@@ -163,7 +163,7 @@
 - **不适用**：1（civilization）
 - 合计：82 行必填 / 容器判定项。
 
-> B12 保留，断点仍为 13。本表是**提案，待确认**；确认后 B12 关闭。
+> 本表已定。B12 关闭，断点由 13 改为 12。
 
 ## 6 张卡实际缺失
 
@@ -179,6 +179,15 @@
 
 对照你的推算：`version` 缺 4（per-0001 / plc-0001 / plc-0002 / trm-0001）+ `evidence_status` 缺 6（全部 6 张）+ evt-0001 `participants[].evidence_ref` 缺 2 = **12**，一致。
 
+### 缺失拆分：10 可补 + 2 待裁
+
+- **可补 10**：`version` ×4 + `evidence_status` ×6。
+- **待裁 2**：`evt-0001` 的 `participants[0].evidence_ref` / `participants[1].evidence_ref`。
+  - 受 B1b 阻断：13 类中没有 evidence 类型，没有合法值可填。
+  - 修复方式不是「补值」，是二选一：
+    1. 引入 evidence 类型；
+    2. 把 `participants[].evidence_ref` 改为可选。
+
 本表没有「跳过」项：6 张卡里的可选容器（如 affiliations、holdings 等）均未出现；evt 的 participants 容器已存在，所以其 `evidence_ref` 缺失按 FAIL 计。
 
-> 待确认后再改校验脚本。本轮不改脚本、不改卡内容。
+> 脚本落地轮再改校验脚本。本轮不改脚本、不改卡内容。

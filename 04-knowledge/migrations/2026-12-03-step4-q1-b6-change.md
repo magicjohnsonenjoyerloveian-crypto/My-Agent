@@ -75,8 +75,8 @@ B6 只闭环「补卡动作」；冲突路径未测。
 
 - `04-knowledge/events/evt-0001.yaml` 第 10–16 行 participants 中**没有** `evidence_ref` 键：不是 `null`，不是空字符串，不是 `unresolved:`。
 - V1–V5、nullable 断言、字段清单比对、YAML parse 均 PASS，说明校验器不查必填性与 ref 可解析性。
-- B12 改名为「必填与三态省略约定冲突，优先级未定义」：省略在三态里是「未处理」，在必填规则里是「缺失」，契约没有写谁优先。
-- ref 可解析性仍未检，作为 B12 的伴随项；待必填优先级表确认后再定 FAIL / 跳过。
+- B12 已定关闭，断点由 13 改为 12：必填优先级表已定，省略 = 缺失 → FAIL，容器整体省略 = 未处理 → 跳过。
+- ref 可解析性仍未检，作为落地轮校验项。
 - B1b 保持原义：`evidence_ref` 指向 13 类中不存在的 evidence 类型，是目标类型缺口；与 B12 不是一件事，不合并。
 - `provenance.evidence_ref` 无必填标记，按可选；`person.affiliations[].evidence_ref` 仅在 affiliation 条目存在时必填；`event.participants[].evidence_ref` 必填。
 
@@ -91,7 +91,19 @@ B6 只闭环「补卡动作」；冲突路径未测。
 - 必填字段优先级表：`04-knowledge/migrations/required-field-priority.md`。
 - 待复核卡清单：`04-knowledge/migrations/review-queue.md`。
 
-## 10. 已裁未落地
+## 10. 已裁待落地
 
-- **B5**：时间格式统一、字段按类型；`place` 增加候选字段 `existed_period`，语义为「该地点被使用或存在的时期」；`plc-0002` 的 `-3500` / `-2100` 迁入，provenance 只留出处。见 `2026-12-03-b5-time-field-decision.md`。
+- **B5**：时间格式统一、字段按类型；`place` 增加**正式字段** `existed_period`（不走候选池，与 ≥5 规则冲突，已判例外），语义为「该地点被使用或存在的时期」；`plc-0002` 的 `-3500` / `-2100` 迁入，provenance 只留出处。见 `2026-12-03-b5-time-field-decision.md`。
 - **B1a**：K1 优先，`work_ref` 禁 `unresolved:`；G1 改为「除 `work_ref` 等硬约束字段外」；无 `wrk-` 的 publication 记 `pending`、不建卡。卡内 `unresolved:` 扫描 0 条。见 `2026-12-03-b1a-k1-priority-decision.md`。
+
+## 11. 落地动作与影响文件
+
+| 项 | 状态 | 落地动作 | 影响文件 |
+|---|---|---|---|
+| B5 | 已裁待落地 | 新增 `place.existed_period`；`plc-0002` 年代迁入；provenance 只留出处 | `types.yaml`、字段清单、`plc-0002`（未来） |
+| B1a | 已裁待落地 | G1 加 `work_ref` 例外；publication 无 work 记 `pending`；unresolved 扫描 | 契约、workflow、publication 卡（未来） |
+| B12 | 已定关闭 | 按必填优先级表实现 FAIL / 跳过；补 ref 可解析性检查 | 校验脚本、`required-field-priority.md` |
+| tracking | 已裁待落地 | `version` + `evidence_status` 同批补齐；`confidence` / `consensus` 可选 | 5 张旧卡、tracking 字段 |
+| B9 | 规则闭环 + 值域入池 | `label` ⊆ `quote`；`规范名` 入候选池 | label 校验、`value-domain-candidates.md` |
+| B10 | 已裁待落地 | `locator` 用 `行 N（图注）`；括号部分 warn | 校验脚本、相关 locator |
+| B11 | 已裁待落地 | summary 末尾统一「依据：行 N」；关键实体/数值只 warn | 校验脚本、summary 流程 |
