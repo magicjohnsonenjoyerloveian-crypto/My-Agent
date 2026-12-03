@@ -1,0 +1,25 @@
+# B1b 裁决：participants[].evidence_ref 改为可选（已裁，未落地）
+
+日期：2026-12-03
+
+## 裁决
+
+1. `participants[].evidence_ref` 改为**可选**；省略不算缺失。
+2. 需要标证据时，改用结构 `{doc_id, locator}`，不用 ref：
+   - `doc_id` 指向 `02-sources/<doc-id>/`；
+   - `locator` 用 `行 N`。
+3. 13 类**不新增** evidence 类型。
+4. 理由：证据是「某文献某行的断言」，天然不是库里的一张卡；用 ref 去指本身就是设计错位，不是加类型能解决的。
+5. 后果：`evt-0001` 的 2 处 `participants[].evidence_ref` 从「待裁」变为「可省」；真实返工量 **12 → 10**。若日后 event 需要标证据，用新结构填，不许回填 `unresolved:`。
+6. 本轮只写记录：不改 `types.yaml`、不改字段清单、不改 `evt-0001`。
+
+## 未落地
+
+- 字段清单中 `event.participants[].evidence_ref` 仍标为必填。
+- 校验脚本本轮仍按现行必填表跑，因此 `evt-0001` 的 2 处会暂时报 FAIL，并标注「B1b 已裁 · 待字段清单更新后消失」。
+
+## 影响
+
+- 字段清单落地时把 `event.participants[].evidence_ref` 改为可选。
+- 校验脚本对应检查从 FAIL 降为跳过。
+- `evt-0001` 卡内容不动；两处缺失不改。

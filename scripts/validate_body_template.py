@@ -139,6 +139,243 @@ def list_fields(text: str, type_name: str) -> set[str]:
     return fields
 
 
+COVERAGE = (
+    "本校验覆盖：必填键存在性、ref 可解析、label ⊆ quote、"
+    "locator 前缀、summary 长度。"
+)
+NOT_COVERED = (
+    "不覆盖：主体是否位移、范围是否改动、paraphrase 是否引入新事实。"
+)
+
+DIR_TO_TYPE = {
+    "families": "family", "archives": "archive", "polities": "polity",
+    "architectures": "architecture", "persons": "person",
+    "institutions": "institution", "places": "place", "works": "work",
+    "publications": "publication", "terms": "term",
+    "procedures": "procedure", "events": "event",
+    "civilizations": "civilization",
+}
+
+TYPE_REQUIRED = {
+    "family": [],
+    "archive": ["custodian_ref", "custody_kind"],
+    "polity": ["authority_bearer_refs", "legitimation"],
+    "architecture": ["site_ref", "function_primary", "condition", "construction_phases"],
+    "person": [],
+    "institution": ["institution_kind"],
+    "place": ["place_kind"],
+    "work": ["work_kind"],
+    "publication": ["work_ref", "medium"],
+    "term": ["definition", "term_kind"],
+    "procedure": ["procedure_kind"],
+    "event": ["event_kind", "occurred_at"],
+    "civilization": [],
+}
+
+# (container, required leaf fields, container required?)
+CONTAINERS = {
+    "family": [
+        ("members", ["person_ref", "role", "lineage_status", "evidence_ref"], False),
+        ("alliances", ["counterpart_ref", "union_kind", "person_refs", "direction", "evidence_ref"], False),
+        ("custody", ["object_ref", "object_kind", "custody_kind", "holder_ref", "evidence_ref"], False),
+        ("records", ["entry_ref", "medium", "evidence_ref"], False),
+    ],
+    "archive": [
+        ("holdings", ["item_ref", "item_kind", "condition"], False),
+        ("entries", ["entry_title", "medium", "evidence_ref"], False),
+    ],
+    "polity": [
+        ("procedure", ["kind", "actor_refs", "note", "evidence_ref"], False),
+    ],
+    "architecture": [
+        ("construction_phases", ["period", "change_kind", "evidence_ref"], True),
+        ("function_history", ["period", "function", "evidence_ref"], False),
+    ],
+    "person": [
+        ("affiliations", ["org_ref", "role", "evidence_ref"], False),
+    ],
+    "institution": [
+        ("offices", ["office_name", "evidence_ref"], False),
+    ],
+    "procedure": [
+        ("steps", ["seq", "action", "evidence_ref"], False),
+    ],
+    "event": [
+        ("participants", ["actor_ref", "role", "evidence_ref"], False),
+    ],
+}
+
+
+def is_missing(value) -> bool:
+    if value is None or value == "":
+        return True
+    if isinstance(value, (list, dict)) and not value:
+        return True
+    return False
+
+
+def line_of(text: str, key: str) -> int | None:
+    for i, line in enumerate(text.splitlines(), 1):
+        if re.match(rf"^\s*{re.escape(key)}\s*:", line):
+            return i
+    return None
+
+
+def entry_lines(text: str, container: str) -> list[int]:
+    lines = text.splitlines()
+    start = None
+    for i, line in enumerate(lines):
+        if re.match(rf"^\s*{re.escape(container)}\s*:", line):
+            start = i
+            break
+    if start is None:
+        return []
+    entries: list[int] = []
+    for j in range(start + 1, len(lines)):
+        line = lines[j]
+        if re.match(r"^\s*-\s+", line):
+            entries.append(j + 1)
+        elif re.match(r"^[A-Za-z_][A-Za-z0-9_]*\s*:", line):
+            break
+    return entries
+
+
+def required_issues(doc: dict, type_name: str, text: str, rel: str) -> list[str]:
+    issues: list[str] = []
+
+    def add(field: str, line: int | None, note: str = "") -> None:
+        where = f"{rel}:{line}" if line else f"{rel}:<key absent>"
+        issues.append(f"required {where}: {field} missing{note}")
+
+    for key in ("unit_id", "label", "provenance", "version", "evidence_status"):
+        if is_missing(doc.get(key)):
+            add(key, line_of(text, key))
+
+    provenance = doc.get("provenance")
+    if not isinstance(provenance, list) or not provenance:
+        add("provenance[]", line_of(text, "provenance"))
+    else:
+        for i, item in enumerate(provenance):
+            if not isinstance(item, dict):
+                add(f"provenance[{i}]", line_of(text, "provenance"), " (not a mapping)")
+                continue
+            if is_missing(item.get("citation")):
+                add(f"provenance[{i}].citation", line_of(text, "citation"))
+            if is_missing(item.get("quote")) and is_missing(item.get("paraphrase")):
+                add(f"provenance[{i}].quote|paraphrase", line_of(text, "quote"))
+
+    for key in TYPE_REQUIRED.get(type_name, []):
+        if is_missing(doc.get(key)):
+            add(key, line_of(text, key))
+
+    for container, fields, container_required in CONTAINERS.get(type_name, []):
+        value = doc.get(container)
+        if is_missing(value):
+            if container_required:
+                add(container, line_of(text, container))
+            continue
+        if not isinstance(value, list):
+            add(container, line_of(text, container), " (not a list)")
+            continue
+        entries = entry_lines(text, container)
+        for i, entry in enumerate(value):
+            if not isinstance(entry, dict):
+                add(f"{container}[{i}]", entries[i] if i < len(entries) else line_of(text, container), " (not a mapping)")
+                continue
+            for field in fields:
+                if is_missing(entry.get(field)):
+                    note = ""
+                    if container == "participants" and field == "evidence_ref":
+                        note = " [B1b 已裁 · 待字段清单更新后消失]"
+                    add(
+                        f"{container}[{i}].{field}",
+                        entries[i] if i < len(entries) else line_of(text, container),
+                        note,
+                    )
+    return issues
+
+
+def label_issues(doc: dict, text: str, rel: str) -> list[str]:
+    label = doc.get("label")
+    if not isinstance(label, str) or not label:
+        return []
+    quotes = [
+        item.get("quote")
+        for item in (doc.get("provenance") or [])
+        if isinstance(item, dict) and isinstance(item.get("quote"), str)
+    ]
+    if any(label in quote for quote in quotes):
+        return []
+    return [
+        f"label {rel}:{line_of(text, 'label') or '<key absent>'}: label not substring of any provenance.quote "
+        f"(quote at {rel}:{line_of(text, 'quote') or '<key absent>'})"
+    ]
+
+
+def ref_issues(doc: dict, text: str, rel: str, unit_ids: set[str]) -> tuple[list[str], list[str]]:
+    failures: list[str] = []
+    warnings: list[str] = []
+
+    def walk(obj) -> None:
+        if isinstance(obj, dict):
+            for key, value in obj.items():
+                if key.endswith("_ref") or key.endswith("_refs"):
+                    values = value if isinstance(value, list) else [value]
+                    for target in values:
+                        if not isinstance(target, str):
+                            continue
+                        if target.startswith("unresolved:"):
+                            if key == "work_ref":
+                                warnings.append(
+                                    f"ref {rel}:{line_of(text, key) or '<key absent>'}: work_ref unresolved; K1 例外留到批 4"
+                                )
+                            continue
+                        if target not in unit_ids:
+                            failures.append(
+                                f"ref {rel}:{line_of(text, key) or '<key absent>'}: {key} -> {target} not found"
+                            )
+                walk(value)
+        elif isinstance(obj, list):
+            for item in obj:
+                walk(item)
+
+    walk(doc)
+    return failures, warnings
+
+
+def locator_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
+    failures: list[str] = []
+    warnings: list[str] = []
+    for item in doc.get("provenance") or []:
+        if not isinstance(item, dict):
+            continue
+        locator = item.get("locator")
+        if locator is None:
+            continue
+        locator = str(locator)
+        line = line_of(text, "locator")
+        if not re.match(r"^行\s*\d+", locator):
+            failures.append(f"locator {rel}:{line or '<key absent>'}: must start with 行 N, got {locator!r}")
+        elif re.match(r"^行\s*\d+\s*[（(]", locator):
+            warnings.append(f"locator {rel}:{line or '<key absent>'}: bracketed suffix is warn-only, got {locator!r}")
+    return failures, warnings
+
+
+def summary_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
+    failures: list[str] = []
+    warnings: list[str] = []
+    summary = doc.get("summary")
+    if not isinstance(summary, str) or not summary:
+        return failures, warnings
+    line = line_of(text, "summary")
+    if len(summary) > 300:
+        failures.append(f"summary {rel}:{line or '<key absent>'}: length {len(summary)} > 300")
+    tail = summary.rstrip("。.!！?？ ")
+    if not re.search(r"依据：\s*行\s*\d+\s*$", tail):
+        warnings.append(f"summary {rel}:{line or '<key absent>'}: missing trailing 依据：行 N")
+    return failures, warnings
+
+
 def main() -> int:
     template = TEMPLATE.read_text(encoding="utf-8")
     contract = CONTRACT.read_text(encoding="utf-8")
@@ -223,27 +460,81 @@ def main() -> int:
 
     # Card YAML parse assertion: every unit file under 04-knowledge/<type>/.
     card_files = sorted(KNOWLEDGE.glob("*/*.yaml"))
+    card_records: list[tuple[Path, dict, str]] = []
+    unit_ids: set[str] = set()
     for path in card_files:
+        text = path.read_text(encoding="utf-8")
         try:
-            data = yaml.safe_load(path.read_text(encoding="utf-8"))
+            data = yaml.safe_load(text)
         except Exception as exc:
             failures.append(f"YAML parse {path}: {exc}")
             continue
         if not isinstance(data, dict):
             failures.append(f"YAML root not mapping: {path}")
-        elif "unit_id" not in data:
+            continue
+        if "unit_id" not in data:
             failures.append(f"YAML missing unit_id: {path}")
+        else:
+            unit_ids.add(str(data["unit_id"]))
+        card_records.append((path, data, text))
+
+    required_failures: list[str] = []
+    label_failures: list[str] = []
+    ref_failures: list[str] = []
+    locator_failures: list[str] = []
+    summary_failures: list[str] = []
+    warnings: list[str] = []
+
+    for path, data, text in card_records:
+        type_name = DIR_TO_TYPE.get(path.parent.name)
+        if type_name is None:
+            continue
+        rel = str(path.relative_to(ROOT)).replace("\\", "/")
+        required_failures.extend(required_issues(data, type_name, text, rel))
+        label_failures.extend(label_issues(data, text, rel))
+        rf, rw = ref_issues(data, text, rel, unit_ids)
+        ref_failures.extend(rf)
+        warnings.extend(rw)
+        lf, lw = locator_issues(data, text, rel)
+        locator_failures.extend(lf)
+        warnings.extend(lw)
+        sf, sw = summary_issues(data, text, rel)
+        summary_failures.extend(sf)
+        warnings.extend(sw)
+
+    failures.extend(required_failures)
+    failures.extend(label_failures)
+    failures.extend(ref_failures)
+    failures.extend(locator_failures)
+    failures.extend(summary_failures)
+
+    print(COVERAGE)
+    print(NOT_COVERED)
 
     if failures:
         print("FAIL")
         for item in failures:
             print(" -", item)
+        print(
+            "FAIL counts: "
+            f"required={len(required_failures)}, label={len(label_failures)}, "
+            f"ref={len(ref_failures)}, locator={len(locator_failures)}, "
+            f"summary={len(summary_failures)}"
+        )
+        if warnings:
+            print("WARN")
+            for item in warnings:
+                print(" -", item)
         return 1
 
     print("PASS: body-template V1-V5")
     print(f"PASS: nullable field existence ({nullable_ok}/{len(NULLABLE_FIELDS)})")
     print("PASS: field list vs template (12 types)")
     print(f"PASS: card YAML parse ({len(card_files)} files)")
+    if warnings:
+        print("WARN")
+        for item in warnings:
+            print(" -", item)
     return 0
 
 

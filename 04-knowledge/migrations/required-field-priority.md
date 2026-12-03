@@ -173,20 +173,19 @@
 | `plc-0001` | 同上 + `place.place_kind` | `version` / `evidence_status` | 缺失 | 2 |
 | `plc-0002` | 同上 + `place.place_kind` | `version` / `evidence_status` | 缺失 | 2 |
 | `trm-0001` | 同上 + `term.definition` / `term.term_kind` | `version` / `evidence_status` | 缺失 | 2 |
-| `evt-0001` | 同上 + `event.event_kind` / `event.occurred_at` / `participants[].actor_ref` / `participants[].role` / `participants[].evidence_ref` | `evidence_status`；`participants[0].evidence_ref`；`participants[1].evidence_ref` | 缺失 | 3 |
+| `evt-0001` | 同上 + `event.event_kind` / `event.occurred_at` / `participants[].actor_ref` / `participants[].role` / `participants[].evidence_ref` | `evidence_status`（1 可补）；`participants[0].evidence_ref` / `participants[1].evidence_ref`（2 可省，B1b 已裁） | 缺失 | 3 |
 | `per-0002` | 同上（`version` 已有） | `evidence_status` | 缺失 | 1 |
 | **合计** | — | — | — | **12** |
 
 对照你的推算：`version` 缺 4（per-0001 / plc-0001 / plc-0002 / trm-0001）+ `evidence_status` 缺 6（全部 6 张）+ evt-0001 `participants[].evidence_ref` 缺 2 = **12**，一致。
 
-### 缺失拆分：10 可补 + 2 待裁
+### 缺失拆分：10 可补 + 2 可省
 
 - **可补 10**：`version` ×4 + `evidence_status` ×6。
-- **待裁 2**：`evt-0001` 的 `participants[0].evidence_ref` / `participants[1].evidence_ref`。
-  - 受 B1b 阻断：13 类中没有 evidence 类型，没有合法值可填。
-  - 修复方式不是「补值」，是二选一：
-    1. 引入 evidence 类型；
-    2. 把 `participants[].evidence_ref` 改为可选。
+- **可省 2**：`evt-0001` 的 `participants[0].evidence_ref` / `participants[1].evidence_ref`。
+  - B1b 已裁：`participants[].evidence_ref` 改为可选；需要证据时改用 `{doc_id, locator}`。
+  - 字段清单未更新，本轮校验仍报 FAIL，并标注「B1b 已裁 · 待字段清单更新后消失」。
+  - 真实返工量：12 → 10。
 
 本表没有「跳过」项：6 张卡里的可选容器（如 affiliations、holdings 等）均未出现；evt 的 participants 容器已存在，所以其 `evidence_ref` 缺失按 FAIL 计。
 
