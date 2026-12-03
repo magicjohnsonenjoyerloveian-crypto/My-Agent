@@ -295,19 +295,6 @@ def required_issues(doc: dict, type_name: str, text: str, rel: str) -> list[str]
     return issues
 
 
-def _string_values(obj) -> list[str]:
-    values: list[str] = []
-    if isinstance(obj, dict):
-        for value in obj.values():
-            values.extend(_string_values(value))
-    elif isinstance(obj, list):
-        for value in obj:
-            values.extend(_string_values(value))
-    elif isinstance(obj, (str, int, float)) and not isinstance(obj, bool):
-        values.append(str(obj))
-    return values
-
-
 def label_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
     failures: list[str] = []
     warnings: list[str] = []
@@ -324,19 +311,19 @@ def label_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
         return failures, warnings
 
     numbers = re.findall(r"\d+", label)
-    corpus = "\n".join(quotes + _string_values(doc))
+    corpus = "\n".join(quotes)
     missing = [number for number in numbers if number not in corpus]
-    if missing:
+    if not numbers:
+        failures.append(
+            f"label {rel}:{line}: not quote substring; no numeric token; 专名未校验"
+        )
+    elif missing:
         failures.append(
             f"label {rel}:{line}: not quote substring; numeric tokens missing={missing}; 专名未校验"
         )
-    elif numbers:
-        warnings.append(
-            f"label {rel}:{line}: not quote substring; numeric tokens present={numbers}; 专名未校验"
-        )
     else:
         warnings.append(
-            f"label {rel}:{line}: not quote substring; no numeric anchor; 专名未校验"
+            f"label {rel}:{line}: not quote substring; numeric tokens present={numbers}; 专名未校验"
         )
     return failures, warnings
 
@@ -397,8 +384,9 @@ def summary_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]
     if not isinstance(summary, str) or not summary:
         return failures, warnings
     line = line_of(text, "summary")
-    if len(summary) > 300:
-        failures.append(f"summary {rel}:{line or '<key absent>'}: length {len(summary)} > 300")
+    body = re.sub(r"\s*依据：\s*行\s*\d+\s*$", "", summary)
+    if len(body) > 300:
+        failures.append(f"summary {rel}:{line or '<key absent>'}: length {len(body)} > 300 (依据 suffix excluded)")
     tail = summary.rstrip("。.!！?？ ")
     if not re.search(r"依据：\s*行\s*\d+\s*$", tail):
         warnings.append(f"summary {rel}:{line or '<key absent>'}: missing trailing 依据：行 N")
@@ -556,6 +544,7 @@ def main() -> int:
             print("WARN")
             for item in warnings:
                 print(" -", item)
+        print("exit 1 only on FAIL; warn does not affect exit code")
         return 1
 
     print("PASS: body-template V1-V5")
@@ -566,6 +555,7 @@ def main() -> int:
         print("WARN")
         for item in warnings:
             print(" -", item)
+    print("exit 1 only on FAIL; warn does not affect exit code")
     return 0
 
 

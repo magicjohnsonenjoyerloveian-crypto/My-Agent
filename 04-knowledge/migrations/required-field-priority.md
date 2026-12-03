@@ -169,24 +169,23 @@
 
 | 卡 | 本卡必填字段 | 省略的必填字段 | 省略判定 | 本卡 FAIL |
 |---|---|---|---|---:|
-| `per-0001` | `unit_id` / `label` / `provenance` / `provenance.citation` / `provenance.quote` 或 `paraphrase` / `version` / `evidence_status` | `version` / `evidence_status` | 缺失 | 2 |
-| `plc-0001` | 同上 + `place.place_kind` | `version` / `evidence_status` | 缺失 | 2 |
-| `plc-0002` | 同上 + `place.place_kind` | `version` / `evidence_status` | 缺失 | 2 |
-| `trm-0001` | 同上 + `term.definition` / `term.term_kind` | `version` / `evidence_status` | 缺失 | 2 |
-| `evt-0001` | 同上 + `event.event_kind` / `event.occurred_at` / `participants[].actor_ref` / `participants[].role` / `participants[].evidence_ref` | `evidence_status`（1 可补）；`participants[0].evidence_ref` / `participants[1].evidence_ref`（2 可省，B1b 已裁） | 缺失 | 3 |
-| `per-0002` | 同上（`version` 已有） | `evidence_status` | 缺失 | 1 |
-| **合计** | — | — | — | **12** |
+| `per-0001` | `unit_id` / `label` / `provenance` / `provenance.citation` / `provenance.quote` 或 `paraphrase` / `version` / `evidence_status` | 无 | — | 0 |
+| `plc-0001` | 同上 + `place.place_kind` | 无 | — | 0 |
+| `plc-0002` | 同上 + `place.place_kind` | 无 | — | 0 |
+| `trm-0001` | 同上 + `term.definition` / `term.term_kind` | 无 | — | 0 |
+| `evt-0001` | 同上 + `event.event_kind` / `event.occurred_at` / `participants[].actor_ref` / `participants[].role` / `participants[].evidence_ref` | `participants[0].evidence_ref` / `participants[1].evidence_ref`（2 可省，B1b 已裁） | 缺失（待字段清单更新） | 2 |
+| `per-0002` | 同上（`version` 已有） | 无 | — | 0 |
+| **合计** | — | — | — | **2** |
 
-对照你的推算：`version` 缺 4（per-0001 / plc-0001 / plc-0002 / trm-0001）+ `evidence_status` 缺 6（全部 6 张）+ evt-0001 `participants[].evidence_ref` 缺 2 = **12**，一致。
+批 1 时为 12（10 真缺 + 2 B1b）；批 2 补完 `version` ×4、`evidence_status` ×6、summary 依据行 ×4 后，只剩 **2 处 B1b 待字段清单更新**。
 
-### 缺失拆分：10 可补 + 2 可省
+### 缺失拆分：10 已补 + 2 可省
 
-- **可补 10**：`version` ×4 + `evidence_status` ×6。
+- **已补 10**：`version` ×4 + `evidence_status` ×6。
 - **可省 2**：`evt-0001` 的 `participants[0].evidence_ref` / `participants[1].evidence_ref`。
   - B1b 已裁：`participants[].evidence_ref` 改为可选；需要证据时改用 `{doc_id, locator}`。
   - 字段清单未更新，本轮校验仍报 FAIL，并标注「B1b 已裁 · 待字段清单更新后消失」。
-  - 真实返工量：12 → 10。
 
 本表没有「跳过」项：6 张卡里的可选容器（如 affiliations、holdings 等）均未出现；evt 的 participants 容器已存在，所以其 `evidence_ref` 缺失按 FAIL 计。
 
-> 脚本落地轮再改校验脚本。本轮不改脚本、不改卡内容。
+> 校验器已实装；批 2 不改字段清单。剩余 2 处等 B1b 字段清单落地后消失。

@@ -60,7 +60,7 @@ B6 只闭环「补卡动作」；冲突路径未测。
 - `confidence` / `consensus`：可选；多来源才有意义，单来源卡不写。
 - `last_verified` / `review_due`：可选；有时效性才写。
 
-5 张卡 0 项 tracking 不是执行懒，是契约未说哪些必填。本轮不改卡内容，补齐动作待脚本与 FAIL 处理阶段。
+5 张卡 0 项 tracking 不是执行懒，是契约未说哪些必填。批 2 已补 `version` ×4、`evidence_status` ×6、summary 依据行 ×4；`confidence` / `consensus` 仍按可选不填。
 
 ## 6. consensus / confidence 值域核查
 
@@ -104,7 +104,7 @@ B6 只闭环「补卡动作」；冲突路径未测。
 | B1a | 已裁待落地 | G1 加 `work_ref` 例外；publication 无 work 记 `pending`；unresolved 扫描 | 契约、workflow、publication 卡（未来） |
 | B1b | 已裁未落地 | `participants[].evidence_ref` 改可选；证据改用 `{doc_id, locator}`；不新增 evidence 类型 | 字段清单、契约、evt 卡（未来） |
 | B12 | 已定关闭 | 按必填优先级表实现 FAIL / 跳过；补 ref 可解析性检查 | 校验脚本、`required-field-priority.md` |
-| tracking | 已裁待落地 | `version` + `evidence_status` 同批补齐；`confidence` / `consensus` 可选 | 5 张旧卡、tracking 字段 |
+| tracking | 已落地（批 2） | `version` ×4、`evidence_status` ×6 已补；`confidence` / `consensus` 可选 | 5 张旧卡、tracking 字段 |
 | B9 | 规则闭环 + 值域入池 | `label` ⊆ `quote`；`规范名` 入候选池 | label 校验、`value-domain-candidates.md` |
 | B10 | 已裁待落地 | `locator` 用 `行 N（图注）`；括号部分 warn | 校验脚本、相关 locator |
 | B11 | 已裁待落地 | summary 末尾统一「依据：行 N」；关键实体/数值只 warn | 校验脚本、summary 流程 |
