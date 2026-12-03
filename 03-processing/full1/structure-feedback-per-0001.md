@@ -15,11 +15,12 @@
 - 来源未载题名 / 作者 / 版本。
 - 不编造出版项。
 
-## 原文译名存疑，未更正
+## 原文译名差异（非身份存疑）
 
 - 原文译名：克里斯蒂安斯泰恩森·托姆森；英文：Jurgensen Thomsen。
-- 与通行的 Christian Jürgensen Thomsen 不合。
-- `label` 照抄原文，不自行更正；来源疑点保留。
+- 与通行的 Christian Jürgensen Thomsen 拼写不同；生卒 1788—1865 与通行写法一致，身份已定。
+- `label` 照抄原文，不自行更正；这不构成证据问题。
+- 规范名待 `label_alt.kind` 扩值，受阻于 B9 值域半边；已作为 B9 值域半边第 2 个实例入池（实例计数 2）。
 
 ## 实际填写字段清单（与 185 行清单比对）
 
@@ -46,7 +47,7 @@
 
 - `gender`：材料未载，按 N3 省略，不据姓名 / 职业推断。
 - `origin_place_ref` / `affiliations` / `related_unit_refs` / `derived_from`：行 65 未载或未使用。
-- 追踪层六项：验证未定义，本卡不填。
+- 追踪层：`version: 1`、`evidence_status: 二次`（批 2）；其余不填。
 
 ## 准入四问
 

@@ -56,11 +56,11 @@ B6 只闭环「补卡动作」；冲突路径未测。
 裁决：分层启用。
 
 - `version`：必填；现 2 张有、5 张无，后续补齐。
-- `evidence_status`：必填；每张卡都该有。
+- `evidence_status`：必填；每张卡都该有；`plc-0001` 因 Q1 待处置留空。
 - `confidence` / `consensus`：可选；多来源才有意义，单来源卡不写。
 - `last_verified` / `review_due`：可选；有时效性才写。
 
-5 张卡 0 项 tracking 不是执行懒，是契约未说哪些必填。批 2 已补 `version` ×4、`evidence_status` ×6、summary 依据行 ×4；`confidence` / `consensus` 仍按可选不填。
+5 张卡 0 项 tracking 不是执行懒，是契约未说哪些必填。批 2 已补 `version` ×4、`evidence_status` ×5、summary 依据行 ×4；`plc-0001` 的 `evidence_status` 留空待处置；`confidence` / `consensus` 仍按可选不填。
 
 ## 6. consensus / confidence 值域核查
 
@@ -104,7 +104,8 @@ B6 只闭环「补卡动作」；冲突路径未测。
 | B1a | 已裁待落地 | G1 加 `work_ref` 例外；publication 无 work 记 `pending`；unresolved 扫描 | 契约、workflow、publication 卡（未来） |
 | B1b | 已裁未落地 | `participants[].evidence_ref` 改可选；证据改用 `{doc_id, locator}`；不新增 evidence 类型 | 字段清单、契约、evt 卡（未来） |
 | B12 | 已定关闭 | 按必填优先级表实现 FAIL / 跳过；补 ref 可解析性检查 | 校验脚本、`required-field-priority.md` |
-| tracking | 已落地（批 2） | `version` ×4、`evidence_status` ×6 已补；`confidence` / `consensus` 可选 | 5 张旧卡、tracking 字段 |
+| tracking | 已落地（批 2） | `version` ×4、`evidence_status` ×5 已补；`plc-0001` 留空待处置；`confidence` / `consensus` 可选 | 5 张旧卡、tracking 字段 |
+| version 基线 | 已裁 | `version=1` = 首次成卡基线；tracking 回填与 summary 依据行不计入 | `2026-12-03-version-baseline.md` |
 | B9 | 规则闭环 + 值域入池 | `label` ⊆ `quote`；`规范名` 入候选池 | label 校验、`value-domain-candidates.md` |
 | B10 | 已裁待落地 | `locator` 用 `行 N（图注）`；括号部分 warn | 校验脚本、相关 locator |
 | B11 | 已裁待落地 | summary 末尾统一「依据：行 N」；关键实体/数值只 warn | 校验脚本、summary 流程 |
