@@ -85,3 +85,17 @@ summary 压缩三不：
 - 处理工件使用 ingest 现有 schema；其中任何指向 unit 的字段名必须使用新名，不得使用旧名。
 - 不建实例、不写示例值、不预填模板。
 - 不以「流程跑通」当作「流程正确」。
+
+## 6. 建卡顺序依赖
+
+| 先建 | 后建 | 依赖字段 |
+|---|---|---|
+| `work` | `publication` | `work_ref` |
+| `place` | `architecture` | `site_ref` |
+| `polity` | `architecture` | `construction_phases[].sponsor_ref` |
+| `person` | `event` | `participants[].actor_ref` |
+
+遇到某类型因引用目标未建而无法通过字段准入时，先判断被引用类型是否可由当前材料独立建卡：
+
+- 可建 → 先建被引用者，再建引用者（分两次卡、两次提交）
+- 不可建 → 挂起，记 `blocked`，不得用 `unresolved:` 绕过必填
