@@ -94,7 +94,7 @@ B6 只闭环「补卡动作」；冲突路径未测。
 ## 10. 已裁待落地
 
 - **B5**：时间格式统一、字段按类型；`place` 增加**正式字段** `existed_period`（不走候选池，与 ≥5 规则冲突，已判例外），语义为「该地点被使用或存在的时期」；`plc-0002` 的 `-3500` / `-2100` 迁入，provenance 只留出处。见 `2026-12-03-b5-time-field-decision.md`。
-- **B1a**：K1 优先，`work_ref` 禁 `unresolved:`；G1 改为「除 `work_ref` 等硬约束字段外」；无 `wrk-` 的 publication 记 `pending`、不建卡。卡内 `unresolved:` 扫描 0 条。见 `2026-12-03-b1a-k1-priority-decision.md`。
+- **B1a**：K1 优先，`work_ref` 禁 `unresolved:`；G1 只列 `work_ref` 一项例外，硬约束字段新增须在契约同一处显式登记；无 `wrk-` 的 publication 记 `pending`、不建卡。卡内 `unresolved:` 扫描 0 条。见 `2026-12-03-b1a-k1-priority-decision.md`。
 
 ## 11. 落地动作与影响文件
 

@@ -257,7 +257,7 @@ archive 是实体档案单位，不是家族。只按 PNP「保管 / 刊录」�
 | D1 | `derived_from` 的键必须能解析到本 unit 的顶层字段，或容器内字段的点路径（`container.field`） |
 | D2 | 键中出现 `[ ]` 或数字序号的，判 FAIL |
 | D3 | `derived_from` 的键所指字段若本 unit 不存在，判 FAIL |
-| G1 | 任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串；`work_ref` 除外 |
+| G1 | 任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串。唯一例外：`work_ref`；`work_ref` 解析失败一律 FAIL。硬约束字段要增，必须在契约本处显式登记，不许默认延伸。 |
 
 > D1–D3 适用于所有 unit，不限于 family / archive。
 

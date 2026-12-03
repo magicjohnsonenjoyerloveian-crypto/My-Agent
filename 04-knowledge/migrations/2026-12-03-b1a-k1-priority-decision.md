@@ -5,7 +5,7 @@
 ## 裁决
 
 - `publication.work_ref` 禁止 `unresolved:`；K1 优先于 G1。
-- G1 改为：「除 `work_ref` 等硬约束字段外，`_ref` / `_refs` 解析失败写 `unresolved:<原文>`」。
+- G1 改为：「任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串。唯一例外：`work_ref`；`work_ref` 解析失败一律 FAIL。硬约束字段要增，必须在契约本处显式登记，不许默认延伸。」
 - `publication` 无对应 `wrk-` 时：
   - 记 `pending`；
   - 不建卡；
