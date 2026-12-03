@@ -14,6 +14,10 @@
 - 规则拦截
 - 字面级重复检测
 
+## 校验口径
+
+- `field list vs template (12 types)` 的 12 = 13 − `civilization`。排除依据：`civilization` 在 `types.yaml` 为 `fields: undefined`，仅允许信封字段（契约 6.15），且 `body-template.md` 不提供骨架（V5）。
+
 ## 未覆盖
 
 以下均移交第④步：
@@ -26,4 +30,4 @@
 
 ## 安排
 
-- 第三步结束。不再安排建卡。
+- 第三步结束。第③步内不再安排建卡。

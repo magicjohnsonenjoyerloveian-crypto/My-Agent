@@ -19,6 +19,8 @@ CONTRACT = ROOT / ".agents/skills/01-intake/ingest/references/knowledge-unit-fie
 FIELD_LIST = ROOT / "01-domain/step3-field-usage-list.md"
 KNOWLEDGE = ROOT / "04-knowledge"
 
+# civilization is excluded by design: fields: undefined in types.yaml, envelope-only
+# (contract 6.15), and no body-template skeleton (V5). The 12-type scope is intentional.
 TYPES = [
     "family", "archive", "polity", "architecture", "person", "institution",
     "place", "work", "publication", "term", "procedure", "event",
