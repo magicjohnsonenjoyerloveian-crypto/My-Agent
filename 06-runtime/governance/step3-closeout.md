@@ -14,15 +14,18 @@
 - 规则拦截
 - 字面级重复检测
 
-以上为流程覆盖；校验器只覆盖 V1–V5 与 YAML parse，不含必填性与 ref 解析（B12）。
+以上为流程覆盖；校验器只覆盖 V1–V5 与 YAML parse，不含必填性与 ref 解析（B12 及其伴随项）。
 
 ## Q1 复核（2026-12-03）
 
 - 原「5 张卡合格」结论作废。按新 Q1 复核：`per-0001`、`plc-0002`、`trm-0001`、`evt-0001`、`per-0002` 通过；`plc-0001` 不过（存疑），卡上标记待复核。
+- 统计口径：**合格卡 5，待复核卡 1**（见 `04-knowledge/migrations/review-queue.md`）。
 
 ## Tracking 现状
 
 - 原 5 张卡 0 项 tracking；本轮 `evt-0001`、`per-0002` 仅写 `version: 1`；其余五项 0 张。`consensus` / `confidence` 重算尚无载体。
+- 裁决：`version` 必填；`evidence_status` 必填；`confidence` / `consensus` 可选；`last_verified` / `review_due` 可选。
+- 本轮不改卡内容；补齐待脚本与 FAIL 处理阶段。
 
 ## 校验口径
 

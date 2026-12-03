@@ -8,9 +8,9 @@
 - 同文件新增 §7「补卡」：触发、Q1 → Q2 → Q4 → 字段差异 → Q3、写回位置、单向引用、冲突、version、provenance / tracking。
 - §7 的补卡冲突使用现有 `blocked`，不新增 `potential_conflict`。
 - `version`：字段或 provenance 每次变更 +1；无 `version` 的卡首次补卡记 1。
-- B9：`label` 必须为 `quote` 子串；规范化名与异写进 `label_alt`，`kind` 用 `规范名 / 外文`。
+- B9：拆两半。规则半边已闭环：`label` 必须为 `quote` 子串；值域半边：`规范名` 入 `value-domain-candidates.md`，断点 B9 移除，字段层归零。
 - B10：图注可用；`locator` 格式 `行 N（图注）`；校验器只校验 `行 N` 前缀，括号部分 warn。
-- B11：选甲，受约束生成；每句必须能指回材料行号，不是指回字段。
+- B11：选甲，受约束生成；summary 全段末尾统一标一次「依据：行 N」，不是逐句标；关键实体 / 数值只 warn。
 
 ## 2. 为什么
 
@@ -39,7 +39,7 @@ B6 只闭环「补卡动作」；冲突路径未测。
 | `evt-0001` | pass | 行 65：1851 年发表专著、向英语读者介绍「史前」 |
 | `per-0002` | pass | 行 65：苏格兰考古学家、1816—1892、模仿托姆森排列、1851 年发表专著 |
 
-`plc-0001` 不回溯改卡，只标记待复核。原「5 张卡合格」结论作废。
+`plc-0001` 不回溯改卡，只标记待复核。统计口径：**合格卡 5，待复核卡 1**（见 `review-queue.md`）。原「5 张卡合格」结论作废。
 
 ## 5. Tracking 现状
 
@@ -53,7 +53,14 @@ B6 只闭环「补卡动作」；冲突路径未测。
 
 原 5 张卡 0 项 tracking；本轮两张仅写 `version: 1`。`evidence_status` / `confidence` / `consensus` / `last_verified` / `review_due` 均 0 张。
 
-结论：tracking 层尚未真正启用，`consensus` / `confidence` 重算目前无载体。是启用（新卡起写）还是删掉，待裁；不得继续挂着。
+裁决：分层启用。
+
+- `version`：必填；现 2 张有、5 张无，后续补齐。
+- `evidence_status`：必填；每张卡都该有。
+- `confidence` / `consensus`：可选；多来源才有意义，单来源卡不写。
+- `last_verified` / `review_due`：可选；有时效性才写。
+
+5 张卡 0 项 tracking 不是执行懒，是契约未说哪些必填。本轮不改卡内容，补齐动作待脚本与 FAIL 处理阶段。
 
 ## 6. consensus / confidence 值域核查
 
@@ -68,12 +75,18 @@ B6 只闭环「补卡动作」；冲突路径未测。
 
 - `04-knowledge/events/evt-0001.yaml` 第 10–16 行 participants 中**没有** `evidence_ref` 键：不是 `null`，不是空字符串，不是 `unresolved:`。
 - V1–V5、nullable 断言、字段清单比对、YAML parse 均 PASS，说明校验器不查必填性与 ref 可解析性。
-- 新增 B12「校验缺口 · 必填性与 ref 可解析性未检」。
+- B12 改名为「必填与三态省略约定冲突，优先级未定义」：省略在三态里是「未处理」，在必填规则里是「缺失」，契约没有写谁优先。
+- ref 可解析性仍未检，作为 B12 的伴随项；待必填优先级表确认后再定 FAIL / 跳过。
 - B1b 定性由「无类型可指」升级为「必填字段长期空置并过检」；与 B12 合并看。
 - `provenance.evidence_ref` 无必填标记，按可选；`person.affiliations[].evidence_ref` 仅在 affiliation 条目存在时必填；`event.participants[].evidence_ref` 必填。
 
 ## 8. B9 / B10 / B11 记录
 
-- **B9**：`label` 必须是 `quote` 的子串，照原文写法；规范化名与异写进 `label_alt`，`kind` 用 `规范名 / 外文`。`规范名` 不在 §0 #3 现有六值内，入 `value-domain-candidates.md`；per-0002 本轮未改 `label_alt`。
+- **B9**：规则半边已闭环：`label` 必须是 `quote` 的子串，照原文写法；`label` 不在 `quote` 即 FAIL。值域半边：`规范名` 不在 §0 #3 现有六值内，入 `value-domain-candidates.md`；断点 B9 移除，字段层归零。per-0002 的 `label_alt` 继续空，理由改为「`kind` 缺规范名一档」。
 - **B10**：`locator` 格式 `行 N（图注）`；校验器只校验 `行 N` 前缀，括号部分 warn 不阻断。plc-0002 只登记，不改。
-- **B11**：选甲，受约束生成；每句必须能指回材料行号。硬阻断 = quote 逐字一致、locator 行存在、citation 非空、summary 超长；warn = 字面复述、Chicago 格式；不可判项不进校验。
+- **B11**：选甲，受约束生成；summary 全段末尾统一标一次「依据：行 N」，不逐句标。每个断言必须能在 `provenance.quote` 或 `paraphrase` 找到对应文字。机器只查关键实体与数值是否出现在 `quote`；部分可判，判不了进 warn，不硬阻断。硬阻断 = quote 逐字一致、locator 行存在、citation 非空、summary 超长；warn = 关键实体/数值不在 quote、字面复述、Chicago 格式。
+
+## 9. 配套表
+
+- 必填字段优先级表：`04-knowledge/migrations/required-field-priority.md`。
+- 待复核卡清单：`04-knowledge/migrations/review-queue.md`。

@@ -42,14 +42,11 @@
 | `summary` | 行 65，主体为威尔逊 |
 | `version` | `1`；首次建卡 |
 
-## label_alt：待 B9，暂不填
+## label_alt：继续空，kind 缺「规范名」一档
 
-B9 未裁，`label_alt` 暂不写入。两种填法是：
+B9 的规则半边已定：`label` 必须是 `quote` 的子串，照原文写法；per-0002 的 `丹尼尔·威尔逊` 在行 65 内，通过。
 
-1. **主体照原文**：`label` 用原文译名「丹尼尔·威尔逊」；`label_alt` 放 `Daniel Wilson`，`script: en`，`kind: 外文`。
-2. **主体规范化**：`label` 用规范名；原文译名、英文名、异写 / 旧称分别进 `label_alt`，`kind` 按 `异写 / 外文 / 旧称` 选择。
-
-per-0002 的原文名与英文名目前一致，但字段仍留空，等 B9 决定主从规则。
+`label_alt` 继续空，理由改为：`label_alt.kind` 现有六值（别名 / 异写 / 外文 / 旧称 / 副题 / 原名）缺「规范名」一档；规范化名入 `label_alt` 需要该值，当前已入 `value-domain-candidates.md`，未转正前不在卡中使用。
 
 ## related_unit_refs：待建关系，留在本文件
 
