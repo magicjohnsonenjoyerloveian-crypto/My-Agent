@@ -1,0 +1,16 @@
+unit_id: trm-0020
+label: 象形文字
+label_alt:
+  - value: "hieroglyphs"
+    script: en
+    kind: 外文
+provenance:
+  - citation: full2/full2.md
+    locator: "行 107"
+    quote: |-
+      作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。最早的象形文字可以追溯至公元前3100年左右的第一王朝早期，而已知最晚的象形文字雕刻于公元前394年，远晚于埃及沦为罗马殖民地。埃及人对来世的重视可能也有助于解释他们为何会采取不太实际的方法来发展现世语言，并且利用象形文字来记录、通信、铭刻和进行文学表达，而不是将其发展为与口语对应的书写文字；即使某一些象形文字音形一致，但其他的都是用以描绘生物或物体的象形体。
+    paraphrase: "行 107 称埃及人设计了一种象形文字系统，希腊人称为hieroglyphs，源自hieros（神圣的）和glyphein（雕刻）；最早可追溯至公元前3100年左右的第一王朝早期，已知最晚雕刻于公元前394年。"
+term_kind: 概念
+definition: "象形文字是埃及人设计的文字系统，希腊人称为hieroglyphs，源自hieros（神圣的）和glyphein（雕刻）；最早可追溯至公元前3100年左右的第一王朝早期，已知最晚雕刻于公元前394年。"
+version: 1
+evidence_status: 二次
