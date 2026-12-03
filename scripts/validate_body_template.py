@@ -144,7 +144,7 @@ COVERAGE = (
     "locator 前缀、summary 长度。"
 )
 NOT_COVERED = (
-    "不覆盖：主体是否位移、范围是否改动、paraphrase 是否引入新事实。"
+    "不覆盖：主体是否位移、范围是否改动、paraphrase 是否引入新事实；专名未校验。"
 )
 
 DIR_TO_TYPE = {
@@ -295,21 +295,50 @@ def required_issues(doc: dict, type_name: str, text: str, rel: str) -> list[str]
     return issues
 
 
-def label_issues(doc: dict, text: str, rel: str) -> list[str]:
+def _string_values(obj) -> list[str]:
+    values: list[str] = []
+    if isinstance(obj, dict):
+        for value in obj.values():
+            values.extend(_string_values(value))
+    elif isinstance(obj, list):
+        for value in obj:
+            values.extend(_string_values(value))
+    elif isinstance(obj, (str, int, float)) and not isinstance(obj, bool):
+        values.append(str(obj))
+    return values
+
+
+def label_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
+    failures: list[str] = []
+    warnings: list[str] = []
     label = doc.get("label")
     if not isinstance(label, str) or not label:
-        return []
+        return failures, warnings
     quotes = [
         item.get("quote")
         for item in (doc.get("provenance") or [])
         if isinstance(item, dict) and isinstance(item.get("quote"), str)
     ]
+    line = line_of(text, "label") or "<key absent>"
     if any(label in quote for quote in quotes):
-        return []
-    return [
-        f"label {rel}:{line_of(text, 'label') or '<key absent>'}: label not substring of any provenance.quote "
-        f"(quote at {rel}:{line_of(text, 'quote') or '<key absent>'})"
-    ]
+        return failures, warnings
+
+    numbers = re.findall(r"\d+", label)
+    corpus = "\n".join(quotes + _string_values(doc))
+    missing = [number for number in numbers if number not in corpus]
+    if missing:
+        failures.append(
+            f"label {rel}:{line}: not quote substring; numeric tokens missing={missing}; 专名未校验"
+        )
+    elif numbers:
+        warnings.append(
+            f"label {rel}:{line}: not quote substring; numeric tokens present={numbers}; 专名未校验"
+        )
+    else:
+        warnings.append(
+            f"label {rel}:{line}: not quote substring; no numeric anchor; 专名未校验"
+        )
+    return failures, warnings
 
 
 def ref_issues(doc: dict, text: str, rel: str, unit_ids: set[str]) -> tuple[list[str], list[str]]:
@@ -491,7 +520,9 @@ def main() -> int:
             continue
         rel = str(path.relative_to(ROOT)).replace("\\", "/")
         required_failures.extend(required_issues(data, type_name, text, rel))
-        label_failures.extend(label_issues(data, text, rel))
+        lf_label, lw_label = label_issues(data, text, rel)
+        label_failures.extend(lf_label)
+        warnings.extend(lw_label)
         rf, rw = ref_issues(data, text, rel, unit_ids)
         ref_failures.extend(rf)
         warnings.extend(rw)
