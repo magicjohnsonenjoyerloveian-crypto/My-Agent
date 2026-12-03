@@ -2,7 +2,7 @@
 
 日期：2026-12-03
 
-依据：第七轮验收 PASS。
+依据：第七轮验收 PASS；第八轮验收 PASS（识别层）。
 
 ## 已完成覆盖
 
@@ -16,13 +16,14 @@
 
 ## 未覆盖
 
-以下均记为「结构已定、无材料未检验」，进第④步：
+以下均移交第④步：
 
-- `family` / `archive` / `polity` / `architecture` / `procedure` / `civilization`
-- 同物异名重复匹配
-- 补卡机制
-- 跨源边（`seat_ref` / `sponsor_ref`）
+- `family` / `archive` / `polity` / `architecture` / `procedure` / `civilization`：结构已定、无材料未检验 — 移第④步
+- 跨源边（`seat_ref` / `sponsor_ref`）：结构已定、无材料未检验 — 移第④步
+- 补卡机制：未定义，未实测 — 移第④步
+- 同物异名判定：仅验证包含关系一例 — 移第④步
+- mentioned_no_update 值域缺失 — 移第④步
 
 ## 安排
 
-- 第③步除第八轮外，不再安排建卡。
+- 第三步结束。不再安排建卡。
