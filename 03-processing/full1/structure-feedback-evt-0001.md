@@ -35,9 +35,16 @@
 ## participants
 
 - 托姆森：`actor_ref: per-0001`（已建 unit，ref 解析成功）；`role: 参与`；note：其古器排列方式被威尔逊模仿，是否直接参与待考。
-- 威尔逊：`actor_ref: unresolved:丹尼尔·威尔逊`（未建）；`role: 主使`；note：1851 年发表专著。
+- 威尔逊：`actor_ref: per-0002`（已建，见 `structure-feedback-per-0002.md`）；`role: 主使`；note：1851 年发表专著。
 - 两条并存；未两条都省略。
 - `participants[].evidence_ref` 必填，但库中无 evidence 类型，任何值均无法解析；本项为字段层缺口，按缺料停工处理。已删除该字段，未以 `unresolved:<位置>` 顶替。
+
+## 补卡后更新（2026-12-03）
+
+- per-0002 已由行 65 建卡；本卡 `participants[].actor_ref` 由 `unresolved:丹尼尔·威尔逊` 替换为 `per-0002`。
+- 原占位文本保留在 `provenance.quote` 与本反馈中，不再留在 `actor_ref`。
+- 本卡仍为 `blocked`：`participants[].evidence_ref` 必填但无 evidence 类型（B1b），不因 `actor_ref` 解析而解除。
+- `version: 1`：首次字段变更。
 
 ## summary 省略
 
@@ -76,7 +83,7 @@
 - `place_ref`：来源未载事件发生地。
 - `cause_refs` / `outcome_refs`：行 65 未载。
 - `related_unit_refs` / `derived_from`：未使用。
-- 追踪层六项：验证未定义，本卡不填。
+- 追踪层六项：仅启用 `version: 1`（本次字段变更）；其余不填。
 
 ## 准入四问
 
@@ -87,14 +94,15 @@
 ## YAML 断言
 
 - 命令：`python -c "import yaml;d=yaml.safe_load(open('04-knowledge/events/evt-0001.yaml',encoding='utf-8'));print(type(d),list(d))"`
-- 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'occurred_at', 'event_kind', 'participants']`
+- 输出：`<class 'dict'> ['unit_id', 'label', 'provenance', 'occurred_at', 'event_kind', 'participants', 'version']`
 - `participants`: 2
+- `version`: 1
 - `occurred_at`: `{'from': '1851', 'to': '1851'}`
 - `event_kind`: `其他`
 - 结论：PASS
 
 ## 边界
 
-- 只建这一张 event；丹尼尔·威尔逊、丹麦国家博物馆未建卡。
+- 只建这一张 event；丹尼尔·威尔逊见 `per-0002`，丹麦国家博物馆未建卡。
 - 托姆森仅以 `per-0001` 引用，未新建。
 - 未改契约、未补字段。

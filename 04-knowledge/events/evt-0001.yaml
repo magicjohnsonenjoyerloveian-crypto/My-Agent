@@ -11,6 +11,7 @@ participants:
   - actor_ref: per-0001
     role: 参与
     note: "其古器排列方式被威尔逊模仿；是否直接参与待考"
-  - actor_ref: "unresolved:丹尼尔·威尔逊"
+  - actor_ref: per-0002
     role: 主使
     note: "1851 年发表专著"
+version: 1
