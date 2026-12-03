@@ -28,4 +28,3 @@
 - 关系层无谓词，"前驱/后继"等语义关系只能进 related_unit_refs（无类型）— 待第④步
 - event_kind 六值全为政治史/自然史事件，无学术·技术·文化类 — 待第④步
 - summary 与结构化字段重叠时无自动判定，仅靠人工 — 待第④步
-- 2026-12-03 候选检索：family / institution / polity / architecture / work / publication / archive / procedure 仅提及或字段不足；civilization undefined 不检索 — 无新建卡。
