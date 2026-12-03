@@ -95,7 +95,7 @@ summary 压缩三不：
 | `polity` | `architecture` | `construction_phases[].sponsor_ref` |
 | `person` | `event` | `participants[].actor_ref` |
 
-遇到某类型因引用目标未建而无法通过字段准入时，先判断被引用类型是否可由当前材料独立建卡：
+遇到某类型因引用目标未建而无法通过字段准入时，判断被引用对象能否由当前材料独立建卡：
 
-- 可建 → 先建被引用者，再建引用者（分两次卡、两次提交）
-- 不可建 → 挂起，记 `blocked`，不得用 `unresolved:` 绕过必填
+- 能独立建卡 → 先建被引用者，再建引用者（分两卡、两次提交）
+- 不能独立建卡（材料仅出现名称）→ 写 `unresolved:<原文>`，卡照建
