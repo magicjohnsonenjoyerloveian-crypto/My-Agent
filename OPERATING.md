@@ -17,6 +17,9 @@
 | `03-processing/<doc-id>/candidate-ledger.jsonl` | 候选账本 |
 | `04-knowledge/migrations/` | 裁决、迁移、挂账、观察池 |
 | `04-knowledge/other-pool/` | 13 类装不下的对象暂存，不建卡 |
+| `.agents/skills/01-intake/ingest/references/body-template.md` | 类型骨架；V1 用它比对 |
+| `.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md` | 权威契约 |
+| `01-domain/step3-field-usage-list.md` | 字段清单；三源比对用 |
 
 ## 3. 一条命令
 
@@ -36,7 +39,7 @@ python scripts/validate_body_template.py
 |---|---|---|---|
 | 1 | 读材料，定行号 | 能指出行 N，并抄下全行 | 行号漂移，quote 失效 |
 | 2 | 判 Q1 | 来源对它有超出名字的实质陈述 | 只凭名字建卡，必被 Q1 挡 |
-| 3 | 定类型 | 落入 13 类之一；civilization 挂起 | 类型错，字段全错 |
+| 3 | 定类型 | 判定顺序见 `01-domain/workflow/reading-extraction.md`；civilization 无类型层，挂起不建卡 | 类型错，字段全错 |
 | 4 | 建卡 | 只写声明字段，不写占位值 | 越界字段会被校验器报出 |
 | 5 | 跑校验 | FAIL 0；warn 已读并接受 | 带着 FAIL 提交，后面全脏 |
 | 6 | 提交 | 一卡一提交，消息说清对象 | 多卡混提交，回滚困难 |
@@ -53,7 +56,7 @@ python scripts/validate_body_template.py
 
 **时间**：`{from,to}` 闭区间；负号即公元前；无公元 0 年；精度写值里。
 
-**引用**：解析不到写 `unresolved:<原文>`；`work_ref` 是唯一例外，写 `unresolved:` 即 FAIL。
+**引用**：解析不到写 `unresolved:<原文>`；`work_ref` 是唯一例外，写 `unresolved:` 即 FAIL。可选字段填不出就按三态省略，不要用 `unresolved` 占位；`unresolved` 只用于必填 ref 解析不到的情形。
 
 **字段名歧义**：本库 `evidence_status` 表示来源层级，不表示核验程度；`role` 是对象属性，不是准入角色。
 
@@ -71,5 +74,7 @@ python scripts/validate_body_template.py
 - 核验状态不派生。
 - 9 类没有卡，字段未实测。
 - publication 规则已就位，未实测。
+- `plc-0001` 在 `_quarantine` 待处置，不得被任何卡引用。
+- B7 同物异名、O1 非 13 类对象待材料；断点清单在 `04-knowledge/audit/boundaries.md`。
 
 > 如果这份文件读起来像契约摘要，退回重写：它只回答「现在做什么」和「这一步对不对」。

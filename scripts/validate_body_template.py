@@ -648,6 +648,20 @@ def main() -> int:
                 f"2.3 {typ}: missing_in_list={missing_in_list} extra_in_list={extra_in_list}"
             )
 
+    # Unregistered card directories must FAIL, not be silently skipped.
+    declared_dirs = ", ".join(sorted(DIR_TO_TYPE))
+    unregistered: dict[str, list[str]] = {}
+    for path in sorted(KNOWLEDGE.glob("*/*.yaml")):
+        if path.parent.name == QUARANTINE_NAME or path.parent.name in DIR_TO_TYPE:
+            continue
+        rel = str(path.relative_to(ROOT)).replace("\\", "/")
+        unregistered.setdefault(path.parent.name, []).append(rel)
+    for directory, paths in sorted(unregistered.items()):
+        failures.append(
+            f"unregistered card directory: {directory} "
+            f"({len(paths)} yaml; declared: [{declared_dirs}])"
+        )
+
     # Explicit quarantine rule: _quarantine is outside the scan and ref universe.
     # This is not a pending whitelist; the directory is named and skipped.
     card_files = sorted(

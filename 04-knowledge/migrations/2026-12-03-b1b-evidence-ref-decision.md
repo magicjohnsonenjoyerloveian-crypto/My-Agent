@@ -28,4 +28,5 @@
 - `required-field-priority.md` 已同步；requiredness 自检 PASS。
 - 字段清单保留 `event.participants.evidence_ref` 行（字段存在性），不承载必填性。
 - 契约与 body-template 已注明：证据以卡级 `provenance` 为准。
+- `doc_id` 未进 provenance 白名单；B1b 选甲，不逐条标注，`{doc_id, locator}` 结构未启用。
 - 当前 `evt-0001` 不再因这两处报 FAIL。
