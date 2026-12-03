@@ -257,7 +257,7 @@ archive 是实体档案单位，不是家族。只按 PNP「保管 / 刊录」�
 | D1 | `derived_from` 的键必须能解析到本 unit 的顶层字段，或容器内字段的点路径（`container.field`） |
 | D2 | 键中出现 `[ ]` 或数字序号的，判 FAIL |
 | D3 | `derived_from` 的键所指字段若本 unit 不存在，判 FAIL |
-| G1 | 任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串 |
+| G1 | 任何 `_ref` / `_refs` 解析失败，必须写 `unresolved:<原文>`，不得留空字符串；`work_ref` 除外 |
 
 > D1–D3 适用于所有 unit，不限于 family / archive。
 
@@ -542,6 +542,8 @@ derived_from: {}
 | K2 | `medium` 必填；不得以「未知」占位，未载则整条不成立 |
 | B1 | `publisher_ref` 必须解析至 `ins-` / `per-`，或用 `unresolved:` |
 
+建卡前提：`work_ref` 必须解析成功。缺对应 `wrk-` 时不建卡，候选账本 `state: pending`，`reason` 写明缺哪张 `wrk-`（对象名 + 需要什么材料）。`work_ref: unresolved:<原文>` 一律 FAIL，不放行。
+
 ### 6.11 term（trm-）
 
 | 字段 | 类型 | 必填 | 说明 |
@@ -609,7 +611,7 @@ derived_from: {}
 |---|---|---|---|
 | `actor_ref` | ref | 是 | → `per-` / `ins-` / `pol-` |
 | `role` | enum | 是 | `主使` / `参与` / `受害` / `旁观` |
-| `evidence_ref` | ref | 是 | |
+| `evidence_ref` | ref | 否 | 一般省略；事件参与关系的证据以卡级 `provenance` 为准 |
 | `note` | text (≤120) | 否 | |
 
 #### event 类型级校验

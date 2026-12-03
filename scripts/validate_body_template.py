@@ -344,8 +344,9 @@ def ref_issues(doc: dict, text: str, rel: str, unit_ids: set[str]) -> tuple[list
                             continue
                         if target.startswith("unresolved:"):
                             if key == "work_ref":
-                                warnings.append(
-                                    f"ref {rel}:{line_of(text, key) or '<key absent>'}: work_ref unresolved; K1 例外留到批 4"
+                                failures.append(
+                                    f"ref {rel}:{line_of(text, key) or '<key absent>'}: "
+                                    "work_ref unresolved forbidden (G1 work_ref exception)"
                                 )
                             continue
                         if target not in unit_ids:

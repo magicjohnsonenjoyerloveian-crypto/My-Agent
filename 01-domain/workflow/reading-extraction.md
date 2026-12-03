@@ -101,6 +101,8 @@ summary 压缩三不：
 - 能独立建卡 → 先建被引用者，再建引用者（分两卡、两次提交）
 - 不能独立建卡（材料仅出现名称）→ 写 `unresolved:<原文>`，卡照建
 
+`publication.work_ref` 例外：必须解析成功。缺 `wrk-` 时不建卡，候选账本记 `pending`，`reason` 写明缺哪张 `wrk-`（对象名 + 需要什么材料）；`work_ref: unresolved:<原文>` 一律 FAIL。
+
 ## 7. 补卡
 
 补卡是既有 unit 被新材料再次命中后的更新，不是新建 unit。

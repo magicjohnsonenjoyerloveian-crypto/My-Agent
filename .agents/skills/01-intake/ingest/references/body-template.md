@@ -207,7 +207,7 @@ occurred_at:        # 必填 · {from,to}（from 与 to 不得同时为 null）
 place_ref:          # 可选 · ref|null → plc-
 cause_refs:         # 可选 · ref[]
 outcome_refs:       # 可选 · ref[]
-participants:       # 可选 · array；每条: actor_ref(必填 ref→per-/ins-/pol-) / role(必填 enum 主使|参与|受害|旁观) / evidence_ref(必填 ref) / note(可选 ≤120)
+participants:       # 可选 · array；每条: actor_ref(必填 ref→per-/ins-/pol-) / role(必填 enum 主使|参与|受害|旁观) / evidence_ref(可选 ref；证据以卡级 provenance 为准) / note(可选 ≤120)
 related_unit_refs:  # 可选 · ref[]
 summary:            # 可选 · text ≤300
 derived_from:       # 可选 · map

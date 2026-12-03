@@ -5,12 +5,10 @@
 ## 裁决
 
 1. `participants[].evidence_ref` 改为**可选**；省略不算缺失。
-2. 需要标证据时，改用结构 `{doc_id, locator}`，不用 ref：
-   - `doc_id` 指向 `02-sources/<doc-id>/`；
-   - `locator` 用 `行 N`。
+2. **不需要逐条标注**：事件参与关系的证据以卡级 `provenance` 为准，契约已写明。
 3. 13 类**不新增** evidence 类型。
-4. 理由：证据是「某文献某行的断言」，天然不是库里的一张卡；用 ref 去指本身就是设计错位，不是加类型能解决的。
-5. 后果：`evt-0001` 的 2 处 `participants[].evidence_ref` 从「待裁」变为「可省」；真实返工量 **12 → 10**。若日后 event 需要标证据，用新结构填，不许回填 `unresolved:`。
+4. 理由：证据是「某文献某行的断言」，天然不是库里的一张卡；用 ref 去指本身就是设计错位，不是加类型能解决的；同一事件的多条参与关系共用卡级 provenance，不需要逐条复制。
+5. 后果：`evt-0001` 的 2 处 `participants[].evidence_ref` 从「待裁」变为「可省」；真实返工量 **12 → 10**。不得回填 `unresolved:`。
 6. 本轮只写记录：不改 `types.yaml`、不改字段清单、不改 `evt-0001`。
 
 ## 未落地
@@ -29,4 +27,5 @@
 - 校验器 `CONTAINERS` 第 206 行已移除 `evidence_ref` 必填。
 - `required-field-priority.md` 已同步；requiredness 自检 PASS。
 - 字段清单保留 `event.participants.evidence_ref` 行（字段存在性），不承载必填性。
+- 契约与 body-template 已注明：证据以卡级 `provenance` 为准。
 - 当前 `evt-0001` 不再因这两处报 FAIL。
