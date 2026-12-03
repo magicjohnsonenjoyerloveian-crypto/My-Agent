@@ -24,9 +24,9 @@
 
 - `family` / `archive` / `polity` / `architecture` / `procedure` / `civilization`：结构已定、无材料未检验 — 移第④步
 - 跨源边（`seat_ref` / `sponsor_ref`）：结构已定、无材料未检验 — 移第④步
-- 补卡机制：未定义，未实测 — 移第④步
-- 同物异名判定：仅验证包含关系一例 — 移第④步
-- mentioned_no_update 值域缺失 — 移第④步
+- 补卡机制：未定义，未实测 — 已转 B6
+- 同物异名判定：仅验证包含关系一例 — 已转 B7
+- mentioned_no_update 值域缺失 — 已转 B4
 
 ## 安排
 

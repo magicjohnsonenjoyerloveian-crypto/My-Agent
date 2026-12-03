@@ -85,7 +85,7 @@
 | D1–D3（derived_from 键解析） | PASS |
 | F6–F7（object_ref / item_ref 目标类型） | PASS |
 | W1（family.related_unit_refs 与 members 重复 → WARN） | PASS |
-| `known-gaps.md` 记录 object 类型缺口 | PASS |
+| `known-gaps.md` 记录 object 类型缺口 | PASS（当时记录；2026-12-03 已转 `04-knowledge/audit/boundaries.md` O1） |
 | family 顶层与骨架含 `related_unit_refs` | PASS |
 | 无实例、`body-template.md` 未改 | PASS |
 
