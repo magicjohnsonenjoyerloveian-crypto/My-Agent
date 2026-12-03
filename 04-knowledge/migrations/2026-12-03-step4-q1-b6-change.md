@@ -102,7 +102,7 @@ B6 只闭环「补卡动作」；冲突路径未测。
 |---|---|---|---|
 | B5 | 已裁待落地 | 新增 `place.existed_period`；`plc-0002` 年代迁入；provenance 只留出处 | `types.yaml`、字段清单、`plc-0002`（未来） |
 | B1a | 已裁待落地 | G1 加 `work_ref` 例外；publication 无 work 记 `pending`；unresolved 扫描 | 契约、workflow、publication 卡（未来） |
-| B1b | 已裁未落地 | `participants[].evidence_ref` 改可选；证据改用 `{doc_id, locator}`；不新增 evidence 类型 | 字段清单、契约、evt 卡（未来） |
+| B1b | 已落地（批 3） | `participants[].evidence_ref` 改可选；校验器第 206 行与 required 表已同步 | 校验器、required-field-priority.md |
 | B12 | 已定关闭 | 按必填优先级表实现 FAIL / 跳过；补 ref 可解析性检查 | 校验脚本、`required-field-priority.md` |
 | tracking | 已落地（批 2） | `version` ×4、`evidence_status` ×5 已补；`plc-0001` 留空待处置；`confidence` / `consensus` 可选 | 5 张旧卡、tracking 字段 |
 | version 基线 | 已裁 | `version=1` = 首次成卡基线；tracking 回填与 summary 依据行不计入 | `2026-12-03-version-baseline.md` |

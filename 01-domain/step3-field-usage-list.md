@@ -138,6 +138,7 @@
 | `institution.offices.evidence_ref` | §6.6 offices[] | 准入四问；建卡/补卡 |
 | `institution.offices.note` | §6.6 offices[] | 建卡/补卡 |
 | `place.place_kind` | §6.7 | 判角色/类型；准入四问；建卡/补卡 |
+| `place.existed_period` | §6.7 | 判角色/类型；建卡/补卡 |
 | `place.admin_parent_ref` | §6.7 | 判角色/类型；建卡/补卡 |
 | `place.coord_lat` | §6.7 | 判角色/类型；建卡/补卡 |
 | `place.coord_lng` | §6.7 | 判角色/类型；建卡/补卡 |

@@ -133,6 +133,7 @@ label:              # 必填
 label_alt:          # 可选（历史地名、别称、旧称一律放此处）
 provenance:         # 必填
 place_kind:         # 必填 · enum 城|镇|村|山川|道路|区域|其他
+existed_period:     # 可选 · {from,to} · 该地点被使用或存在的时期
 admin_parent_ref:   # 可选 · ref|null → plc-（自引用，单向）
 coord_lat:          # 可选 · number|null · 十进制度 WGS84
 coord_lng:          # 可选 · number|null · 十进制度 WGS84；经纬须同时给或同时省略

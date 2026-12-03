@@ -481,6 +481,7 @@ derived_from: {}
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
 | `place_kind` | enum | 是 | `城` / `镇` / `村` / `山川` / `道路` / `区域` / `其他` |
+| `existed_period` | `{from,to}` | 否 | 该地点被使用或存在的时期；单点 `from = to` |
 | `admin_parent_ref` | ref \| null | 否 | 上级行政区 → `plc-`。自引用，单向 |
 | `coord_lat` | number \| null | 否 | 十进制度，WGS84 |
 | `coord_lng` | number \| null | 否 | 同上 |

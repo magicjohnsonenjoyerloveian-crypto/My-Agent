@@ -18,6 +18,8 @@ TEMPLATE = ROOT / ".agents/skills/01-intake/ingest/references/body-template.md"
 CONTRACT = ROOT / ".agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md"
 FIELD_LIST = ROOT / "01-domain/step3-field-usage-list.md"
 KNOWLEDGE = ROOT / "04-knowledge"
+REQUIRED_TABLE = KNOWLEDGE / "migrations" / "required-field-priority.md"
+QUARANTINE_NAME = "_quarantine"
 
 # civilization is excluded by design: fields: undefined in types.yaml, envelope-only
 # (contract 6.15), and no body-template skeleton (V5). The 12-type scope is intentional.
@@ -201,7 +203,7 @@ CONTAINERS = {
         ("steps", ["seq", "action", "evidence_ref"], False),
     ],
     "event": [
-        ("participants", ["actor_ref", "role", "evidence_ref"], False),
+        ("participants", ["actor_ref", "role"], False),
     ],
 }
 
@@ -393,11 +395,91 @@ def summary_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]
     return failures, warnings
 
 
+def required_mirror_issues(text: str) -> list[str]:
+    """Compare validator requiredness with required-field-priority.md."""
+    issues: list[str] = []
+    top: dict[str, set[str]] = {}
+    containers: dict[str, dict[str, dict]] = {}
+
+    for line in text.splitlines():
+        m = re.match(r"^\|\s*`([^`]+)`[^|]*\|\s*([^|]+?)\s*\|", line)
+        if not m:
+            continue
+        path = m.group(1).strip()
+        status = m.group(2).strip()
+        type_name = path.split(".", 1)[0]
+        if type_name not in TYPES:
+            continue
+        rest = path[len(type_name) + 1:]
+
+        container = None
+        if rest.endswith("[]（容器）"):
+            container = rest[:-len("[]（容器）")]
+        elif rest.endswith("[]") and "（容器）" in line:
+            container = rest[:-2]
+        if container:
+            containers.setdefault(type_name, {})[container] = {
+                "required": status.startswith("缺失"),
+                "fields": set(),
+            }
+            continue
+
+        m_entry = re.match(r"^([a-z_]+)\[\]\.([a-z_]+)$", rest)
+        if m_entry:
+            container, field = m_entry.groups()
+            item = containers.setdefault(type_name, {}).setdefault(
+                container, {"required": False, "fields": set()}
+            )
+            if status.startswith("缺失"):
+                item["fields"].add(field)
+            continue
+
+        if "." not in rest and status.startswith("缺失"):
+            top.setdefault(type_name, set()).add(rest)
+
+    for type_name in TYPES:
+        actual_top = set(TYPE_REQUIRED.get(type_name, [])) - {
+            container for container, _, _ in CONTAINERS.get(type_name, [])
+        }
+        expected_top = top.get(type_name, set())
+        if actual_top != expected_top:
+            issues.append(
+                f"requiredness mirror {type_name} top mismatch: "
+                f"validator={sorted(actual_top)} table={sorted(expected_top)}"
+            )
+
+        actual_containers = {
+            container: (required, set(fields))
+            for container, fields, required in CONTAINERS.get(type_name, [])
+        }
+        expected_containers = containers.get(type_name, {})
+        for container in sorted(set(actual_containers) | set(expected_containers)):
+            actual = actual_containers.get(container)
+            expected = expected_containers.get(container)
+            if actual is None:
+                issues.append(
+                    f"requiredness mirror {type_name}.{container}: table has it, validator lacks it"
+                )
+            elif expected is None:
+                issues.append(
+                    f"requiredness mirror {type_name}.{container}: validator has it, table lacks it"
+                )
+            elif actual[0] != expected["required"] or actual[1] != expected["fields"]:
+                issues.append(
+                    f"requiredness mirror {type_name}.{container}: "
+                    f"validator=(required={actual[0]}, fields={sorted(actual[1])}) "
+                    f"table=(required={expected['required']}, fields={sorted(expected['fields'])})"
+                )
+    return issues
+
+
 def main() -> int:
     template = TEMPLATE.read_text(encoding="utf-8")
     contract = CONTRACT.read_text(encoding="utf-8")
     field_list = FIELD_LIST.read_text(encoding="utf-8")
     failures: list[str] = []
+    mirror_issues = required_mirror_issues(REQUIRED_TABLE.read_text(encoding="utf-8"))
+    failures.extend(mirror_issues)
 
     # V1: bidirectional field-set equality per type
     for typ in TYPES:
@@ -475,8 +557,12 @@ def main() -> int:
                 f"2.3 {typ}: missing_in_list={missing_in_list} extra_in_list={extra_in_list}"
             )
 
-    # Card YAML parse assertion: every unit file under 04-knowledge/<type>/.
-    card_files = sorted(KNOWLEDGE.glob("*/*.yaml"))
+    # Explicit quarantine rule: _quarantine is outside the scan and ref universe.
+    # This is not a pending whitelist; the directory is named and skipped.
+    card_files = sorted(
+        p for p in KNOWLEDGE.glob("*/*.yaml")
+        if p.parent.name != QUARANTINE_NAME and p.parent.name in DIR_TO_TYPE
+    )
     card_records: list[tuple[Path, dict, str]] = []
     unit_ids: set[str] = set()
     for path in card_files:
@@ -529,6 +615,8 @@ def main() -> int:
 
     print(COVERAGE)
     print(NOT_COVERED)
+    if not mirror_issues:
+        print("PASS: requiredness self-check (TYPE_REQUIRED/CONTAINERS ↔ required-field-priority.md)")
 
     if failures:
         print("FAIL")

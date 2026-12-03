@@ -23,3 +23,10 @@
 - 字段清单落地时把 `event.participants[].evidence_ref` 改为可选。
 - 校验脚本对应检查从 FAIL 降为跳过。
 - `evt-0001` 卡内容不动；两处缺失不改。
+
+## 批 3 落地
+
+- 校验器 `CONTAINERS` 第 206 行已移除 `evidence_ref` 必填。
+- `required-field-priority.md` 已同步；requiredness 自检 PASS。
+- 字段清单保留 `event.participants.evidence_ref` 行（字段存在性），不承载必填性。
+- 当前 `evt-0001` 不再因这两处报 FAIL。
