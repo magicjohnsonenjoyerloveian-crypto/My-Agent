@@ -49,6 +49,17 @@
 | 6. 建卡 / 补卡 / 挂起 | 通过四问的 candidate | `04-knowledge/<types.yaml dir>/<unit_id>.yaml`（命名与存放以 §0「unit 文件命名与存放」为准）；`candidate-ledger.jsonl` 的 `state` 更新为 `applied` / `deferred` / `blocked` | 建卡失败 → 不得标 `applied`；保留 `deferred` / `blocked`；不得静默丢弃 |
 | 7. 记 provenance | 来源 blocks / quotes | 该 unit 的 `provenance` 字段（`citation` / `locator` / `quote` / `paraphrase` / `evidence_ref`） | `provenance` 不成立（无 `citation`）→ 不建卡；挂起并记录 |
 
+### 2.0 发现对象的枚举（第 3 步）
+
+一行或一段里能作为 unit 的对象有几个，就登记几个候选；不得只取一个「段落主体」。
+
+- 一句里同时给出甲的概念定义、乙的生平、丙的行为时，甲、乙、丙各一个候选，可各自建卡，共用同一行 `quote`。
+- 同一行被多张卡引用时，`quote` 仍全行照抄（见 §2.1），不因分卡而截断。
+- 判类型针对**单个候选**问「它属于哪一类」，不对段落问「这段讲的是什么」。「这段的主角是谁」不是判据 —— 判据是「这段对每一个对象各自说了什么」。
+- 枚举不足的后果：候选漏登即该对象不建卡，且不落表，违反「挂起也是产出」。宁可多登一个 `deferred`。
+
+依据：S19 盲判回归（见 `04-knowledge/audit/boundaries.md` B14）。同批 8 段中 2 段被判错，原因均为取了「段落主体」而非逐对象枚举。
+
 ## 2.1 provenance 取值规则
 
 一条原文行内含多个对象时：
