@@ -28,3 +28,10 @@
 - 关系层无谓词，"前驱/后继"等语义关系只能进 related_unit_refs（无类型）— 待第④步
 - event_kind 六值全为政治史/自然史事件，无学术·技术·文化类 — 待第④步
 - summary 与结构化字段重叠时无自动判定，仅靠人工 — 待第④步
+
+## 待裁决（full2 批次，2026-12-04 合并）
+
+- 考古学文化 10 个：走 term 还是 civilization 两种读法均通，未裁决；B3a 值域候选（term_kind 缺「考古学文化」值），实例 10 已超阈值 5
+- 人群 / 族属 8 个：不属 13 类，未入 other-pool；入池会触发类型涌现判断，需裁决
+- procedure 范铸法：steps[].evidence_ref 必填，库内无 evidence 类型（B1b 只覆盖 participants，未扩到 steps）
+- 全库 47 张 evidence_status 均为「二次」，该字段当前等于常量（O3 枚举混轴实证），待第二份一手材料复评

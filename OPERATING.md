@@ -76,7 +76,9 @@ python scripts/validate_body_template.py
 - 关系层只有指针，没有谓词。
 - 发现层未做。
 - 核验状态不派生。
-- 9 类没有卡，字段未实测。
+- 13 类中 5 类有卡（term 34 / person 5 / place 3 / event 3 / work 2，共 47 张），8 类空：
+  civilization / family / institution / polity / architecture / archive / publication / procedure。
+  polity 与 architecture 各有 4 个对象因必填字段在材料中填不出而挂起，不是没扫到。
 - publication 规则已就位，未实测。
 - `plc-0001` 在 `_quarantine` 待处置，不得被任何卡引用。
 - B7 同物异名、O1 非 13 类对象待材料；断点清单在 `04-knowledge/audit/boundaries.md`。
