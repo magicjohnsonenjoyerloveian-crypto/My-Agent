@@ -39,7 +39,7 @@ python scripts/validate_body_template.py
 |---|---|---|---|
 | 1 | 读材料，定行号 | 能指出行 N，并抄下全行 | 行号漂移，quote 失效 |
 | 2 | 判 Q1 | 来源对它有超出名字的实质陈述 | 只凭名字建卡，必被 Q1 挡 |
-| 3 | 定类型 | 判定顺序见 `01-domain/workflow/reading-extraction.md`；civilization 无类型层，挂起不建卡 | 类型错，字段全错 |
+| 3 | 定类型 | 13 类之间靠 `work_kind` / `term_kind` 的枚举值反推；器物无文本走 `term(器物名)`；civilization 无类型层，挂起不建卡 | 类型错，字段全错 |
 | 4 | 建卡 | 只写声明字段，不写占位值 | 越界字段会被校验器报出 |
 | 5 | 跑校验 | FAIL 0；warn 已读并接受 | 带着 FAIL 提交，后面全脏 |
 | 6 | 提交 | 一卡一提交，消息说清对象 | 多卡混提交，回滚困难 |
@@ -48,11 +48,15 @@ python scripts/validate_body_template.py
 
 **Q1**：来源对它的陈述是否超出名字本身。三个反例：只出现在图注、只出现在书目、只是归属句（X 属于 Y）。
 
+**work / term 界线**：有文本内容（可读出语句）→ `work`；只是器物、无文本 → `term(器物名)`。反例：`trm-0031` 木质王座、`trm-0032` 阿希雷姆石棺、`trm-0033` 吕底亚金币、`trm-0034` 丰收者陶罐。
+
 **三态**：省略 = 未处理；`null` = 已核无载；`[]` = 已核明示无。没有「已判定不合格」这一档；不合格走 `_quarantine/`。
 
 **label 三档**：quote 子串 → PASS；非子串但数字全在 quote 内 → warn；其余 FAIL；专名不校验。
 
 **summary**：不复述、不换主体、不改范围；末尾写「依据：行 N」；该后缀不计入 300 字。
+
+**unit_id 变更**：unit_id 是身份；id 从 A 换成 B 即新身份，version 重置为 1。旧 id 的历史由 git 保留，不靠 version 传承。
 
 **时间**：`{from,to}` 闭区间；负号即公元前；无公元 0 年；精度写值里。
 

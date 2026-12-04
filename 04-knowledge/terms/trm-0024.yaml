@@ -1,0 +1,16 @@
+unit_id: trm-0024
+label: 世俗体
+label_alt:
+  - value: "demotic"
+    script: en
+    kind: 外文
+provenance:
+  - citation: full2/full2.md
+    locator: "行 109"
+    quote: |-
+      然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。他们创造了一种柔韧的材料来代替苏美尔人笨重的泥板。这种材料是将纸莎草植物编制成薄条带，浸湿后在阳光下晒干，以便胶状的植物汁液将纸莎草条带黏合在一起。“纸莎草纸”（papyrus）得名于同名植物，这种材料发展出一种保存信息的新事物：书。其过渡形式是埃及卷轴，记录员在上面用最早被称为“祭祀体”（hieratic）的流线型象形文字来记录文本。这使得之后出现的更受欢迎且更容易驾驭的书写形式被希腊人称为“世俗体”（demotic）。“Demotic”来源于希腊词语“demos”，含义是“平民”。
+    paraphrase: "行 109 称后来更受欢迎且更容易驾驭的书写形式被希腊人称为“世俗体”，Demotic来源于希腊词语demos，含义是平民。"
+term_kind: 概念
+definition: "世俗体是后来更受欢迎且更容易驾驭的书写形式，希腊人称为demotic，源自希腊语demos，含义为平民。"
+version: 1
+evidence_status: 二次
