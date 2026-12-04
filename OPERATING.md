@@ -56,6 +56,8 @@ python scripts/validate_body_template.py
 
 **summary**：不复述、不换主体、不改范围；末尾写「依据：行 N」；该后缀不计入 300 字。
 
+**unit_id 变更**：unit_id 是身份；id 从 A 换成 B 即新身份，version 重置为 1。旧 id 的历史由 git 保留，不靠 version 传承。
+
 **时间**：`{from,to}` 闭区间；负号即公元前；无公元 0 年；精度写值里。
 
 **引用**：解析不到写 `unresolved:<原文>`；`work_ref` 是唯一例外，写 `unresolved:` 即 FAIL。可选字段填不出就按三态省略，不要用 `unresolved` 占位；`unresolved` 只用于必填 ref 解析不到的情形。
