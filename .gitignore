@@ -12,3 +12,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# 生成物
+05-outputs/graph/*
+!05-outputs/graph/force/
+05-outputs/graph/force/*
+# 单页产物入库（自包含、双击可用）；同目录的 graph-data.json / .js 是运行时载体，不入库
+!05-outputs/graph/force/index.html
