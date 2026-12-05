@@ -1,0 +1,15 @@
+unit_id: trm-0035
+label: 史前
+label_alt:
+- value: prehistoric
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 13
+  quote: 术语 “史前”（prehistoric）曾经是与原始的概念相关，但是过去的几十年里，学者们发现早期人类和其祖先的创造力与适应能力要比人们先前认为的强大许多。
+  paraphrase: null
+definition: 指有文字记录之前的人类时期。材料称该术语曾与“原始”概念相关；作者以人类留下可解释其生活方式的语言痕迹作为历史起点。
+term_kind: 概念
+version: 1
+evidence_status: 二次

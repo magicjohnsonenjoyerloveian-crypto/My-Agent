@@ -1,0 +1,11 @@
+unit_id: trm-0045
+label: 独木舟
+provenance:
+- citation: full1/full1.md
+  locator: 行 63
+  quote: 学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。
+  paraphrase: null
+definition: 由空心树干制成的船。材料称学者认为第一艘船出现于旧石器时代晚期。
+term_kind: 器物名
+version: 1
+evidence_status: 二次

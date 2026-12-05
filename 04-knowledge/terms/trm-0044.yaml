@@ -1,0 +1,15 @@
+unit_id: trm-0044
+label: 候姆皋弓
+label_alt:
+- value: Holmgaard bow
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 63
+  quote: 现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow），它可以追溯到大约公元前9,000年。
+  paraphrase: null
+definition: 丹麦出土的现存最古老完好弓。材料称其可追溯至约公元前9000年，由有弹性的木条削制塑形而成。
+term_kind: 器物名
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: trm-0040
+label: 莫斯特
+label_alt:
+- value: Mousterian
+  script: en
+  kind: 外文
+- value: Mode 3
+  script: en
+  kind: 别名
+provenance:
+- citation: full1/full1.md
+  locator: 行 59
+  quote: “Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。
+  paraphrase: null
+definition: 旧石器时代的一种工具类型，又称Mode 3。材料称其由阿舍利石器演变而来，以勒瓦卢瓦技术制作，与穴居人有关。
+term_kind: 概念
+version: 1
+evidence_status: 二次

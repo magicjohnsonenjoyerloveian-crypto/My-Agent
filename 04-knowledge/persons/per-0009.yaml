@@ -1,0 +1,14 @@
+unit_id: per-0009
+label: 路易斯·利基
+label_alt:
+- value: Louis Leakey
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 37
+  quote: 该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。
+  paraphrase: null
+summary: 路易斯·利基是考古学家。材料称其于20世纪30年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化工具。 依据：行 37
+version: 1
+evidence_status: 二次

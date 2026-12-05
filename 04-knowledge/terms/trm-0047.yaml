@@ -1,0 +1,11 @@
+unit_id: trm-0047
+label: 中石器时代
+provenance:
+- citation: full1/full1.md
+  locator: 行 67
+  quote: 中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。
+  paraphrase: null
+definition: 石器时代的第二期。材料称其为公元前10000年至公元前7000年，并强调各地分期并不一致。
+term_kind: 概念
+version: 1
+evidence_status: 二次

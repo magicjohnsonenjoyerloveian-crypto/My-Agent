@@ -513,4 +513,30 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 - 边界：未做外文原版 OCR 与外部史实核验；候选写回未完成；图片限制沿用既有账本。代理报告行数合计 8680，manifest 行数 8693，差异为末行/空行计数口径，不用于验收。
 - 本阶段未改候选状态；全包 `status` 由 `running` 改为 `completed` 仅表示 processing（阅读/映射/候选审查/语义验收）完成，不表示候选已写回。
 
-累计4821候选：pending 4795、duplicate_skipped 3、deferred 4、blocked 19、applied 0。
+累计4821候选：pending 4758、duplicate_skipped 3、deferred 3、blocked 32、applied 25。
+
+
+## 2026-12-05 B/C 批次
+
+### B 候选裁决
+
+- 19 blocked：9 civilization 保持 blocked（`types.yaml` 仍 `fields=undefined`；`agent_guard.py` 的 `PROTECTED_PATHS` 含 `types.yaml` 与字段契约；用户 2026-12-05 决定不改保护文件）；6 考古学文化 blocked（`term_kind` 缺「考古学文化」值）；2 polity blocked（`authority_bearer_refs` / `legitimation` 无据）；1 architecture blocked（`site_ref` / `construction_phases` 不足）；1 procedure blocked（`steps[].evidence_ref` 无 evidence 类型）。
+- 4 deferred：`cand-wdhi-0266` / `0267` / `0316` 经 reconcile 修复旧卡并 applied；`cand-wdhi-0317` 保持 deferred。决议见 `04-knowledge/migrations/2026-12-05-reconcile-deferred.md`。
+- other-pool 8 项人群/族属：重新裁决「继续留池」；理由写入 `04-knowledge/other-pool/other-pool.jsonl`（civilization 字段提案不改变族群与文明的分层；仅 1 个独立来源）。
+
+### C 写回
+
+- 新增 22 张卡：17 term（`trm-0035`—`trm-0051`）、5 person（`per-0007`—`per-0011`）。
+- 更新 3 张既有卡：`plc-0002`（器物年代不挪用为地点存续期）、`evt-0001`（标签/参与者边界）、`trm-0016`（补回「可能」）。
+- applied 25 = unit 22 + evidence 3；新增文件 22。
+- 未建 civilization 卡；未改 `02-sources/`、`body-template.md`、`types.yaml`、`00-naming-and-envelope.md`。
+
+### 门禁
+
+- processing：PASS（ok=18, warn=0, error=0）
+- body：PASS（70 卡；4 个既有 WARN，0 FAIL）
+- guard apply：25/25 ALLOW
+- graph：70 节点、7 条边、56 孤立、dangling 0、unresolved 2（`evt-0002` 赫梯人/埃及人）
+- 孤立率 80%；按用户裁决只作运行信号，不作硬验收线。
+
+累计4821候选：pending 4758、duplicate_skipped 3、deferred 3、blocked 32、applied 25。

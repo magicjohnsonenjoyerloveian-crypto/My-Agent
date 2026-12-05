@@ -1,5 +1,5 @@
 unit_id: evt-0001
-label: 1851 年威尔逊发表三时代体系
+label: 1851年威尔逊发表专著介绍“史前”一词
 provenance:
   - citation: full1/full1.md
     locator: "行 65"
@@ -8,11 +8,9 @@ provenance:
 occurred_at: {from: "1851", to: "1851"}
 event_kind: 其他
 participants:
-  - actor_ref: per-0001
-    role: 参与
-    note: "其古器排列方式被威尔逊模仿；是否直接参与待考"
   - actor_ref: per-0002
     role: 主使
     note: "1851 年发表专著"
+summary: "1851年威尔逊以三时代系统为依据发表专著，向英语读者介绍“史前”一词。材料未载托姆森直接参与。 依据：行 65"
 version: 1
 evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: per-0007
+label: 克里斯托弗·斯特林格
+label_alt:
+- value: Christopher Stringer
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 29
+  quote: 克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论得到了最广泛的支持，该理论推定，现代人类起源于100,000多年前的非洲，然后在100,000至50,000年期间迁移至大陆内外。
+  paraphrase: null
+summary: 克里斯托弗·斯特林格是“走出非洲”理论的代表学者。材料称该理论推定现代人类起源于10万多年前的非洲并向外迁移，且得到最广泛支持。 依据：行 29
+version: 1
+evidence_status: 二次

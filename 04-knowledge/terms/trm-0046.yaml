@@ -1,0 +1,11 @@
+unit_id: trm-0046
+label: 旧石器时代
+provenance:
+- citation: full1/full1.md
+  locator: 行 67
+  quote: 学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。
+  paraphrase: null
+definition: 石器时代的第一期。材料称其从200万年前延伸至公元前10000年，并分为早期、中期和晚期。
+term_kind: 概念
+version: 1
+evidence_status: 二次

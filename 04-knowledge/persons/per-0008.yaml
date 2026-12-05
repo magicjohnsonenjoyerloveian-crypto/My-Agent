@@ -1,0 +1,14 @@
+unit_id: per-0008
+label: 米尔福德·沃尔波夫
+label_alt:
+- value: Milford Wolpoff
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 29
+  quote: 米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论宣称，人类在世界各地相互独立地由早期物种进化而来。
+  paraphrase: null
+summary: 米尔福德·沃尔波夫提出与“走出非洲”对抗的理论。材料称其宣称人类在世界各地由早期物种独立进化而来。 依据：行 29
+version: 1
+evidence_status: 二次

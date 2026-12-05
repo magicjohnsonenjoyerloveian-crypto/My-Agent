@@ -1,0 +1,11 @@
+unit_id: trm-0048
+label: 新石器时代
+provenance:
+- citation: full1/full1.md
+  locator: 行 67
+  quote: 中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。
+  paraphrase: null
+definition: 石器时代的第三期。材料称其为公元前7000年至公元前2300年；以定居、农业、驯养动物和磨制石器为特征。
+term_kind: 概念
+version: 1
+evidence_status: 二次

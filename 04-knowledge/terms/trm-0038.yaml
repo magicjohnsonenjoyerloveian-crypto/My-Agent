@@ -1,0 +1,15 @@
+unit_id: trm-0038
+label: 阿舍利工具
+label_alt:
+- value: Acheulean
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 41
+  quote: 奥杜韦工具之后的新式工具属于阿舍利工具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。
+  paraphrase: null
+definition: 旧石器时代的一种工具传统，又称Mode 2。材料称其在170万年前开始传播，以两面加工的手斧、切肉刀、刮刀等为特征，名称源自法国圣阿舍利。
+term_kind: 器物名
+version: 1
+evidence_status: 二次

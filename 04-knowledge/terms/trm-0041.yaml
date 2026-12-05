@@ -1,0 +1,15 @@
+unit_id: trm-0041
+label: 勒瓦卢瓦技术
+label_alt:
+- value: Levallois technique
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 59
+  quote: 其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。
+  paraphrase: null
+definition: 一种系统处理石芯的复杂打制工序。材料称其将鳞片石石芯像龟甲一样通体磨光，用于制作莫斯特类型工具。
+term_kind: 概念
+version: 1
+evidence_status: 二次

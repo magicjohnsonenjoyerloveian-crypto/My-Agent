@@ -1,0 +1,11 @@
+unit_id: trm-0043
+label: 复合式工具
+provenance:
+- citation: full1/full1.md
+  locator: 行 63
+  quote: 矛和箭头被认为是复合式工具，因为它们是由两种不同材料结合在一起组成的。
+  paraphrase: null
+definition: 由两种或以上不同材料结合而成的工具。材料以矛和箭头为例，并称弓和箭可能是第一种复合的抛射武器。
+term_kind: 概念
+version: 1
+evidence_status: 二次

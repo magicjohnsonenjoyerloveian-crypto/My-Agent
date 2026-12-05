@@ -1,0 +1,14 @@
+unit_id: per-0011
+label: 史蒂芬·米森
+label_alt:
+- value: Steven Mithen
+  script: en
+  kind: 外文
+provenance:
+- citation: full1/full1.md
+  locator: 行 45
+  quote: 马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的，因为它们显示出似乎超越了使用需求的高度技巧、设计和对称性。
+  paraphrase: null
+summary: 史蒂芬·米森与马雷克·科恩提出手斧可能具有象征目的。材料称其依据是部分手斧显示出超越使用需求的高度技巧、设计和对称性。 依据：行 45
+version: 1
+evidence_status: 二次

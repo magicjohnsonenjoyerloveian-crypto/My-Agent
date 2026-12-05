@@ -1,0 +1,11 @@
+unit_id: trm-0042
+label: 细石器
+provenance:
+- citation: full1/full1.md
+  locator: 行 63
+  quote: 智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。
+  paraphrase: null
+definition: Mode 5工具，由小块石头制成，用作矛尖、箭头等。材料称其以树脂、动物筋或皮条固定在木、骨等杆状物上，属于复合式工具。
+term_kind: 器物名
+version: 1
+evidence_status: 二次

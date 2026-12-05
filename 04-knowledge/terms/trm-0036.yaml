@@ -1,0 +1,11 @@
+unit_id: trm-0036
+label: 三时代系统
+provenance:
+- citation: full1/full1.md
+  locator: 行 65
+  quote: 在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。
+  paraphrase: null
+definition: 以石头、青铜、铁三种原材料的使用划分史前史的三期体系。材料称托姆森于19世纪初系统总结，威尔逊于1851年以其为依据发表专著。
+term_kind: 概念
+version: 1
+evidence_status: 二次
