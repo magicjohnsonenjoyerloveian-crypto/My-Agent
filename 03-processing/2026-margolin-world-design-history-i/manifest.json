@@ -1,0 +1,2961 @@
+{
+  "doc_id": "2026-margolin-world-design-history-i",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/个人附记/full.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\个人附记\\full.md",
+      "original_relative_path": "个人附记/full.md",
+      "sha256": "sha256:910ff4525208e8c07ef9ebc40d828b5dc9ec541a9d3a5acd405ec7227d2d9c56",
+      "raw_sha256": "sha256:910ff4525208e8c07ef9ebc40d828b5dc9ec541a9d3a5acd405ec7227d2d9c56",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 22103,
+      "line_count": 75,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 0,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\个人附记"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\主编序作者序\\full.md",
+      "original_relative_path": "主编序作者序/full.md",
+      "sha256": "sha256:3213ce2ae46c6e84fa49dfc3ece8d993c44e0ccbb87a833bd33d6edf2f6febae",
+      "raw_sha256": "sha256:3213ce2ae46c6e84fa49dfc3ece8d993c44e0ccbb87a833bd33d6edf2f6febae",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 16835,
+      "line_count": 53,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 0,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\主编序作者序"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/总论/full.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\总论\\full.md",
+      "original_relative_path": "总论/full.md",
+      "sha256": "sha256:9872eb211fe8c8002dac4f9fe74ab90fce641ea9c96911893fdd4de77242e9bd",
+      "raw_sha256": "sha256:9872eb211fe8c8002dac4f9fe74ab90fce641ea9c96911893fdd4de77242e9bd",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 26069,
+      "line_count": 71,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 0,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\总论"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/目录/full.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\目录\\full.md",
+      "original_relative_path": "目录/full.md",
+      "sha256": "sha256:2ab2708f64735639cb9c433fc7a3df79e2e3a2c1172740dcfceaac9e5a6c5878",
+      "raw_sha256": "sha256:2ab2708f64735639cb9c433fc7a3df79e2e3a2c1172740dcfceaac9e5a6c5878",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 2593,
+      "line_count": 55,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 0,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\目录"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\full10.md",
+      "original_relative_path": "第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "sha256": "sha256:63bcf05bb2f96c764276375df4704e41c124bdbf11343460e5eaf3edffa3ed3d",
+      "raw_sha256": "sha256:63bcf05bb2f96c764276375df4704e41c124bdbf11343460e5eaf3edffa3ed3d",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 97592,
+      "line_count": 423,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 16,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "423行已检查，16张链接图片已缩略核对；11/17—19/136/324等缺文；图10.15无图片链接，彩图30—34未完整查看。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\full11.md",
+      "original_relative_path": "第11章 博览会时代：英国之外的欧洲/full11.md",
+      "sha256": "sha256:50c303ff3c475e3cc335afa65ee2b05c53f92ab63d68c55156d34618e61adac7",
+      "raw_sha256": "sha256:50c303ff3c475e3cc335afa65ee2b05c53f92ab63d68c55156d34618e61adac7",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 94089,
+      "line_count": 427,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 16,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "427行已检查、16张链接图片已缩略查看；77/307缺文，图11.16无链接且希腊文OCR不可可靠释读，彩图35—37未覆盖。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\full12.md",
+      "original_relative_path": "第12章 新艺术和装饰的冲动/full12.md",
+      "sha256": "sha256:e0f60ce2370b983ccdb064d059e974fd126220710827641f1de706c398a6bde8",
+      "raw_sha256": "sha256:e0f60ce2370b983ccdb064d059e974fd126220710827641f1de706c398a6bde8",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 153103,
+      "line_count": 688,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 34,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "688行已检查；34张链接图片已缩略查看，275/277字体裁片另原尺寸查看但小字仍不清；15/23/184/479/495缺文，图12.10/12.18无独立链接，图12.27茶具图注仅单件器物，彩图38—45未覆盖。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\full13.md",
+      "original_relative_path": "第13章美国/full13.md",
+      "sha256": "sha256:d2cc49bd889917942236eafe4ee7ee593061458b6508a93d3ad743af6f65f28f",
+      "raw_sha256": "sha256:d2cc49bd889917942236eafe4ee7ee593061458b6508a93d3ad743af6f65f28f",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 199520,
+      "line_count": 1011,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 40,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "1011行已检查；40张链接图片已缩略查看。9/373/435/697/701缺文；528—687词典OCR严重损坏且仅有插图裁片，图13.23亦仅装饰裁片，彩图46—49未覆盖。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\full14.md",
+      "original_relative_path": "第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "sha256": "sha256:acf58a51ba6c1db17ed16aadc95bd7cfa1dff508955809b31a8f2549026d8960",
+      "raw_sha256": "sha256:acf58a51ba6c1db17ed16aadc95bd7cfa1dff508955809b31a8f2549026d8960",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 102717,
+      "line_count": 472,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 18,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\full15.md",
+      "original_relative_path": "第15章其他各个地区的初步工业化/full15.md",
+      "sha256": "sha256:57f8060c6573794806182d94e2c4b7668fe99d01878f553d52ae6cb521bece73",
+      "raw_sha256": "sha256:57f8060c6573794806182d94e2c4b7668fe99d01878f553d52ae6cb521bece73",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 89414,
+      "line_count": 468,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 18,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\full16.md",
+      "original_relative_path": "第16章亚非地区及前工业化国家/full16.md",
+      "sha256": "sha256:c2fd00c5a56a1df0ce2081bae5335e956b3db64d91c82b5085851940009c1f20",
+      "raw_sha256": "sha256:c2fd00c5a56a1df0ce2081bae5335e956b3db64d91c82b5085851940009c1f20",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 66375,
+      "line_count": 315,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 14,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\full17.md",
+      "original_relative_path": "第17章 欧美现代设计/full17.md",
+      "sha256": "sha256:9d68a078b4742a199b8ea0b37270b8f81e5e55c2aa3a999e4c8605f19375f637",
+      "raw_sha256": "sha256:9d68a078b4742a199b8ea0b37270b8f81e5e55c2aa3a999e4c8605f19375f637",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 175238,
+      "line_count": 762,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 27,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\full18.md",
+      "original_relative_path": "第18章 先锋派的艺术与文学/full18.md",
+      "sha256": "sha256:1af38e747079f3fd05851c3609c10da960bfd4d1a6da5d2d2744d92436214cab",
+      "raw_sha256": "sha256:1af38e747079f3fd05851c3609c10da960bfd4d1a6da5d2d2744d92436214cab",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 87627,
+      "line_count": 531,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 20,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\full19.md",
+      "original_relative_path": "第19章第一次世界大战/full19.md",
+      "sha256": "sha256:2e3a3a88e036c0d2c941c637d150dd12beec93dd50786d22c7c7680410e746b0",
+      "raw_sha256": "sha256:2e3a3a88e036c0d2c941c637d150dd12beec93dd50786d22c7c7680410e746b0",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 25491,
+      "line_count": 121,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 6,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "121行及6张链接图片已检查；72句末缺文，机型、年代与书目归属疑点保留；彩图70—72未覆盖。"
+    },
+    {
+      "path": "02-sources/full1/full1.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\full.md",
+      "original_relative_path": "第1章 史前时代/full.md",
+      "sha256": "sha256:ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923",
+      "raw_sha256": "sha256:ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 24528,
+      "line_count": 114,
+      "registration": "reused_existing",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 6,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代"
+    },
+    {
+      "path": "02-sources/full2/full2.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\full2.md",
+      "original_relative_path": "第2章 早期文明/full2.md",
+      "sha256": "sha256:c788d894a1d45e6d3c9b93f2fe11b8eca7920d2b1843df095c8c4aa6cd6a7e22",
+      "raw_sha256": "sha256:c788d894a1d45e6d3c9b93f2fe11b8eca7920d2b1843df095c8c4aa6cd6a7e22",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 54589,
+      "line_count": 278,
+      "registration": "reused_existing",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 11,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明"
+    },
+    {
+      "path": "02-sources/full3/full3.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\full3.md",
+      "original_relative_path": "第3章 古典时期和早期拜占庭/full3.md",
+      "sha256": "sha256:cfa5c86df79fbfdd5733e458f63e993a7bffccde1513228eeb2671e0409916f2",
+      "raw_sha256": "sha256:cfa5c86df79fbfdd5733e458f63e993a7bffccde1513228eeb2671e0409916f2",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 34249,
+      "line_count": 182,
+      "registration": "reused_existing",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 7,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\full4.md",
+      "original_relative_path": "第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "sha256": "sha256:aedaa79cf55ec2c116455c58fa3fc27863a0c1f2b0c0ea2d3211ed08f5e4b433",
+      "raw_sha256": "sha256:aedaa79cf55ec2c116455c58fa3fc27863a0c1f2b0c0ea2d3211ed08f5e4b433",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 52905,
+      "line_count": 241,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 9,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\full5.md",
+      "original_relative_path": "第5章亚洲、非洲和美洲/full5.md",
+      "sha256": "sha256:d4787020e702c373b8523256cde505a070d1a1c41badde9b44c3ff3790993e13",
+      "raw_sha256": "sha256:d4787020e702c373b8523256cde505a070d1a1c41badde9b44c3ff3790993e13",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 47084,
+      "line_count": 266,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 11,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\full6.md",
+      "original_relative_path": "第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "sha256": "sha256:19b48fd75ef2aeffb3299e8957e0d3fc1e0e2723cb4c4c79a35070ad124a2467",
+      "raw_sha256": "sha256:19b48fd75ef2aeffb3299e8957e0d3fc1e0e2723cb4c4c79a35070ad124a2467",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 127730,
+      "line_count": 616,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 37,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "已检查616行及37张图片的缩略拼图；图版外文OCR仍不能可靠释读；图6.19原图另放大核对。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\full7.md",
+      "original_relative_path": "第7章文化的交汇/full7.md",
+      "sha256": "sha256:ff94a6c415165b44296578a283d0b1dd6aaf2e817e02a7d003762b159614984e",
+      "raw_sha256": "sha256:ff94a6c415165b44296578a283d0b1dd6aaf2e817e02a7d003762b159614984e",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 79583,
+      "line_count": 487,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 19,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "已检查487行及19个图片链接；图7.11、7.12未见对应图片，外文图版OCR及残句仍待处理。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\full8.md",
+      "original_relative_path": "第8章 欧洲与美国的工业革命/full8.md",
+      "sha256": "sha256:2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+      "raw_sha256": "sha256:2d8b3ce3299706de1b5a404f04d7be22ef09a19540511195fb0806be767e0347",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 107135,
+      "line_count": 700,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 20,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "700行已检查，20个链接图片已缩略检查；图8.07、8.08、8.11、8.12、8.24仅有文字转录，图版OCR及7/103/107/454/462等缺文未解决。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\full9.md",
+      "original_relative_path": "第9章博览会时代：英国/full9.md",
+      "sha256": "sha256:ed7bd97ec023218c5017f2b11e5af5b281efb93faf83fa9297e645bb71a7f3bd",
+      "raw_sha256": "sha256:ed7bd97ec023218c5017f2b11e5af5b281efb93faf83fa9297e645bb71a7f3bd",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 69650,
+      "line_count": 324,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 11,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国",
+      "visual_review_status": "contact_sheet_reviewed_with_limitations",
+      "text_quality_limitations": "324行已检查，11个图片链接已缩略核对；9/129缺句，外文报纸OCR不可靠，彩图25—29未完整查看。"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-i/译后记/full.md",
+      "original_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\译后记\\full.md",
+      "original_relative_path": "译后记/full.md",
+      "sha256": "sha256:48864827a1cdf567a6189c64ba16c8272614930506443ef26dc37b903f190ca9",
+      "raw_sha256": "sha256:48864827a1cdf567a6189c64ba16c8272614930506443ef26dc37b903f190ca9",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 2011,
+      "line_count": 13,
+      "registration": "copied",
+      "semantic_status": "read_pending_candidate_review",
+      "image_reference_count": 0,
+      "image_base_directory": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\译后记"
+    }
+  ],
+  "processing_scope": {
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-i/个人附记/full.md",
+      "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md",
+      "02-sources/2026-margolin-world-design-history-i/总论/full.md",
+      "02-sources/2026-margolin-world-design-history-i/目录/full.md",
+      "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "02-sources/full1/full1.md",
+      "02-sources/full2/full2.md",
+      "02-sources/full3/full3.md",
+      "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "02-sources/2026-margolin-world-design-history-i/译后记/full.md"
+    ]
+  },
+  "input_fingerprint": "sha256:242e820a0674300d58acbc5608dc1361602b6fff5d5a2bade669792f2b6a6fac",
+  "input_fingerprint_serialization": "UTF-8 canonical JSON {fingerprint_mode,assets:[{path,sha256} sorted by path]}, ensure_ascii=false, sort_keys=true, separators=comma/colon",
+  "registration": {
+    "files_total": 24,
+    "files_copied": 21,
+    "files_reused": 3,
+    "hash_verified": 24
+  },
+  "coverage": {
+    "source_blocks_total": 682,
+    "source_blocks_mapped": 682,
+    "source_blocks_reviewed": 682,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "source_lines_total": 8693,
+    "source_lines_read": 8693,
+    "source_lines_unread": 0,
+    "reading_line_coverage_percent": 100.0,
+    "files_read": 24,
+    "files_total": 24,
+    "semantic_acceptance_complete": false,
+    "reading_count_boundary": "read表示已检查并记录限制，非每段图版OCR已可靠释读；语义验收仍未完成。"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-my-agent-fc-6-readers",
+    "reviewed_at": "2026-12-05",
+    "source_version": "sha256:242e820a0674300d58acbc5608dc1361602b6fff5d5a2bade669792f2b6a6fac",
+    "omission_count": 46,
+    "acceptance_boundary": "6 个只读代理逐文件全文阅读正文、标题、图注与书目；未重开彩图/原图，未做外文原版 OCR 与外部史实核验；复核发现 46 项遗漏、17 项误述、1 项图注错配、6 个需修正候选；候选写回未完成。代理报告行数合计 8680，manifest 行数 8693，差异为末行/空行计数口径，不用于验收。",
+    "per_chapter": [
+      {
+        "chapter": "front+ch4-5",
+        "lines_read": 767,
+        "omissions": 11,
+        "misstatements": 3,
+        "caption_issues": 0,
+        "false_candidates": 0,
+        "reread_status": "accepted_with_findings"
+      },
+      {
+        "chapter": "ch6-8",
+        "lines_read": 1803,
+        "omissions": 6,
+        "misstatements": 2,
+        "caption_issues": 0,
+        "false_candidates": 0,
+        "reread_status": "accepted_with_findings"
+      },
+      {
+        "chapter": "ch9-11",
+        "lines_read": 1171,
+        "omissions": 9,
+        "misstatements": 1,
+        "caption_issues": 1,
+        "false_candidates": 2,
+        "reread_status": "accepted_with_findings"
+      },
+      {
+        "chapter": "ch12-14",
+        "lines_read": 2171,
+        "omissions": 5,
+        "misstatements": 5,
+        "caption_issues": 0,
+        "false_candidates": 0,
+        "reread_status": "accepted_with_findings"
+      },
+      {
+        "chapter": "ch15-17",
+        "lines_read": 1542,
+        "omissions": 2,
+        "misstatements": 4,
+        "caption_issues": 0,
+        "false_candidates": 1,
+        "reread_status": "accepted_with_findings"
+      },
+      {
+        "chapter": "ch1-3+ch18-19",
+        "lines_read": 1226,
+        "omissions": 13,
+        "misstatements": 2,
+        "caption_issues": 0,
+        "false_candidates": 3,
+        "reread_status": "accepted_with_findings"
+      }
+    ]
+  },
+  "candidate_counts": {
+    "total": 4821,
+    "pending": 4795,
+    "applied": 0,
+    "blocked": 19,
+    "deferred": 4,
+    "duplicate_skipped": 3
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:9f0c5c2d424927b87ced409e90fbd4816e83930235d0c5db014978ac5635ea7b",
+    "semantic-units.jsonl": "sha256:22c3aac0f78741f39cab94ceb781ebce3d6111b9059b2f062b8ce0b1102b7142",
+    "summary.md": "sha256:357692a3cc30f002154b310500498ca86e5600262c7c2bd3188031e34b05da16",
+    "candidate-ledger.jsonl": "sha256:c44cc7c6ecd86aab711af4bdb31f81a0e3ad36d92c55db504e47d52725d29013"
+  },
+  "unresolved": [
+    "24份全文已读；附文及第1—19章共682块完成候选审查；待全包语义验收与类型化写回。",
+    "第1章11、25、93—103行存在断句或疑似跨栏错序；彩图1未在六张章内图片中找到。",
+    "目录第9—12章错列，个人附记含卷导论内容但边界需原版核实。",
+    "出版信息、史实和作者优先权断言未外部验证。",
+    "候选状态枚举冲突：命名与信封契约0.6优先于低层work-package合同；不擅自改契约。",
+    "validate_processing_package.py 与 agent_guard.py 已补齐并执行；机械门禁通过不等同语义验收；既有知识卡校验48张PASS、4项既有WARN。",
+    "第2章93/97石棺年代不一致；107象形文字日期、150地理范围、200冶铁比较、216秦代年代需核。",
+    "第3章69图注日期与对象搭配需核，84/88波特兰花瓶年代冲突，132断句、174缺书目尾。",
+    "第2章旧摘要误将莎拉·艾兰列为仅名字，178—182行有实质观点；后续需重审，未改旧账本。",
+    "第4章149图4.07图注误配：图为阿拉伯字页，却写卡洛林手抄本。188—190加扎利出版、始写和历时不一致。",
+    "第5章207混入北极文化正文，不可作为纯参考文献排除；97旋转字盘应回接85。",
+    "第5章19明确兵马俑不采用装配线，不可将9行概论升级为兵马俑装配线事实。",
+    "第6章37张图片已做缩略检查，图中文字仍有限制，211—274等图版外文OCR未可靠释读；43、73、307等残句。",
+    "第6章570混入564续文，不能整段排除为书目；555/561《阿拉伯语字母表》1592/1591冲突；509/514毛瑟枪译名及图格拉起源等待核。",
+    "第7章125缺句首；187接259、69接85；图7.11和7.12无对应图片链接，外文OCR未可靠释读。",
+    "第7章280/283泰姬陵1648/1653完工日期有差异；278王朝范围与7行不同；原文若干优先权、地名和译名有待核实。",
+    "第8章7/103/107/454/462残句缺文，113接267、269接287版权后、299接306版权后、525接529版权后。",
+    "第8章图8.13实际是1821麦价与工资时间序列，不能配392的1786贸易柱图；图8.16题名页为第二卷1766年，图注1764。",
+    "第8章38宽轨胜出、500彼得退位/502去世后几年与515卒年、563的18世纪等需核；624/626重复书目不是独立来源。",
+    "第9章250参考文献区含海报正文；177续221版权后；129自行车段缺句且链传动、靠背、人物等疑误；161康尼格平版与前章凸版滚筒描述不一致。",
+    "第10章拉斯金三规则仅留第一条，11/136/324残句；58接68、167接172版权后、273接285版权后、298接304。",
+    "第10章132马克穆多1862、147师生生年、161比亚兹莱1870年代、236Gaskin身份、259Aretino1476、292詹森16世纪等有待核；不得抹去33/101对机器立场的限定。",
+    "第11章77/307缺句；15接19、62接67、142接149、207接212、249接256、273接291、327接345，均跨图或版权。",
+    "第11章79混排Bonnard/Lautrec，84/87斯坦伦卒年及牛奶海报日期冲突，178爱奥特沃斯卒年与协会活动时间矛盾；11政体、120克虏伯父子、307拜占庭年代等待核。",
+    "第11章16张链接图片已缩略看；图11.16只有不可靠希腊文OCR无链接，彩图35—37缺失，图11.15电话裁片不等于完整广告。",
+    "第12章15/23/184/479/495缺文；248接253版权后、372接377、381接389、481接485版权后，另有图注嵌入人名。",
+    "第12章图12.27标茶具但仅显示一件花形器物；275/277字体裁片与邻近OCR样词对应未定；图12.10/12.18无独立链接，彩图38—45未覆盖。",
+    "第12章31凡德罗、455馆藏号混入阿布拉姆采沃、459比利宾重复英文、508Stile Floreale作人、512San Simeon作人等实体风险；407圣春创刊年与624书目、528/680论文年冲突。",
+    "第13章9/373/435/697/701缺文；31接37版权后、229接305、492接510版权后、526接691版权后、709接725等跨图续文已记录。",
+    "第13章528—687词典OCR严重损坏，只见三张插图裁片；图13.23仅装饰裁片，不能确认整页版式；40张链接图片已缩略查看，彩图46—49未覆盖。",
+    "第13章173索姆斯1990入职、439整行铸排1866、765潘菲尔德1881任艺术总监等日期可疑；420混称1876博览会，427无女性技术发明与101—105相矛盾；741圣坛之书印刷所、703比尔博姆英文等归属待核。",
+    "第14章180/186/192/202缺文；13接18、125接132、147接153、212接216、222接227、293接298、314接324等跨图续文已记录。",
+    "第14章万泽移民/开厂、沃尔斯利卒年/迁业和澳大利亚杂志刊期冲突；London Forerunner与复合报刊名存在误识别风险。图14.12图注1833与图中疑1883不同；蒸发冷却不宜直接当冷冻，飞机Boomerang不可识作回旋镖。",
+    "第14章18张链接图片已查看，彩图50—51未覆盖；毛利及澳大利亚原住民文化不能与殖民刻板图像混为一谈，独立/自治日期与技术优先权未外核。",
+    "第15章42接94、160接166版权后、262接269、340接346；356波斯正文续在362书目中段，132缺句首。",
+    "第15章西语OCR大量损坏，图15.02等仅裁片，彩图52—54未见；日文人物中英文对应、三菱百货及神户美术学校、穆罕默德二世等实体存在误识别风险。",
+    "第15章1870年代跨洋电话、1881奥斯曼电报、清朝1664、科利瓦迪诺出生矛盾及424书目1884等待核，不将殖民视角和技术优先断言作为已证事实。",
+    "第16章7/213缺文，301书目尾缺失；23接29、41接52、85接90、128接139、141接150、183接193均跨图或版权。",
+    "第16章双层车厢1863/1860不同，斋浦尔统治者年代与建校主体混乱；Punch误作木偶戏、Justice职称入姓名、利比亚疑利比里亚、Hahn Sr.误作公爵等待核。",
+    "第16章14张链接图片已缩略检查，彩图55—57未见；图16.12的1853/1868可能人物生年和登基年，不能直接核定广告出版年。",
+    "第17章11/56/287/289/382/393/415/592缺文；251接255中段、321接328、344接350、454接464、531接537、537接551、553接566等跨图续文已记录。",
+    "第17章图17.10实际玻璃馆却重复贝伦斯海报图注；图17.24橡木餐具实为金属器物，可能样式名误译；图17.27有1918而图注1917，字体图17.16/20/23/29/30无链接，彩图58—66未覆盖。",
+    "第17章Bibendum作画家、Brunel作船、Imperial Navy作公司、Simplicissimus作画派、Antiqua作粗体、Linotype/Monotype混同等实体术语风险；Quisisana1990、Doepler1919、艾姆克生年和书目年代冲突等待核。",
+    "第18章30/53/57/91/281/346及453书目存在缺文；100接140、150接279、291接298、348接355、396接407、433接439书目中段等续文已记录。",
+    "第18章152—268报纸法文OCR严重损坏且混邻栏，图18.08/09/21无链接，彩图67—69缺失；20张链接仅缩略检查。",
+    "第18章1995桥派、1994诗作及Balla生卒矛盾；索尼娅误作桑德拉尔妻子，zaum误作跨国语言、March作三月、Mutt作杂种狗等实体译名风险已保留待核。",
+    "第19章72句末缺文；31→38、42→48、52→58、79→81续文已保留。长马克斯/巴黎炮、J1/J.I、DH4用途、征兵年代与书目归属待核；彩图70—72未覆盖。",
+    "第1章复核发现plc-0002器物年代误作地点存续期、evt-0001名称及托姆森参与证据不足；本包已记录potential_conflict并deferred，未改旧卡。",
+    "第2章前半候选审查：trm-0016去掉很可能限定、trm-0032正文/图注纪年差异已记录deferred；3个文明体因字段未定义blocked，未新建正式卡。",
+    "第9章收尾校验发现既有b0003引用su0001，但su0001未反向列出b0003；本章无此异常，旧语义单元未改，留待全包语义复核。",
+    "第10章候选复核：特洛伊史复用1156但1475与前章约1474不同；0093与2084博物馆可能同一对象待归并；Gaskin夫妻、Batley师生与年代、Eastlake消歧、阿什比印刷所创办时间及皇家艺术学院职衔仍待核。",
+    "第11章候选复核：Lazarillo de Tormes误作作者、Bonnard/Lautrec混排、Steinlen生卒和作品年、Krupp代际主语、Thonet的caning与Kohn商号、Eötvös逝世后活动、Didot字体1805归属、Maria Nicholas/Tomas身份及Gregotti书名年代差异均保留待核。",
+    "第17章候选复核：英国住宅2458、工程社会史0513、Book Typography2843与Heskett2851等复用；Book Typography1965/1966及Design in Germany1879/1870差异保留。Hornung广告艺术与3531图形艺术书可能同书误引，未强合并。全部新增候选pending，未读被引原文。",
+    "第18章图18.08、18.09、18.21缺独立图片链接或OCR严重损坏，图18.09混入邻栏，不能当完整宣言译文；彩图67—69未覆盖。",
+    "第18章Balla生卒年、Cendrars生年、Sonia婚姻称谓、Telili“1994”、Worldbackwards中译、March Don't Rot词义待核。",
+    "第19章Long Max与巴黎远程炮可能混淆，容克斯J1/J.I、UA潜艇、DH4称谓、Fancher生年及Krupp House译名待核；彩图70—72未覆盖。"
+  ],
+  "supplementary_visual_review": [
+    {
+      "source_file": "02-sources/full1/full1.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\images\\eb95230e8e1f6e976c56709d18be52d378fa24a99eb7ab61555fba2197c7634b.jpg",
+      "sha256": "sha256:66a5b2d732806a4573e81e9b3904d1806fdc188c4515aeec90e838548ca13bae",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full1/full1.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\images\\c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+      "sha256": "sha256:92e3dcb9abe7f4e1646c880dcd7374f37d3b8f585fd8b251564b6bdf9120b201",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full1/full1.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\images\\b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg",
+      "sha256": "sha256:f63cad0f4f7ddf1889b5d3215559fb7c0a08227faf321bddd71d003d3da327df",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full1/full1.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\images\\5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+      "sha256": "sha256:1f5ce8c8318d714d2ba5dd54bd52d0d704afeab19457268dadbaa35e4dde8419",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full1/full1.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\images\\37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg",
+      "sha256": "sha256:0acb36b887761fd37ef07de376d4c2292107857f94340504cc2b49ce3e7dcafe",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full1/full1.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第1章 史前时代\\images\\74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg",
+      "sha256": "sha256:a51cfe6bacba515892dd115185e089290bde58640274b25ae8c27f7f5fba1808",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "sha256": "sha256:f7974932fea188e0502edbb5f0a0340c706ebc52f99e83fc8f14883b4b4148c2",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "sha256": "sha256:87600899926dabfc024bb115e41183937d024a05d0e4f6e4437676de18279202",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "sha256": "sha256:13b391b64c770a66ab5b0c47a8603ae6061d949231f9513ae17c5e895a2037fd",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "sha256": "sha256:91320f1fdf8765a5c2efdab849ddcf5e510eece694708670ff16d9605e1cd802",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg",
+      "sha256": "sha256:45f9c912d139fa3988d3910ec0e62fc88b082a3b31043a7137e63228e7d92031",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "sha256": "sha256:93d207565b22ca13bd7ed873ffdcdf2cc087ef9c14380642adad8ff4f236f4e7",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "sha256": "sha256:ae3a60a0fe2cecb6defa0cc7651f26d9915099a4754f57dd66c44a69dfbd4818",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "sha256": "sha256:5aab878b1a6e57e024afa3104616d50597c7b66478d62ab0f52d0b57443b2755",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "sha256": "sha256:081b5a5fb39259e3a0c1b0de04d32735feecadd60d7325e83cdd1332294dccd7",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "sha256": "sha256:2e8c8bf86605558d8ada992d60a761ac5e3229473c9f46000f78022fa329b5d8",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full2/full2.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第2章 早期文明\\images\\3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "sha256": "sha256:6065452812893c8bcaf7976c53fa6daa7667e62476333ddb737428a74bfaf6e8",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "sha256": "sha256:eb276a94d8e2457bc1244cc7a645492cdecaae51f05357abbf69fb95d13170f0",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "sha256": "sha256:77ededf546bf730aea031428b975f1d1eef5752afac73b8df83a591cf8b03d7f",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "sha256": "sha256:abcd2f6c9e32961191c5c9599e1b1ca7c2133888a1576288b9259d30ffcd4be3",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "sha256": "sha256:face224096d5dad2bcbf89b5ff1e50f708b6e684798cccc078f28273d528209a",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "sha256": "sha256:57d3cd653677a395839a6b0fa08c11bbe640292e78c4199d518be7da93f60413",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "sha256": "sha256:40b689ef15ad924cbd4892d4739b0d763fb1576e3bb9803ca005c56a35a944ec",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/full3/full3.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第3章 古典时期和早期拜占庭\\images\\b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "sha256": "sha256:172cea1751c5fc9894cb3c6b9803dac399670c5106d3cfdf51a2fc4ea3763c74",
+      "review_status": "viewed",
+      "boundary": "仅核对可见形制、布局；未从照片验证年代、作者、出土或铭文释读。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\5055b834e747b52771600088e2a2975322da09f11f71334b6d414f5beca65c31.jpg",
+      "sha256": "sha256:db1ee2bc9a785e55b64336f36ba7bd0bd0fc7ee6e41f64f5fbfc364a66e2407f",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\d3fd73f31d804133b73c79d05f2125ebdccfc562f038b6338302ec21ef7d0ee7.jpg",
+      "sha256": "sha256:4752765c321662bfca70ae4c977a2fe19a73a2e0d30403de80ff869cfc7f969c",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\5af5ae8c3f1b5a70162d0789996bd48ec7f2776711e3f55e8156723bf6c00b4b.jpg",
+      "sha256": "sha256:41fdd1a34d5e5cf323ded18575ab6aaff1e5507f990034c5d84051f780351da9",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\14efedcb8d307423c33ce33d8fa9709fa3a473b3c37d999d99dc2f769f330030.jpg",
+      "sha256": "sha256:7fafe64ceff0c85bd60ecb3a994b37ff8cb89909f021877c45622cbe0baabe49",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\0d78f9a38c8088c24e062e7c9a5e9de62f8b98e1733eacc3a48e805c51375ac9.jpg",
+      "sha256": "sha256:c3d0ec6c5133d6c03c0b20a64601da6cc6f5f151de125e89a3888ff59d01d154",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\6fab2410a49f50eb4f1811cb93b65c2ac830ff793d38b451db1f9361862d7573.jpg",
+      "sha256": "sha256:cf789ba8d095e2972187b2ca6b9282cab30e3b45d32df05f730feb6ad62fd93a",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\4f2a0725f5587c034ca4d94ed8764a09bebaa54f6050bbdc0c710266c1882043.jpg",
+      "sha256": "sha256:fc80662b4b29c561551319c03830f0283073292c420d2797bed0a5fcf99228f5",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\f5da6b28b5d02496ec7239f46a1bb0e52b359db4e57a1cf369476a78be98d994.jpg",
+      "sha256": "sha256:4857090b02d3d4edc9318304f06433529f1a1de6dfde964c654899e3a73fc450",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第4章 中世纪欧洲和伊斯兰世界\\images\\086abdcc7ff212ae1ef7934a16ace4c42eb45b8de6fce850f21c8e26f923120a.jpg",
+      "sha256": "sha256:df053c35301cf2866591d831823a64935d9c2c1e7ff353f3a769bcc59a010c5a",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\620537f953a3a14f1bdb046945e216378098c827ae422c500e56b6d803260b91.jpg",
+      "sha256": "sha256:a39058f1f73db36a44b75cc0dce14786762fb90944b8aafed819180d58bb5385",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\63ee01efcd7eb7d71d485597591af25be73101ab237e566daaaf81743c3af07f.jpg",
+      "sha256": "sha256:86fba861c7372c53c74c13525eba4201e131594170c75326a602287d8c573104",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\c2a1247d9077b2287a03be54eddfd41d46c66998b0b5082cceeac259e84f7be7.jpg",
+      "sha256": "sha256:27af8cdd168132fe5c98efa809f1bdbfdd520364ab56e5bb29ef865eaaf0d0a4",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+      "sha256": "sha256:52bd3207372191709d6987a6d6b3111f474d2b7c00dd52692a2efbfee639bc2e",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\b04957f11b44ad6a45316b999a75861e88999270a788fd0c37c4f759e85e2f87.jpg",
+      "sha256": "sha256:a1d0a17600703cdf2af570e6b152745f8fe7fe144af380f493ae8f08c908878a",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\b32bb9eae012e8bee820f59f1261b0dd0571bff390171a6a553a18de514b37f5.jpg",
+      "sha256": "sha256:05ba346ffc8f308ac6a5a707396a3a7f8e06cac251e9e6886af7f757c1b1cc19",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\3bfacb44c1a464acdca101f1e6c26c3e9dd5ba09a8411128be1d0d71f0ba5bc7.jpg",
+      "sha256": "sha256:518ab2a83a4ee82e3d27cd217d33b460a63374d310215caf194c693290adfa8c",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\9e3c9909852271b2120926a6771c6c589735a20dad61db1680040aaa8dee4fd8.jpg",
+      "sha256": "sha256:a7af5dbff686708b3af95774a035c1c253d149615e7bdc275a47f7ce500f3a2b",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\1e9aa25d97509c28da685ad52c60499ed53e64727b2da4ff201b33f834252e16.jpg",
+      "sha256": "sha256:e5a37b38dc7d98e7a058eaeb85f5fe22af69f55bb27af49ac38bfd973107d351",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\27fcc869999961baa97c6f376e6d86f633a651b2785e42adfb3abc3afb07d103.jpg",
+      "sha256": "sha256:4a0b2d243e50f45dbb8cac35096cc679818c4d93d74016fd42944962a2005171",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第5章亚洲、非洲和美洲\\images\\6bae89ab9dd14c3306bfc31ea69e2b05a2a0b5a98f3a02321b3fdf15dd0b4544.jpg",
+      "sha256": "sha256:d3899ad9c7b29288ed216517ae1fc1e3ba79226e19c5b985f2922d35f34c8996",
+      "review_status": "viewed",
+      "boundary": "核对可见形制与图文对应；不由图片推断年代或作者；图4.07图注不符已单列。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\d4f541da55ca0c543910e0cf77205dd6c062786cb4952cc489e7a2d72922c7f1.jpg",
+      "raw_sha256": "sha256:ee7ded22781aa86ba0228ea6d750e7d8e6347696f383d7b9530e3dd4a0a47f3b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\defe55a592e3e798bf67bed111985b0c193f9844bbcb1ad12ad5874fe29d6c9a.jpg",
+      "raw_sha256": "sha256:b72739db301980f9fa9fc896133dcf9688ecb05f1440d873ae125a88d7a45ff6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\425fd4fc239fa5b457e6091e7febfb72ccdfdd3645d3c12ee03f4478802c43a1.jpg",
+      "raw_sha256": "sha256:790e3f3d6e1944f036c82563e5c2d62ecee5b02e093d9a01c40d95d48dd2149f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\d196d058c9d37ca14f35af69b4154ccb59f0d4a22dfaf75edeae700459be05e5.jpg",
+      "raw_sha256": "sha256:4479c1d6f551dada87c4ef06bff88c648d6df1d77264d69cecfb97741d245ee7",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\2a1f78f00a4003c175617e2594b7ca434eabd016b86c9bbe693c56563bcbbf7b.jpg",
+      "raw_sha256": "sha256:5acb81d66e21f55965ccd0024f93c830080d226b61f9b1ba115cb1498f012f09",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\395e35f57222f58616ae0655e911e5ea14ee5c79b1dfafc8bd555f8d1bc55fd6.jpg",
+      "raw_sha256": "sha256:a5247e66dc4993b9260ceb44ed29dc099eb7bafc13e2c9e91e2023ebd81c3c45",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\6167853ca088cea1a554497a732bbaaa149a3876c7be8e664e60c0d6263430c4.jpg",
+      "raw_sha256": "sha256:18252f39e8cd9715ccb69d5eabb5177a7d16bbd60b99291afb11c48715b6a6f2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\62b93322b0371a354479639719899eca4f99da68e2b587807d7fc4c17dda0c93.jpg",
+      "raw_sha256": "sha256:58fea219e4e63bd3ba40f9c7587ea93c5e96649f1a01b3d4ea154caf9609c203",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\aedbe13cf16bdd9895efca4b17a77e4c79686b65d5c7ca40cd40dee2f515c1fc.jpg",
+      "raw_sha256": "sha256:d5fddc28a1b7a4e728ec43bfe3f35a986cf72fab1a627742359c597a2834180f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\f69b4edf22a1284d9819d71970790a06728daa5d15fc006776844d35bc6928e4.jpg",
+      "raw_sha256": "sha256:143e8314bae3f43b087daa8a06525bd898e00f23f80b73024d0a5596ca235de8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\f4f125e9df286073120a25cf3550619d34a1e31006061f8771d03935c74a6ada.jpg",
+      "raw_sha256": "sha256:605205752f4727b669f701f71fd60184474836784b8f14d05da16373900043f2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\4cabb26b71880152f3680d5143135826ffe622368088e90eb8abf50ac92c5be0.jpg",
+      "raw_sha256": "sha256:4b9414a0ce3328ff2d00cc51216f1501ab54ff82f44600bdd2ae88a9e8f71931",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\cdb844795601edb67598fa680813c8e5d50eb421b3fb9eb5c796312e5725e000.jpg",
+      "raw_sha256": "sha256:17f86ab1fe9d0204fc06ff8f42d5e294c5ff793545d75e5d7ce65dcb6520f22d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\e0c63a7abb3881961c35c82398a1ff770752d3b4bc32c627e519489e96d4eb11.jpg",
+      "raw_sha256": "sha256:ec12fa328b6dcdc218a49bb3c58c4e940a942a8a621e1292ad626df1c889261f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\fa1b2e4fd50eb723756095b0dd902990edc5c0be1a1feabbcad290833006b78f.jpg",
+      "raw_sha256": "sha256:6053e6889e1ef7173f5129157fda8537d072dfe2b7318247f9fb0e3cd1a83446",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\09656dda6a3827b44ceed3731b5fa48f289f2b36095db20291e4d0fbbbdf3e87.jpg",
+      "raw_sha256": "sha256:e4d4fdc4f7fc4aaa828108ac5a8c632af9ebdf008eba408c041e793c3bb2cb86",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\bb1b75d2e4ae6f7dc0652986accabb6283e390730d9e7e62e5ad3f41ed27a9d8.jpg",
+      "raw_sha256": "sha256:98775f39b5ff19eaaef7d92d289ba06a7c6166084b05ed3b45b041d643792c11",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\20e948e4e2ec9381b290a546f9d5ea7ef6b77b792d54526df5b7601da5a7df6f.jpg",
+      "raw_sha256": "sha256:aa3ee6a9c29c4aff468468bc48e42ad68f122c7cb315b72acd89011f3ddfde46",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\57d9ba52ea1b04b3a8768d18f6451076824efca905740f85097d7b5206f60bdb.jpg",
+      "raw_sha256": "sha256:f9bd9e4e7af3eac017ecd2b6e39d94efaec9bf0a7037d6b0e743283ae5aa2376",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\839d7efeb994822bb278cb4c9f4b37681c0f54a02120954df73fe9c708d5fced.jpg",
+      "raw_sha256": "sha256:81b678d85dc65718b64326599aabe09931499619e75afa5a6bac48dd74232269",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\8ca867963804529a889f367f7687817037b9b85b1ff1a87b40234546b716710a.jpg",
+      "raw_sha256": "sha256:8e8d359099f5b4b6c0f2c1c4a301b5705f841a3ded4a8e0c87a34fd01a52fdfd",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\7508b56c6cec55b39ea0d13b59ee8b1ed317aea2f5b4d52a4a91871e2dc011a6.jpg",
+      "raw_sha256": "sha256:35589166c30a8034391ed8928fb1890f97cbf1d57c580fd330787ae08020c482",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\c79ddb0e1469f95020d0734109b2273b053537f7bdd7e0e7088b0155a0d27c3f.jpg",
+      "raw_sha256": "sha256:94b75a4d0d04f86c2885f7fb682b1d7e7c05c9ff1b15240256a0758ea2c1d0e0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\6772a7ee09e9fc84db3e2512d36fd5618d0dc9b0279e2358508dd59f60fd5f28.jpg",
+      "raw_sha256": "sha256:b5988ad79f02ac740d6b42b47550bcd5bd3394c51e51fab28dab17a7bc711dd0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\57804356f804149a6d43baec7a8539ba88d35e7633218adcb80cfd4fab2d865c.jpg",
+      "raw_sha256": "sha256:4136a6627cbddb8bbe8cb372536ba4bc6c131d1e8565c465d282bde4b5c27562",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\fc2647b7effd5416179a3ded47bb6d5d359bd23022f6fc9a1e37c204d15193dc.jpg",
+      "raw_sha256": "sha256:88772dd8a6e5f0b80308bec469eb4f0575ce761317af8726cd2c60c5c49689c2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\419bd27dcbd215de88c2ccbc655901283f3daa8c1fcc7e4b269164f45ffbf8d9.jpg",
+      "raw_sha256": "sha256:eac46d8313efebcc3acd136d1f29908918dcc75da4da76fd4c8f90e962b9aa5f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\9ca457452a258e56a899660df6e63fe148114b05e2dbeeea52050eb872c90dd2.jpg",
+      "raw_sha256": "sha256:25d063cf5457261a5408cda6f058354b395d5ed187afd25f2209043c9ea59dc8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\6766a964f260748c19a87ad981b8561af96eb27f87ec4daccfb275ad16f23d39.jpg",
+      "raw_sha256": "sha256:bba15f2d415c1e379ea814f0717742938ffd4bc180676fc616d7bed5496d24bf",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\d26d4d229939fc589c3f7c691b0d6352177c5c2dfa55f5f36ec6046c5d722e4d.jpg",
+      "raw_sha256": "sha256:da86c8343ef29ba40631a084c10523e8f07ad086231637c2a4b688b3f8068a7d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\096490dfcafff6b31ce9dd38e8d13eafd560e8b3dd6cb2ee0f68a7c5605a5dbd.jpg",
+      "raw_sha256": "sha256:d0ab3ef9d024725102de55e9765ea76631737de896747f3d692bba00beb6283d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\d17c6fbd5d3ba123358a164eec7790d73d204ae517bb031d65bace51265ff556.jpg",
+      "raw_sha256": "sha256:1b945c469d1a5283002d8285a10a711b78e62b9c8e6f2f54a9c5973e96d1fc43",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\5aaa5ece3ed05a9b11af4c9245983fa53b80434b8568f68ebce52da8abcfafbb.jpg",
+      "raw_sha256": "sha256:f1d776ec254e63fedc8ad4ba9eab68fb2e41e51f611446dab2a9fed6766d03c9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\0c3c091800d563b52f49de302dc05b97fe7206e65edbda1b3bc00de2979fc50d.jpg",
+      "raw_sha256": "sha256:cc763a924c9bb5723e1a380ae92a79f34382cb42100ae0ffe8838846662584c5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\8cd4240c1fc3c74be27a9924d62661bb7f9e6d677af190ef5bc1cc969bcfe567.jpg",
+      "raw_sha256": "sha256:17753fec16f27553348e39f9da10ab62210c17b7dea154deb7ba92ff896b96da",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\6016a81bd8e092e65ef7b4346cd13d44b9dcf98ed4e6681c6f45bc39c5a5bfcc.jpg",
+      "raw_sha256": "sha256:f1c3ecccede739e1ff3979fd03458489702d2cb8ce2e75c9f5382a20c5265f38",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第6章 欧洲文艺复兴与奥斯曼帝国\\images\\f2c66a2d838814cf3884ef21d94523ce2148c24cd69025f51d00a59fada9e5b9.jpg",
+      "raw_sha256": "sha256:d80e841e2e20a1ba6f7338dc742cdb3683760935bdb8ff0acc3d14212d193d77",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\37117433493c24a33af3b2159ceb7b1db36d2b56b6e6f91c18c509f16d1cf448.jpg",
+      "raw_sha256": "sha256:ccfb5aae6c1401f99344769d563ea1e0247ab8d33df54002bcd3d4b4a290cd8f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\6a651ce6aeeec9b81d89b2540bedaf7f29edcb26a0e40217cf59edc34d5a48fd.jpg",
+      "raw_sha256": "sha256:3f1e207120969350cee8bfe0b1e9af60ddce501a68f1e621ff3f3d2bd6b8974f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\44a125f6d8fc47e0af78aa0b1ef6411d2f40f29df8ffcf386a872fe7ed785721.jpg",
+      "raw_sha256": "sha256:68266c7e5848cd294797cea2c17d507dc2bb1cc094134e40811afe76645ef272",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\d9eaf6411237ae14669c909a97a4345db456bb0217e241cd9dfe1c10e55d5b49.jpg",
+      "raw_sha256": "sha256:c23df90018ee8a95de45827e7ccc65046a3086de8c1b212bbd619c1527d62979",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\21e80942f46d519e0ac8c92a89c60520d6cdaf19190a1245310f83d8a05580ae.jpg",
+      "raw_sha256": "sha256:11f737377739480bc4f35cde0d257bff9ec89ea071ee8cc2e251538a845c3846",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\40fe70c9ae9658504138c401bf246434471a4f9de71a58e0236b873d85300f8e.jpg",
+      "raw_sha256": "sha256:b2e9602524658ce8ec8f54305ac1223523cb7160a43d1a37820f6171b138a8a3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\d873c574dac19a9b18662a29417c70807f029705df304baf3d4308b29b58604e.jpg",
+      "raw_sha256": "sha256:08951b0fec03d41001f7a6181acc261459dc939631077839a7929f05fdf3c74e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\cf4a8b70ac3cfdee1b94503ab70e7264f97e08f0aeca7e2ef1f142e129a21f1a.jpg",
+      "raw_sha256": "sha256:19fc2ee5219d965b4fd30b6810c75d688cd88d164b0af7d5921234b4291b5ece",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\7dc8a940406cad3e1d39a6fffc94875f418cfdb574ed52b9010f384a2fc6e40c.jpg",
+      "raw_sha256": "sha256:11473ef037d1ded5b862299f87b84ccc97b89911540634836f67fde9a2e9f95b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\ff3aae3aa0f7cf5e6dd2a0c90a0632ffe2232904f4e5d7b47edd43d381913950.jpg",
+      "raw_sha256": "sha256:76127e3be9866f4bf61bc5b7b5fd8bcde4a220dc6b43fe4d225ca9c1ecebdf55",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\09f706b39a0b2e8fd1ffd84b067d253e05bcfe2f57fff0612bb94ae03992325f.jpg",
+      "raw_sha256": "sha256:5244198ee93ddbc9c310165f8fa1e70c40c40c7ee8c35f71527a2d65fe14fa0c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\c760a7547485b33c7f19ab678e6ebbe8327d9ce19290231e0dd4e93f317cedb8.jpg",
+      "raw_sha256": "sha256:450a3a27d8d7306a08decd91a8e76611c1bc8860b7f43f362141b92a8e04018a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\ec8237e628d25c8230856f3d5d70dcfc69345ed6de3be42a030d7a59b02a74d6.jpg",
+      "raw_sha256": "sha256:9e39ba0846bce8c9512b8129c267fb8a48a51ad9fcb0dd19c3263f66b8fe6802",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\f594740889d70144861f7f3fbfafab1178580ecb7427741d4b6ac9c992e4edfd.jpg",
+      "raw_sha256": "sha256:a2ae6d43046400fa1a2baff00caf850b74cbace2c2cebd462e03e1a21389bbf7",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\a0cfa12e2439f5e16cd7461bacef10d9e71a33225e00272c9b911ed5c7a13bac.jpg",
+      "raw_sha256": "sha256:f5dbdab7f6b5c7f3ec5c9f5271db0e5115ff686d265f5d25b500e2016573cfc8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\7c51fe9545dd1b291caa2640b759211ce4b8aa9817679e6b3a5e5a81742881a6.jpg",
+      "raw_sha256": "sha256:4ed969f4c1fcc1d68d99d32f04fb5b13c7aa0c6ab6885b15911ecb15f1d36c6d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\079b132bcb210a18834c1a1f07326a8fcf54c0d65037e3cb872561f101600039.jpg",
+      "raw_sha256": "sha256:4fd78270707920d8f0b8bbba13b710f42249d69305ced145a3f06ddd695666da",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\00d48d5ce1be8f9af0d05c0335a480d75ac4a780d03824cda324f3c47edf3d0b.jpg",
+      "raw_sha256": "sha256:15f77e8a8a4f10aa712a9e088cfbde87b57ca64c9c71ba414b8a3a14c9ca0b1a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第7章文化的交汇\\images\\540af50284e779ff8d4927cc02050e9aa530c7bced8b2b175a839eba2bdd16d6.jpg",
+      "raw_sha256": "sha256:123bc588b099ddbd66018fbc50e90e7d5320d2576b64b75ce7d5aae82c47b1c6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图人工检查形态与版式；不代表图中文字逐字释读、断代或作者已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\c4009a57757af279d8db1b44d0acff6c832bbbc9f6e3790b928b95ab159b02be.jpg",
+      "raw_sha256": "sha256:b71326a718d4d3c907264c36b28920526684df1a9dacda4d5ed9bcfbdaba4d47",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\21f4f97d8326ed3f3975c4f85ce064856e7d71d5b1054d353af6cd01b9aae10b.jpg",
+      "raw_sha256": "sha256:9b70b507949522deeaaf0c12fa58ce65557a600057763760ced9585234f8444c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\1213198e5caab4755275d4e496e05399cc1f680f217cb1f54151a85e9c6e8ee4.jpg",
+      "raw_sha256": "sha256:10005ef1dba19c8e5555c87d166a2b3829d1eaeb5f5334b3b345b2835ed81bd2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\a551a6ef50ea0e9d9f3666e036902807c9cede259191c45fa574f36bffd6aa71.jpg",
+      "raw_sha256": "sha256:2c0a7bab2e7536f5baa26cdcf5fdf4d2d53c3b242c8855efa9458206572a4253",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\5b5b08dd160b1062a062b64dfb29e9c0b2ffc7617ec8f843d9802d37fde6b8c1.jpg",
+      "raw_sha256": "sha256:0a68ba43eea10e750caa7ba503338c42f4c6d48f0929202275340c9e3bd0ae90",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\61db0f19cd318c03b4d46ebde4a7fa1f2a7af965ef79ac3184a316b1b26a2be1.jpg",
+      "raw_sha256": "sha256:648ac691c4a3405f1739cbe973585a7983f175c82844fbbb711ebb4da757364d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\4ff638d986b20d6fc400f726d93f2a44bdaa819453773481127d9d0b9ad7f47d.jpg",
+      "raw_sha256": "sha256:71a6086da24e86bec482985ac97fc9817a7efc28b6b050675626fc73abaf33a6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\60e01c41ea116aaf4d7292865779755b83b37bdcec31fbbe05247cb5eb41de83.jpg",
+      "raw_sha256": "sha256:06b337a3fe43ee02ebdf0f2e92943ebb2587b18bf06602084feb1a545b1f4b0d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\43dd9ac8bf2d6eb682febc9f7460d125a56f517b3b6877f96fa43901b0c4f760.jpg",
+      "raw_sha256": "sha256:090646bafdd3293caaa94c91f630792715f47f7699010348521ec4711394527b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\7ac24a22195fac454f2856981d5c78e1f25da0ff97c60ca8763828b137cc03d4.jpg",
+      "raw_sha256": "sha256:aa48a10a98577b34228ab84fc6d56a135c98fd6f9d8795e9c97e4c1486daad05",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\c2f60ccc786028bc9d6d0a17d1ad49abf3c791fd0eecf7ff0ad23576d97160ab.jpg",
+      "raw_sha256": "sha256:142d972b0fb873afef4e962b542f018e61defe51ce820c86988e59a43bb2958a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\f1ba174d82b9e7ca188769f9ea1727b77125ae298b1a5d4897f631d7804cf7b0.jpg",
+      "raw_sha256": "sha256:7643ffe32cd6483a17ff7f0eb0b19046bb57bdc3c54134ebf516a61c1cc99cf8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\014f0e2f1e8e2a0ab12789a5eaf96218a9f0a47e715d19ca68b22d4869d03d33.jpg",
+      "raw_sha256": "sha256:f6cd4f09694ecbf4840bb148634d20b97b67b27a3f5a83c1dcb5437117a4ba0c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\c378e18c8bd2f952dcce079bbcdf166e17ff11afc9f08d4f61ab70f34bb026e8.jpg",
+      "raw_sha256": "sha256:302419c2c1a6973d935bf18f54daeff4521208831533a9e037bfd83a29f7f1ad",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\90f2f58ed2b80529a2605559386d47abca69b2792425a67dedfe523cc2dd8127.jpg",
+      "raw_sha256": "sha256:d286d878cf739c57b9440d4814bec74190454ad5814a7ae3f87583222de6ac09",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\cc4e06ef9e5bbd97beb64fbbe8728212de1e87fd469883a352a847986ca97b04.jpg",
+      "raw_sha256": "sha256:25b93ad1cdb205156e859a905a603ec7b2d70da4d07818da801cc253e7f0999c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\5ce53fa6169ce89989fbd038cc7839e0279f2b2db0d5e54ef4795e5033f36f90.jpg",
+      "raw_sha256": "sha256:5e08db524f1a8d52df730983689cd1634f34eacea2c85dde35f6372c4f3fff2a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\8b1f413ceaa6755714ca8c63ca7ae9c2d84540aea50bd371eec7debcf8f4867a.jpg",
+      "raw_sha256": "sha256:495314b507fe742b59a76fd5ee5d24de6897e6350ae78abef85d4d87a93e7f2d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\776911ccf10b4a93a418eff97588c27ca797789981595c6e327ccbe18ab33b71.jpg",
+      "raw_sha256": "sha256:3df13906fdbfe19db3758d369378ca0f615ddb1f756f3a90c9bf202991a82628",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第8章 欧洲与美国的工业革命\\images\\3320f47f94f47aa8cfe816fb5fe91c59fb7b85efb0d1cec78170ebbab6ced3c0.jpg",
+      "raw_sha256": "sha256:e019a12321f20e528890317ba9ff632b881231a7a4acc2b754fec6ede7c3cc99",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查形态与版式；图8.13及8.16另放大核对。图片不等于断代、作者和图内文字全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\50a985c78b610606a7adc9ac69c6e17a3f67e3712ab70e255e9d1f9461fd1429.jpg",
+      "raw_sha256": "sha256:fc45aff4bbf546295cbd5fe9bf3e9b3ab330d08902fdfa6e1784b23eb2e161b2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\8555d5dde63c880e5536967f1584e2c019094b96de613c173971824d67a77190.jpg",
+      "raw_sha256": "sha256:6253b03818fcbfde36662ee535f038e5350a87852d92820c097a70a849c6ff3c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\3fc6e12e3db993d764fce1d9f6b03d2d1d268ea94567463375985cd9a7a20213.jpg",
+      "raw_sha256": "sha256:938350a4451ae611022b7412be1c86fe882d9a9744c1d0fa6eede66afeb679b1",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\81985a91b53226c6e5cb8d184c7b75317bfa93b21dbdb677db4c3ab023656499.jpg",
+      "raw_sha256": "sha256:35ea3e3bb01267352cb9395333324a743af62ce50aacf4d3a17b0855dbdfe582",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\6810cb8acf33c8b940a0e842ef9ed1d70dd8351ab58977aa2332861f62eb38d1.jpg",
+      "raw_sha256": "sha256:2227bb0d49ed88d785f9c845890402ff57136ac0894e90b6cc10d88ed07ab34e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\55d7f40486efb0105e058ec5da0c2396d2f21908011c4ce661d74505359d5836.jpg",
+      "raw_sha256": "sha256:266bd6925dff9e71395f3afd64012bd605079163504273845b2d4a220c846df3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\480fc068f83c13a97e41b61700ea660d2a4cfda7b9cc0e81ad0fc1782e821162.jpg",
+      "raw_sha256": "sha256:6272776d035c609de1a2d3e82f6d2aed3bb56491b7b378d32945ecd6faef13e8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\f61d43ddffc502cc456f41ef31479894eb52c82af761a2fb6ad8bdb8afd3bb01.jpg",
+      "raw_sha256": "sha256:d67777cdd7ed80bacf69bed7bffbebc3a4bed49dade810c9bbad151bcb316c70",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\c85c9f1b4b5d0b1c9b9e41b2267efafd61d60e54fc9f96bf8ca29f77231a5c9a.jpg",
+      "raw_sha256": "sha256:b9e0296fc07449b5e5fc8a5d1a944f96ec4ff8c078d7d07f6f4b062bd669f18f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\d738e007dd15018330f98c6a1cc53180cb4eed3a0c8f028ca59ca942c0345dc0.jpg",
+      "raw_sha256": "sha256:7c7addabdc2724164e2fb807814e656a5962b5961f9dc0d2d9ac807ab3a46cc9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第9章博览会时代：英国\\images\\ce555d5ac3fbdb1f8be2f3fb74c4dc3b490c63e8600371d2198205e98d00d89e.jpg",
+      "raw_sha256": "sha256:69771c40d9a4c9b4366a34e3d4c2eaf7fb7bcc345085c3b1a87a64321f0ddaeb",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式，不代表图中文字、作者、年代全部验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\b9a3f4c6bfd7adf6a8eaf139505a42d18a7860b7dbccdd9c4c59a6be43f00ed5.jpg",
+      "raw_sha256": "sha256:3b962e1e22c729bb0de20bcf84954d334113adf94fb4cfbfe2675f65eceeca9c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\98de72c1d2f28da8e9e2f8b77e954a1b8ecc30a33925de942de9bfcc5dc1ebcc.jpg",
+      "raw_sha256": "sha256:7031019776a0ede24ac44b9ec619f2feb6982f75649c140fe08298708c8730cc",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\c900c0e2b2b55a454b53178b97d15d45af5819847efb01b9b1d506c46209217a.jpg",
+      "raw_sha256": "sha256:af9d7bb8b99a583bd6689aed495f69ee7f5933db4af04a86294631193f6eb5e5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\43fac502fd28f10428aa62063bc7b93fc3f1605a877bc6da1b6745ac267b48a5.jpg",
+      "raw_sha256": "sha256:df24f8d16fd0ce537a600d254aa8421e9acf466d04614f4695ce81f2a88280e5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\2d0226a59e99eca39f6907d77a3ce1124c241e29baf3ecd54f3355462718a19e.jpg",
+      "raw_sha256": "sha256:cae76f503dbc0b1a1f3cb62451fe81a68c12aa028b53da7aa66116522d728920",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\8c271191bf62188a03d291591b16d7ab15194595e5055ec90036e56e54b23069.jpg",
+      "raw_sha256": "sha256:aeb4570baa93ad670f799644522001193fc860c531c8af136904de545ebc4c2a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\00c14aeb6cd43df1e6fa9b3ace8718bcb7a5e29ab821e13b5d5110a73dc2e73a.jpg",
+      "raw_sha256": "sha256:5ad41d9419c4d99ee6d185d511a0e69fa9b029581ab9a99ff06952e83655c51f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\d95a25bf474f337827d7afe995bc626aa6031a5c145e986294e9434fce8e8a8a.jpg",
+      "raw_sha256": "sha256:2d1384d925e776021a40b78d308d8e3bc37383771e255011a566b8042ada297f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\91fe762c822f7376025324793822fee8d0e14be994092fe0d3322a135a7e6d55.jpg",
+      "raw_sha256": "sha256:c7fcc5468a284721a89349f314cbedc4e0bc8b9956cc0dfa5dddf51f95f7254d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\44cb9264a52de57e427ca8520c45cd4628ecab588b36554e48dd1b1193691705.jpg",
+      "raw_sha256": "sha256:3a9fc3166eac4068f7ac0724c616fed758a2bc4ad0ea93dd7bff1c4b352f807a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\6e7e5a8cb8a0830dbb523e07dee4692d1dc829b2d9d7effd7d21b7febcab5a59.jpg",
+      "raw_sha256": "sha256:f8f7b8d347b6b38dbb34900a6d4e554785d51599c30dc313d3b55014841ff700",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\0cbcdef0312644acd8a122ddd5cc3a3f0e6a36eb33c2ded86ff70bdf2e430150.jpg",
+      "raw_sha256": "sha256:3fc33482a135ee3f258224f2b48402261d9ea1efa110061b36750e7bef9c059d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\3b63f7b7c3314707490bfbea70c8e2c4b200cea8fa2e6c059a654478655cf136.jpg",
+      "raw_sha256": "sha256:a7dfb96402c4a8b00ad3ba1ec362fea313c489005ebd59677fbafb256229fccd",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\c595167366236155f415abeb79ddad25ed093c1d22f9d6c45f8baf9d303dd2df.jpg",
+      "raw_sha256": "sha256:0253da17f855ba47e4ec5b1a876519c8f5527412d11e8805478c3e7a39fcdb1a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\cd5f335ea7a64c71b287b6765d24083bf5b7d4f6dff988ab7762510b5a95a061.jpg",
+      "raw_sha256": "sha256:d67f35587035c70424b4e1e5bbda9288f27266c948299663916dc9b4c697829b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第10章手工艺理想与艺术运动：英国及其他地区\\images\\3ef2df79b2d78f92bffa3cdcf433dc771d3e2deef235dde24134724bb4591599.jpg",
+      "raw_sha256": "sha256:f7d638a3dc84c79a8f872b919c04b2fa27fc4071d6a5047292f727cdca525ee5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查版式和形态；裁片不能替代整页，不代表作者年代材料已确证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\82b83a328b5fd95daf96ff90da85fc9c9aab64594ad7cbff20d88b4a07a1029a.jpg",
+      "raw_sha256": "sha256:2c3f8dd36bb113d815063c037a63ac568c5eb66738aa108cb8aee0cff8e94353",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\5f4e2398d51dbf7fd238a7ae6b8e5e0d1aeb5b3d8e629733fdd341a411fe512b.jpg",
+      "raw_sha256": "sha256:438b3494da1aa62191fd22045297818c7464c28ccb1039bc72bff066ce9f93b3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\61ad62ee397d029812b418ac4661cd7b394a8c42444992a20c197906477be385.jpg",
+      "raw_sha256": "sha256:b2f6e8f378f1b7a871eb1d220cf08d6bda8adaa4f448789665e08e12ead46fc5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\9e0c45c2387c27e8311bc7ba8fea374a42db3784df21d2fc5063074e7a7c4a18.jpg",
+      "raw_sha256": "sha256:711ceb7432f8078d74513ed5ec63ed4111417e9ebc83d5b4fb44d514ea620297",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\a6754b424e917db6ec7e1d060e6af0d8fa97ad92fe1399c4f3f2f02597142b71.jpg",
+      "raw_sha256": "sha256:175af8333937ecf71c18266900095cada190f7f73015afc8139d7687716f9d37",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\e6da6f7769a6189a9623207fb36bee5416ed490d52d69ad3b15f6fd7d705cf33.jpg",
+      "raw_sha256": "sha256:ccc58acabfc162d655756f0b118e08f460444cced994b0c9182ef0d9e118693c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\05ac1c750f79040a22c1cf8ca9ff47ebd9e870e09a8d065c7dec4cc49d186fd1.jpg",
+      "raw_sha256": "sha256:69fabaa4a96f9fec064b919803b8bb5b0f7454d53714a9b773a6bbb41c49d87a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\b72df37d9a80168feaf9f675082a5a274f2a8f789cc42fc9d878efa9eb4d0536.jpg",
+      "raw_sha256": "sha256:d3cb85b2e42b457dc769e5c67bba11fab969950cb4b4756b5067002a3ddeb8e5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\35fb60de09400d928da01d3da140ed516ceae3dacdedf75045698a62859a1671.jpg",
+      "raw_sha256": "sha256:e106cdb4ef1bffb9019073bce7d7465428121d9b9de5f2beadd0c05865dc6e7b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\420a9acb555ee8e9d0a25d4f283cafc36a72a173e497ec52c060c8feaaf4a278.jpg",
+      "raw_sha256": "sha256:a13805ca79a5faa15be3bd078c37dd19528065dc7717518534efafefd3dc95bc",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\2cab8210c6068396ec0ebfa6945d45983b17bfd161a21ddd227eb0bbaff18cfa.jpg",
+      "raw_sha256": "sha256:1be48582aaa175b0c18b3de1730e14e7a7d2a5e083bfa8d91e71cfd39234aad6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\cb9b98365580c925b59a3f7af99c1f5b86a1f944f9341bcc8a7970e796a6b462.jpg",
+      "raw_sha256": "sha256:843c3ec22d77ddf6d5dade48b887b6c101f15d57bbd82e4aeadb7cf4581120b2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\614d51a790b0a798373c5020682fd8c350240ebb0e29ed34c9ff1631a01bb888.jpg",
+      "raw_sha256": "sha256:b8f0e08222e33a729ae171cef7b34d7c999d45e14b633ad4e78f08e792107e10",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\48ff46845571f1be548e7ee5ae0baf13a7fb222b5f9dedd4a16d7529f06e83c3.jpg",
+      "raw_sha256": "sha256:04aeefc293923057d2d4840bee66540459a1992760e40abf2c66f37079048a26",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\ca08936869001a0d16a6709e51f21202d120f5aaea354c29a86068c17a50ab2a.jpg",
+      "raw_sha256": "sha256:f993b9bdfa5545488fcab8e12d419a1bfe01f704099ea2abca099b47b87eef9c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第11章 博览会时代：英国之外的欧洲\\images\\e1743d03a1b33b72439422d432c4cf3893f09f5d4e739a7ca3a174bfef041943.jpg",
+      "raw_sha256": "sha256:8b5cde8bab2d9bc3f2219ca2b9d13a475838f599ce33596fe4592ec53993407e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查图形与版式；电话图片为裁片，不代表图中文字、作者年代和完整广告已验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\7972dc79632c05024886a3bbdf830d8411122bd7e6a08702ec1d491cc30b36e2.jpg",
+      "raw_sha256": "sha256:550eff10d09c1af9f92532de76d83eb58f476e30064269825b8bc96d46b2817c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\c6a5f3d3affe1735ce7d40bd11cf5b501c28f1e879ec31b0ec992efe62ec0528.jpg",
+      "raw_sha256": "sha256:e6af14c8d319c84ff5ca39d18b044cacfc0ece82d87ffef201abab1d229d4224",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\07608156ac5c11da70df49d5198e97f3cab367c568df30ba9512f82fbf0e0506.jpg",
+      "raw_sha256": "sha256:9ef480c963ac4313f75bad34bc05f293b6d99ce31d4ca9fdf925dc9663d45f9e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\3368264a725ba778ebf55b0b5022c7a2291f3e541bb6772d4870623589f1ff73.jpg",
+      "raw_sha256": "sha256:d8f79bfc638924629057c512205065bfb7b8384ffe626fa0cca276ede10513c1",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\127278ac61c327c5dadc08e7af84bdfe6072351b524bdc07d9f7ccd1cc5e9ed2.jpg",
+      "raw_sha256": "sha256:a79b8070d9bc292f9d81fcbe9a9b81edd9e521bf15a575f811e366c66515bd30",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\6dbd740b0f36b3c4794a229faf7dead08a0ccbcb25bdd10357f713117a39739d.jpg",
+      "raw_sha256": "sha256:27ceaa61be7ee55260b03190adfa98ae957c837be194204686ccffe86299d8d3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\40b71b28e53d4a19c67709345a7c2aa0e84904a61fe9a83084d7463b32bb4037.jpg",
+      "raw_sha256": "sha256:d7816e2a9b7e39431bcb62c8b216a4fdc256b5227191ae2c818388cb711d1bae",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\1f7041a33c17d12638b099d549d28b89427963ccccb811852f524dcf63200fa3.jpg",
+      "raw_sha256": "sha256:cb555cf2e710ff9b282539b429a45b6315a29feb6afbd2654d2ed05f48802d12",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\5d865efb9fe48b91a8943cb5507e7ba70477d54b0599d78118314a761d0a918f.jpg",
+      "raw_sha256": "sha256:be16a7ed0ac4c41bfb4f7b9fd9d8a71950c02bd5dea0e6039fed73152fe0450e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\3b1b08c7badb4578fd7a2a3f2c879bf0da554f23fe1c624bd85e5f3edea393a7.jpg",
+      "raw_sha256": "sha256:a114ce6fa5fe57f6e4688f276aea6465b32f944ec69964bfe788c5fb40ab984f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\8d9e95ac8b79a69875c88ae1f9bf864506a7978229bdada64eace905bdc0f5f1.jpg",
+      "raw_sha256": "sha256:a7600a8179bf9f0ea75b6a8ec052ae7a5219260a8785ca997bb1e7f78dcea6a0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\2fbd257e3f71ad040d97a34696b5cc2c1646bd0439a94ec0f92604ddf1232e8e.jpg",
+      "raw_sha256": "sha256:eeaace9be745a6734394ab25f8c97c1788bf3d56b7ce71f16ecd09f9b6b59dc2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\47d90961b207edec7ed42175ba4f45dd9a827f70bac434abe313dcc6ae365dda.jpg",
+      "raw_sha256": "sha256:30a7652a52479d00037860e27219daafcd28a3e24d2c8f5da8732bc9e56b6c1f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\de8f5ec49408fe56b25dca1ad7b3938a5cd6ade8acaf3821e81690b9c6b421c9.jpg",
+      "raw_sha256": "sha256:8d5573af0dc529b1babac0ebfd063376ddbfd4247acd7a15c961bd1ea63441b4",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\b9505c93a6faf80f7774507a86058e2006580b87308fd671f96f3999e1d15584.jpg",
+      "raw_sha256": "sha256:7df86eab8ec81119b32ccfd304f7bd74b58b1fe806df6ec2d5c7c0b72d3ce47c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\4bf248160aaaedafa5140384d37f02735a89be3545f124d23cc9eb38fb6b4d9b.jpg",
+      "raw_sha256": "sha256:0dc005122a2eb8da24524827f942322cee56c3456692efc14e1a52511113f049",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\d87d5b3f8af32599f6c69283c48f47410fc3c267907294847158ace70a010ec6.jpg",
+      "raw_sha256": "sha256:5b85e5a9caa6dcbe33dead8e0ef8bfd053de8db963f9a00b907d54ea5c2a2c40",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\19cfae64f552996e5ae64563a1e549260bcc5b1bbfd80499d2916d80ebcc3eaf.jpg",
+      "raw_sha256": "sha256:8ed3a9e5be88c3f62c6ebfe686379360a9798ffaf2e80482eb6b4c59c8940968",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\659e48dde94e676262f56cf067ac79a3b0b2ca8a16c5c197a45cd5892a8041ce.jpg",
+      "raw_sha256": "sha256:328f79bc3c34226801dc563adf31eb41a5f5e9793c24b980219613ee5b7f4858",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\dcd0f5383b7a2f8f2f1ab1789545efb0d11e7a23e7e75048480b957b596e4a46.jpg",
+      "raw_sha256": "sha256:644530bcecb1b9f3c1a05b6ef418f2b50c792bc02cbbed1e722e6af7f812f7fc",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\eb0403d2474953b2d1696583c5dc6d2ed85f7fa1018a4564d7d58a6e59dd1a9a.jpg",
+      "raw_sha256": "sha256:8a0b66a3c84be82f72c56e39b44d32efca800c57eb3cd83caabdea2a749ca91b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\d119a8f2caa8b8beaf9d019d65594cab94b4c866518cadce97581cedc110ecd1.jpg",
+      "raw_sha256": "sha256:5e9d92e01f4b6bdbf9032289b246921901b4ce54c457db8a484bd86e1c588c1e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\2ef47517248bf63a8167ffee43fa8385d5ae23200ab7e88605f03ff309706bd9.jpg",
+      "raw_sha256": "sha256:94a235442dc6470ba1d71cad38378d0018eae647204810b15b67066c55ba27bd",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\7606966d3815e33ac8375eade027c65b5a94f99c74442070409f7f1b64da4fdb.jpg",
+      "raw_sha256": "sha256:dc3125513fc8e5da7e54e65f1e917d97f870f03b6563b25637522e9d02dd56ab",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\c172255e1d3fcd5c52b2e36520418eceda88845a6fe49c440a063d0b2d6a6b4d.jpg",
+      "raw_sha256": "sha256:f6c2f9fd741664fb2e8d234284d52de83b38a20b33b655adc46544b0f483a454",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\9c8e726d2b6d977da67d48cd120be0e2a06da0f9532f7fe54a14c674404a8e05.jpg",
+      "raw_sha256": "sha256:6de7cd66c7f3bc546258d346c1809930802227fb47f46536804c96778f20a679",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\6501b0bf5a9bba62e992fef472506a7157a0e655ad47ca1795f58ed3bb7c6dc7.jpg",
+      "raw_sha256": "sha256:f8fe82ca1bc7a2b4e7d0d5a72f70dadb743a869769ec58c35248328ff418b8f9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\180f6343a2000a7c8435ae9e69f9c7fd63e1b1e5e7f4f53aef922a645b6127a6.jpg",
+      "raw_sha256": "sha256:a7213028969b00043ab3182215d476c84d3e2d62c5eb0f0e305bc06121ae6b20",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\7b1d06422dad615df2f2f9ae1ae015465a203501d128004badfa730aca9c8ace.jpg",
+      "raw_sha256": "sha256:9fec3e061c17f5d0b8056700e9b0eaec492d53fb903c96385cbb7a23f3fe7d0b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\dde554bac32fd4ec41bad1307767f494f9343ff536e03d4d27517d31a8d5606b.jpg",
+      "raw_sha256": "sha256:a8c2a0d06062c7de4a7ce83d0ba48e4941624039c79ba4a958db932811bc6aa8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\0524b9eea20dfe0edf821618b388fd07347bef2026297a67ce9e75043398435e.jpg",
+      "raw_sha256": "sha256:08187de8d3808994d08de650d4afd38e554dda3eccaf6bf18ebaf9b0bf393b99",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\7e6223125e3a6484bf5a6ffc648515597c815b294f369fdaef0232e2c3350982.jpg",
+      "raw_sha256": "sha256:2563b4876c03f92cf36c95fb9c0eb2df43f50ba233178dd2b68c6c78ef0f82fd",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\43c360ddf9b641b10646d7ff12d259193beaefcfa8998cf35cd8044d2b9a9610.jpg",
+      "raw_sha256": "sha256:154c18ad7cc41478e40111807f1a3bb9c7ed146665b2c63335b044df974b38ef",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第12章 新艺术和装饰的冲动\\images\\50296395ced5c1a7ebe105d93675c4bbdfae987e1e9759baa5dedf71c2b6c2df.jpg",
+      "raw_sha256": "sha256:2cb5483c83392b63e7b5ba36e6e103216ae82658b60d4e609bdbc5d420517ed1",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图检查构图和形态，275/277字体另原尺寸查看；裁片不等同完整作品，字体归属与图12.27配图存疑，不表示年代、色彩和全部外文已核实。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\53f9ba4dca8cfbd7a99198215fa1cb9ea6913d88f73ee45cf2ebd8cb869f95b4.jpg",
+      "raw_sha256": "sha256:fca5e862725c67424712c7a521fb7f8c63e8f1af65580f8d6250af0d36a1e80e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\7556081607db96b984ce725e8207aa96cb9244dddc4118aaf29c452a597d0691.jpg",
+      "raw_sha256": "sha256:ea2c9303c3352f057433b67842bec4cb3c52753c284e944a6ef04cdff8cdddf7",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\455c9b6b603962702ef859bb5f37dfed1d746b86c8403e56581bff76ece2c661.jpg",
+      "raw_sha256": "sha256:3bde7cc72606e42072118534d3c2401261d31c4271797715bed8a1355824248b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\db0834f63accc697acfec582f62515ab0d0fa3561a39e7efb8a9f5e609f04bca.jpg",
+      "raw_sha256": "sha256:6fc4d3929775a94011f924d53fdb43b9beac2e7ad8817743aa66df43315082b8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\03f4db85b1f23a8c972132d5241a852d77839f6b1e812cf28b994e7a1933e4b1.jpg",
+      "raw_sha256": "sha256:e91333a73bfcb2e94fdcfaca8c55e9938018584ba0e6b2497d9bccb8aed3ae22",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\a2bf5ea3629a853282b8646308a9141f305e188889338c911c0dffd46ce04f85.jpg",
+      "raw_sha256": "sha256:281341582f645c18db95f1d637461e92ae0abe480ab80f7603f18c810de3b7e8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\9f3dcc3165b78d28e7be0959cf44842c213b70e47d47c1012e531b48dbe7ee87.jpg",
+      "raw_sha256": "sha256:471d0d232473e6942ffae1bb76ad5974aaac277f7c96900884007e99f137bc04",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\87887c8f9efb52f820821e3cc0da476e2ec87c08eb6d8e3a8efe1c7057fd6424.jpg",
+      "raw_sha256": "sha256:9c0663e2a10a03a2e07c3038ccc0364ca00c8d4a0ea6adf3c12b94d200f14f82",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\20a7af5157657ac3b4ad9ba19d6482b82ddc4838d37bbe59e01425cc4d51ce22.jpg",
+      "raw_sha256": "sha256:5b123fb9acce1890297c2fb45ebcfe0e77f9fc1ba3120ebdc82ccca641caf81a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg",
+      "raw_sha256": "sha256:186f58ea84c4f960783a454ddec9cfc75acd35af59425d5a0e98bb8cc0dc9cc9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg",
+      "raw_sha256": "sha256:c05f0c1760e1319c3b95c13122676c9d1eb9f9d5b3f3d05664b9d0a3953b7330",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\4ce4390e101f7af005f571a644a3c8d7b5bc702211a23bd316ac88c9255abf2c.jpg",
+      "raw_sha256": "sha256:7c66f526cc83821d3878d5f1ea226d5de5df6f61f0f082be2113759e478e88fb",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\71a0ea787f181975b719a8d1174deb0699d21c9b87488d5127fd777857b448ec.jpg",
+      "raw_sha256": "sha256:08c3d294c250c1fe5c4959abc3719d1ac829125eed7cf5bb90c32c4ec07eb8bc",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\f1caa1e34980e7e6441ac6e1cd6a65cea1da1faa166139bb0910e32748fc257a.jpg",
+      "raw_sha256": "sha256:d0197f40a5088d49980590f07c88a29df9de4af04bd4eeb228ff9c5ae98418a8",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\d204c0802aab8e914d861d646a38728fdfd2d73b2bb73a19bc05ed230ab628a1.jpg",
+      "raw_sha256": "sha256:dfe0870f3f6c87d887737a4bbba9f24cc7c1139a4a7371838c4fd2748d6df195",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\2425c8d7daf6a075b9f8f9cd0e9f5323260f9dec2b7492036abba312f6c4c5f5.jpg",
+      "raw_sha256": "sha256:68e0c2e3c8b9aeab90ea362a729372bae5256bbf6a8ded888e8c5aeeab1d7c9f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\932374e1098ca20b6d27825a44fd84a0268d95b8e6921e316d02fca8ba8d7bb1.jpg",
+      "raw_sha256": "sha256:01460f6e0f3586213bd2bf5c8b2d692e746e21fd7879ea34981dd6dfc31401c0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\09c1cab6a622a2b09b516f1567deb127f895d0689b7e6d381141cb1a11437707.jpg",
+      "raw_sha256": "sha256:bb9d2f63f675a9c82c25c9d05948cd275abe406d225ac5c669cb8d569fcec8ed",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\c99e4012ca04b34336522c7292d4a1301dd28dfb518ff0f6a947e3ac881f8884.jpg",
+      "raw_sha256": "sha256:f20235beb3b27b53d51a98840957563d70acae3ae058c7c98aa91c1b2f946ad6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\e29b24d24d0d3e72308ae477b0bbd74b7e1d74e741433132fdedf982fd643fcc.jpg",
+      "raw_sha256": "sha256:1f4312a64d98f0a0c35045fd9377a6fb64f0dedf9d223b9b4d2ddfeff573cf4e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\efc934d701e1fefba309e85ca6b48b406e1d0439dccd82117b77477b6d5314be.jpg",
+      "raw_sha256": "sha256:b7738a8ba61142a42822fd49baa2f29afb778748c40ff6618ba0a938a0f00980",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\a72de74b4c51d859a2eb6f73a91da1f80f07f32dc811708c0ea92c89f896fb8a.jpg",
+      "raw_sha256": "sha256:6a6d59e717d02aca524e16f2b8319809e5a549929d484da8abf8c68da83adf8f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\c26e59311874079f9dce425635b0be6c49d5daa8b51e55ea3c01f125a67af423.jpg",
+      "raw_sha256": "sha256:1ec957066781ffbff2af2106cce0afd3b9a3cbe396ab45e9ed7d61a4d181e27e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\9a91d7f7368507ed52cd5cd9f330c8ed0a72f0fb10353dbc8faab3cfff53b9f3.jpg",
+      "raw_sha256": "sha256:c9ff7bab6738d5d2a8ff7fb3b6300bd56ab37288faae1cb808aa663b5788d2da",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\572352f32ead6112707bae1de88ab715b99fcb6158ed91cd82dc64d8ab5ecb00.jpg",
+      "raw_sha256": "sha256:727bb7bf37af4ec1e873382cc37fd2e727b36821f3acd80635b39979e5ae3691",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg",
+      "raw_sha256": "sha256:7c34682c265e85f6f0147e6dc5cd8e6ff09cb6ca4ab057029a5f173a81c27549",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\befc15a48b2d4f11c8e635b2a7870a57dcf839f77f9cb3de20a86b7a9fd14619.jpg",
+      "raw_sha256": "sha256:50e93574585f4dfd3b42ae7ee29b28384c7a9ab791aa83a9d8de1e1154615c68",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\4f2167dd3ce77ea682946838b4a135e54f99fd50286a2033112daebaf2447617.jpg",
+      "raw_sha256": "sha256:07d6832c4fe37ba6621a61ddee14e21a6607462d3b9ed6a7ff48380a824b52d6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg",
+      "raw_sha256": "sha256:f4738713db432af57744d6eeb76fc9d24b482124386c245ef575e40603c098d6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg",
+      "raw_sha256": "sha256:52dd59178d16ab760662a31fdfdc4c5758af44127c83f4e912422aec0bb0ce80",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\ea9aac56a700deeb1fe24dfaa7c80dcf0ee5b965d49ff0c36deb0a48f55e63cc.jpg",
+      "raw_sha256": "sha256:b0ea81c205c25601b8c782f00390da384574ea05169d1350c25a59cb1733dd93",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg",
+      "raw_sha256": "sha256:538f2ed98da55f43b5a81d790ce4f48eff5b1179499d17ee21d93de4fb52bab4",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg",
+      "raw_sha256": "sha256:907fb5e705999eaeecdb8b3549092d05397a44b10f702bb348d06db9dd2f4d70",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\44a45ca7b694b74b5b0b9926e566c717968cd11d839885f5d25037c521e9c903.jpg",
+      "raw_sha256": "sha256:be91cc4b901d526a2409b9ed910f91ad2bf4e8ee3fb07889e3ef839a494ae96d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\6181d1867f3986e4bb9314002ef0da8f41334ee6a787d044bb82fb6940f7f820.jpg",
+      "raw_sha256": "sha256:7ab09e916923518eabcd95f1563a3ad76692e3bddb66699012c5eb1de121a65f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\7f360f3b399444edbb33e7f09225d75a5e52d954c0b76ffaa1e8767bc28bf45e.jpg",
+      "raw_sha256": "sha256:fb82ebe7f3450a8924c2308f7edc2504771c4058af0e05fa1c591c876490211f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\a18154be5a588b3e16e6b2e22a5f49b1b0a1309846e0af4b67738b9cb97cdaef.jpg",
+      "raw_sha256": "sha256:44e96a4b23883929571354d7adc73b836fe0b1df6b29ec06734abf32c4b83359",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg",
+      "raw_sha256": "sha256:4df5420293c1fa69af6bff0173d6425a507e4fd56a0faabd91d57c72a118af5f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\f13a717a02525d855a80d3f21d381454650de7e0da905523c73e04918f408057.jpg",
+      "raw_sha256": "sha256:60fa798fa5ae4c1439bf0c96aab81edcb0441774973a08f156372b77eb188f5b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第13章美国\\images\\f02a438bf9664fd0047d22513d2765d4ea125935e22955182a3e544ed5074e9f.jpg",
+      "raw_sha256": "sha256:c87b193c982b2a77286e7fb35e2aba5ec844510a565476168b54c8a220ff9c6a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略拼图查看形态与版式；词典、报纸和Centaur等为裁片，不能据此验证完整排版或全部OCR，不表示作者日期及历史断言已外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\561b39fc05d45b68f909e6e8a50f44a85b7a267989a79fd47a65950365bd6edc.jpg",
+      "raw_sha256": "sha256:8f3da248c0d536132d991c54b6dc7551db0b86cbc08005bfbb6c7c99fcc081f6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\3ef2c2d6869fa86eb858963bd2d41eedab8dd1d24b5d08af0b9afd676afc7eae.jpg",
+      "raw_sha256": "sha256:5c83fa24ab94fcf7513250e07af77bdc7c03d71c242766a65b2b2e656f6737cd",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\439839dfcc0d26fb11b3cc3508b34a0fa7f627c60863c3ef1b788ac31b9b54d1.jpg",
+      "raw_sha256": "sha256:dbfa237c0a58a782eb9e9332781d4cdc74e0caa15fed738e42b81028c66fd610",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\4359eee0e9ee21f9133f415aafdae7dd5d418da997834ae13b39ec751390f46c.jpg",
+      "raw_sha256": "sha256:4c1203c88e4a686372ef97a79f43976d42cb173bc37b233677503f1e22e606b3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\a4790b1d0d192c0b32c450c0ed5085f7a7d77c57547e7bc07cbc356bd4998e57.jpg",
+      "raw_sha256": "sha256:523448d09b76fb888ae816511921dab7e20ff595cf5c0b0e163d0c5f04b9f20d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\67b1dc58c0f5885ebe1e812af7b627abc3bd775bc7a5aa08019117553cded402.jpg",
+      "raw_sha256": "sha256:427f26ed3dc730be1f9c6bcf912b64439b7f145e6f4f553e6ba096f89457f0ab",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\3404002da68a8605b82ea5a67ed7b043592139cadce8e192115ab5a0cbc59ddd.jpg",
+      "raw_sha256": "sha256:9f08a7912685f298508e929889e96e2ebecf783eda9eed54fcbaa998dc052535",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\4c0f10e1f4bce8b338d78ddf3ac07541b302cdf65a8675e7d013b2e80618a709.jpg",
+      "raw_sha256": "sha256:a011765a780b4e178d5ffe1f4b0b7ba31a1f6fb85463744ba8a512114a628dc3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\ee6abcd8da909ecdd445516b814e81062653ec783550a9617ffe0db1a5934207.jpg",
+      "raw_sha256": "sha256:5f5a357d8319f294e255e78a5adb552782fd2efb461e66d79aaa8da4f1f263fb",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+      "raw_sha256": "sha256:a8cdf94b45b1a652807b33c8f1dfba6a5fa0625c52ada93abc31ba908aba111a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+      "raw_sha256": "sha256:7359a29d740f5a11734a85fb58dcc58be604900627c702983f3bf74c7f8318be",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\2f8e06cec8f3110dca8bc5e19d371ef6c7f42f6e6b7d0dd272a7f09da3a0859d.jpg",
+      "raw_sha256": "sha256:cfef022fcbbbfedd10cbca1488d21f8d4833f5934bc276e3698911ef3097e153",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\b9c069a795458872815a4e17bad65797bdb7d8c96695507db1a12e3527312295.jpg",
+      "raw_sha256": "sha256:ef9eaa513c4c3def6f1b863bd6225df8c446caf52df9fa9fcf18336773e63a1a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\eaaf67eef225b8bad9b796beb79a67f6a578c2147e708f20f810af1210cfa49e.jpg",
+      "raw_sha256": "sha256:7988e63fcb5bf474e290e01d5f7485e71a74aad6dd5ed4d5a832f232e7ff9aa0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\46534386135eb042e1c1a96329c33df566146077719b4d0f2fa810f0748d6db0.jpg",
+      "raw_sha256": "sha256:873bd2024209ca50119b6b7f507ae275dff620a088e3bbdd38570ba74682bf35",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\6611f1773632ccd63dd36c881ab3d6c744e48c9e72449e2453ccc39cae1abfb4.jpg",
+      "raw_sha256": "sha256:489b2f88f983658843ee16db43c3be51c6c8fca11fb442bad801a0fcb5bc5623",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\1b5f9f81abf12ec6c0473af9d3ac80e9ce9f1c8ae1cd50d38b8fd9c5a42546b4.jpg",
+      "raw_sha256": "sha256:1819ab3a8068bd5ec7c0fdb94311a87a4ef067205c984b8a1ace918190bcb2b9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第14章 加拿大、澳大利亚和新西兰\\images\\33491c324833324c6de04d54b9d2a0031d307ddafda4cb7e7842f73370610892.jpg",
+      "raw_sha256": "sha256:9483b65f6c14984c615f575bfa3245875b99f40995ab2a684562c767d43e905c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "缩略查看形态版式，图14.12另看原尺寸；图中文字未完整释读，彩图50—51未覆盖，历史断言未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\244f39b3c4669f42d41ce10d05d8ffc2cf97af2b476193b4b0b4a846c46228c9.jpg",
+      "raw_sha256": "sha256:1a20ed67c7441576571165bb3a2bdb94f30396150bcb9c2042bcb04a57555894",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\27e5ade9eea611c105e7f2afa2c22c367759451eb6b32d0a34be41637babac90.jpg",
+      "raw_sha256": "sha256:b619edbf05b4e735afb035c880e08b65de2983aa004116a3fbef59cb3713a929",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\273efe82bad61df684fd7ba064807ac9d4b8765918fdc96eb62d247be4bcd259.jpg",
+      "raw_sha256": "sha256:1efb3cc7aa8518473a33a9b505f903ef6e7d429f5e10f7b6a02e6d54786d02b0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\420e97818fc7ea662d82828925d829465c3cba8d3d5b46c6ff370448f5e5cd57.jpg",
+      "raw_sha256": "sha256:d4191ba0d5abfb4d276fa7553da9f5d02f2511c8d68c7416651f606aa14c456c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\befff9138473d02deccf9b7594bf967fb1cf7aaa06aadceb10b9eca44c8500c8.jpg",
+      "raw_sha256": "sha256:75effa27162bab4a0eb995e81e069887ad9fb029163f5b3a30df3bc40d12fdb7",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\f21dc26513407bc110b226ab4bacced8cbbc8878421f2af620d334265cb1ed10.jpg",
+      "raw_sha256": "sha256:7ab3502a43209eb391887559a7e118f36ada73bf5acc0603e9a9f83408b9f027",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\56e89164ab01daf759964965ac6e619c5e88b8c8dc64bfb5ca2170f7b0ccfa7e.jpg",
+      "raw_sha256": "sha256:032f47518a3752808106412ad8c3d2e4704a46b38b726ad7abade4c1ab08ede6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\15f65a07f8ce6c9f2da95ab6030b0d4ee253b8b1b2bd1a07997b51714db18ea6.jpg",
+      "raw_sha256": "sha256:2453f808b392dccc5730f05c534aebd2d39784b89def8357e4ee7a37131b6a92",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\48e8d7c044659257cc3e35e95c21e8f47e44ccbb3b145db49f36322d93fbf270.jpg",
+      "raw_sha256": "sha256:7a986e13581e29cd958495d7e06cf9580ed2c6c2415b554e2bcdd90b31d45f0d",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\29c7a938b1d440ad98ea44b15215590bb525f4542d9ee08b6f66b2112cbdde8d.jpg",
+      "raw_sha256": "sha256:2f20ecb8b08e1874626b7a5ac7f626d5b0263dfbb25e102b378b40e072cb7daa",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\27bfd18b2e143a592f6c1814bac3a6586c135b884579ca8e48122eb7f012553d.jpg",
+      "raw_sha256": "sha256:ccc240f01c391f9cec1895091b8e17c6e853534473c0d9de2821ccf6e5f417ec",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\52062db5903353627da97ae2c9b761b1dd867634a577d7b148ce1938c434ed17.jpg",
+      "raw_sha256": "sha256:43702d6cbc3349c49a112dec0c6af07bf57f1a5dd447be7f3bff37b288034fc5",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\a0e8b0cef1db662b8b0e172f43dd5b6a7296e8f99ce059946f4a24ddeb0097db.jpg",
+      "raw_sha256": "sha256:d149ab7ea3da576ba69dc61861a3f296bb4b409f71d501489f20ecb2c588fc69",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+      "raw_sha256": "sha256:600c0c3400671a3a8fbc5a8df36e8ff6ea87c07eaf565a24b948d063ba24e69c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\4ca59b3d2b9303df72bdda0676036d1ae640a76cd15439c11d3283e179cce321.jpg",
+      "raw_sha256": "sha256:698be056eed18fc57c9ec9def31adeeaa308b335387255f6640423d11c64102c",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+      "raw_sha256": "sha256:9a4837744284c83dec0cc2a80be1927e48c69541c2893128f06325540cb883eb",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+      "raw_sha256": "sha256:4c48e04e19a32f81ef6df2988dde3aad0689718c72e2c6c49b7753712e066d59",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第15章其他各个地区的初步工业化\\images\\d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+      "raw_sha256": "sha256:6d8ac646763bd6264cd4b0ae3dee899a6aa586c4f26c6e076e4f67ead8d5b23f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "18张链接含章题、版画裁片及微小骷髅；仅缩略检查形态与版式，西语等图内OCR未完整可靠释读，彩图52—54未覆盖。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\417866d7384def1f9a2a7889bbd54a7c7cc2250848d3424ef28cf4c4c2d59bfa.jpg",
+      "raw_sha256": "sha256:4043b1ec361918acb7c36e7dba0ae56a56e4abb8fc7dcbc8cf7cf910f6228616",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\d44bcd6411fbda882d1d8c3ed01140e3ad089ce471ca77931ce0889ed4e88dac.jpg",
+      "raw_sha256": "sha256:ddd16db12dcc77fe08212aa38070db595d1ed2a6407576d2d4f8854179965205",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\2e59d2710cbf3cbfbf2954b116f4d28f5825f09f84be885043f5dce63dbbaa4c.jpg",
+      "raw_sha256": "sha256:47fcebf86ca7323411919030fe3eaa8d7b99b4151b759fe76c38f166390da7ed",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\11c7c194ab74bd1e2e30955c0585de8a11b39f2370a51a25183e23af66b17ad7.jpg",
+      "raw_sha256": "sha256:c516f8e89f32a7b1ec56a5b7741c4ed9cc3499f17fea4e56e12c65013fa0e21b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\7f50768933d2e1ff3e8bf3af71919ed03b92240c9f6290ae27d491aa19e860d4.jpg",
+      "raw_sha256": "sha256:30c06abc0b3ccba0e8cbd2d6bc1f32e76f8914e1348fec47a02d485a5ea4f7ad",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\d457688aab7aebad130cc61038a9838f3874a3fc4ecdae7da41021c3e5db9a18.jpg",
+      "raw_sha256": "sha256:a0917823023c42ebcfd292ad8e5eb5e5c525e8e04349b0b5a1f6359ba522f256",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\1e528a4575095d3a104fe96e3040098ee9be9f2749e89a0ca2eaf7feb88a6b33.jpg",
+      "raw_sha256": "sha256:58843fe10bfaca4ad43330b586b7e79e4cf2eae781a95ee151882ef3796b0501",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\1df99aec75a5fb0555c2f3297945f9f8f973bc2af5e427c2e4b00236a7fdac7a.jpg",
+      "raw_sha256": "sha256:deb494de56632e07c1a7d438ee676b244391055ff3a7de9c425cef444ed8eb21",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\b62cb206e55d53bb90d6ca16b43d8c1f6017baeccbf9c5f8ab5f6d0faf44d369.jpg",
+      "raw_sha256": "sha256:3961862bd65ef24d4e801a9df59234b4e3f2c3b6d7e759ceb15ec70631e36188",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\c9dea9e3fd53c09ca30d1ca9be8979df2bdd22ddfb294d3848641d330881e281.jpg",
+      "raw_sha256": "sha256:3b15f57d83c9cb30353ef55d0ba34193a3c4e2f53473cc0c1ff00751193a80c6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\bc8cfefb757b972419d618e1ff9ee771a24456289b2b8116e032e51ce5dfdc33.jpg",
+      "raw_sha256": "sha256:b345ad1c5a1e4cc7d8830105857db030b3d1e3f37164d1f4fc74544ff7015951",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\a5c908e19558e675e51d6024854922692f2dda8f74f69050efe0e5e68404e909.jpg",
+      "raw_sha256": "sha256:028ca917a1a054d1691a6340e9b06fba285268ea8fef1d8e7e2eed8232c9dbbe",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\5266c11e120144a1e4ec3551826f9cce2d68842692d81fc8b1ca4038d37ca3c6.jpg",
+      "raw_sha256": "sha256:e7031781ac3d7f47e029d53f94f1ff4cdc27689234a1147e4bb46dff1d9a6095",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第16章亚非地区及前工业化国家\\images\\8a5f4942ba99135192b64b3468326d586fefe8efe2b4f631a114bf97f53f112a.jpg",
+      "raw_sha256": "sha256:f95ea4a18c47b5c211e1a888524728f3919876f600ec3453a20f56111cab3d64",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "14张链接含章题及插图裁片；缩略检查图文关系，图内文字未全部释读；彩图55—57未见，图16.12人物年代不等于广告出版年。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\a0f2bdb817328b81ceab6c2a5c013565be223b223be52d9b3a6017796685c7d2.jpg",
+      "raw_sha256": "sha256:82141beec5fc7a1720a702a2eb1f1d1c944223fac08422e0c7528e9fd74578d9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\f1c307657e96f3c63b0045d9735b42aa573bd82cf9c637ec296dfdf43b73bc79.jpg",
+      "raw_sha256": "sha256:aeb0feafa887bda7784bb65d9305fa8204a3e0f8a8e73536cd72f02f6792b795",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\1edf7d090bb1fdd08bc185fcbb5d1d8590c509b6596af526bb657378d7782a05.jpg",
+      "raw_sha256": "sha256:4c3e8e8ccace260238606fda1cb824ae6304a1d15bc9ef6ea4cac7fead895630",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\31059fc1e83b723ec3c5e83a16fc0881325ea52e0033c8d346e6e1d8cd2d9979.jpg",
+      "raw_sha256": "sha256:1ca707fdcb80f9bed5a33ff015e78eda9445841f93c62a29feae86bc8d628dfb",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\35b02854fa2f669665cd7fbe9529ef8615fd17cebe52fcec20241059de96f8b5.jpg",
+      "raw_sha256": "sha256:25a740c634cc76fb197f432704dec0a08e4c82c3174e7fb58c5d2222349c2f0a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\c1816cb994a853776590f9f9bcadc325bee4331339c8ae9c675ec0b28acd9b72.jpg",
+      "raw_sha256": "sha256:e25a18f49a489c640cbe0bd8c2d3b1826367bda42c059640d8a897d00620ec32",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\12c92c41b23de34d4cc0b2ece3d6d574aad7d55c3069df56972b57625e423dc7.jpg",
+      "raw_sha256": "sha256:a598b985daff0c1e56065d962348780d5f6daa2e79d8e2a781e55e73d6d00234",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\4151f03e116484dca58c063253b926ae29a0953b630fe88ead9336588fc6aa6a.jpg",
+      "raw_sha256": "sha256:df106f4824b75741e8777062dd191c99d0740fed9a67019e4ecedb222abf68b1",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\1fe04dcc6bafb3066fcea4407c787496a9f0d928744c5e914e218de687af0a59.jpg",
+      "raw_sha256": "sha256:a2ff7183365c3ab60c4c9f55c82f718680fc9f96d24dbbf60cc1648a391b32df",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\d0bdc3394a4f3003fa6fb6583c00743b7e99a608605dc1d33335ad76f97636ba.jpg",
+      "raw_sha256": "sha256:02b7c72fc7187831f20322d67c4e5db28746dc2b0b67c5efbc73683beafedd1f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\89ed2b833c537b37774335b198f14579d703a1d774f13ad74c2d7c4a92e5ddf9.jpg",
+      "raw_sha256": "sha256:269e1bf29d31fdb3907168f010aa79576714ddcff2eee93b4609535d91ec0a26",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\25f08a211340c63e31950b4fc73ada25c7f409025991dafd511a60b6e14a3626.jpg",
+      "raw_sha256": "sha256:3fbd8b3c3cf41ec9775b0f850855ca892df56e29d9e2aa182cc3e6b5b80d38c7",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\53c09320873eb7f53b4ec1fa4f009153d2e52169cf2e2653aaba736dfd1969c7.jpg",
+      "raw_sha256": "sha256:32fd582313f448c011e20b54ade1b47d913c4f7bd390c7417474ec4d8d6fd9b6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\f237c796dfa7597508c111dbc86e4500af00ff1d8b9d6d520128e9cd80f05726.jpg",
+      "raw_sha256": "sha256:36f7a7c5b9161dc17baa6f868f13a093095ccec94275cb59084ecaf1c3a38244",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\7abe4ea3c4c220cb7da40e4b11a215e165ea9dfc21d3cff1132f97cd2abd83f4.jpg",
+      "raw_sha256": "sha256:9dcc155e0535169a2a8ee1fb091271a287124d40d518a5443042172fd0627a59",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\302975e8056e5f5e62d627a1b43df18540c7076087f45dd9425bd712a0596352.jpg",
+      "raw_sha256": "sha256:2bdbff5512e623be88076488725ac3839c5a36cfd1033aff18fff3f1dd76d7e6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\d05c7e07c24f7ab6202d4fb67adfaff76f7a1eeba25ee7f720db7220b704916a.jpg",
+      "raw_sha256": "sha256:ba64e73e6dc8d05622bcbbd04ad239c15c1d80696d88b81f81e4592b5c41fa4a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\828d0fa872030101554286bdc789cdc6ef244f48f2f90cbb92e3476d2ca1bdb5.jpg",
+      "raw_sha256": "sha256:829c78aa4e81d92d6de31be3bc2baf49c21b7194f4c0186d37bb35a8ac85bba4",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\63e2929c4da976c6955efd3ca0d9ddc0ccc8aae8400b38e5e971176ac5be13e5.jpg",
+      "raw_sha256": "sha256:fcbd880bea92f10543e5bc0266fb6b3db1b6951564f5cbed22d2446ef2e2ca0e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\1235e4f1516acbd303f97cff1248b4be8ae9cc78926d3cd5ba50090ec96553f9.jpg",
+      "raw_sha256": "sha256:9ab039ab45672c2854632d8f22dbef7f06f4f60513f13b650c1489fbe3119a8f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\f4da93dd5fdb5d9648c4e83c21eac5801238683e51b5347e161b9bdbbfba4136.jpg",
+      "raw_sha256": "sha256:809f9dcc86d3c6063b603bc27597e0117276c9ba8ba4f54a88130f316080c33e",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\bc1d28b58be60a877b56c237834daaf4fb64a564ef4ee8a6f1eba63c34e09a4a.jpg",
+      "raw_sha256": "sha256:12c510bab6133f6ed991625f3a4e05716182b4469c9d2ebf8d828f0fe3820131",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\cf4b2cc350adf71a1a2a908d1e17a4b6f73e289bb8b8975c1f70df55aa2af34c.jpg",
+      "raw_sha256": "sha256:fe07971c9f088702fe626fdbbd26f7c5c12e8ae049635bc3eec759521805631f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\59192354c1fd8784127fd2a8218a2cd62bb57070579ab571004eb69879571220.jpg",
+      "raw_sha256": "sha256:c322fe0fa8e9d41d858b6976a4b34d803b4f295148bdd995f237f82124438869",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\3c963c025f5263019445028b70283b9d9b3d356a8b7b71bdf4a5a14aaccd503a.jpg",
+      "raw_sha256": "sha256:74e57df1c422a7c69b660c003aa221d83fd03f0b20834fe5145f2a960b1ef6e9",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\9afb03a0b9439359201c2642e5a70e3d14247c0f07429186d59e61eb3b6e19a3.jpg",
+      "raw_sha256": "sha256:3f613d13e19140432d0be18d2ec9f8e2ac2b52050d70361ea195e6c908391066",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第17章 欧美现代设计\\images\\ca73658bf8475d10bd93e699ad28d79f8b86b1b8a8d43e57244bd166b5249b4e.jpg",
+      "raw_sha256": "sha256:050b60e1c1dd2c2897337cefef25e4e5c53b8caa272527e65a05a1e07e685a3b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "27张链接缩略检查；17.10图注错配玻璃馆，17.24为金属餐具，17.27有1918标记。无链接字体图及彩图58—66未覆盖，OCR和史实未全面验证。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\54e8b55bcd213a091a8a6fec566787626118c5e1056496c9e7f4b5fb50e4b3ba.jpg",
+      "raw_sha256": "sha256:4ac3eff29d3b4a9ccf60553da6350a0a6903b4bfe901533a2db7df767688a58b",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\cb60153b576bc2a1e76d20222cdfbbb627e89db179977539549a01d8e2f027cb.jpg",
+      "raw_sha256": "sha256:e63900299d7aa9e1de17aa8c2846ef5323f1deda40f8ec1d978fe61d05b78a64",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\6073a0c2da000af76683f0d368d17d60a35df68b93f5983d3c4559bf2bf805fc.jpg",
+      "raw_sha256": "sha256:4589ec3358899f22c60461ee7b365ef104a91381b23c884e9030ee162bb93e32",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\6fdf4d2a7e003cee735331515b4c32f78a87f46f747e46c34ff13135a60fc1ba.jpg",
+      "raw_sha256": "sha256:1542421492e1bcb80a6e0bed5fa31ac87fe8e3831410fb92e83335e5ce0530c2",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\178affd17990829b068c1cf4a2069811b9f629e51331427e0e5aabf2cec18fd7.jpg",
+      "raw_sha256": "sha256:de1101454ccc1fb7f2a658b4592db41b9a86b8ab76f44185b2201a105e4c3120",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\75f0ecc999eb26318f2fd4373a31d7ad5dfdc2cd80194d094d00014048b3cc2f.jpg",
+      "raw_sha256": "sha256:cfbf1796d21f0641caa405a2285d3e9615da5d0af17eb0df001ccbe9e425e4c3",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\c7ccad008d5ca4d945d86185350ab9c11c72434399e34622ff491bd08b005aa6.jpg",
+      "raw_sha256": "sha256:7e195eea8877c1556d602216319873e19c643d51c52465127194ffcfe8ace5a6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\549627de4bfcdaffc50dd8ad7baf4f0f1d354a0812f7dadb9c2b2178786d0235.jpg",
+      "raw_sha256": "sha256:d1f6b1ad024bf49ff05ac517eefd45d2cbd50cbcbe8c4503aef0bdfef5c390af",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\853770596c85ee7f7f37ce6101dcd97e1a5b93474bb6d4b0b741579cc59c778b.jpg",
+      "raw_sha256": "sha256:7b3ab2e9252e5f7d55d543308bf53ac7200e987b129c1c53ee920df37394d444",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\a066e0b65bcb77eddf6836f8483797d50a4413d717145db34f9c25256bae1e24.jpg",
+      "raw_sha256": "sha256:202585a672e6e93476a1b3037ad460f515eaccbb3ba6eaf70f4ed4e75bbdaeac",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\480be9b0b583383d417d39904e864445210c694c66319502c49851aa700fa118.jpg",
+      "raw_sha256": "sha256:d09bb79b1e402f50617fd56d59e8f84744df1f0154a91f84df72025868f08c5f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\c586b0b673f6a249d8766153f63ba09b1898466c749beb428cfb9b8e6729e94c.jpg",
+      "raw_sha256": "sha256:5e3592caef3b8f11678eb313f5e82ecb0178d375cc3120aa52b13f9b90307e61",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\894fd2223f05cdae59af5295d6d1ac172c092a4c7b2e331b911ba908ea9d5a38.jpg",
+      "raw_sha256": "sha256:22aa5931a8748024e8be769741d3ce6dd38cf06c332d02860fe18ed8ae1751f0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\a0988fd908a888527e35b252d8cc1d9c4e4ad6c60e8e45607602c4c4d33a0703.jpg",
+      "raw_sha256": "sha256:9e04dc8855aa721f9654b67d2ca2585c9a1376d4901bc5694156f35f0a655755",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\59a474f1e5b80eee119a720e601ac1770f1c63a3877d55897a42d547bc7e27d9.jpg",
+      "raw_sha256": "sha256:8740f3ef1ea1332c68ad88a799c2f39ce94233c092801b78e0bb40949667c182",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\dbc609b64bed08e30524f3f2283bd5cd9966099721b55b30c6cbdd02ede37180.jpg",
+      "raw_sha256": "sha256:db09ae93e512c00846af068b49883a90c1e03c20d83a6ec1db3037d38c41c355",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\ff1fb2dfebee2a3b130eecde3ce8b31e8bdc0c942ea2dd96658ba3dd02f50c70.jpg",
+      "raw_sha256": "sha256:dba627d163b5c5ab267878494eecca08fd5b353df78567e3b0436d74a51900a1",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\f06c192b74bd7c2d0e66c8aaa08f32634c00f7b716c1055ea4c8374563103bd0.jpg",
+      "raw_sha256": "sha256:1e6d56d5ea2197ca4d256e0bdd9de26428ce9868d0ea9376e906b623f836c251",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\05cae3fe9ddc3fc14cf5e3788381a84b6a79616b228f2d5e02f60f966b195b12.jpg",
+      "raw_sha256": "sha256:cda9f7293940063ac7f6d2946ae0b5175fe55a592c2881a8d3d1f921e9882df0",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第18章 先锋派的艺术与文学\\images\\3776aec200ac9ccf53924dec61f706e801b7e20b975d3b98391fe4d143b1e534.jpg",
+      "raw_sha256": "sha256:e8c4e8beaaf9a6a2e0cce40f552f70255232687d1f361dbbe24c773a38add2d4",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "20张链接图片缩略检查，黑白扫描不能证明原色；图18.08/09/21无链接，法文OCR损坏及彩图67—69缺失未解除；作者归属与版本年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\images\\c55b78af90eb73ec8581eae45cc8557d42b72677656e515a155fbe2441073629.jpg",
+      "raw_sha256": "sha256:e20e95a9a84db07da458633484b955990a54fc19ba945f2f4bff00d80a105141",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "6张链接图片已缩略检查；黑白扫描不能证明原色，彩图70—72缺失；伤残军人图的工具不能证明重返战斗，型号年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\images\\c2a6179cbe6899e0add5977f705743a6f06164d4f84fb0919e5b8f51f83bf03d.jpg",
+      "raw_sha256": "sha256:7c6ae3c539a5c7686649d30885f3c75ec07f2a9181bcc50e26d67513a7d7003f",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "6张链接图片已缩略检查；黑白扫描不能证明原色，彩图70—72缺失；伤残军人图的工具不能证明重返战斗，型号年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\images\\5f9a0d1dd60fc9ad83115bda0f4c6f34ae61742f05a3fc0b9f9b4e8396d93df4.jpg",
+      "raw_sha256": "sha256:fcd6539fa27392fdd2ca69473466fdc5b14543fe76a7ca36a72e5592397b2a80",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "6张链接图片已缩略检查；黑白扫描不能证明原色，彩图70—72缺失；伤残军人图的工具不能证明重返战斗，型号年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\images\\99bfeac72693b92fe3b3b5b5db92e0619ad96aa1b4244aad085289cecd1e6b48.jpg",
+      "raw_sha256": "sha256:4769284c020077afc0ceaf0b1bbee873cdd1da553f7da879b508b608b6bd9d61",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "6张链接图片已缩略检查；黑白扫描不能证明原色，彩图70—72缺失；伤残军人图的工具不能证明重返战斗，型号年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\images\\f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+      "raw_sha256": "sha256:a957316836b196520876e3abd9aa04f98382887b3fc82ce0aaff1ff557322ed6",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "6张链接图片已缩略检查；黑白扫描不能证明原色，彩图70—72缺失；伤残军人图的工具不能证明重返战斗，型号年代未外核。"
+    },
+    {
+      "source_file": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md",
+      "image_path": "E:\\文献库\\02-识别结果\\世界设计史I_章节切分\\第19章第一次世界大战\\images\\a4ed246795f24facf571a6a3b28e6eb22c5a43d007c6960e5113cd3ffd8c0818.jpg",
+      "raw_sha256": "sha256:5e3a0b7aa9887bb4bd597da65295db61a2c052c0dba9ac47ac900d24eb40d81a",
+      "review_status": "viewed_contact_sheet",
+      "boundary": "6张链接图片已缩略检查；黑白扫描不能证明原色，彩图70—72缺失；伤残军人图的工具不能证明重返战斗，型号年代未外核。"
+    }
+  ]
+}
