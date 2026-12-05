@@ -505,18 +505,18 @@
     ]
   },
   "candidate_counts": {
-    "total": 4821,
-    "pending": 4758,
-    "applied": 25,
+    "total": 4834,
+    "pending": 4723,
+    "applied": 33,
     "blocked": 32,
     "deferred": 3,
-    "duplicate_skipped": 3
+    "duplicate_skipped": 43
   },
   "output_hashes": {
     "source-map.jsonl": "sha256:9f0c5c2d424927b87ced409e90fbd4816e83930235d0c5db014978ac5635ea7b",
     "semantic-units.jsonl": "sha256:22c3aac0f78741f39cab94ceb781ebce3d6111b9059b2f062b8ce0b1102b7142",
-    "summary.md": "sha256:ecfef540a9dbd0b7ce24ceea9af923b6d77682f22d021a30034dc517abf6fdad",
-    "candidate-ledger.jsonl": "sha256:60db5f9a8383ee16ab1f6edee0bedd92d8e15139e6790382c70316e9fe61b2c3"
+    "summary.md": "sha256:b0b7125d09296321e8ea55495717bd3a722c0bfb30be7d5cde3cb756ef0aa141",
+    "candidate-ledger.jsonl": "sha256:70eda793264d049b4ed8033fddac2799062695d96901ff68f8f93caea6ed8d77"
   },
   "unresolved": [
     "24份全文已读；附文及第1—19章共682块完成候选审查；待全包语义验收与类型化写回。",

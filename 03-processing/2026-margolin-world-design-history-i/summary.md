@@ -539,4 +539,44 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 - graph：70 节点、7 条边、56 孤立、dangling 0、unresolved 2（`evt-0002` 赫梯人/埃及人）
 - 孤立率 80%；按用户裁决只作运行信号，不作硬验收线。
 
-累计4821候选：pending 4758、duplicate_skipped 3、deferred 3、blocked 32、applied 25。
+累计4834候选：pending 4723、duplicate_skipped 43、deferred 3、blocked 32、applied 33。
+
+
+## 2026-12-05 重叠候选与 relation 候选批次
+
+### 重叠候选（48 项，指向既有 48 卡）
+
+- 40 项与既有卡同源同位（locator 重叠）：`duplicate_skipped`，不重复写回。
+- 8 项带新出处：`applied`，写入目标卡 `provenance`：
+  - `cand-wdhi-0116` → `trm-0016`（个人附记行 43-50）
+  - `cand-wdhi-0357` → `trm-0018`（图 2.07 图注）
+  - `cand-wdhi-0551` → `trm-0005`（full3 行 51-60）
+  - `cand-wdhi-0766` / `0828` / `1490` → `trm-0027`（full5 行 25-30、89-103；full7 行 317-324）
+  - `cand-wdhi-0769` / `0829` → `trm-0012`（full5 行 79-88、104-118）
+
+### relation 候选（13 项）
+
+- 全部 `candidate_type=relation`，`decision.status=approved`，`state=pending`；`relation_type` 均属 `relation-types.yml`，`evidence_ref` 指向源行，端点均为既有卡。
+- 清单：
+  - `per-0002 influenced_by per-0001`（full1 行 65）
+  - `trm-0031 associated_person per-0003`（full2 行 121）
+  - `trm-0028 associated_person per-0004` / `per-0006`（full2 行 58）
+  - `trm-0033 associated_person per-0004`（full2 行 58）
+  - `trm-0001 associated_person per-0009`（full1 行 37）
+  - `trm-0032 contains trm-0004`（full2 行 97）
+  - `trm-0005 successor_of trm-0017`（full2 行 80）
+  - `trm-0003 variant_of trm-0029`（full2 行 54）
+  - `trm-0028 exemplified_by trm-0033`（full2 行 58）
+  - `trm-0022 derived_from trm-0021`（full2 行 146）
+  - `trm-0024 successor_of trm-0023`（full2 行 109）
+  - `trm-0023 derived_from trm-0020`（full2 行 109）
+- 未 apply：字段契约与 `body-template.md` 没有 `relations` 字段，库内无 relation writer / `relation-index.yml`；13 项通过 `agent_guard check --action apply`，等待 relation apply 入口授权。
+
+### 门禁
+
+- processing：PASS（ok=18, warn=0, error=0）
+- body：PASS（70 卡；4 个既有 WARN，0 FAIL）
+- guard apply：21/21 ALLOW（8 evidence + 13 relation）
+- graph：70 节点、7 条边、56 孤立、dangling 0、unresolved 2
+
+累计4834候选：pending 4723、duplicate_skipped 43、deferred 3、blocked 32、applied 33。
