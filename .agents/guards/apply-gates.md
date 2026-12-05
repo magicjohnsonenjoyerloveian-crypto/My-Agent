@@ -25,6 +25,8 @@
 4. 不得将术语直接写成 claim。
 5. 单一来源支持的 claim 不得标记为 consensus `定论`。
 
+> 操作注记（changeset AK，2026-12-05）：`source_backed_only` 摄入包中，源文无英文原文时 `statement_en` 写 `null`，并在该条 `notes` 统一注明「源文无英文原文，本项目不外部核验」。第 1 条原已允许「留空并说明」，此注记只统一写法，不改变第 5 条约束，也不得据此标 `externally_verified` 或 `verification_level: L1–L7`。字段表见 `01-intake/ingest/references/claim-registry-schema.md`。
+
 ## 三、Relation 入库 Gate
 
 写入 relation 前必须满足：

@@ -1,0 +1,15 @@
+unit_id: "ins-0080"
+label: "伊特鲁里亚工厂"
+label_alt:
+  - value: "伊特鲁里亚工厂（Etruria）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 91"
+  quote: "威治伍德在斯塔福德郡建立伊特鲁里亚工厂(Etruria），生产装饰器具并最终扩展到了全部产品。“伊特鲁里亚”一名包含了新古典主义的典故，指的是伊特拉斯坎人（Etruscans）曾定居的意大利古国。为了制作其装饰器皿的模型，他另外雇用了一批艺术模具设计师，而之后由于这些人过于散漫，于是公司决定雇佣自由职业的艺术家来完成这项工作。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及伊特鲁里亚工厂，该处原文作：“威治伍德在斯塔福德郡建立伊特鲁里亚工厂(Etruria），生产装饰器具并最终扩展到了全部产品”。 依据：行 91"
+version: 1
+evidence_status: 二次

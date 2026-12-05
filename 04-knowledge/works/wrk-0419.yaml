@@ -1,0 +1,15 @@
+unit_id: "wrk-0419"
+label: "Spoken into the Void: Collected Essays, 1897—1900"
+label_alt:
+  - value: "Spoken into the Void: Collected Essays 1897—1900（Loos，1982）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 622"
+  quote: "Loos, Adolf. Spoken into the Void: Collected Essays, 1897—1900. Cambridge, MA: MIT Press, 1982."
+  paraphrase: null
+work_kind: "文集"
+summary: "参考文献列 Loos, Adolf 的《Spoken into the Void: Collected Essays, 1897—1900》一条书目，出版项作“Cambridge, MA: MIT Press, 1982.”。 依据：行 622"
+version: 1
+evidence_status: 二次

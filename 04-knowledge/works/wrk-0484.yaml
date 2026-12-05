@@ -1,0 +1,15 @@
+unit_id: "wrk-0484"
+label: "History of Manufactures in the United States, Vol. 2, 1860—1893"
+label_alt:
+  - value: "History of Manufactures in the United States, Vol. 2（Victor S. Clark，1929）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 881"
+  quote: "Clark, Victor S. History of Manufactures in the United States, Vol. 2, 1860—1893. New York: McGraw-Hill Book Co., 1929."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Clark, Victor S 的《History of Manufactures in the United States, Vol. 2, 1860—1893》一条书目，出版项作“New York: McGraw-Hill Book Co., 1929.”。书名在源文因“Vol. 2”中的句点被自动切分截断，本卡取完整卷次与年限。依据：行 881"
+version: 1
+evidence_status: 二次

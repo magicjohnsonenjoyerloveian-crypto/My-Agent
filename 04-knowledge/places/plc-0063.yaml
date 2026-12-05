@@ -1,0 +1,19 @@
+unit_id: "plc-0063"
+label: "慕拉诺"
+label_alt:
+  - value: "慕拉诺（Murano）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 77"
+  quote: "除了家具设计以外，意大利在玻璃物品的设计和生产上也相当出众。慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心。"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 79"
+  quote: "到16世纪末，在慕拉诺的七千多人口中，几乎有半数人都参与到了玻璃品制作中。最初，阿拉伯玻璃器皿影响力很大，但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样；形体轻盈、色彩应用生动、装饰内容相当丰富，如花、海马、龙等。"
+  paraphrase: null
+place_kind: "区域"
+summary: "源文述及慕拉诺，该处原文作：“慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心”。 另见行 79。 依据：行 77"
+version: 1
+evidence_status: 二次

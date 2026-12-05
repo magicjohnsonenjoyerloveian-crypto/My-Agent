@@ -1,0 +1,277 @@
+====== cand-wdhi-0204 | 奥杜韦峡谷
+  [exact] full1.md:37 MATCH=['奥杜韦峡谷']
+====== cand-wdhi-0209 | 圣阿舍利
+  [exact] full1.md:41 MATCH=['圣阿舍利']
+====== cand-wdhi-0210 | 玛卡龚杜雷
+  [exact] full1.md:49 MATCH=['玛卡龚杜雷']
+  [CAP] 02-sources/full1/full1.md:49 MATCH=['玛卡龚杜雷'] ~~ 图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。
+  [CAP] 02-sources/full1/full1.md:53 MATCH=[] ~~ 图1.02：阿舍利手斧，公元前500,000至公元前300,000年间。
+  [CAP] 02-sources/full1/full1.md:56 MATCH=[] ~~ 图1.03：奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。
+====== cand-wdhi-0215 | 奥瑞纳克
+  [exact] full1.md:61 MATCH=['奥瑞纳克']
+  [CAP] 02-sources/full1/full1.md:53 MATCH=[] ~~ 图1.02：阿舍利手斧，公元前500,000至公元前300,000年间。
+  [CAP] 02-sources/full1/full1.md:56 MATCH=[] ~~ 图1.03：奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。
+====== cand-wdhi-0230 | 中央邦礼堂洞穴
+  [exact] full1.md:87 MATCH=['中央邦礼堂洞穴']
+====== cand-wdhi-0231 | 欧莱里
+  [exact] full1.md:87 MATCH=['欧莱里']
+====== cand-wdhi-0232 | 阿纳姆地
+  [exact] full1.md:87 MATCH=['阿纳姆地']
+====== cand-wdhi-0233 | 瓦隆蓬达尔克
+  [exact] full1.md:89 MATCH=['瓦隆蓬达尔克']
+====== cand-wdhi-0234 | 佩什摩尔
+  [exact] full1.md:89 MATCH=['佩什摩尔']
+====== cand-wdhi-0235 | 拉斯科
+  [exact] full1.md:89 MATCH=['拉斯科']
+  [exact] full1.md:99 MATCH=['拉斯科']
+====== cand-wdhi-0236 | 哥姆洞穴
+  [exact] full1.md:89 MATCH=['哥姆洞穴']
+====== cand-wdhi-0237 | 阿尔塔米拉
+  [exact] full1.md:89 MATCH=['阿尔塔米拉']
+  [exact] full1.md:99 MATCH=['阿尔塔米拉']
+====== cand-wdhi-0238 | 卡斯蒂约
+  [exact] full1.md:89 MATCH=['卡斯蒂约']
+====== cand-wdhi-0239 | 阿杰尔高原
+  [exact] full1.md:99 MATCH=['阿杰尔高原']
+====== cand-wdhi-0278 | 西顿
+  [exact] full2.md:76 MATCH=['西顿']
+  [CAP] 02-sources/full2/full2.md:84 MATCH=[] ~~ 图2.05：雅典三排桨座战船，浅浮雕，希腊，公元前400年。
+====== cand-wdhi-0279 | 泰尔
+  [exact] full2.md:76 MATCH=['泰尔']
+  [CAP] 02-sources/full2/full2.md:84 MATCH=[] ~~ 图2.05：雅典三排桨座战船，浅浮雕，希腊，公元前400年。
+====== cand-wdhi-0331 | 卡马瑞斯洞穴
+====== cand-wdhi-0336 | 昌胡达罗
+  [exact] full2.md:152 MATCH=['昌胡达罗']
+  [CAP] 02-sources/full2/full2.md:157 MATCH=[] ~~ 图 2.08：印度河流域印模，摩亨佐达罗，印度河流域文明，公元前 2500—公元前 1700 年。
+====== cand-wdhi-0368 | 姜寨
+  [exact] full2.md:174 MATCH=['姜寨']
+====== cand-wdhi-0394 | 北威尔士
+  [exact] full2.md:232 MATCH=['北威尔士']
+====== cand-wdhi-0395 | 埃斯勒姆
+  [exact] full2.md:232 MATCH=['埃斯勒姆']
+====== cand-wdhi-0474 | 锡拉库扎
+  [exact] full3.md:76 MATCH=['锡拉库扎']
+  [CAP] 02-sources/full3/full3.md:69 MATCH=[] ~~ 图 3.04：查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年。
+====== cand-wdhi-0475 | 雷焦
+  [exact] full3.md:76 MATCH=['雷焦']
+  [CAP] 02-sources/full3/full3.md:69 MATCH=[] ~~ 图 3.04：查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年。
+====== cand-wdhi-0482 | 赫库兰尼姆
+  [exact] full3.md:96 MATCH=['赫库兰尼姆']
+  [exact] full3.md:116 MATCH=['赫库兰尼姆']
+====== cand-wdhi-0483 | 庞贝
+  [exact] full3.md:96 MATCH=['庞贝']
+  [exact] full3.md:100 MATCH=['庞贝']
+  [exact] full3.md:116 MATCH=['庞贝']
+====== cand-wdhi-0493 | 哈尔斯塔特遗址
+====== cand-wdhi-0497 | 希默兰半岛
+  [exact] full3.md:122 MATCH=['希默兰半岛']
+====== cand-wdhi-0500 | 拜占庭城／君士坦丁堡
+====== cand-wdhi-0636 | 库法（Kufa）
+  [stripped] full4.md:142 MATCH=['库法']
+  [stripped] full4.md:157 MATCH=['库法']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:149 MATCH=[] ~~ 图 4.07：卡洛林王朝手抄本细节，11 世纪。版权信息：PRISMA ARCHIVO/Alamy
+====== cand-wdhi-0647 | 赫拉特（Herat）
+  [stripped] full4.md:146 MATCH=['赫拉特']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:149 MATCH=[] ~~ 图 4.07：卡洛林王朝手抄本细节，11 世纪。版权信息：PRISMA ARCHIVO/Alamy
+====== cand-wdhi-0659 | 佛罗伦萨
+  [exact] full4.md:167 MATCH=['佛罗伦萨']
+====== cand-wdhi-0660 | 法恩扎（Faenza）
+  [exact] full4.md:167 MATCH=['法恩扎（Faenza）', '法恩扎', 'Faenza']
+  [stripped] full4.md:167 MATCH=['法恩扎（Faenza）', '法恩扎', 'Faenza']
+====== cand-wdhi-0661 | 巴勒莫（Palermo）
+  [exact] full4.md:167 MATCH=['巴勒莫（Palermo）', '巴勒莫', 'Palermo']
+  [stripped] full4.md:167 MATCH=['巴勒莫（Palermo）', '巴勒莫', 'Palermo']
+====== cand-wdhi-0703 | 景德镇
+  [exact] full5.md:28 MATCH=['景德镇']
+====== cand-wdhi-0712 | 汴梁／开封
+====== cand-wdhi-0713 | 临安／杭州
+====== cand-wdhi-0736 | 泉州
+  [exact] full5.md:65 MATCH=['泉州']
+====== cand-wdhi-0737 | 广州
+  [exact] full5.md:65 MATCH=['广州']
+====== cand-wdhi-0738 | 厦门
+  [exact] full5.md:65 MATCH=['厦门']
+====== cand-wdhi-0774 | 平安京／京都
+====== cand-wdhi-0780 | 镰仓
+  [exact] full5.md:105 MATCH=['镰仓']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:108 MATCH=[] ~~ 图 5.06:尾形月耕，“工匠宗近在日本神道教神灵的帮助下锻造‘Ko-Kitsune’(小狐狸)刀”，雕版印刷，1887年。版权信息：Victoria and Albert Museum， London
+====== cand-wdhi-0802 | 克久拉霍（Khajuraho）
+  [exact] full5.md:124 MATCH=['克久拉霍（Khajuraho）', '克久拉霍', 'Khajuraho']
+  [stripped] full5.md:124 MATCH=['克久拉霍（Khajuraho）', '克久拉霍', 'Khajuraho']
+====== cand-wdhi-0817 | 瓦拉纳西（Varanasi）
+  [stripped] full5.md:143 MATCH=['瓦拉纳西', 'Varanasi']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:143 MATCH=['瓦拉纳西', 'Varanasi'] ~~ 图 5.07：在北方邦城市瓦拉纳西（Varanasi)附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪。版权信息：Robert Preston Photography/Alamy
+====== cand-wdhi-0833 | 伊博乌科渥（Igbo-Ukwu）
+  [exact] full5.md:149 MATCH=['伊博乌科渥（Igbo-Ukwu）', '伊博乌科渥', 'Igbo-Ukwu']
+  [stripped] full5.md:149 MATCH=['伊博乌科渥（Igbo-Ukwu）', '伊博乌科渥', 'Igbo-Ukwu']
+  [stripped] full5.md:152 MATCH=['伊博乌科渥']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:143 MATCH=[] ~~ 图 5.07：在北方邦城市瓦拉纳西（Varanasi)附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪。版权信息：Robert Preston Photography/Alamy
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:152 MATCH=['伊博乌科渥'] ~~ 图5.08：脱蜡铸造的青铜器皿，伊博乌科渥，尼日利亚东部，9世纪。版权信息：Heritage Image Partnership Ltd/Alamy
+====== cand-wdhi-0841 | 麦罗埃（Meroë）
+  [exact] full5.md:154 MATCH=['麦罗埃（Meroë）', '麦罗埃', 'Meroë']
+  [stripped] full5.md:154 MATCH=['麦罗埃（Meroë）', '麦罗埃', 'Meroë']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:143 MATCH=[] ~~ 图 5.07：在北方邦城市瓦拉纳西（Varanasi)附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪。版权信息：Robert Preston Photography/Alamy
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:152 MATCH=[] ~~ 图5.08：脱蜡铸造的青铜器皿，伊博乌科渥，尼日利亚东部，9世纪。版权信息：Heritage Image Partnership Ltd/Alamy
+====== cand-wdhi-0845 | 凯鲁万（Kairouan）
+  [exact] full5.md:160 MATCH=['凯鲁万（Kairouan）', '凯鲁万', 'Kairouan']
+  [stripped] full5.md:160 MATCH=['凯鲁万（Kairouan）', '凯鲁万', 'Kairouan']
+====== cand-wdhi-0846 | 马格利布（Maghreb）
+  [exact] full5.md:164 MATCH=['马格利布（Maghreb）', '马格利布', 'Maghreb']
+  [stripped] full5.md:164 MATCH=['马格利布（Maghreb）', '马格利布', 'Maghreb']
+====== cand-wdhi-0850 | 昆比撒勒城（Kumbi Saleh）
+  [exact] full5.md:166 MATCH=['昆比撒勒城（Kumbi Saleh）', '昆比撒勒城', 'Kumbi Saleh']
+  [stripped] full5.md:166 MATCH=['昆比撒勒城（Kumbi Saleh）', '昆比撒勒城', 'Kumbi Saleh']
+====== cand-wdhi-0854 | 夸祖鲁－纳塔尔（KwaZulu-Natal）
+  [wide] full5.md:172 MATCH=['KwaZulu-Natal']
+====== cand-wdhi-0861 | 瓦哈卡山谷（Oaxaca）
+  [wide] full5.md:176 MATCH=['Oaxaca']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:181 MATCH=[] ~~ 图 5.09：瓮棺，萨巴特克，瓦哈卡，约2世纪。版权信息：Wellcome Library, London
+====== cand-wdhi-0862 | 阿尔班山（Albán）
+  [stripped] full5.md:176 MATCH=['阿尔班山', 'Albán']
+  [stripped] full5.md:178 MATCH=['阿尔班山']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:181 MATCH=[] ~~ 图 5.09：瓮棺，萨巴特克，瓦哈卡，约2世纪。版权信息：Wellcome Library, London
+====== cand-wdhi-0863 | 特奥蒂瓦坎（Teotihuacán）
+  [stripped] full5.md:13 MATCH=['特奥蒂瓦坎', 'Teotihuacán']
+  [stripped] full5.md:178 MATCH=['特奥蒂瓦坎', 'Teotihuacán']
+  [stripped] full5.md:183 MATCH=['特奥蒂瓦坎']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:181 MATCH=[] ~~ 图 5.09：瓮棺，萨巴特克，瓦哈卡，约2世纪。版权信息：Wellcome Library, London
+====== cand-wdhi-0951 | 慕拉诺（Murano）
+  [exact] full6.md:77 MATCH=['慕拉诺（Murano）', '慕拉诺', 'Murano']
+  [stripped] full6.md:77 MATCH=['慕拉诺（Murano）', '慕拉诺', 'Murano']
+  [stripped] full6.md:79 MATCH=['慕拉诺']
+====== cand-wdhi-0968 | 果阿（Goa）
+  [stripped] full6.md:93 MATCH=['果阿', 'Goa']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:87 MATCH=[] ~~ 图6.02：李奥纳多·达·芬奇，飞机螺旋桨手绘草图，1489年。版权信息：Dennis Hallinan/Alamy
+====== cand-wdhi-1027 | 美因茨（Mainz）
+  [exact] full6.md:167 MATCH=['美因茨（Mainz）', '美因茨', 'Mainz']
+  [stripped] full6.md:167 MATCH=['美因茨（Mainz）', '美因茨', 'Mainz']
+  [stripped] full6.md:183 MATCH=['美因茨']
+  [stripped] full6.md:191 MATCH=['美因茨']
+====== cand-wdhi-1097 | 苏比亚克（Subiaco）
+  [stripped] full6.md:291 MATCH=['苏比亚克', 'Subiaco']
+  [stripped] full6.md:295 MATCH=['苏比亚克']
+====== cand-wdhi-1238 | 伊兹尼克（Iznik）
+  [exact] full6.md:494 MATCH=['伊兹尼克（Iznik）', '伊兹尼克', 'Iznik']
+  [stripped] full6.md:492 MATCH=['伊兹尼克']
+  [stripped] full6.md:494 MATCH=['伊兹尼克（Iznik）', '伊兹尼克', 'Iznik']
+  [stripped] full6.md:497 MATCH=['伊兹尼克']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:497 MATCH=['伊兹尼克'] ~~ 图6.14：伊兹尼克瓷碗，土耳其，16世纪。版权信息：De Agostini/Getty Images
+====== cand-wdhi-1253 | 金角湾（Golden Horn）
+  [exact] full6.md:518 MATCH=['金角湾（Golden Horn）', '金角湾', 'Golden Horn']
+  [stripped] full6.md:518 MATCH=['金角湾（Golden Horn）', '金角湾', 'Golden Horn']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:521 MATCH=[] ~~ 图 6.16：地中海轻帆船，君士坦丁堡，1877。版权信息：Alamy
+====== cand-wdhi-1254 | 博斯普鲁斯海峡（Bosporus Strait）
+  [stripped] full6.md:518 MATCH=['博斯普鲁斯海峡', 'Bosporus Strait']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:521 MATCH=[] ~~ 图 6.16：地中海轻帆船，君士坦丁堡，1877。版权信息：Alamy
+====== cand-wdhi-1340 | 库马西（Kumasi）
+  [exact] full7.md:27 MATCH=['库马西（Kumasi）', '库马西', 'Kumasi']
+  [stripped] full7.md:27 MATCH=['库马西（Kumasi）', '库马西', 'Kumasi']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:22 MATCH=[] ~~ 图7.01：阿桑特砝码，加纳，18至19世纪晚期。
+====== cand-wdhi-1348 | 特诺奇提特兰（Tenochtitlan）
+  [stripped] full7.md:41 MATCH=['特诺奇提特兰', 'Tenochtitlan']
+  [stripped] full7.md:47 MATCH=['特诺奇提特兰']
+  [stripped] full7.md:89 MATCH=['特诺奇提特兰']
+====== cand-wdhi-1349 | 库斯科（Cuzco）
+  [stripped] full7.md:43 MATCH=['库斯科', 'Cuzco']
+====== cand-wdhi-1406 | 詹姆斯敦（Jamestown）
+  [stripped] full7.md:131 MATCH=['詹姆斯敦', 'Jamestown']
+====== cand-wdhi-1408 | 洛亚诺克岛（Roanoke Island）
+  [stripped] full7.md:131 MATCH=['洛亚诺克岛']
+====== cand-wdhi-1457 | 阿格拉（Agra）
+  [stripped] full7.md:283 MATCH=['阿格拉', 'Agra']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:283 MATCH=['阿格拉', 'Agra'] ~~ 图 7.14：泰姬陵，印度北方邦阿格拉（Agra)，1632—1653年。版权信息：David Cherepuschak/Alamy
+====== cand-wdhi-1463 | 科罗曼德海岸（Coromandel）
+  [wide] full7.md:287 MATCH=['Coromandel']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:290 MATCH=[] ~~ 图7.15：置于桌子上的橱柜，黑檀木，内嵌象牙与微砌马赛克，古吉拉特邦，16世纪晚期/17世纪早期。版权信息： Victoria and Albert Museum， London
+====== cand-wdhi-1464 | 古吉拉特（Gujerat）
+  [stripped] full7.md:290 MATCH=['古吉拉特']
+  [stripped] full7.md:296 MATCH=['古吉拉特', 'Gujerat']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:290 MATCH=['古吉拉特'] ~~ 图7.15：置于桌子上的橱柜，黑檀木，内嵌象牙与微砌马赛克，古吉拉特邦，16世纪晚期/17世纪早期。版权信息： Victoria and Albert Museum， London
+====== cand-wdhi-1469 | 苏拉特（Surat）
+  [exact] full7.md:296 MATCH=['苏拉特（Surat）', '苏拉特', 'Surat']
+  [stripped] full7.md:296 MATCH=['苏拉特（Surat）', '苏拉特', 'Surat']
+  [stripped] full7.md:298 MATCH=['苏拉特']
+====== cand-wdhi-1471 | 卡利卡特
+  [exact] full7.md:298 MATCH=['卡利卡特']
+====== cand-wdhi-1499 | 银座（Ginza）
+  [stripped] full7.md:336 MATCH=['银座', 'Ginza']
+====== cand-wdhi-1509 | 大城府（Ayutthaya）
+  [exact] full7.md:342 MATCH=['大城府（Ayutthaya）', '大城府', 'Ayutthaya']
+  [stripped] full7.md:342 MATCH=['大城府（Ayutthaya）', '大城府', 'Ayutthaya']
+====== cand-wdhi-1520 | 濑户（Seto）
+  [exact] full7.md:354 MATCH=['濑户（Seto）', '濑户', 'Seto']
+  [stripped] full7.md:354 MATCH=['濑户（Seto）', '濑户', 'Seto']
+====== cand-wdhi-1533 | 长崎（Nagasaki）
+  [exact] full7.md:368 MATCH=['长崎（Nagasaki）', '长崎', 'Nagasaki']
+  [stripped] full7.md:368 MATCH=['长崎（Nagasaki）', '长崎', 'Nagasaki']
+====== cand-wdhi-1606 | 煤溪谷（Coalbrookdale）
+  [exact] full8.md:7 MATCH=['煤溪谷（Coalbrookdale）', '煤溪谷', 'Coalbrookdale']
+  [stripped] full8.md:7 MATCH=['煤溪谷（Coalbrookdale）', '煤溪谷', 'Coalbrookdale']
+  [stripped] full8.md:28 MATCH=['煤溪谷']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:10 MATCH=[] ~~ 图 8.01：珍妮纺纱机，1764 年。
+====== cand-wdhi-1672 | 伯明翰（Birmingham）
+  [stripped] full8.md:69 MATCH=['伯明翰', 'Birmingham']
+  [stripped] full8.md:71 MATCH=['伯明翰']
+  [stripped] full8.md:109 MATCH=['伯明翰']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:78 MATCH=[] ~~ 图8.05：马修·博尔顿与约翰·福瑟吉尔，萤石镀金广口水壶，约1772 年。
+====== cand-wdhi-1676 | 德比郡（Derbyshire）
+  [stripped] full8.md:75 MATCH=['德比郡']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:78 MATCH=[] ~~ 图8.05：马修·博尔顿与约翰·福瑟吉尔，萤石镀金广口水壶，约1772 年。
+====== cand-wdhi-1682 | 斯塔福德郡（Staffordshire）
+  [exact] full8.md:69 MATCH=['斯塔福德郡（Staffordshire）', '斯塔福德郡', 'Staffordshire']
+  [stripped] full8.md:69 MATCH=['斯塔福德郡（Staffordshire）', '斯塔福德郡', 'Staffordshire']
+  [stripped] full8.md:83 MATCH=['斯塔福德郡']
+  [stripped] full8.md:91 MATCH=['斯塔福德郡']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:78 MATCH=[] ~~ 图8.05：马修·博尔顿与约翰·福瑟吉尔，萤石镀金广口水壶，约1772 年。
+====== cand-wdhi-1863 | 维也纳
+  [exact] full8.md:479 MATCH=['维也纳']
+====== cand-wdhi-1893 | 图拉（Tula）
+  [stripped] full8.md:509 MATCH=['图拉', 'Tula']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:509 MATCH=['图拉', 'Tula'] ~~ 图 8.19：黄铜俄式水壶，图拉(Tula)泛京（Vankin)工厂，19 世纪下半叶。
+====== cand-wdhi-1897 | 克拉科夫（Cracow）
+  [exact] full8.md:515 MATCH=['克拉科夫（Cracow）', '克拉科夫', 'Cracow']
+  [stripped] full8.md:515 MATCH=['克拉科夫（Cracow）', '克拉科夫', 'Cracow']
+====== cand-wdhi-1898 | 布拉格（Prague）
+  [exact] full8.md:515 MATCH=['布拉格（Prague）', '布拉格', 'Prague']
+  [stripped] full8.md:515 MATCH=['布拉格（Prague）', '布拉格', 'Prague']
+====== cand-wdhi-1899 | 莫斯科（Moscow）
+  [stripped] full8.md:515 MATCH=['莫斯科']
+  [stripped] full8.md:517 MATCH=['莫斯科', 'Moscow']
+====== cand-wdhi-2074 | 海德公园（Hyde Park）
+  [exact] full9.md:70 MATCH=['海德公园（Hyde Park）', '海德公园', 'Hyde Park']
+  [stripped] full9.md:70 MATCH=['海德公园（Hyde Park）', '海德公园', 'Hyde Park']
+====== cand-wdhi-2085 | 南肯辛顿（South Kensington）
+  [stripped] full9.md:82 MATCH=['南肯辛顿']
+  [stripped] full9.md:90 MATCH=['南肯辛顿']
+  [stripped] full9.md:252 MATCH=['南肯辛顿', 'South Kensington']
+====== cand-wdhi-2253 | 莫顿修道院工场（Merton Abbey）
+====== cand-wdhi-2355 | 奇平坎普登（Chipping Campden）
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:199 MATCH=[] ~~ 图10.08：查尔斯·罗伯特·阿什比，银碗和带玛瑙石头的黄油刀，1901。版权信息：INTERFOTO/Alamy
+====== cand-wdhi-2356 | 科茨沃尔德（Cotswolds）
+  [exact] full10.md:196 MATCH=['科茨沃尔德（Cotswolds）', '科茨沃尔德', 'Cotswolds']
+  [stripped] full10.md:196 MATCH=['科茨沃尔德（Cotswolds）', '科茨沃尔德', 'Cotswolds']
+  [stripped] full10.md:203 MATCH=['科茨沃尔德']
+  [stripped] full10.md:333 MATCH=['科茨沃尔德', 'Cotswolds']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:199 MATCH=[] ~~ 图10.08：查尔斯·罗伯特·阿什比，银碗和带玛瑙石头的黄油刀，1901。版权信息：INTERFOTO/Alamy
+====== cand-wdhi-2571 | 勒克勒佐（Le Creusot）
+  [wide] full11.md:38 MATCH=['Le Creusot']
+  [wide] full11.md:48 MATCH=['Le Creusot']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:34 MATCH=[] ~~ 图 11.02：古斯塔夫·埃菲尔，埃菲尔铁塔，1889年。版权信息：Library of Congress, LC-USZC2-3710
+====== cand-wdhi-2690 | 维也纳环城大道（Ringstrasse语境）
+  [wide] full12.md:359 MATCH=['维也纳环城大道']
+====== cand-wdhi-3306 | 大急流城（Grand Rapids）
+  [stripped] full13.md:169 MATCH=['大急流城', 'Grand Rapids']
+  [stripped] full13.md:171 MATCH=['大急流城']
+  [stripped] full13.md:173 MATCH=['大急流城']
+  [stripped] full13.md:175 MATCH=['大急流城']
+====== cand-wdhi-4480 | 圣塞维林教堂
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md:79 MATCH=[] ~~ 图18.05：巴布罗·毕加索，《苏士酒的酒瓶》，1912年。版权信息：© SuperStock/SuperStock.© Succession Picasso/DACS, London 2014
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md:85 MATCH=[] ~~ 图18.06：索尼娅·德拉奈-特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913年。版权信息：The Wolfsonian - Florida International University,Miami Beach, Florida, The Mitchell Wolfso
+====== cand-wdhi-4601 | 萨克维尔画廊
+  [exact] full18.md:365 MATCH=['萨克维尔画廊']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md:374 MATCH=[] ~~ 图18.18：珀西·温德姆·刘易斯，《爆炸》的页面，1915年。版权信息：Private Collection/© The Wyndham Lewis MemorialTrust/The Bridgeman Art Library
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md:381 MATCH=[] ~~ 图18.19：珀西·温德姆·刘易斯，《爆炸》，第2期，封面，1915年。
+====== cand-wdhi-4625 | 克里美术馆
+  [exact] full18.md:409 MATCH=['克里美术馆']
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md:399 MATCH=[] ~~ 图18.20：特里斯坦·扎拉，《达达》，第3期，封面，1918年。版权信息：Charles Deering McCormickLibrary of Special Collections,Northwestern University
+  [CAP] 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md:403 MATCH=[] ~~ 图18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面，《安替比林先生的第一次天体冒险》，1916年。

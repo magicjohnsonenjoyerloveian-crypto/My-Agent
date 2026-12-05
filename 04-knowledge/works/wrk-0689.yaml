@@ -1,0 +1,15 @@
+unit_id: "wrk-0689"
+label: "African Economic History: Internal Development and External Dependency"
+label_alt:
+  - value: "African Economic History: Internal Development and External Dependency（Ralph Austen，1987）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 293"
+  quote: "Austen, Ralph. African Economic History: Internal Development and External Dependency. London: James Currey; and Portsmouth, NH: Heinemann, 1987."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Austen, Ralph 的《African Economic History: Internal Development and External Dependency》一条书目，出版项作“London: James Currey; and Portsmouth, NH: Heinemann, 1987.”。 依据：行 293"
+version: 1
+evidence_status: 二次

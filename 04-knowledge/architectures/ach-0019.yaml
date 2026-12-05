@@ -1,0 +1,27 @@
+unit_id: "ach-0019"
+label: "克里夫顿吊桥"
+label_alt:
+  - value: "Cliffton Suspension Bridge"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 44"
+  quote: "发明家和工程师很少在技术产品上体现出流行设计元素，而布鲁内尔设计的克里夫顿吊桥(Cliffton Suspension Bridge)是一个特例，其塔楼的灵感来源于埃及纪念性建筑。但是，为消费市场生产物件的工匠都非常注重专业的设计，其产品基本都建立在风格潮流的基础上。这一点在家具业中尤为突出。当时的家具生产中心是伦敦，这里不仅是英国风格的中心，也是进口原材料、出口成品的主要港口。行会的地位在18世纪逐步衰落，家具工坊开始有能力推行自己的专业标准和培训项目。培训方式大体上沿用了早期行会的“师傅一熟练工人一学徒”模式，但是职位的提拔权力从专业组织转移到了公司老板手中。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「克里夫顿」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "交通"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及克里夫顿吊桥，该处原文作：“而布鲁内尔设计的克里夫顿吊桥(Cliffton Suspension Bridge)是一个特例，其塔楼的灵感来源于埃及纪念性建筑”。源文称布鲁内尔设计的这座吊桥塔楼灵感来自埃及纪念性建筑。 依据：行 44"
+version: 1
+evidence_status: 二次

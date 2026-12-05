@@ -1,0 +1,15 @@
+unit_id: "ins-0223"
+label: "科普蓝和戴公司"
+label_alt:
+  - value: "Copeland & Day"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 701"
+  quote: "在英国，工艺美术运动的印刷所在挑战该国印刷品质的平庸，同样，在美国，受到工艺美术运动影响的小型印刷所对于美国的印刷业也产生了同样的作用。那些小型的文学作品印刷公司在作家的选择上，在书籍的外观上都鹤立鸡群，如波士顿的科普蓝和戴公司（Copeland & Day）、芝加哥的斯通和金博尔公司（Stone & Kimball)以及韦和威廉姆斯公司（Way & Williams)。科普蓝和戴公司在美国分销《黄面志》（TheYellow Book)以及配有奥博利·比亚兹莱(AubreyBeardsley）那摄人心魄的插图的奥斯卡·王尔德的《莎乐美》，促进了美国对于比亚兹莱的接纳。然而，该公司的整体设计策略却是趋于保守的。他们早期的许多书籍都是由伯特伦·格罗夫纳·古德休(Bertram Grosvenor Goodhue, 1869—1924年）依据凯姆斯科特印刷所的理念进行设计和装饰的，此人或许是莫里斯在美国最为忠心耿耿的追随者。当然，在凯姆斯科特的影响自生自灭之"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及科普蓝和戴公司，该处原文作：“那些小型的文学作品印刷公司在作家的选择上，在书籍的外观上都鹤立鸡群，如波士顿的科普蓝和戴公司（Copeland & Day）、芝加哥的斯通和金博尔公司（Stone & Kimball)以及韦和威廉姆斯公司（Way & Williams)”。 依据：行 701"
+version: 1
+evidence_status: 二次

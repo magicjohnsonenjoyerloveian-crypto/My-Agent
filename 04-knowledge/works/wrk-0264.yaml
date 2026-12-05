@@ -1,0 +1,15 @@
+unit_id: "wrk-0264"
+label: "杰弗雷·乔叟作品集"
+label_alt:
+  - value: "乔叟作品集（凯尔姆斯科特版，1896）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 269"
+  quote: "凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的《杰弗雷·乔叟作品集》(The Works ofGeofrey Chaucer)。这是一部14 世纪后期的书，其中包含了一群英国朝圣者在去坎特伯雷托马斯·贝克特圣陵(Thomas Becket in Canterbury)参观的路上所讲的一系列故事（图10.14）。这本556页的书花了四年时间才完成，有87套由伯恩-琼斯绘画的木刻插图。莫里斯为插图设计了14个大的和18个较小的框边，并为正文开始部分设计了200个首字母和单词。在对开尺寸的页面上，他使用了黑色和红色墨水。这是一件了不起的作品，莫里斯在其中非常巧妙地运用了字体排印、插图、装饰、书页设计和高质量印制。在他去世前四个月才完工，这是他给同胞们的呼唤：美不应在拥抱工业化中被忘却。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《杰弗雷·乔叟作品集》，该处原文作：“凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的《杰弗雷·乔叟作品集》(The Works ofGeofrey Chaucer)”。 依据：行 269"
+version: 1
+evidence_status: 二次

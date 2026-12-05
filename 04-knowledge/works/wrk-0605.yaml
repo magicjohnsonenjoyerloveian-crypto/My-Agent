@@ -1,0 +1,15 @@
+unit_id: "wrk-0605"
+label: "Well Made New Zealand: A Century of Trademarks"
+label_alt:
+  - value: "Well Made New Zealand: A Century of Trademarks（Richard Wolfe，1987）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 450"
+  quote: "Wolfe, Richard. Well Made New Zealand: A Century of Trademarks. Auckland: Reed Methuen, 1987."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Wolfe, Richard 的《Well Made New Zealand: A Century of Trademarks》一条书目，出版项作“Auckland: Reed Methuen, 1987.”。 依据：行 450"
+version: 1
+evidence_status: 二次

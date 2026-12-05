@@ -1,0 +1,23 @@
+unit_id: "ach-0001"
+label: "吉萨大金字塔"
+provenance:
+- citation: "02-sources/full2/full2.md"
+  locator: "行 119"
+  quote: "在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。发现的碎片包括一个镀金扶手椅，一个轿子或运输用的椅子，一个木制头靠，一张嵌入了踏足板但没有床头板的床，以及放置梳妆用品和珠宝的储物箱等。这些碎片体现了只有最富有的埃及人才能享受到的奢侈和舒适。而住在简单泥房中的穷人只拥有很少的家具，可能有固定的砖制长凳或用于挂衣服的木制墙钉。早在新石器时期建造的民居中就发现了这种固定的长凳。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「吉萨」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文未载建造年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及吉萨大金字塔，该处原文作：“在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具”。该处仅以金字塔作为赫特弗瑞丝家具的出土地点，称其为「金字塔的建造者法老基奥普斯」之墓域。 依据：行 119"
+version: 1
+evidence_status: 二次

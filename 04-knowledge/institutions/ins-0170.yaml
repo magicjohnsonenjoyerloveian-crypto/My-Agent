@@ -1,0 +1,15 @@
+unit_id: "ins-0170"
+label: "Syracuse University"
+label_alt:
+  - value: "雪城大学（Syracuse University）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 423"
+  quote: "Nicholas, Maria A. A History of Twentieth Century Greek Advertising. MA thesis, Master of Arts in Advertising Design, Syracuse University, 2000."
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及Syracuse University，该处原文作：“f Arts in Advertising Design, Syracuse University, 2000.”。 依据：行 423"
+version: 1
+evidence_status: 二次

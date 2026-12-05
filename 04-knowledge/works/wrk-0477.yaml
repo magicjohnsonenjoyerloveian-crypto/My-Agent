@@ -1,0 +1,15 @@
+unit_id: "wrk-0477"
+label: "The Unfinished Nation: A Concise History of the American People, 2nd ed"
+label_alt:
+  - value: "The Unfinished Nation（Alan Brinkley，1997第2版）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 861"
+  quote: "Brinkley, Alan. The Unfinished Nation: A Concise History of the American People, 2nd ed. New York: Alfred A. Knopf, 1997."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Brinkley, Alan 的《The Unfinished Nation: A Concise History of the American People, 2nd ed》一条书目，出版项作“New York: Alfred A. Knopf, 1997.”。 依据：行 861"
+version: 1
+evidence_status: 二次

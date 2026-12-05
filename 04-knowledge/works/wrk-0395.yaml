@@ -1,0 +1,15 @@
+unit_id: "wrk-0395"
+label: "The Flowering of Art Nouveau"
+label_alt:
+  - value: "The Flowering of Art Nouveau（Maurice Rheims，1966）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 558"
+  quote: "Rheims, Maurice. The Flowering of Art Nouveau. New York: Harry N. Abrams, 1966."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Rheims, Maurice 的《The Flowering of Art Nouveau》一条书目，出版项作“New York: Harry N. Abrams, 1966.”。 依据：行 558"
+version: 1
+evidence_status: 二次

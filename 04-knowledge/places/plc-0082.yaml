@@ -1,0 +1,15 @@
+unit_id: "plc-0082"
+label: "濑户"
+label_alt:
+  - value: "濑户（Seto）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 354"
+  quote: "在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。由于不满本国的陶瓷业，日本陶工加藤景正（Kato Shirozaemon，生卒年不详，亦称Toshiro）大约于1227年抵达中国学习陶瓷技术。数年之后，他返回日本，在濑户（Seto）成立了一间制造工厂。不久，这一地区出现了200多座窑炉，烧制了大量陶器。起初，陶器在佛教祭典中作为礼器使用以示庄重。但是，自1338年室町时代以后，濑户陶工们开始生产茶碗、盘子、茶碟、瓶子和其他满足国内消费需求的物件。其中一些刻有精细的雕饰，而另一些则有实用的装饰。濑户以及其他五个城市是日本陶艺成就最高的地方，它们一起被称为“古代日本的陶艺六都”。"
+  paraphrase: null
+place_kind: "镇"
+summary: "源文述及濑户，该处原文作：“数年之后，他返回日本，在濑户（Seto）成立了一间制造工厂”。 依据：行 354"
+version: 1
+evidence_status: 二次

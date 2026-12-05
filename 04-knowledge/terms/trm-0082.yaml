@@ -1,0 +1,15 @@
+unit_id: "trm-0082"
+label: "基里克斯"
+provenance:
+- citation: "02-sources/full3/full3.md"
+  locator: "行 26"
+  quote: "除了雕刻家，希腊文化中另一重要的视觉形象创造者是陶艺画家。他们根据常规在陶土花瓶上创作图像。这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。"
+  paraphrase: null
+- citation: "02-sources/full3/full3.md"
+  locator: "行 31"
+  quote: "图 3.01：希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。作者为画家阿玛西斯（Amasis）。  "
+  paraphrase: null
+definition: "原文称基里克斯（kylix）是一种颈短面宽的水杯（图3.01）；图3.01 为希腊雅典赤陶基里克斯，杯面绘马厩场景，约公元前540年，作者为画家阿玛西斯（行31）。 依据：行 26"
+term_kind: "器物名"
+version: 1
+evidence_status: 二次

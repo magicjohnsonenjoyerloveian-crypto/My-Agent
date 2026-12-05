@@ -1,0 +1,15 @@
+unit_id: "wrk-0488"
+label: "Jeuck. Catalogues and Counters: A History of Sears Roebuck and Company"
+label_alt:
+  - value: "Catalogues and Counters（Boris Emmet、John E. Jeuck，1950）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 899"
+  quote: "Emmet, Boris and John E. Jeuck. Catalogues and Counters: A History of Sears Roebuck and Company. Chicago: University of Chicago Press, 1950."
+  paraphrase: null
+work_kind: "图"
+summary: "参考文献列 Emmet, Boris and John E 的《Jeuck. Catalogues and Counters: A History of Sears Roebuck and Company》一条书目，出版项作“Chicago: University of Chicago Press, 1950.”。 依据：行 899"
+version: 1
+evidence_status: 二次

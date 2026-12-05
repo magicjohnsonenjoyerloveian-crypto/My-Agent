@@ -1,0 +1,15 @@
+unit_id: "wrk-0668"
+label: "The Eastern Way of Timekeeping: The Object and Ritual of Nargile,"
+label_alt:
+  - value: "The Eastern Way of Timekeeping: The Object and Ritual of Nargile（Sebnem Timur，2006）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 454"
+  quote: "Timur, Sebnem, \"The Eastern Way of Timekeeping: The Object and Ritual of Nargile,\""
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Timur, Sebnem 的《The Eastern Way of Timekeeping: The Object and Ritual of Nargile,》一条书目，出版项源文未完。 依据：行 454"
+version: 1
+evidence_status: 二次

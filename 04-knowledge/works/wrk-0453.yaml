@@ -1,0 +1,15 @@
+unit_id: "wrk-0453"
+label: "哈珀新月刊"
+label_alt:
+  - value: "哈珀新月刊（Harper's New Monthly Magazine）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 478"
+  quote: "19世纪末期，大型企业的多样化生产得以发展，但在多样化方面出版业早在30年代就与之不相上下了。哈珀兄弟公司（Harper&Brothers）是在1833年以书籍出版起家的，但80年代转而成为出版集团，旗下拥有一大批杂志。《哈珀新月刊》(Harper's New Monthly"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《哈珀新月刊》，该处原文作：“《哈珀新月刊》(Harper's New Monthly”。 依据：行 478"
+version: 1
+evidence_status: 二次

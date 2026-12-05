@@ -1,0 +1,15 @@
+unit_id: "wrk-0325"
+label: "索纳特产品目录"
+label_alt:
+  - value: "索耐特家具产品目录（1859及19世纪图示）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 144"
+  quote: "图11.07：曲木家具，索纳特产品目录，19世纪。版权信息：De Agostini/Getty Images  "
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《索纳特产品目录》，该处原文作：“索纳特产品目录，19世纪”。 依据：行 144"
+version: 1
+evidence_status: 二次

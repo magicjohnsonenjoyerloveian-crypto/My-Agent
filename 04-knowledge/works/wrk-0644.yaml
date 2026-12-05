@@ -1,0 +1,15 @@
+unit_id: "wrk-0644"
+label: "El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días"
+label_alt:
+  - value: "El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días（Enric Satué，1988）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 386"
+  quote: "Satué, Enric. El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días. Madrid: Alianza Editorial, 1988."
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《El Diseño Gráfico: Desde los Orígenes hasta Nuestros Días》，该处原文作：“”。 依据：行 386"
+version: 1
+evidence_status: 二次

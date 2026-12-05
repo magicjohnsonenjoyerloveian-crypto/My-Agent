@@ -1,0 +1,15 @@
+unit_id: "wrk-0489"
+label: "The Mirror Makers: A History of American Advertising and Its Creators"
+label_alt:
+  - value: "The Mirror Makers（Stephen Fox，1985）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 901"
+  quote: "Fox, Stephen. The Mirror Makers: A History of American Advertising and Its Creators. New York: Vintage Books, 1985."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Fox, Stephen 的《The Mirror Makers: A History of American Advertising and Its Creators》一条书目，出版项作“New York: Vintage Books, 1985.”。 依据：行 901"
+version: 1
+evidence_status: 二次

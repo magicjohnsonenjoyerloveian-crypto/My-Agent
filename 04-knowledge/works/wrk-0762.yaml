@@ -1,0 +1,15 @@
+unit_id: "wrk-0762"
+label: "和谐"
+label_alt:
+  - value: "《和谐》（Klänge）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 45"
+  quote: "柯克西卡曾经用木版画去表现他1908年创作的诗“睡梦中的男孩”(Die TrãumendenKnaben)(DreamingBoys)，并运用了弗洛伊德对梦的解析的理论。同时，创作木版画成为那些与“青骑士社”(The Blue Rider)有关联的艺术家们重要的表达方式。“青骑士社”是慕尼黑的一个艺术家组织，社里的核心人物是来自俄罗斯的瓦西里·康定斯基(Wassily Kandinsky,1866一1944年），他被很多学者认为是第一个画纯抽象画的人。他用木版画制成1912年出版的《青骑士年历》(Blaue Reiter Almanach)的封面以及他自己1913年出版的著作《和谐》(Klänge)的插图。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《和谐》，该处原文作：“的封面以及他自己1913年出版的著作《和谐》(Klänge)的插图”。 依据：行 45"
+version: 1
+evidence_status: 二次

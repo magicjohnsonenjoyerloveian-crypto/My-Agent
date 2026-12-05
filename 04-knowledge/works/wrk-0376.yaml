@@ -1,0 +1,15 @@
+unit_id: "wrk-0376"
+label: "Beispiele künstlerischer Schrift"
+label_alt:
+  - value: "艺术字体范例（Beispiele künstlerischer Schrift，1900第一卷）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 411"
+  quote: "克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论，他在应用艺术学校（School of AppliedArts）教授字体排印学和纹章学，霍夫曼和穆萨也曾在这里执教。凡·拉里奇想出一种正负空间的理论，使前景和背景的图画价值相等，因此表现为字母所形成的稠密纹理区域。他将自己的理论出版在一个多卷本研究专著《艺术字体范例》(Beispiele künstlerischer Schrift)之中，第一卷面世于1900年。他1905年的手稿《装饰字体指导》(Unterricht in Ornamentaler Schrift)包含他学生的很多原创字母表样本。凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显（彩图44）。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Beispiele künstlerischer Schrift》，该处原文作：“他将自己的理论出版在一个多卷本研究专著《艺术字体范例》(Beispiele künstlerischer Schrift)之中，第一卷面世于1900年”。 依据：行 411"
+version: 1
+evidence_status: 二次

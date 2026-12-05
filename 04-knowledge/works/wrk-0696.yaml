@@ -1,0 +1,15 @@
+unit_id: "wrk-0696"
+label: "Das Plakat"
+label_alt:
+  - value: "Das Plakat（1910创刊语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 13"
+  quote: "这些新技术为设计师带来更多可能性的同时也伴随着挑战，设计师的职能被重新定义。虽然自大不列颠在19世纪30年代建立设计学院以来，设计对于产品质量的重要性被广泛认可，但还没有任何一个国家把设计和新兴的机械文化完全联系起来。小公司极为看重克里斯托弗·德莱赛(Christopher Dresser）这样的设计师，而大公司则更多的依靠发明家、机械师以及工程师这样的技术人员。随着1907年德意志制造联盟的成立，德国成为世界上第一个把设计师和工艺制作者联合起来的国家。比如在平面设计中，德国认可了商业艺术在工业中的价值，并创立了诸如《海报》(Das Plakat)等杂志来推动其应用。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Das Plakat》，该处原文作：“并创立了诸如《海报》(Das Plakat)等杂志来推动其应用”。 依据：行 13"
+version: 1
+evidence_status: 二次

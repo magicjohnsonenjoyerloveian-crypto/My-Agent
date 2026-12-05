@@ -1,0 +1,16 @@
+unit_id: "wrk-0874"
+label: "白衣女郎海报"
+label_alt:
+  - value: "白衣女人海报（1871）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 230"
+  quote: "图9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871年。  "
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「白衣女郎海报」，该处原文作：“图9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871年。”。 依据：行 230"
+version: 1
+evidence_status: 二次

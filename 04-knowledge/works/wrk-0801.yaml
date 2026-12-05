@@ -1,0 +1,15 @@
+unit_id: "wrk-0801"
+label: "In Defiance of Painting: Cubism, Futurism, and the Invention of Collage"
+label_alt:
+  - value: "Poggi, In Defiance of Painting"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 467"
+  quote: "Poggi, Christine. In Defiance of Painting: Cubism, Futurism, and the Invention of Collage. New Haven and London: Yale University Press, 1992."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Poggi, Christine 的《In Defiance of Painting: Cubism, Futurism, and the Invention of Collage》一条书目，出版项作“New Haven and London: Yale University Press, 1992.”。 依据：行 467"
+version: 1
+evidence_status: 二次

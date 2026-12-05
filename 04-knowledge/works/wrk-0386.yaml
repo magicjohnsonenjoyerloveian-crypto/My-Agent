@@ -1,0 +1,15 @@
+unit_id: "wrk-0386"
+label: "Art Nouveau and Art Deco Lighting"
+label_alt:
+  - value: "Art Nouveau and Art Deco Lighting（Duncan，1978）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 540"
+  quote: "Duncan, Alastair. Art Nouveau and Art Deco Lighting. London: Thames and Hudson, 1978."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Duncan, Alastair 的《Art Nouveau and Art Deco Lighting》一条书目，出版项作“London: Thames and Hudson, 1978.”。 依据：行 540"
+version: 1
+evidence_status: 二次

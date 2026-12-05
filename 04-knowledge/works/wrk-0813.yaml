@@ -1,0 +1,15 @@
+unit_id: "wrk-0813"
+label: "Dada: Art and Anti-Art"
+label_alt:
+  - value: "Richter, Dada: Art and Anti-Art"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 495"
+  quote: "Richter, Hans. Dada: Art and Anti-Art. New York and Toronto: Oxford University Press, 1965."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Richter, Hans 的《Dada: Art and Anti-Art》一条书目，出版项作“New York and Toronto: Oxford University Press, 1965.”。 依据：行 495"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "pol-0033"
+label: "阿兹特克（Aztecs）"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 41"
+  quote: "追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。这些区域包括：起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）以及安第斯山脉的印加（Inca）。其中，玛雅最为古老，并在公元900年左右达到帝国的鼎盛时期。阿兹特克使用的语言是纳瓦特尔语（Nahuatl），它在14到16世纪统治了墨西哥中部的大部分地区。1519年，西班牙将领荷南·科尔蒂斯（HermánCortés）和他的军队乘船抵达墨西哥。1521年，在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城)沦陷之后，阿兹特克被西班牙人征服。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文未载统治主体"
+legitimation: "未载"
+jurisdiction_note: "14至16世纪统治墨西哥中部的大部分地区。"
+seat_ref: "unresolved: 源文载首都特诺奇提特兰城（Tenochtitlan），库内无 ach 卡"
+summary: "源文述及阿兹特克，该处原文作：“阿兹特克使用的语言是纳瓦特尔语（Nahuatl），它在14到16世纪统治了墨西哥中部的大部分地区”。原文载1521年首都特诺奇提特兰城沦陷后，其为西班牙人所征服。 依据：行 41"
+version: 1
+evidence_status: 二次

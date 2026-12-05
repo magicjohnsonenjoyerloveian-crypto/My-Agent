@@ -1,0 +1,15 @@
+unit_id: "wrk-0580"
+label: "Chandeliers and Billy Tea: A Catalogue of Australian Life, 1880—1940"
+label_alt:
+  - value: "Chandeliers and Billy Tea（Peter Cuffley，1984）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 396"
+  quote: "Cuffley, Peter. Chandeliers and Billy Tea: A Catalogue of Australian Life, 1880—1940. Hawthorne, Victoria: Five Mile Press, 1984."
+  paraphrase: null
+work_kind: "图"
+summary: "参考文献列 Cuffley, Peter 的《Chandeliers and Billy Tea: A Catalogue of Australian Life, 1880—1940》一条书目，出版项作“Hawthorne, Victoria: Five Mile Press, 1984.”。 依据：行 396"
+version: 1
+evidence_status: 二次

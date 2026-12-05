@@ -1,0 +1,15 @@
+unit_id: "ins-0212"
+label: "通用电气公司"
+label_alt:
+  - value: "通用电气公司（General Electric，1892）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 365"
+  quote: "发明家一直是以机械师或技工形象出现的，即便到了托马斯·爱迪生的级别也还是这样，但到了19世纪末，他们被受过高等教育的专家所取代，这些人越来越多地聚在企业的科研实验室里工作。效法伊士曼柯达公司，其他公司都纷纷建立起这样的机构。通用电气公司（General"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及通用电气公司，该处原文作：“通用电气公司（General”。 依据：行 365"
+version: 1
+evidence_status: 二次

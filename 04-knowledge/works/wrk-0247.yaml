@@ -1,0 +1,15 @@
+unit_id: "wrk-0247"
+label: "House Decoration"
+label_alt:
+  - value: "家庭装饰（House Decoration，1882演讲）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 153"
+  quote: "艺术运动的美学重要性被诗人、剧作家及散文家奥斯卡·王尔德（Oscar Wilde）最大程度地提升了，他的讲座包含了装饰艺术和服装革新的各个方面。尽管在牛津期间他在拉斯金的指导下学习，接受了他对于美和手工艺的热爱，他还是惠斯勒的崇拜者，并成为惠斯勒的“为艺术而艺术”哲学的热心代言人。在1882年于美国发表的“家庭装饰”（House Decoration）演讲中，对于如何装饰一个家，王尔德没有伊斯特列克那么明确，但他援引惠斯勒的“孔雀屋”，认为它是“自科雷乔（Correggio）在意大利那精彩的房间墙上绘画跳舞的孩子以来，为世界所知的在颜色和装饰艺术方面最好的”。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《House Decoration》，该处原文作：“在1882年于美国发表的“家庭装饰”（House Decoration）演讲中，对于如何装饰一个家，王尔德没有伊斯特列克那么明确，但他援引惠斯勒的“孔雀屋”，认为它是“自科雷乔（Correggio）在意大利那精彩的房间墙上绘画跳舞的孩子以来…”。 依据：行 153"
+version: 1
+evidence_status: 二次

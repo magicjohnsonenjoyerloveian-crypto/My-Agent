@@ -1,0 +1,15 @@
+unit_id: "wrk-0475"
+label: "The Printed Book in America"
+label_alt:
+  - value: "The Printed Book in America（Joseph Blumenthal）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 857"
+  quote: "Blumenthal, Joseph. The Printed Book in America. Hanover and London: University Press of New England, 1989(c. 1977)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Blumenthal, Joseph 的《The Printed Book in America》一条书目，出版项作“Hanover and London: University Press of New England, 1989(c. 1977).”。 依据：行 857"
+version: 1
+evidence_status: 二次

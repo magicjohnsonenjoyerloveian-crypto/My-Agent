@@ -1,0 +1,19 @@
+unit_id: "plc-0087"
+label: "斯塔福德郡"
+label_alt:
+  - value: "斯塔福德郡（Staffordshire）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 69"
+  quote: "为了满足新中产阶级对于家具日益增长的需求，装饰花瓶、银质餐盘和瓷质餐具等其他家居用具的制造商也发现了现成的市场。其中两家领军供应商是马修·博尔顿在伯明翰(Birmingham，1728—1809年）生产各式镀金或镀银产品的公司，以及约书亚·威治伍德（JosiahWedgwood）在斯塔福德郡（Staffordshire）的陶瓷生产公司。"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 83"
+  quote: "18世纪中的另一位英国重要企业家是约书亚·威治伍德（17301795年）。他和博尔顿一样生产古典风格的家用器具，但其产品大部分是陶器而非金属器。当时英国中部地区的斯塔福德郡是陶器产业重镇。中国明代瓷器和德国莱茵兰粗陶器风靡英伦大陆，吸引了英国企业家们纷纷跟风制造本地的陶瓷器。斯塔福德早期的陶器主要供给本地消费，在威治伍德发明现代生产技术和营销系统并彻底改变了陶器生产后，斯塔福德郡的陶制品才得以拓宽自己的销路。这也成为其他生产企业跟随的榜样。"
+  paraphrase: null
+place_kind: "区域"
+summary: "源文述及斯塔福德郡，该处原文作：“公司，以及约书亚·威治伍德（JosiahWedgwood）在斯塔福德郡（Staffordshire）的陶瓷生产公司”。 另见行 83。 依据：行 69"
+version: 1
+evidence_status: 二次

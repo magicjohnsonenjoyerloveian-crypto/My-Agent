@@ -1,0 +1,30 @@
+unit_id: "ach-0053"
+label: "斯托克雷特宫"
+label_alt:
+  - value: "Palais Stoclet"
+    script: "en"
+    kind: "外文"
+  - value: "斯托克莱宫"
+    script: "zh"
+    kind: "异写"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 391"
+  quote: "无论如何，相对于斯托克雷特宫（PalaisStoclet），一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅，普科斯多夫疗养院只是一个序幕（图12.25）。该主顾是一个名叫阿道夫·斯特克利特（Adolphe Stoclet）的比利时商人，他不计花费，这使得霍夫曼和他的工匠们能够去购买最奢侈的材料，以一种细心协调的室内设计进行尝试。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「布鲁塞尔」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1904"
+      to: "1911"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1904至1911年间布置"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及斯托克雷特宫，该处原文作：“相对于斯托克雷特宫（PalaisStoclet），一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅，普科斯多夫疗养院只是一个序幕（图12.25）”。源文称其为霍夫曼为比利时商人斯特克利特设计的豪华别墅。 依据：行 391"
+version: 1
+evidence_status: 二次

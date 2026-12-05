@@ -1,0 +1,11 @@
+unit_id: "trm-0093"
+label: "蝎式弩"
+provenance:
+- citation: "02-sources/full3/full3.md"
+  locator: "行 78"
+  quote: "罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器，包括一种射击远程目标的投射工具床弩炮（ballista），一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用；蝎式弩（scorpio），是一种小型类似弹弓的武器，同其他各种弩炮相比，该武器可单人操作。这些攻城机械设备结构十分复杂，我们可以把它们视为人力驱动的武器装备。"
+  paraphrase: null
+definition: "原文称蝎式弩（scorpio）是一种小型类似弹弓的武器，相较于其他各种弩炮可单人操作。 依据：行 78"
+term_kind: "器物名"
+version: 1
+evidence_status: 二次

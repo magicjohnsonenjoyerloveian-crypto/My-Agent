@@ -58,3 +58,21 @@ collect -> evidence JSONL -> risk route -> dry-run -> atomic apply
 - `supports` 只绑定 evidence / claim；`supported_by` 只绑定 existing-KU 路径，不得混写。
 
 confidence、consensus 与 claim scope 的执行裁决统一路由 `verify`，本文件不复制第二套阈值。
+
+## intake · source_backed_only 摄入（changeset AK，2026-12-05）
+
+未启用 verify 链路的摄入包，其 claim 登记遵循以下条款；字段表见 `01-intake/ingest/references/claim-registry-schema.md`。
+
+1. 只写 `evidence_status: source_backed`；省略 `verification_level`、`consensus`、`confidence`，不得标 `externally_verified` / `partially_verified` 或 consensus `定论`。
+2. 不得写入 `match_quality` / `match_score` / `verified_fields` / `platform` / `url` 等 Evidence Envelope 字段；这些字段属 verify 产物。
+3. `claim_type` 由 Agent 逐条语义裁决；脚本按句式产出的建议值仅作提案线索，不具裁决效力。「脚本不得裁决 claim 真伪」的禁令继续有效。
+4. 单一来源、表述肯定，不自动晋级；`confidence: high` / `consensus: confirmed` 仍需 Agent 语义裁决且本包不启用。
+5. `statement_zh` 照录源文转述，`uncertainty[]` 不删不改写；`statement_en` 缺英文原文时写 `null` 并在 `notes` 说明。
+
+## intake 来源线索与 evidence 记录的边界（B1b 正式条文）
+
+依据 `04-knowledge/migrations/2026-12-03-b1b-evidence-ref-decision.md`：evidence 记录**仅由 `verify collect` 产生**；13 类不新增 evidence 类型，证据是「某文献某行的断言」，天然不是库里的一张卡。
+
+- intake 阶段抽取的「来源线索 / 书目线索 / 图版出处」写入 `04-knowledge/quality/source-lead-log.jsonl`，或并入既有卡的 `provenance`，**不写 evidence 记录**。
+- `source-lead-log.jsonl` 显式声明「非 verify 证据包」，不得承载 `verification_level` / `match_quality` 等验证字段。
+- 库内无 evidence 类型时，unit 卡内需要证据处用 `unresolved:` 或卡级 `provenance`，不得倒推出一个 evidence 端点。

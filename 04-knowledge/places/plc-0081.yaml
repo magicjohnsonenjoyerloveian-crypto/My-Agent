@@ -1,0 +1,15 @@
+unit_id: "plc-0081"
+label: "大城府"
+label_alt:
+  - value: "大城府（Ayutthaya）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 342"
+  quote: "日本人还有其他类型的船只，如带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易。朱印船比葡萄牙克拉克商船稍小，它结合了西方、日本和中国的船舶设计。在建立起与东南亚的贸易之后，富裕的日本商业家族掌握着船只，他们不断从暹罗的大城府（Ayutthaya）订购新的船只，因为那里不仅可以保证优秀的船舶建造质量，还有高品质的暹罗木材。"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及大城府，该处原文作：“在建立起与东南亚的贸易之后，富裕的日本商业家族掌握着船只，他们不断从暹罗的大城府（Ayutthaya）订购新的船只，因为那里不仅可以保证优秀的船舶建造质量，还有高品质的暹罗木材”。 依据：行 342"
+version: 1
+evidence_status: 二次

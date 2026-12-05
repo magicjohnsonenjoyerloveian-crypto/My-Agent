@@ -1,0 +1,15 @@
+unit_id: "wrk-0340"
+label: "Book Typography 1815 1965: In Europe and the United States of America"
+label_alt:
+  - value: "1815—1965年欧美书籍字体排印"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 363"
+  quote: "Day, Kenneth, ed. Book Typography 1815 1965: In Europe and the United States of America. Chicago: University of Chicago Press, 1966."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Day, Kenneth, ed 的《Book Typography 1815 1965: In Europe and the United States of America》一条书目，出版项作“Chicago: University of Chicago Press, 1966.”。 依据：行 363"
+version: 1
+evidence_status: 二次

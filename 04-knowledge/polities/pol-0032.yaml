@@ -1,0 +1,18 @@
+unit_id: "pol-0032"
+label: "阿桑特王国"
+label_alt:
+  - value: "Asenta kingdom"
+    script: "en"
+    kind: "外文名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 27"
+  quote: "17 世纪的阿桑特王国(the Asenta kingdom)控制着如今西非加纳的中、南部大部分地区，王国在当时是工艺品生产的一大中心。首都库马西（Kumasi）被分成若干城区，其中有部分即作为专门的工艺作坊区。生活在库马西的穆斯林生意人带来了新的装饰样式和艺术形式，如黄铜质地的容器和几何形的砝码。这些黄铜砝码最早的形态是正方形或长方形，一侧刻绘几何图案。到了18世纪，阿桑特的工匠也开始制作实用器及贵重器物样式的砝码，在这些砝码上还出现了相关谚语中的动物和人物的造型（图7.01）。所有的贸易参与者，或者像收税人这种置身于经济活动中的人士都拥有或者有渠道获取并挑选一组符合自己社会地位或个人品位的砝码。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文未载统治主体"
+legitimation: "未载"
+seat_ref: "unresolved: 源文载首都库马西（Kumasi），库内无 ach 卡"
+summary: "源文述及阿桑特王国，该处原文作：“17 世纪的阿桑特王国(the Asenta kingdom)控制着如今西非加纳的中、南部大部分地区，王国在当时是工艺品生产的一大中心”。原文另载其首都库马西被分成若干城区，其中有部分即作为专门的工艺作坊区。 依据：行 27"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "evt-0005"
+label: "1999年巴塞罗那设计史研讨会"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/总论/full.md"
+  locator: "行 33"
+  quote: "在1999年，一批设计史家和理论家在巴塞罗那组织了一场设计史研讨会，这促进了国际设计史和设计研究委员会(the IntermationalCommittee for Design History and Design Studies的形成，现在世界各地每两年举办一次的学术会议吸引了全球学者。委员会出版了研讨会论文集，其中包含许多国家投稿的设计史论文。欧美之外关于设计史的英文文章不断出现在由芝加哥伊利诺伊大学1984年首次出版的《设计问题》(Design Issues）上，以及由设计史学会1988年开始持续出版的《设计史学报》(Journal ofDesign History)上。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1999"
+  to: "1999"
+summary: "源文未给专名，本卡 label 取编者概括名「1999年巴塞罗那设计史研讨会」，该处原文作：“在1999年，一批设计史家和理论家在巴塞罗那组织了一场设计史研讨会，这促进了国际设计史和设计研究委员会(the IntermationalCommittee for Design History and Design Studies的形成，现在世界各地每两年举办一次的学术会议吸引了全球学者”。 依据：行 33"
+version: 1
+evidence_status: 二次

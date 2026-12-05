@@ -1,0 +1,15 @@
+unit_id: "ins-0247"
+label: "威廉·诺特曼父子公司"
+label_alt:
+  - value: "William Notman & Son"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 103"
+  quote: "旅行海报始于那些鼓动人们坐蒸汽船去亚洲的海报画，充分利用了平版印刷术，以丰富的色彩来描绘风景。范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司(WilliamNotman and Son)，去拍摄西部草原以及穿越落基山脉的铁路线的建设场面。这些照片的一部分成为版画的来源，出现于公司的宣传推广资料之中。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及威廉·诺特曼父子公司，该处原文作：“范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司(WilliamNotman and Son)，去拍摄西部草原以及穿越落基山脉的铁路线的建设场面”。 依据：行 103"
+version: 1
+evidence_status: 二次

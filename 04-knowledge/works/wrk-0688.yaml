@@ -1,0 +1,15 @@
+unit_id: "wrk-0688"
+label: "Economic Policy and Development of India, 1848—1939"
+label_alt:
+  - value: "Economic Policy and Development of India, 1848—1939（Sunil Kumar Sen，1972）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 289"
+  quote: "Sen, Sunil Kumar. Economic Policy and Development of India, 1848—1939. Calcutta: Progressive Publishers, 1972."
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《Economic Policy and Development of India, 1848—1939》，该处原文作：“”。 依据：行 289"
+version: 1
+evidence_status: 二次

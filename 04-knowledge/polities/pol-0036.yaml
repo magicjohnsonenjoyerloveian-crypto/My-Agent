@@ -1,0 +1,13 @@
+unit_id: "pol-0036"
+label: "室町(Muromachi)时代"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 334"
+  quote: "将军在1338年开启了新的幕府时代室町(Muromachi)时代，皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛。权力的转移伴随着手工技艺、金属加工工艺的外流，这些技术开始出现在京都之外的地方。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文载足利尊氏为将军并开启该幕府，库内无 per 卡"
+legitimation: "未载"
+summary: "源文述及室町(Muromachi)时代，该处原文作：“将军在1338年开启了新的幕府时代室町(Muromachi)时代，皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛”。原文另载权力的转移伴随手工技艺与金属加工工艺外流，这些技术开始出现在京都之外的地方。 依据：行 334"
+version: 1
+evidence_status: 二次

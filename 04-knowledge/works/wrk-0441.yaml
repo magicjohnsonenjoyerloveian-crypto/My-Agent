@@ -1,0 +1,15 @@
+unit_id: "wrk-0441"
+label: "The Negro Artisan"
+label_alt:
+  - value: "黑人工匠（The Negro Artisan，1902）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 893"
+  quote: "DuBois, W. E. B., ed. The Negro Artisan. Atlanta: Atlanta University Press, 1902."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 DuBois, W. E. B., ed 的《The Negro Artisan》一条书目，出版项作“Atlanta: Atlanta University Press, 1902.”。 依据：行 893"
+version: 1
+evidence_status: 二次

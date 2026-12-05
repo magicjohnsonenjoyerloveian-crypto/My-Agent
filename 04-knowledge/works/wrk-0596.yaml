@@ -1,0 +1,15 @@
+unit_id: "wrk-0596"
+label: "Wirraway, Boomerang and the CA-15 in Australian Service"
+label_alt:
+  - value: "Wirraway, Boomerang and the CA-15 in Australian Service（Stewart Wilson，1991）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 430"
+  quote: "Wilson, Stewart. Wirraway, Boomerang and the CA-15 in Australian Service. Weston Creek, ACT: Aerospace Publications Pty Ltd, 1991."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Wilson, Stewart 的《Wirraway, Boomerang and the CA-15 in Australian Service》一条书目，出版项作“Weston Creek, ACT: Aerospace Publications Pty Ltd, 1991.”。 依据：行 430"
+version: 1
+evidence_status: 二次

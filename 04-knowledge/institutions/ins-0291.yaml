@@ -1,0 +1,15 @@
+unit_id: "ins-0291"
+label: "Die Sechs"
+label_alt:
+  - value: "六人组（Die Sechs）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 222"
+  quote: "其中，G.Schuh 公司旗下所属的 Die Sechs 小组由6名成员组成：弗朗茨·保罗·格拉斯（FranzPaul Glass，18861964 年)、弗里茨·赫布纳(Fritz Heubner，1886—1974 年)、卡尔·穆斯(Carl Moos, 1878—1959 年)、埃米尔·普雷勒陀利乌斯（Emil Preetorius，1883—1973 年）、马克斯·施瓦泽（Max Schwarzer，1882—1955年）和瓦伦丁·齐塔拉(Valentin Zitara，1883—1935年）。格拉斯、赫布纳和普雷勒陀利乌斯都曾在慕尼黑实用艺术学校学习，赫布纳和普雷勒陀利乌斯都曾为漫画杂志同步画派画过插画。这个小组成立的工作室是德国最早的商业艺术工作室之一，而当时工作室采用的6人同时绘画草图的工作方式让他们能针对用户的需求保有许多种类的设计方案。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及Die Sechs，该处原文作：“其中，G.Schuh 公司旗下所属的 Die Sechs 小组由6名成员组成：弗朗茨·保罗·格拉斯（FranzPaul Glass，18861964 年)、弗里茨·赫布纳(Fritz Heubner，1886—1974 年)、卡尔·穆斯(Carl Moos, 1878—1959 年)、埃米尔·普雷勒陀利乌斯（Emil Preetorius，1883—1973 年）、马克斯·施瓦泽（Max Schwarzer，1882…”。 依据：行 222"
+version: 1
+evidence_status: 二次

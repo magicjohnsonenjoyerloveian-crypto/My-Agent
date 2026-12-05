@@ -1,0 +1,15 @@
+unit_id: "wrk-0308"
+label: "William Morris"
+label_alt:
+  - value: "威廉·莫里斯研究期刊（Journal of William Morris Studies）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 381"
+  quote: "Parry, Linda, ed. William Morris. New York: Harry N. Abrams, 1996."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Parry, Linda, ed 的《William Morris》一条书目，出版项作“New York: Harry N. Abrams, 1996.”。 依据：行 381"
+version: 1
+evidence_status: 二次

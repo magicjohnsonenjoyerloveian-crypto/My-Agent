@@ -1,0 +1,15 @@
+unit_id: "wrk-0314"
+label: "L'Illustration"
+label_alt:
+  - value: "插图（L'Illustration）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 56"
+  quote: "在1833至1893年间，一种画报的后续形式出现了：《插图》（L'Illustration）始于1843年，被众多刊物中的《画报》（Journal Illustré)、《世界画报》(Le Monde Illustré)、《巴黎画报》(Paris Illustré)、《插图年代》(L'AnnéeIllustré)所追随。1860年，艾多德·查顿(EdouardCharton)开始出版《世界旅行》（Tour duMonde），一份由法国最知名艺术家刻版的新式旅行画报。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《L'Illustration》，该处原文作：“《插图》（L'Illustration）始于1843年，被众多刊物中的《画报》（Journal Illustré)、《世界画报》(Le Monde Illustré)、《巴黎画报》(Paris Illustré)、《插图年代》(L'Anné…”。 依据：行 56"
+version: 1
+evidence_status: 二次

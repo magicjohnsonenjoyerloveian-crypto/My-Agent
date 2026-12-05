@@ -1,0 +1,15 @@
+unit_id: "plc-0069"
+label: "博斯普鲁斯海峡"
+label_alt:
+  - value: "博斯普鲁斯海峡（Bosporus Strait）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 518"
+  quote: "奥斯曼人是伟大的造船工，在1828年得到第一艘蒸汽船之前，他们得依靠划桨船或帆船。地中海轻帆船是一种在伊斯坦布尔最常见的船只，它载着人们穿越金角湾（Golden Horn）和博斯普鲁斯海峡（Bosporus Strait，图 6.16）。小型的地中海轻帆船配备了一双桨，只能载几名乘客。大型的船只配备了三双或四双桨，可以装载50到60名乘客。在海况较差的情况下，这些船可以抬起船首船尾用来缓冲海浪。皇家使用的地中海轻帆船体型更大，配备了十六双桨，船尾有装饰华丽的楼阁，船首镀金且装饰有破浪神，而破浪神的形象一般是张开双翅的鹰。"
+  paraphrase: null
+place_kind: "山川"
+summary: "源文述及博斯普鲁斯海峡，该处原文作：“常见的船只，它载着人们穿越金角湾（Golden Horn）和博斯普鲁斯海峡（Bosporus Strait，图 6.16）”。 依据：行 518"
+version: 1
+evidence_status: 二次

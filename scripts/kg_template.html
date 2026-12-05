@@ -1337,6 +1337,7 @@ function boot() {
   // 先用内嵌快照立即成像，再轮询同目录的 graph-data.json 做增量更新
   start(EMBEDDED);
   if (IS_HTTP) setTimeout(() => syncNow(false), 600);
+  else setTimeout(() => toast('离线快照 · 新增卡片不会自动出现；要实时请运行 scripts/kg_live.bat'), 1400);
 }
 
 window.addEventListener('resize', () => { resize(); S.dirty = true; });

@@ -1,0 +1,19 @@
+unit_id: "evt-0012"
+label: "工艺美术展览协会都灵展览"
+label_alt:
+  - value: "1902年都灵博览会的英国工艺展出"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 322"
+  quote: "第三个推动艺术与手工艺的渠道是英国设计师作品的展览。艺术与手工艺展览协会的第一次海外展览是在1891年的布鲁塞尔，在那里它激发了一个类似的组织“艺术协会”(L’Associationpour1’Art），并强烈影响了艺术家组织“自由美学”，其成员专注于所有艺术形式的联合。艺术与手工艺展览协会还在1902年都灵博览会上一个由瓦尔特·克兰组织的展览中在意大利展出。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1902"
+  to: "1902"
+summary: "源文未给专名，本卡 label 取编者概括名「工艺美术展览协会都灵展览」，该处原文作：“艺术与手工艺展览协会还在1902年都灵博览会上一个由瓦尔特·克兰组织的展览中在意大利展出”。 依据：行 322"
+version: 1
+evidence_status: 二次

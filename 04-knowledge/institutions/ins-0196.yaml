@@ -1,0 +1,15 @@
+unit_id: "ins-0196"
+label: "铂尔曼公司"
+label_alt:
+  - value: "铂尔曼公司（Pullman）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 93"
+  quote: "到了1879年，铂尔曼公司已在生产四类车厢了：卧铺、起居、餐车以及豪华酒店式车厢。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及铂尔曼公司，该处原文作：“到了1879年，铂尔曼公司已在生产四类车厢了：卧铺、起居、餐车以及豪华酒店式车厢”。 依据：行 93"
+version: 1
+evidence_status: 二次

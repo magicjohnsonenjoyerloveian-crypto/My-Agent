@@ -1,0 +1,15 @@
+unit_id: "wrk-0558"
+label: "Typo: A Monthly Newspaperand Literary Review"
+label_alt:
+  - value: "Typo: A Monthly Newspaper and Literary Review"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 314"
+  quote: "《哈丁新西兰年鉴》在版式和印刷上出类拔萃。这使它在国内外获得高度评价。这又导致了哈丁另一种刊物的产生，这就是《排字工：月报和文学评论》(Typo: A Monthly Newspaperand Literary Review)，于1887年开始出版(图14.18）。他撰写了大部分文字，并将其与自己在字体、版式和装饰运用方面的高雅品位结合在一起。哈丁功不可没，他的《排字工》促进了印刷商协会在新西兰各主要城市的建立。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Typo: A Monthly Newspaperand Literary Review》，该处原文作：“月报和文学评论》(Typo: A Monthly Newspaperand Literary Review)，于1887年开始出版(图14.18）”。 依据：行 314"
+version: 1
+evidence_status: 二次

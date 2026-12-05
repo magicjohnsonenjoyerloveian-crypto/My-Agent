@@ -1,0 +1,18 @@
+unit_id: "pol-0030"
+label: "贝宁"
+label_alt:
+  - value: "Benin"
+    script: "en"
+    kind: "外文名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 15"
+  quote: "在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。其中一个是埃多语（Edo-speaking）王国贝宁，它位于今天的尼日利亚南部地区。贝宁在西非的政治影响可追溯到10世纪，并延续到19世纪。这个国家的首要政治人物被称为奥巴（Oba），他掌握着国家政权、经济和臣民。据传，奥巴王位从伊瓦尔（Ewuare）开始传给他的儿子—征服者奥佐拉（Ozolua the Conqueror），后又传给了奥佐拉的儿子埃希基（Esigie，16世纪早期至中期在位）。在这期间，贝宁变成了一个高度组织化和仪式化的国家，奥巴的特殊地位从其奢华的宫殿就可窥出一二。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文载「奥巴（Oba）」掌政权、经济与臣民，库内无 per 卡"
+legitimation: "世袭"
+succession_rule: "父死子继"
+summary: "源文述及贝宁，该处原文作：“其中一个是埃多语（Edo-speaking）王国贝宁，它位于今天的尼日利亚南部地区”。原文称其为埃多语（Edo-speaking）王国，位于今尼日利亚南部，政治影响可溯至10世纪并延续至19世纪；王位由伊瓦尔传子奥佐拉、再传奥佐拉之子埃希基。 依据：行 15"
+version: 1
+evidence_status: 二次

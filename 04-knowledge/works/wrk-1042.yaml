@@ -1,0 +1,15 @@
+unit_id: "wrk-1042"
+label: "神奈川条约"
+label_alt:
+  - value: "神奈川条约（Convention of Kanagawa）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 393"
+  quote: "出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策。1633年至1639年发布的这一系列法令基本消除了外来的印记。天主教被宣布为非法存在，包括耶稣会在内的外国传教士都遭到驱逐。唯一的例外是荷兰人，他们似乎不太热衷于劝化，而中国则一直是日本的贸易伙伴。这一政策于1854年正式结束。美国船队长官马休·佩里（Matthew Perry）率领四艘船在1853年抵达日本，并与日本签订了《神奈川条约》（Convention of Kanagawa)，日本由此对外国重新开放。经历了200多年的闭关锁国，日本没能同世界其他国家一样在科学技术上取得发展，因此不得不加倍努力追赶其他国家，以在亚洲乃至世界上获得地位。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及神奈川条约，该处原文作：“并与日本签订了《神奈川条约》（Convention of Kanagawa)，日本由此对外国重新开放”。 依据：行 393"
+version: 1
+evidence_status: 二次

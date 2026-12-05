@@ -1,0 +1,15 @@
+unit_id: "wrk-0826"
+label: "Vorticism and the English Avant-Garde"
+label_alt:
+  - value: "Wees, Vorticism and the English Avant-Garde"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 527"
+  quote: "Wees, William C. Vorticism and the English Avant-Garde. Toronto: University of Toronto Press, 1972."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Wees, William C 的《Vorticism and the English Avant-Garde》一条书目，出版项作“Toronto: University of Toronto Press, 1972.”。 依据：行 527"
+version: 1
+evidence_status: 二次

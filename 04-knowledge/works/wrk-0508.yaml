@@ -1,0 +1,15 @@
+unit_id: "wrk-0508"
+label: "The Ethnic Press in the United States: A Historical Analysis and Handbook"
+label_alt:
+  - value: "The Ethnic Press in the United States（Sally Miller编，1987）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 947"
+  quote: "Miller, Sally, ed. The Ethnic Press in the United States: A Historical Analysis and Handbook. New York, Westport, and London: Greenwood Press, 1987."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Miller, Sally, ed 的《The Ethnic Press in the United States: A Historical Analysis and Handbook》一条书目，出版项作“New York, Westport, and London: Greenwood Press, 1987.”。 依据：行 947"
+version: 1
+evidence_status: 二次

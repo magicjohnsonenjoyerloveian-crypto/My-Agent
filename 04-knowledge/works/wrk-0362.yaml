@@ -1,0 +1,15 @@
+unit_id: "wrk-0362"
+label: "Le Japon Artistique"
+label_alt:
+  - value: "日本艺术（Le Japon Artistique，1888）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 113"
+  quote: "在巴黎，新艺术最强有力的推动者是德国艺术品商人希格菲尔德·宾（Siegfried Bing,1838—1905年）。在德国学习之后，宾加入了其家族在法国的分支企业，公司业务是从亚洲进口艺术品。随后，他成为一名成功的日本艺术品进口商，1888年他发行了一本名为《风雅日本》（Le Japon Artistique）的杂志，把日本艺术介绍给法国的广大公众。通过在巴黎和国外的一系列展览，宾试图建立亚洲艺术与欧洲艺术之间的联系。他反对传统中法国对艺术进行等级分层的观点，即把纯艺术放在应用艺术之上。与这种传统观点相反，他主张提升应用艺术的艺术价值。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Le Japon Artistique》，该处原文作：“年他发行了一本名为《风雅日本》（Le Japon Artistique）的杂志，把日本艺术介绍给法国的广大公众”。 依据：行 113"
+version: 1
+evidence_status: 二次

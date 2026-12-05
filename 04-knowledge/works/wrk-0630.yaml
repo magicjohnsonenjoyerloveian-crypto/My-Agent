@@ -1,0 +1,15 @@
+unit_id: "wrk-0630"
+label: "寰瀛画报"
+label_alt:
+  - value: "寰瀛画报（1877线索）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 260"
+  quote: "1872年，来自英国的弗雷德里克·梅杰(Frederick，生卒年不详)和欧内斯特·梅杰(ErnestMajor，1841—1908年）兄弟与中国员工一同创立了《申报》（《上海新闻》），成为中国首屈一指的报纸。五年以后，他们发行了中国第一份画刊，即不定期发行的《寰瀛画报》，这很可能是受到了《伦敦新闻画报》的启示。每一期都包含八到十张平版印刷图像，还有一些从国外期刊搜罗的珍闻。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《寰瀛画报》，该处原文作：“即不定期发行的《寰瀛画报》，这很可能是受到了《伦敦新闻画报》的启示”。 依据：行 260"
+version: 1
+evidence_status: 二次

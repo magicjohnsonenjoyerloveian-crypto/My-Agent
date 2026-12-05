@@ -1,0 +1,19 @@
+unit_id: "plc-0007"
+label: "比布鲁斯"
+label_alt:
+  - value: "Byblos"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 76"
+  quote: "主要的腓尼基城市有比布鲁斯（Byblos）、西顿（Sidon）、泰尔（Tyre）以及北非部分的殖民地等，其中迦太基人（Carthage）成为主要的商业力量。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 97"
+  quote: "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。"
+  paraphrase: null
+place_kind: "城"
+summary: "腓尼基主要城市之一（行 76）；原文又记比布鲁斯国王阿希雷姆的石棺刻有现存最早的腓尼基字母铭文（行 97）。城市与王国对象未拆出政体。 依据：行 76"
+version: 1
+evidence_status: 二次

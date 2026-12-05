@@ -1,0 +1,19 @@
+unit_id: "evt-0024"
+label: "希腊独立战争"
+label_alt:
+  - value: "希腊独立战争（1821起）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 295"
+  quote: "一直到1821年，希腊人都服从于奥斯曼帝国的统治，但在这一年，一场独立战争开始了，它是由“友谊社”（PhilikiEtaireía）所策动的。该组织由一群希腊人创建，以协调反抗土耳其的武装起义。1822年，一部建立于民主原则基础的宪法被采用，并在接下来的一年进行了修改。随着派系斗争的发展，第三部宪法于1827年被提出，但被希腊第一任总统爱奥尼斯·卡伯吉斯蒂亚斯废除，他于1831年被暗杀。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "战争"
+occurred_at:
+  from: "1821"
+  to: "1821"
+summary: "源文未给专名，本卡 label 取编者概括名「希腊独立战争」，该处原文作：“一直到1821年，希腊人都服从于奥斯曼帝国的统治，但在这一年，一场独立战争开始了，它是由“友谊社”（PhilikiEtaireía）所策动的”。 依据：行 295"
+version: 1
+evidence_status: 二次

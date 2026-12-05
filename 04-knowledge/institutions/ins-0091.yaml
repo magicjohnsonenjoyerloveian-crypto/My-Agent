@@ -1,0 +1,15 @@
+unit_id: "ins-0091"
+label: "苏黎世联邦理工学院"
+label_alt:
+  - value: "苏黎世理工学校（森佩尔任职机构）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 94"
+  quote: "在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职。他的理论使得他被排除在英国主流设计之外，因为他们推崇的是为制造商提供现成装饰图纸的艺术形式设计师。尽管他和科尔有共同语言，但是森佩尔关于形式的观念比科尔更为深刻。森佩尔设计学校的学生—克里斯托弗·德雷瑟(Christopher Dresser）最终让英国人认识到了他们的价值。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及苏黎世联邦理工学院，该处原文作：“学的相关改革，森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职”。 依据：行 94"
+version: 1
+evidence_status: 二次

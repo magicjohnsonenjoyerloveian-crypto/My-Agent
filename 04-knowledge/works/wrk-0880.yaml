@@ -1,0 +1,15 @@
+unit_id: "wrk-0880"
+label: "快活姑娘"
+label_alt:
+  - value: "快活姑娘（A Gaiety Girl）海报"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 250"
+  quote: "与贝格斯塔夫兄弟的海报一样，哈迪的设计特点是加工单个人物形象，使其具备图形展示效果。例如，一位热情洋溢的女性张开双臂的形象被用作《快活姑娘》（A Gaiety Girl）戏剧的广告，或者用一名充满活力的男性形象来呈现戏剧《族长》（The Chieftan）。除此之外，他对于海报的形式创新没有更多的贡献（彩图29）。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及快活姑娘，该处原文作：“例如，一位热情洋溢的女性张开双臂的形象被用作《快活姑娘》（A Gaiety Girl）戏剧的广告，或者用一名充满活力的男性形象来呈现戏剧《族长》（The Chieftan）”。 依据：行 250"
+version: 1
+evidence_status: 二次

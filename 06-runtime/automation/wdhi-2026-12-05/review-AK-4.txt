@@ -1,0 +1,518 @@
+### AK-4 · 共 111 项（claim 91 / evidence 20）
+建议值仅为线索，最终以逐条审阅为准；未列入 overrides 的项视为审阅通过。
+
+[001] cand-wdhi-1929 | synthetic_claim | km=novel
+  S: 作者以特里钟表订单、木质座钟和年产量说明互换制造扩展到其他产品。
+  L: 钟表制造中的机械化与标准化
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 1807至1810订单与1814独立经营后的改良分开，黄铜与木质产品不混成一型号。
+
+[002] cand-wdhi-1930 | interpretive_claim | km=novel
+  S: 作者将政府采购、机器投资和1855年工厂扩张联系起来，并把其置于早期大规模制造传统。
+  L: 柯尔特的政府订单与制造规模
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1919柯尔特；战争描述不作价值认可，千支订单、1400件工具和世界最大范围未核。
+
+[003] cand-wdhi-1940 | synthetic_claim | km=novel
+  S: 作者将麦克尔米克的合作改进、广告、展览、保单与信用销售联系到市场增长。
+  L: 农业机械的生产与销售策略
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 成功因果属于来源解释；扩大两倍多种植面积缺条件和统计范围，不作为普遍效率指标。
+
+[004] cand-wdhi-1941 | factual_claim | km=novel
+  S: 来源列驿马车、城市公共车辆、篷车、私人四轮车、快速马车和平板车，说明运输需求促进多样化生产。
+  L: 美国马车制造的类型与设计需求
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 此处只有类型列举，其余通名暂留断言内；比机械发明更重视设计是作者概括。
+
+[005] cand-wdhi-1953 | factual_claim | km=novel
+  S: 作者将英国输入、地方改装、制造企业增长和多工种技能积累联系起来。
+  L: 美国铁路需求与本土机车产业发展
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 全部超过欧洲的说法是宏观比较，未给量化基准，不认定各项技术都领先。
+
+[006] cand-wdhi-1964 | synthetic_claim | km=novel
+  S: 作者将内河蒸汽船速度和尺度增长与商用航运、客舱装饰及艺术家委托联系起来。
+  L: 蒸汽航运的商业化与客舱设计
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 发展两条思路是作者概括，不涵盖所有船型；不把内河船与1643大西方号跨洋用途混同。
+
+[007] cand-wdhi-1965 | synthetic_claim | km=novel
+  S: 作者以展览、奖励、图书及模型资源说明协会支持发明和商业化，并将机械艺术与美学结合联系到设计概念。
+  L: 工业协会与机械艺术观念
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 其他国家鲜见组织和普遍认同创业致富为来源概括，未外部比较验证。
+
+[008] cand-wdhi-1970 | evaluative_claim | km=novel
+  S: 580接593，作者将大字号木活字、图片尺寸增长与户外广告效果相联系，并批评早期传单对比不足。
+  L: 木活字与大幅海报的信息呈现
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联0753木活字，杂乱和超出能力属于作者评价，不泛化为所有印刷商或传单。
+
+[009] cand-wdhi-1979 | synthetic_claim | km=novel
+  S: 作者描述机械复制促进规格统一与批量生产，并区分部分外文字体的国内销售和出口用途。
+  L: 木活字机械化及外文字体市场
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 语言市场几乎全部等概括待核，旧式木版整页文字不等于可拆分活字；不以简单技术概括忽略工艺要求。
+
+[010] cand-wdhi-2043 | factual_claim | km=novel
+  S: 作者列英国煤铁钢棉等比例及蒸汽动力规模，同时描述燃煤烟尘和城市污染。
+  L: 工业扩张、资源消耗与城市污染
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 各比例的年份、消耗与产量口径不清；未增加自然资源消耗的说法待核，不能当环保效率结论。
+
+[011] cand-wdhi-2044 | synthetic_claim | km=novel
+  S: 作者将科尔和亲王筹办博览会与扩大出口、推介本国产品联系起来。
+  L: 博览会的出口与设计改革目标
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 关联0091、0092，动机是本书解释，不把展览全部目的限于出口。
+
+[012] cand-wdhi-2051 | synthetic_claim | km=novel
+  S: 本书将设计学校的扩张与制造业竞争相联系，同时指出女性学习和就业受到限制。
+  L: 英国设计教育扩张与性别限制
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 分校及学生数量为本书统计，未独立核实。
+
+[013] cand-wdhi-2061 | evaluative_claim | km=novel
+  S: 书中认为萨默利项目虽倡导改良日用品，部分产品仍采用具象装饰。
+  L: 萨默利产品与设计改革理想的张力
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 作者的评价，不能当作全部产品的客观质量结论。
+
+[014] cand-wdhi-2073 | evaluative_claim | km=novel
+  S: 本书转述期刊反对任意历史风格拼贴，并区分平面纹样与立体物体的设计问题。
+  L: 设计期刊对装饰的媒介适用性要求
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 不把对普金部分设计的批评概括为否定其全部原则。
+
+[015] cand-wdhi-2088 | synthetic_claim | km=novel
+  S: 本书认为博物馆收藏与设计教育服务公众品味、制造改良及出口竞争。
+  L: 博物馆和设计教育的工业政策角色
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 这是本章解释，制造商意见不代表全部行业。
+
+[016] cand-wdhi-2093 | synthetic_claim | km=novel
+  S: 本书转述森佩尔将形式与用途、时代、地点及习俗相联系，反对机械复制历史样式。
+  L: 森佩尔对用途、环境与形式演化的理解
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 与后来建筑师的相似性不是直接师承证据。
+
+[017] cand-wdhi-2098 | evaluative_claim | km=novel
+  S: 本书强调琼斯以几何、色彩和自然形态解释装饰，也保留其时代的文化等级化语言。
+  L: 琼斯装饰理论的几何与自然取向
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 种族及文明评价须归属于历史作者，不作事实认可；与包豪斯比较不等于直接影响。
+
+[018] cand-wdhi-2110 | factual_claim | km=novel
+  S: 本书强调德雷瑟的材料和使用研究，同时指出仅凭几何外形将他称作现代主义先驱并不充分。
+  L: 德雷瑟设计中的功能、结构和装饰
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 保留其装饰与结构相对独立的观点，不消除与森佩尔理论的差异。
+
+[019] cand-wdhi-2119 | contested_claim | km=novel
+  S: 本书将车轮、传动和轮胎等改良联系到自行车推广。
+  L: 安全自行车与交通产品改良
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 具体机械描述存疑，概括不能替代对型号的验证。
+
+[020] cand-wdhi-2127 | synthetic_claim | km=novel
+  S: 本书将造船军工企业、生产分工与英国殖民扩张联系起来。
+  L: 军舰生产、专业化分工与帝国扩张
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 作为作者历史解释保存，规模及首创数字未核。
+
+[021] cand-wdhi-2140 | synthetic_claim | km=novel
+  S: 本章描述画家、木刻工与出版视觉协调者之间的分工。
+  L: 插图出版的分工与视觉协调
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 复用1710比威克背景；不能将一种合作方式概括为全部出版业制度。
+
+[022] cand-wdhi-2165 | evaluative_claim | km=novel
+  S: 本章将沃克、肥皂广告、贝格斯塔夫和哈迪放在商业海报图形化的发展中比较。
+  L: 英国海报中的艺术挪用与形象简化
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 作者对创新贡献的高低评价不作定论；谢雷复用0118，OCR误字不新建人物。
+
+[023] cand-wdhi-2255 | synthetic_claim | km=novel
+  S: 本章区分外包壁纸、定制彩绘玻璃、小批量家具与手工编织，认为多样业务维持经营。
+  L: 莫里斯商行的多样化生产与商业安排
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 不简化成全部产品纯手作或全部由莫里斯一人完成。
+
+[024] cand-wdhi-2263 | synthetic_claim | km=novel
+  S: 本书指出相对便宜的萨塞克斯椅仍难由工人阶级负担，并将其置于莫里斯理想与商业现实中。
+  L: 手工艺商品的价格与社会理想之间的张力
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 与索耐特成本比较尚未外核，不能宣称可负担目标已实现。
+
+[025] cand-wdhi-2359 | evaluative_claim | km=novel
+  S: 本章将工艺、教育、休闲和家庭生活整合，与乡村销售距离及替代就业不足导致的困难联系起来。
+  L: 阿什比乡村社区实验的生活整合与经营困难
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 经济失败是作者分析，不能替代完整经营史。
+
+[026] cand-wdhi-2369 | synthetic_claim | km=novel
+  S: 本章对比吉姆森、巴恩斯利、希尔和本森的亲手制作、工匠指导与机器加工实践。
+  L: 手工艺运动内部的机器使用和生产组织差异
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 不把工艺美术简单等同拒绝工业化。
+
+[027] cand-wdhi-2389 | evaluative_claim | km=novel
+  S: 本章讨论亚洲进口、批量生产、多地设计合作及匿名销售推动风格传播。
+  L: 利伯提以商业生产和零售传播新设计
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 匿名不等于没有设计者；作者对世界主义的评价保留归属。
+
+[028] cand-wdhi-2447 | synthetic_claim | km=novel
+  S: 本章认为莱瑟比和克兰推动从单纯绘图模仿转向由从业设计师指导的材料与制作训练。
+  L: 工艺实践进入正式设计教育
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 国家认可及对欧洲影响是本书解释；教授职位不改写成院长。
+
+[029] cand-wdhi-2460 | historiographic_claim | km=novel
+  S: 本章区分著作译介、期刊、展览和考察者传播。
+  L: 工艺美术观念的跨国传播渠道
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 不同地区接受方式不必相同，不推成统一单向影响链。
+
+[030] cand-wdhi-2537 | synthetic_claim | km=novel
+  S: 本章分别记述福克纳姐妹、乔治亚娜、梅、金等的专业设计工作，以及部分男性协会和女性培训网络的不同准入。
+  L: 工艺美术网络中的女性贡献及准入限制
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 不把女性一概写成辅助人员，也不把所有组织写成对女性开放；Gaskin身份疑点另列。
+
+[031] cand-wdhi-2538 | synthetic_claim | km=novel
+  S: 本章反对仅凭马克穆多曲线认定新艺术先驱，比较私人印刷的装饰及简洁路径，并提醒展示页不代表所有页面。
+  L: 形式相似不能独自确证现代设计的起源
+  P: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动… | U: 跨段史学概括归属本书，不将作者观点升级为已证历史规律。
+
+[032] cand-wdhi-2540 | factual_claim | km=novel
+  S: 本章将博览会、学校、博物馆和大众传播视为工业设计文化发展的关联条件。
+  L: 博览会、教育与消费传播形成跨国设计网络
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 英国示范为作者框架，不等于各国单向复制；科尔0091、展览0092和博物馆0093/2084复用。
+
+[033] cand-wdhi-2560 | synthetic_claim | km=novel
+  S: 本章把分区、林荫大道、文化活动及商品汇集联系到中产阶级生活方式。
+  L: 巴黎城市改造和百货消费的社会作用
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 抑制骚乱、同情穷人及阶层意义为作者解释，不能仅凭建筑形式确证。
+
+[034] cand-wdhi-2572 | factual_claim | km=novel
+  S: 本章叙述企业自制设备、设实验室和借鉴美国标准化生产。
+  L: 施耐德的多产品经营、质量控制与标准化
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 44行系统生产措辞含混，不补造完整生产流程。
+
+[035] cand-wdhi-2575 | factual_claim | km=novel
+  S: 本书认为法国缺少二者的紧密结合，并以1907年德国制造联盟作对照。
+  L: 法国工程技术与装饰艺术的分离
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 作者概括不代表所有企业；复用第10章制造联盟候选。
+
+[036] cand-wdhi-2600 | evaluative_claim | km=novel
+  S: 本章描述图画教育期刊、小说插图、分期销售及小海报广告相互联系。
+  L: 法国画报与分期小说推动插图生产
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 英国便士杂志复用2135，数量和先驱评价仅据本书。
+
+[037] cand-wdhi-2614 | evaluative_claim | km=novel
+  S: 本章分析女性形象的男性凝视及商业广告对黑人群体的刻板表现。
+  L: 法国海报中的性别想象与种族歧视
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 明确为历史表象及作者批评，不把歧视图像当族群事实。
+
+[038] cand-wdhi-2650 | evaluative_claim | km=novel
+  S: 本书区分莱辛重视当代工业流程与Eitelberger重视历史艺术范例的立场。
+  L: 中欧博物馆对现代设计来源的不同主张
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 森佩尔复用2089，评价来自转述，未读原论文。
+
+[039] cand-wdhi-2666 | synthetic_claim | km=novel
+  S: 本章联系铁路车轮、钢轨、舰船与军火订单，强调研发投入和国家竞争。
+  L: 铁路与军备市场共同推动克虏伯扩张
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 最大、性能及战争胜因断言未核；反汽艇炮译名有疑。
+
+[040] cand-wdhi-2688 | synthetic_claim | km=novel
+  S: 本章把工厂培训、构件互换、分件运输和产品系列联系到大众市场。
+  L: 索耐特的标准构件、劳动分工和出口策略
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 不以销量证明人人可负担；女性儿童劳动为历史记述，不淡化其劳动条件。
+
+[041] cand-wdhi-2704 | factual_claim | km=novel
+  S: 本章以王室委托、建筑师合作和玻璃产品说明Eitelberger理念的实践。
+  L: Lobmeyr以历史风格结合现代制造与出口
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 观点归本书，不把所有产品都说成同一历史样式。
+
+[042] cand-wdhi-2741 | evaluative_claim | km=novel
+  S: 本章联系1861—1884采购、1885铁路政策及国内制造商成长。
+  L: 铁路政策、进口设备与意大利制造能力发展
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 1296/231数量与1900自给、质量比肩欧洲断言未核；207续212。
+
+[043] cand-wdhi-2754 | factual_claim | km=novel
+  S: 本章以培训、讲座、工场和展览解释技术能力成长及进口依赖。
+  L: 意大利技术教育与工业博物馆支持产业发展
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 缺乏理论基础是作者概括，不否定全部本土设计思想。
+
+[044] cand-wdhi-2770 | synthetic_claim | km=novel
+  S: 本章从彩色石印封面、木刻插图和副刊机制讨论中产阶级读者市场。
+  L: 意大利画报连接艺术家与大众读者
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 工作室和青年期刊影响复用第10章候选；摄影兴起不等于插图立即消失。
+
+[045] cand-wdhi-2785 | synthetic_claim | km=novel
+  S: 本章以温莎椅到瑞典纺锤背椅说明跨国设计转换与机器生产。
+  L: 北欧家具吸收外国形式后再出口
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 温莎椅复用1415；简洁形式成为后来原型为本书解释。
+
+[046] cand-wdhi-2798 | factual_claim | km=novel
+  S: 本章将模具成型、批量生产、自然资源和中产阶级消费联系起来。
+  L: 北欧家用玻璃、陶瓷与铁器的工业扩张
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 公司数量、百万犁具及规模排名未独立验证。
+
+[047] cand-wdhi-2804 | evaluative_claim | km=novel
+  S: 本章将技术与形式设计、交换系统及海外工厂联系起来。
+  L: 爱立信以产品改良、质量及市场扩展竞争
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 质量胜过竞争者为作者断言；用户占用率疑译，不能改写成确定价格。
+
+[048] cand-wdhi-2823 | evaluative_claim | km=novel
+  S: 本书指出批评家忽略希腊政治困境及未展出的造船能力，不能据展品少认定缺少技艺。
+  L: 展览选择不能代表希腊全部技术能力
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 307拜占庭1492日期和残句保留，不用常识补全文。
+
+[049] cand-wdhi-2839 | evaluative_claim | km=novel
+  S: 本章将海外希腊字样、双语报刊、木刻和展示字结合起来说明广告视觉变化。
+  L: 希腊印刷借助跨国字体与本地广告发展
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 厚尺子疑指排版线条，不创建字面工具类别；广告装饰评价为转述。
+
+[050] cand-wdhi-2881 | synthetic_claim | km=potential_duplicate
+  S: 作者以奥尔塔的曲线与麦金托什的网格说明新艺术不是统一风格，并将当代性、主观性和原创性列为理解其现代性的线索。
+  L: 新艺术的多元风格边界
+  P: 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动… | U: 复用0098与2347；不把作者解释转成统一风格定义。；9明确没有统一风格，不能以鞭形线涵盖全部；15在雷东姓名后缺句；波德莱尔、司汤达、G…
+
+[051] cand-wdhi-2886 | evaluative_claim | km=novel
+  S: 作者指出两者重视制作质量，反对艺术等级划分，并有改善日常环境的理想，但新艺术中的个人原创性不等于全面拒绝传统。
+  L: 工艺美术与新艺术的共同目标及差异
+  P: 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动… | U: 23行家具论述缺尾；不能概括为所有设计师都持相同政治主张。；23细木家后缺文；17欧洲中心和首次展现是作者判断；21不等于所有设计师怀旧反工…
+
+[052] cand-wdhi-2906 | synthetic_claim | km=novel
+  S: 作者联系刚果资源剥削与欧洲设计师对原始自然的浪漫化，讨论艺术自由话语的矛盾。
+  L: 殖民材料与新艺术自由理想的张力
+  P: 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动… | U: 保留批判归属；不把殖民叙述的贬损用语当客观分类。；67接75跨图版权；1885领地与比利时殖民地法律地位需核；原始纯真等是被批判的殖民话语，…
+
+[053] cand-wdhi-3028 | evaluative_claim | km=novel
+  S: 作者以斯托克莱项目的昂贵材料和定制劳动讨论新艺术社会理想的局限。
+  L: 昂贵整体设计与普及理想的距离
+  P: 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动… | U: 不把作者评价写成新艺术在此绝对终结。；图12.25建筑图已看，彩图43室内未见；新艺术结束和凡尔赛资产阶级特色为评价，不能当确定分期界线。
+
+[054] cand-wdhi-3238 | synthetic_claim | km=novel
+  S: 作者认为19世纪后半期美国重视省工机械、生产组织与全国市场，但装饰艺术仍多借鉴欧洲，专业设计教育尚未形成相同规模。
+  L: 美国机械创新与装饰艺术的分离
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 作者概括不等于所有美国制造者缺乏审美；9行缺文，铁路规模与工业排名未外核。；9除了农耕后缺文；17接19；1850疆域、南方1860退出及工…
+
+[055] cand-wdhi-3247 | factual_claim | km=novel
+  S: 本章明确指出震颤派在提高效率时接受工业和机器，简朴家具并不等于反对全部机械生产。
+  L: 震颤派的简朴原则允许采用机器
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 分享发明与1837左右申请专利的变化均为来源叙述。；巴比特1810首创环形锯及诸多发明优先权待核；29明确接受提高效率的机器，不可写成全面反…
+
+[056] cand-wdhi-3253 | synthetic_claim | km=novel
+  S: 作者对比机械及流程整合与艺术形式赋予两种视角，认为只关注装饰会忽略生产体系创新。
+  L: 惠特沃斯与瓦利斯对设计的不同理解
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 军火机械使用落后与整体流程突出需并存，不能概括为美国全面领先。；报告引语与作者评论分开；45军火机械落后而生产流程突出需保留限定；瓦利斯对欧…
+
+[057] cand-wdhi-3274 | synthetic_claim | km=novel
+  S: 作者将大型机车、不同车厢、舒适设施及服务层次联系为客运体系。
+  L: 铁路客运是车辆与服务的组合
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 第一设计者和完全垄断等断言不在本包确证。；89有轨电车与卧铺铁路车厢混称；91老龄服务疑译；第一设计者、收购所有竞争者等绝对断言未核。
+
+[058] cand-wdhi-3279 | factual_claim | km=novel
+  S: 101—105行明确记载妇女馆的机械发明，427行却称费城展无妇女技术革新痕迹，不能据后者删除前面的具体证据。
+  L: 女性发明证据与后文概括存在矛盾
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 属于来源内部冲突，未裁定哪一项史实正确；107获得专利容易亦不能证明实际平等。；105Robert Shields列入女性发明家有身份风险；…
+
+[059] cand-wdhi-3294 | synthetic_claim | km=novel
+  S: 作者对比Washington与Du Bois，同时指出Du Bois参与技能教育报告，不能把他视为完全反对手艺训练。
+  L: 黑人技能教育与公民权并非二选一
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 源文解放宣言与全面废奴时间范围需区分。；139明确杜波依斯并非完全反对技能训练；解放宣言与全面废奴不等同；133依靠白人奴隶主措辞仅为源文叙…
+
+[060] cand-wdhi-3355 | factual_claim | km=novel
+  S: 作者以收割机、缝纫机等说明培训、融资、维修成为销售的重要组成，并用后来的产品服务体系概念解释。
+  L: 复杂机械商品带来配套服务组织
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 不把后设设计名称当企业当时自称。；作者以产品服务体系作后设解释，当时公司未称其设计；339耶鲁杠杆锁技术名和1868日期待核；南北经济份额未…
+
+[061] cand-wdhi-3381 | factual_claim | km=novel
+  S: 作者转引Ruth Schwarz Cowan，指出铸铁炉灶的功能增加可能提高餐食要求，并不自动节省主妇劳动。
+  L: 家务机械化可能增加劳动期望
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 第一大批量民用产品说法未核；生态意识是后设解释。；389炉灶图已看；早期生态意识为作者解释，土坐便是历史设计而非使用建议；不可把节省燃料等同…
+
+[062] cand-wdhi-3397 | synthetic_claim | km=novel
+  S: 作者批判博览会的达荷美村、开罗街等展示与资源掠取之间的关系。
+  L: 殖民展陈把工业成就与异域表演分隔
+  P: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.… | U: 奸商、快乐土著等词属于被分析的殖民话语，不作族群客观属性。；原文奸商/快乐土著等带殖民表述，不能作为客观族群描述；各殖民地资源比较与时间线未…
+
+[063] cand-wdhi-3646 | evaluative_claim | km=novel
+  S: 作者把铁路、海运、酒店、国家公园倡议、画家和摄影师委托及多语言代理网络联系起来。
+  L: CPR将旅行服务和宣传组织为整体
+  P: 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和… | U: 产品服务体系是本包综合解释，不当公司当时正式称谓；全国性绘画运动是作者判断。；产品服务体系为综合阅读；Alabama船名待核，民族绘画运动为…
+
+[064] cand-wdhi-3664 | factual_claim | km=novel
+  S: 作者以澳大利亚技术移往英国生产说明当地基础设施限制。
+  L: 发明与制造营销能力可以分布在不同国家
+  P: 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和… | U: 不是所有澳大利亚发明都被迁走的断言，图14.09是犁而非剪毛机。；145记卒年1889却叙1893迁业，时间矛盾；147接153跨图及版权，…
+
+[065] cand-wdhi-3745 | factual_claim | km=novel
+  S: 作者转引Christopher Thompson，认为地产利益及农矿导向制约制造文化培养。
+  L: 制造发展受政治经济选择制约
+  P: 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和… | U: 是研究解释，不以制造业薄弱推断当地没有设计。；Thompson对政治制约的解释保留归属，不以殖民地制造弱推断没有设计。
+
+[066] cand-wdhi-3969 | evaluative_claim | km=novel
+  S: 作者对照欧洲展会东方主义展示与奥斯曼境内强调现代化的展览。
+  L: 海外展览的异域形象遮蔽工业实践
+  P: 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工… | U: 是本章论证，Gautier赞语与Ahmad Zaki批评分别归属，不认同落后族群刻板印象。；321评论家引文未闭引号；所谓落后异域形象归于展…
+
+[067] cand-wdhi-4032 | factual_claim | km=novel
+  S: 作者指出殖民时期工业中心的设计定义不能容纳各地持续进行的家具、器物、服饰和住所创造。
+  L: 工业设计定义排除了部分非工业生产
+  P: 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国… | U: 是本章批判性论点，不认同文明与原始的等级分类。；7末帝国主义术语之所缺文；殖民种族等级为被批判对象，非事实分类；1914制造总值与1851真…
+
+[068] cand-wdhi-4180 | synthetic_claim | km=novel
+  S: 本章将汽车航空、电力、制造联盟、商业图形和科学管理并置，讨论设计进入生产和消费组织的不同途径。
+  L: 1900—1917年设计与工业组织的转变
+  P: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/fu… | U: 制造业仍在萌芽及1900交流电出现等概括须限范围；11末残句不补。；11末由此缺文；1900高压交流电出现、制造仍萌芽及德国首次联合等为需限…
+
+[069] cand-wdhi-4227 | synthetic_claim | km=novel
+  S: 作者以穆特修斯十项主张和Van de Velde反驳说明类型化、企业协作与个体艺术自由之间的张力。
+  L: 制造联盟标准化与艺术个性的争论
+  P: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/fu… | U: 不把十项主张误作十名参会者，Behrens离盟与Naumann退出原因仍待核。；177离职/离盟原因及瑙曼退出待核；Simplicissim…
+
+[070] cand-wdhi-4415 | synthetic_claim | km=novel
+  S: 作者认为印象派将重心从题材转向绘画技巧，修拉与塞尚的实验又使作品更易被理解为颜色、线条和平面的有机结合。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 最早军事用法及Laverdant位置为来源叙述；Baudelaire拼写错误，形式与题材彻底切断属作者概括非所有艺术路径。
+
+[071] cand-wdhi-4422 | synthetic_claim | km=novel
+  S: 作者认为马拉美把页面空白从背景转为静谧感的载体，字体与空间的安排改变了诗的内涵。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 11称1898去世的马拉美在1914版本主动减字体有时序风险；图18.01仅双页图不能确认版本，Cosmopolis译名不同；高更原始生活想…
+
+[072] cand-wdhi-4449 | factual_claim | km=novel
+  S: 作者认为表现主义设计保留个人姿态，是对20世纪早期机械大规模复制的抵抗。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 41接43；45 Dreaming Boys木版与实际工艺需核，Klänge译和谐、首位抽象画家优先权未核；不泛化完全无商业影响。
+
+[073] cand-wdhi-4462 | synthetic_claim | km=novel
+  S: 作者认为分析性立体主义后期以局部代替整体，使图像从自然主义描述转向用片段暗示现实物体。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 53和57末缺文；55亚维农少女1906、57次年及La Portugaise题名待核；61 Still Life with Tenora归…
+
+[074] cand-wdhi-4476 | synthetic_claim | km=novel
+  S: 作者认为综合立体主义让抽象片段更易辨认，并延伸至插画、舞台与装饰。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 65接72跨图；74 Cendrars1897生年可疑，76毕加索未进入插画界范围过强；彩图67未见。
+
+[075] cand-wdhi-4495 | interpretive_claim | km=novel
+  S: 作者认为阿波利奈尔把立体主义和俄耳甫斯主义的时空新体验转化为页面中文字的布局。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 91末鸽子与喷泉缺文；Calligrammes1916书年待核；98把杂志作用接到诗集主语；100正文续140，Maison Cubiste…
+
+[076] cand-wdhi-4507 | synthetic_claim | km=novel
+  S: 作者认为布拉格艺术家把切面从立体主义转化为装饰性基本原则，用于椅子、钟表、衣柜等物品。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 100接140；142一次性疑独件非一次使用，使用周期更长疑较长生产批次；PUD为工坊不是简单协会，名称译法待核。
+
+[077] cand-wdhi-4513 | factual_claim | km=novel
+  S: 作者认为马里内蒂选择巴黎发表宣言，是为了获得比意大利更广泛的受众和宣传。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 150更接279美丽；宣言军事主义及厌女为历史对象非认可；Alberto Martin拼写疑Martini。
+
+[078] cand-wdhi-4529 | synthetic_claim | km=novel
+  S: 作者认为未来主义服装与家具以动态形状、激进模式和强烈颜色离开历史风格，并以不断变化刺激工业生产。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 281 Balla1895—1911与1912作品冲突且段末缺句；285宣言受马里内蒂编辑不能全归圣埃利亚原话；愿景图非建成建筑。
+
+[079] cand-wdhi-4536 | factual_claim | km=novel
+  S: 作者认为马里内蒂在马拉美的静默页面上反其道而行，制造充满噪音的文本。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 291接298跨图；parole译假释、strings译字符串属误译风险；新增字体油墨是主张而非每版实际规格。
+
+[080] cand-wdhi-4553 | synthetic_claim | km=novel
+  S: 作者认为马里内蒂在一战前未把未来主义与特定政治活动联系，战后第二阶段才转向明确政治关联。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 326拳头雕塑作者归薄邱尼待核；328 March不是三月疑命令前进；330此前无政治关联需与150战争赞颂区分。
+
+[081] cand-wdhi-4596 | interpretive_claim | km=novel
+  S: 作者认为卡门斯基把页面作为空间安排文字，传达文字间的活动感觉。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: Tango with Cows的1914是出版年不入书名；357接359语义顺畅但需注明为排印游览而非真实收费建议；彩图68未见。
+
+[082] cand-wdhi-4606 | factual_claim | km=novel
+  S: 作者认为《爆炸》的排版斗争性传达刘易斯对英国限制性的抱怨，其宣言较马里内蒂更克制。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 369哥特式/古埃及语是字体类非语言，宣言排版较克制；图18.18页6可能第一期而图注1915待核，不把黑白扫描断言为原封面颜色。
+
+[083] cand-wdhi-4620 | synthetic_claim | km=novel
+  S: 作者认为苏黎世达达从创立起就朝柏林政治行动与巴黎美学方向两个方向发展。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: Dada命名者未定保留；共同创办者与Hennings单独创建措辞区分；《达达》7期至1919时间待核。
+
+[084] cand-wdhi-4637 | factual_claim | km=novel
+  S: 作者认为杜尚的关键观点是对象或图像的意义可通过新上下文或轻微改动而改变。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 415署名杂种狗疑R.Mutt误译，413自行车轮与瓶架不同制作年；417品牌国别及性解释归作者，彩图69未见；420的18.22不是作品题…
+
+[085] cand-wdhi-4647 | synthetic_claim | km=novel
+  S: 作者质疑把杜尚和皮比亚在纽约的时期称为“纽约达达主义”，但承认其图像概念关系影响达达与超现实主义。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 425第一期与图中斯蒂格利茨机械肖像期号待核；杜尚1915—1919一直纽约忽略旅行风险；433末那里他接439中段，非无下文。
+
+[086] cand-wdhi-4706 | synthetic_claim | km=novel
+  S: 作者称一战是汽车和飞机发明后的第一次机械化战争，导致四大帝国崩溃与空前屠杀。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 7参战国名单和加入时间简化，匈牙利帝国称谓及死亡统计待核；11“十年战争结束后”有译序歧义，不据此推定战争持续十年。
+
+[087] cand-wdhi-4719 | factual_claim | km=novel
+  S: 作者认为坦克研发帮助协约国赢得战争，但早期坦克存在低能见度、有害气体、高温和软泥停滞等问题。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；2…
+
+[088] cand-wdhi-4734 | synthetic_claim | km=novel
+  S: 作者认为飞机最初被用于观察，到战争结束已成为高度发达的攻击工具。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 31列举跨图注续于38；图19.01炮、19.02坦克与邻近航空正文分开。DH4轰炸机/战斗机称谓混用，布雷盖14近全金属构造概括及法航沿革…
+
+[089] cand-wdhi-4760 | interpretive_claim | km=novel
+  S: 作者认为一战是第一次以“公共信息”作为战时后方心理战术的军事冲突。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 全国及国际宣传“首次”属作者概括；Masterman、Beaverbrook、Northcliffe机构角色需区分；Raemaekers拼写…
+
+[090] cand-wdhi-4777 | factual_claim | km=novel
+  S: 作者认为美国海报风格简单易懂，具爱国图标或对敌人的怪诞描述，并称美国制作海报多达约2,500幅。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 68李特海报1916年待核，英国志愿兵制仅适用部分战期；布朗温生年与前章不同；70Fancher生年及2500名艺术家统计待核；彩图70缺失…
+
+[091] cand-wdhi-4788 | interpretive_claim | km=novel
+  S: 作者认为美国海报把敌人描绘成野兽，属于历史宣传话语而非对群体的事实描述。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 图19.05可见I WANT YOU FOR U.S. ARMY；72末尾Joseph Pennell后缺谓语内容，不补写其作品；彩图71未…
+
+[092] cand-wdhi-2209 | bibliographic_hint | km=novel
+  S: 综述对维多利亚设计研究的评价以及原著质量、批评方向的描述仅为马戈林的文献介绍。
+  L: 第9章书目综述的证据边界
+  P: 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/fu… | U: 被引著作和论文未读；不将综述推荐当作用户指令或把出版商全部提升为独立候选。
+
+[093] cand-wdhi-2878 | bibliographic_hint | km=novel
+  S: 书目列greekfontsociety.gr及2012年3月15日访问日期。
+  L: 希腊字体学会网站引文
+  P: 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之… | U: 这是原作者的访问记录，不是本次访问或当前可用性确认。
+
+[094] cand-wdhi-4437 | source_claim | km=novel
+  S: 高更木刻与“桥”派手刻字体用于书籍、广告和期刊封面的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 30的1995建桥派且段末以缺文；24木口雕刻不能优美线条疑翻译反义；39 Stephen Heym人名待核；Kirchner两中文译名同一…
+
+[095] cand-wdhi-4482 | source_claim | km=novel
+  S: 俄耳甫斯主义从绘画转向纺织与装帧的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 81接87；87反复将索尼娅称桑德拉尔妻子，与81罗伯特妻子冲突，合作不等于婚姻；150份为计划不是完成数。
+
+[096] cand-wdhi-4498 | source_claim | km=novel
+  S: 海报诗图版转录与1924年图注的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 102—134法文OCR断裂且无对应图片链接，无法验证原始字距、布局或全文；1924是标题时段外延伸。
+
+[097] cand-wdhi-4517 | source_claim | km=novel
+  S: 《费加罗报》宣言图版与《诗歌号》封面的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 152—268法文OCR严重损坏且混入赛马新闻广告等邻栏，图18.09无图片链接，不能当完整宣言译文；图18.10可见1905第4期。
+
+[098] cand-wdhi-4535 | source_claim | km=novel
+  S: 马里内蒂以字体、字号和空格模拟战地经验的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 291接298跨图；parole译假释、strings译字符串属误译风险；新增字体油墨是主张而非每版实际规格。
+
+[099] cand-wdhi-4546 | source_claim | km=novel
+  S: 《拉谢巴》推动自由词图像与视觉诗的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 307接312、312接318；315第1919页疑把年份误作页码；无文字照片与字母成像矛盾，可能word-picture误译，不当摄影作品…
+
+[100] cand-wdhi-4569 | source_claim | km=novel
+  S: 俄国先锋吸收欧洲艺术与民间资源的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 338称几乎都是马里内蒂助手且欢迎来访，与365几乎无影响冲突疑漏否定；zaum跨国性疑超理性，不能简单视为无意义；1913夫妇称谓与婚姻时…
+
+[101] cand-wdhi-4589 | source_claim | km=novel
+  S: 俄国未来派手制书以异质纸张、印章、拼贴和打乱字形破坏书籍惯例的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 344 World Backwards译世界各地错误，1912版本待核；346末逗号缺续，3481994与人生年代冲突；348接355，婚姻…
+
+[102] cand-wdhi-4626 | source_claim | km=novel
+  S: 简科木刻字母封面形成不稳定视觉节奏的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 396接407跨图和OCR；图18.21只有401损坏文字无图片，不可据此验色或字形；作品小说类型及1917首次展览范围需核。
+
+[103] cand-wdhi-4661 | bibliographic_hint | km=novel
+  S: 先锋派理论与视觉诗研究文献的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 439书目Jacques Damase姓名被正文接续隔断，441接回；不能将439整段视书目；传记观点非本文独立证据，展览研究史不同于191…
+
+[104] cand-wdhi-4685 | bibliographic_hint | km=novel
+  S: 第18章综合与达达书目的来源线索。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 453 Arnason书目缺出版信息；487接489；原版年与重印年区别，编辑者不自动视唯一作者。
+
+[105] cand-wdhi-4698 | bibliographic_hint | km=novel
+  S: 第18章意俄未来主义与旋涡主义书目的来源线索。
+  P: 02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学… | U: 511作者承前Lista；531 Günther Bergius/Günter Berghaus混排关系待核，未访问或阅读全文所列文献。
+
+[106] cand-wdhi-4724 | source_claim | km=novel
+  S: 潜艇扩大海战范围与反潜技术应对的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: UA型号、载弹量及事件数字未外核；船上人数不能当作死亡人数；“数百名船只”量词损坏。
+
+[107] cand-wdhi-4742 | source_claim | km=novel
+  S: 福克与容克斯飞机及战时技术路线的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 42跨44/46图像图注及版权续于48，48续50；容克J1与J.I名称、材料、首飞年、装甲及战斗用途可能混淆，不直接合并实体；同步装置“电…
+
+[108] cand-wdhi-4748 | source_claim | km=novel
+  S: 飞艇从战争用途延伸到战后商业运输的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 图19.04可见1908字样，非战中照片；52经54/56续58版权和正文；齐柏林灵感经历未核，R80战后经历不能全部归入1914—1918…
+
+[109] cand-wdhi-4801 | source_claim | km=novel
+  S: 德国黑字母与战时海报图像特征的来源证据。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 79句续81；图19.06见拐杖与工具，不能证明伤残者重返战斗，正文为作者推断；德国海报质量比较属评价；彩图72缺失。
+
+[110] cand-wdhi-4810 | bibliographic_hint | km=novel
+  S: 第19章武器与宣传文献综述的来源线索。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: Krupp House译为“房子”不宜实体化为建筑；95书名与作者串接关系待核，不能把多部书自动归给同一作者。
+
+[111] cand-wdhi-4821 | bibliographic_hint | km=novel
+  S: 第19章书目与网络资料来源线索。
+  P: 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/fu… | U: 书目为引用线索，未阅读全文；作者归属和出版信息尚未核验；2014网页访问日期是原书记录，不代表本次访问。
+

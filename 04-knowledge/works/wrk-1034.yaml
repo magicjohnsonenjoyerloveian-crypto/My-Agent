@@ -1,0 +1,15 @@
+unit_id: "wrk-1034"
+label: "杜若经"
+label_alt:
+  - value: "杜罗之书（Book of Durrow）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 106"
+  quote: "装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。每个教堂都备有福音书，其华美的艺术效果备受推崇。其中，令人印象最为深刻的一本图书是《凯尔经》。这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成，并于一个世纪后传入凯尔斯的爱尔兰修道院。这本福音书介绍马太福音的ChiRhoIota那页，以复杂且精巧的大写字母为特色，其复杂程度堪比伊斯兰教的地毯（彩图7）。这些大写字母与插图结合，书页上的文字用小写字母书写并辅以装饰。在《凯尔经》《杜若经》(Bookof Durrow)和《林迪斯法恩福音书》（LindisfarneGospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰。到11世纪和12世纪，随着天主教会在欧洲影响力的增强，手抄本的产量急剧增加。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及杜若经，该处原文作：“在《凯尔经》《杜若经》(Bookof Durrow)和《林迪斯法恩福音书》（LindisfarneGospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰”。 依据：行 106"
+version: 1
+evidence_status: 二次

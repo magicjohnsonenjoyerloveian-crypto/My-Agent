@@ -1,0 +1,15 @@
+unit_id: "wrk-0841"
+label: "Posters of the First World War"
+label_alt:
+  - value: "Rickards, Posters of the First World War"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 107"
+  quote: "Rickards, Maurice. Posters of the First World War. New York: Walker and Company, 1968."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Rickards, Maurice 的《Posters of the First World War》一条书目，出版项作“New York: Walker and Company, 1968.”。 依据：行 107"
+version: 1
+evidence_status: 二次

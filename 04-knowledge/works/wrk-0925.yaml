@@ -1,0 +1,15 @@
+unit_id: "wrk-0925"
+label: "美国农耕场景：1号"
+label_alt:
+  - value: "美国农耕场景第1号（Fanny Palmer，1853）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 464"
+  quote: "图13.18：凡尼·帕尔莫，美国农耕场景：1号，柯里尔和艾伍兹，1853年。版权信息：Library of Congress, LC-DIG-pga-03624"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及美国农耕场景：1号，该处原文作：“图13.18：凡尼·帕尔莫，美国农耕场景：1号，柯里尔和艾伍兹，1853年”。 依据：行 464"
+version: 1
+evidence_status: 二次

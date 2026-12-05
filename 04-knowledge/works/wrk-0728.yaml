@@ -1,0 +1,15 @@
+unit_id: "wrk-0728"
+label: "Erté"
+label_alt:
+  - value: "Erté（Charles Spencer，1970）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 668"
+  quote: "Spencer, Charles. Erté. New York: Clarkson N. Potter, 1970."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Erté》，该处原文作：“”。 依据：行 668"
+version: 1
+evidence_status: 二次

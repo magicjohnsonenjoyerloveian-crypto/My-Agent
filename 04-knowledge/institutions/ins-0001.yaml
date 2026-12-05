@@ -1,0 +1,11 @@
+unit_id: "ins-0001"
+label: "中国艺术研究院"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md"
+  locator: "行 3"
+  quote: "如中国艺术研究院创办的《中国美术报》曾集中讨论过这一问题。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "主编序称其创办《中国美术报》，该报曾集中讨论工艺美术与现代设计之争。未核组织沿革，不从报纸关系推导其他关系。 依据：行 3"
+version: 1
+evidence_status: 二次

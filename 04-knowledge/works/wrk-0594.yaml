@@ -1,0 +1,15 @@
+unit_id: "wrk-0594"
+label: "Australian Encyclopedia"
+label_alt:
+  - value: "Australian Encyclopedia（John Shaw编，1984）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 426"
+  quote: "Shaw, John, ed. Australian Encyclopedia. Sydney: Williams Collins Pty Ltd in association with David Bateman Ltd, 1984."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Shaw, John, ed 的《Australian Encyclopedia》一条书目，出版项作“Sydney: Williams Collins Pty Ltd in association with David Bateman Ltd, 1984.”。 依据：行 426"
+version: 1
+evidence_status: 二次

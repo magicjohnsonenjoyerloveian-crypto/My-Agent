@@ -1,0 +1,15 @@
+unit_id: "wrk-0759"
+label: "行动"
+label_alt:
+  - value: "《行动》（Die Aktion）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 39"
+  quote: "在另一本充分展现柯克纳和黑克尔技艺的书中，里面的题目和内容都是雕刻而成的。黑克尔设计了标题页，用常规的字母去衬托他为作家奥斯卡·王尔德的《雷丁监狱之歌》(Balladof Reading Gaol)所作的插图，而柯克纳给德国作家阿尔弗德·多布林（Alfred Doblin）的书以及表现主义诗人史蒂芬·海姆(Stephen Heym)创作了相似的标题页和内容页。“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画，这些期刊与表现主义运动有关，如：《黎明》(Der Anbruch)(Dawn)，由黑克尔雕刻的标题；《行动》（Die Aktion)（Action)，由弗兰茨·菲弗特(Franz Pfemfert)编辑；《风暴》(DerSturm)(The Storm)，由赫瓦尔·瓦尔登(HerwarthWalden）编辑。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《行动》，该处原文作：“《行动》（Die Aktion)（Action)，由弗兰茨·菲弗特(Franz Pfemfert)编辑；《风暴》(DerSturm)(The Storm)，由赫瓦尔·瓦尔登(HerwarthWalden）编辑”。 依据：行 39"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,19 @@
+unit_id: "wrk-1039"
+label: "新历史与好政府"
+label_alt:
+  - value: "新历史与好政府（图7.03所引手稿）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 56"
+  quote: "图 7.03：Quipu，摘自《新历史与好政府》(El primer nuevacorónicay buen gobierno)，约 1587 年。VM 插图手册，古阿曼·波马·德·阿亚拉绘图，秘鲁版权信息：The Art Archive/Alamy"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 85"
+  quote: "Guamán Poma de Ayala，约 1535—约 1616 年)是土生土长的秘鲁人，他的著作《新历史与好政府》持有不同观点。书中以编年形式记载了安第斯山地区的起源到早期西班牙统治的历史，并强烈批判了西班牙人虐待殖民地人民的残酷与正义行径。作者用西班牙语创作了1,200页的散文，一些章节还使用了印加的盖丘亚语(Quechua)。他希望能在每页呈现尽量多的内容，因此手稿中使用了小字体。然而在每个章节之间，他还是用了大号的字体（有时用花体字），为的是在部分书稿中表现出一些戏剧化的元素。古阿曼·波马将近400幅原版的全页插图置于手抄文本中，其中不少刻画了西班牙征服者的暴行。"
+  paraphrase: null
+work_kind: "史书"
+summary: "源文述及新历史与好政府，该处原文作：“摘自《新历史与好政府》(El primer nuevacorónicay buen gobierno)，约 1587 年”。 另见行 85。 依据：行 56"
+version: 1
+evidence_status: 二次

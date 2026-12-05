@@ -1,0 +1,15 @@
+unit_id: "wrk-0231"
+label: "The Nature ofGothic"
+label_alt:
+  - value: "哥特的天性（The Nature of Gothic）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 11"
+  quote: "克莱尔关于道德缺失的担忧在他的朋友约翰·拉斯金（John Ruskin，1819—1900年）那里获得了共鸣。拉斯金开始是一位艺术批评家，在转向建筑和设计之前，推崇特纳（J.M.WTurner）混沌而高度情感化的绘画，但最终他又转向了政治经济学。在他的《建筑的七盏灯》(TheSeven Lamps of Architecture, 1849 年) 一书中，拉斯金提出了许多后来成为指导艺术与手工艺实践的标志性准则：手工艺的道德、材料的诚实，以及置身其中的设计的简洁性。1853年，他出版了《威尼斯之石》(The Stones of Venice)，此书延续了普金（A. W.N. Pugin）几年前关于哥特艺术的论断。但是拉斯金支持较为适度的威尼斯哥特式，而不是启迪了普金大多数设计的大教堂的新哥特式。拉斯金并不是普金那样的虔诚信徒，他对宣扬一种宗教风格并无兴趣。在他的著名章节“哥特的天性”（The Nature ofGothic）中，他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系，他"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Nature ofGothic》，该处原文作：“在他的著名章节“哥特的天性”（The Nature ofGothic）中，他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系，他”。 依据：行 11"
+version: 1
+evidence_status: 二次

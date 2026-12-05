@@ -1,0 +1,15 @@
+unit_id: "wrk-0412"
+label: "Jugendstil Druckkunst"
+label_alt:
+  - value: "Jugendstil-Druckkunst（Hans Hofstätter，1968）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 606"
+  quote: "Hofstatter, Hans. Jugendstil Druckkunst. Baden-Baden: Holle-Verlag, 1968."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Hofstatter, Hans 的《Jugendstil Druckkunst》一条书目，出版项作“Baden-Baden: Holle-Verlag, 1968.”。 依据：行 606"
+version: 1
+evidence_status: 二次

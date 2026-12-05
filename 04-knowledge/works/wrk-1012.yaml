@@ -1,0 +1,15 @@
+unit_id: "wrk-1012"
+label: "让我们抱怨吧"
+label_alt:
+  - value: "《让我们抱怨吧》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 346"
+  quote: "1913年，克鲁乔内赫也与卡齐米尔·马勒维奇合作了几本书。卡齐米尔·马勒维奇为一本诗集《仔猪》（Piglets）创作了一个平版印刷的立体派风格的农妇头像，并为克鲁乔内赫的宣言《这样的话》(The Word as Such)和诗歌《让我们抱怨吧》(Let's Grumble)创作了更抽象的立体派平版印刷作品。三本书的封面，克鲁乔内赫都是特别排版，而不是文字所表现出来的风格，"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及让我们抱怨吧，该处原文作：“宣言《这样的话》(The Word as Such)和诗歌《让我们抱怨吧》(Let's Grumble)创作了更抽象的立体派平版印刷作品”。 依据：行 346"
+version: 1
+evidence_status: 二次

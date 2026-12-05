@@ -1,0 +1,15 @@
+unit_id: "ins-0055"
+label: "拉斐尔前派兄弟会"
+label_alt:
+  - value: "拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 21"
+  quote: "拉斯金既不是建筑师也不是工匠，他不得不去寻找那些他所认可的、受其准则所启发的他人作品作为例子。在1851至1854年间，他支持一群自称为“拉斐尔前派兄弟会”（Pre-RaphaeliteBrotherhood）的画家，因为他们受到了15世纪和16世纪意大利艺术的启发。因为反对皇家学院的生硬绘画，所以他们在所推崇的中世纪主题中寻找对生活更富有浪漫和精神视角的描绘。在这群人中，但丁·迦百利·罗塞蒂（DanteGabriel Rosetti， 1828—1882 年)、福特·马多克斯·布朗(Ford Maddox Brown, 1821—1893 年)后来积极地与设计师威廉·莫里斯和他的朋友爱德华·伯恩·琼斯(Edward Burne-Jones， 1833—1898年）进行联系。琼斯是一个非常有天赋的画家，他在自己的绘画以及与莫里斯合作的很多项目中都采用“拉斐尔前派”的中世纪主题。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及拉斐尔前派兄弟会，该处原文作：“在1851至1854年间，他支持一群自称为“拉斐尔前派兄弟会”（Pre-RaphaeliteBrotherhood）的画家，因为他们受到了15世纪和16世纪意大利艺术的启发”。 依据：行 21"
+version: 1
+evidence_status: 二次

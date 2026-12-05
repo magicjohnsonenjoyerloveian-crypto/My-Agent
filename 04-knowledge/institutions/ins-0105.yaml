@@ -1,0 +1,15 @@
+unit_id: "ins-0105"
+label: "社会主义联盟"
+label_alt:
+  - value: "社会主义联盟（Socialist League）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 254"
+  quote: "莫里斯对字体排印的兴趣是因为1884年他与艾莫利·沃克的相遇而激发出来，那一年《木马》首次问世。对于社会主义的共同兴趣将二人聚到一起，他们在1885年成为社会主义联盟铁匠支部(Hammersmith Branch of the SocialistLeague）的共同创办人。1888年，对印刷史有着广泛知识和许多实践经验的沃克，受邀为“艺术与手工艺展览协会”举办了一次关于印刷的讲座。这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业凯尔姆斯哥特印刷厂，在这里他设计了自己的字体（图10.12）"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及社会主义联盟，该处原文作：“对于社会主义的共同兴趣将二人聚到一起，他们在1885年成为社会主义联盟铁匠支部(Hammersmith Branch of the SocialistLeague）的共同创办人”。 依据：行 254"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,16 @@
+unit_id: "wrk-0906"
+label: "宾展馆绘图室"
+label_alt:
+  - value: "宾展馆客厅设计（Colonna，1900）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 130"
+  quote: "图12.07：爱多尔德·卡拉那，绘图室，1900年。  "
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「宾展馆绘图室」，该处原文作：“图12.07：爱多尔德·卡拉那，绘图室，1900年。”。 依据：行 130"
+version: 1
+evidence_status: 二次

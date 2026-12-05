@@ -1,0 +1,15 @@
+unit_id: "ins-0140"
+label: "应用艺术学校"
+label_alt:
+  - value: "维也纳应用艺术学校（Kunstgewerbeschule）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 161"
+  quote: "博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中。城市里到处都是为城市中产阶级而建的公寓套房，这也展示了新一代城市建筑，包括议会大厦、市政厅、国家歌剧院、美术学院，大学建筑和艺术与工业博物馆（Österreichischen Museum fürKunst und Industrie)。后者的建筑师是鲁道夫·埃特尔伯格（Rudolf Eitelberger），欧洲第一批艺术史教授之一，他成为博物馆的最初负责人。在博物馆建成之后的四年，应用艺术学校(Kunstgewerbeschule)作为它的附属建成。如同在肯辛顿博物馆的影响之下的艺术与工业博物馆的建立，在这里，英国的设计学校无疑是维也纳的应用艺术学校的指引来源。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及应用艺术学校，该处原文作：“在博物馆建成之后的四年，应用艺术学校(Kunstgewerbeschule)作为它的附属建成”。 依据：行 161"
+version: 1
+evidence_status: 二次

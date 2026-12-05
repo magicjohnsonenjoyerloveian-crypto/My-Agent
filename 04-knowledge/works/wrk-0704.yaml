@@ -1,0 +1,15 @@
+unit_id: "wrk-0704"
+label: "The Principles of Scientific Management"
+label_alt:
+  - value: "The Principles of Scientific Management（Taylor）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 752"
+  quote: "Taylor, Frederick Winslow. The Principles of Scientific Management. New York and London: Norton, 1967(c. 1911)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Taylor, Frederick Winslow 的《The Principles of Scientific Management》一条书目，出版项作“New York and London: Norton, 1967(c. 1911).”。 依据：行 752"
+version: 1
+evidence_status: 二次

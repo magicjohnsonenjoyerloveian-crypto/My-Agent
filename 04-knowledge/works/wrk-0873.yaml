@@ -1,0 +1,16 @@
+unit_id: "wrk-0873"
+label: "皇家木偶剧院海报"
+label_alt:
+  - value: "皇家木偶剧院海报（1854）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 226"
+  quote: "图 9.08：皇家木偶剧院，海报，1854 年。版权信息：Victoria and Albert Museum， London"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「皇家木偶剧院海报」，该处原文作：“图 9.08：皇家木偶剧院，海报，1854 年。”。 依据：行 226"
+version: 1
+evidence_status: 二次

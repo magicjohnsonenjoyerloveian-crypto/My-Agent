@@ -1,0 +1,17 @@
+unit_id: "pol-0004"
+label: "萨珊王朝"
+label_alt:
+  - value: "Sassanid Empire"
+    script: "en"
+    kind: "外文名"
+provenance:
+- citation: "02-sources/full3/full3.md"
+  locator: "行 134"
+  quote: "拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志。该市徽拥有很长的历史，可追溯至苏美尔时期。在星月符号出现在拜占庭货币之前，波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文仅载其铸币使用星月符号，未载统治主体"
+legitimation: "未载"
+summary: "源文述及萨珊王朝，该处原文作：“在星月符号出现在拜占庭货币之前，波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上”。原文仅以货币上的星月符号提及该王朝，未载其辖域、都城或统治主体。 依据：行 134"
+version: 1
+evidence_status: 二次

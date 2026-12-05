@@ -1,0 +1,15 @@
+unit_id: "wrk-0891"
+label: "在山下"
+label_alt:
+  - value: "在山下（Under the Hill）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 167"
+  quote: "比亚兹莱作为一名书籍插图师的兴趣包含了从亚历山大·蒲柏的《夺发记》(AlexanderPope's The Rape of the Lock, 1896 年)，该书展现了他对于18世纪装饰品、服装和设计的非凡知识，到他未完成的色情小说《在山下》（UndertheHill)。他还是几份发行时间短暂的杂志的艺术指导，杂志的作者和艺术家们挑战了公共道德—《黄书》(The Yellow Book)，一份大胆"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及在山下，该处原文作：“18世纪装饰品、服装和设计的非凡知识，到他未完成的色情小说《在山下》（UndertheHill)”。 依据：行 167"
+version: 1
+evidence_status: 二次

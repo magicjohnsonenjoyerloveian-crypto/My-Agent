@@ -1,0 +1,15 @@
+unit_id: "wrk-0920"
+label: "蜗牛屋"
+label_alt:
+  - value: "蜗牛房间（Snail Room，1902）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 485"
+  quote: "图12.30：卡罗·布加迪，蜗牛屋，都灵博览会，1902年。版权信息:RMN-Grand Palais (musée d'Orsay)/Hervé Lewandowski(Palermo）的城市小售货亭，与西西里制造商维克特里亚·杜克托（Vittorio Ducrot, 1867—1942）合作创作了非常华丽的家具。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及蜗牛屋，该处原文作：“图12.30：卡罗·布加迪，蜗牛屋，都灵博览会，1902年”。 依据：行 485"
+version: 1
+evidence_status: 二次

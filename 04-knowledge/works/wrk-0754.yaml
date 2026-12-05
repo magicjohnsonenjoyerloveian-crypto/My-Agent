@@ -1,0 +1,15 @@
+unit_id: "wrk-0754"
+label: "Stereotypes"
+label_alt:
+  - value: "Stereotypes（Paul Shaw，2008）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 760"
+  quote: "Shaw, Paul, “Stereotypes,\" Print 62, no. 4 (August 2008)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Shaw, Paul 的《Stereotypes》一条书目，出版项作“Print 62, no. 4 (August 2008).”。 依据：行 760"
+version: 1
+evidence_status: 二次

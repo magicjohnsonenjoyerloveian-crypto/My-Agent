@@ -1,0 +1,13 @@
+unit_id: "pol-0013"
+label: "镰仓幕府"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md"
+  locator: "行 105"
+  quote: "在平安时代后期，精致的宫廷生活因为新武士阶层的出现而受到挑战。这些武士最初是在地方建立武装，但后来成为国家用来抵御可能出现起义的力量。通过与贵族联合，他们在朝廷获得了立足点。当源赖朝（Minamoto Yoritomo）在长期的部落战争中胜利后，在镰仓建立了一个军事政府，开始了一直持续到1868年明治维新时期的长期军事力量割据。镰仓幕府尽管没有真正废除朝廷，但成功地对抗了其权威，被认为是日本幕府时代的开始。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文载源赖朝建立军事政府，库内无 per 卡"
+legitimation: "征服"
+summary: "源文述及镰仓幕府，该处原文作：“镰仓幕府尽管没有真正废除朝廷，但成功地对抗了其权威，被认为是日本幕府时代的开始”。原文载源赖朝在长期部落战争胜利后于镰仓建立军事政府，形成持续至1868年的军事力量割据。 依据：行 105"
+version: 1
+evidence_status: 二次

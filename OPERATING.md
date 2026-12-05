@@ -21,17 +21,22 @@
 | `.agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md` | 权威契约 |
 | `01-domain/step3-field-usage-list.md` | 字段清单；三源比对用 |
 
-## 3. 一条命令
+## 3. 两条命令
 
 ```bash
-python scripts/validate_body_template.py
+python scripts/validate_body_template.py   # 校验卡片
+python scripts/build_graph.py              # 出图
 ```
+
+校验：
 
 - `PASS`：该检查通过。
 - `WARN`：可读性问题，不改退出码。
 - `FAIL`：硬失败，退出码 1。
 - `EXIT 0`：没有 FAIL；warn 不影响。
 - 输出头部会写明覆盖与不覆盖的范围。
+
+出图：读 `04-knowledge/*/*.yaml`，把卡里所有 `*_ref` / `*_refs` 写成边，产出 `05-outputs/graph/` 下 `graph.html`（双击即看）、`graph.json`、`graph.dot`。只画已写进卡的关系，不推断；指向不存在 unit 的引用列为 dangling 报出，不静默丢。
 
 ## 4. 建一张卡的六步
 
@@ -73,12 +78,29 @@ python scripts/validate_body_template.py
 3. 不许现场改契约来迁就材料。
 4. 拿不准就停下问人。
 
-## 7. 已知未做
+## 7. 灌一份新材料
 
-- 关系层只有指针，没有谓词。
+一份材料从落到磁盘到出图，只动这几个位置：
+
+| 步 | 落点 | 说明 |
+|---|---|---|
+| 1 | `02-sources/<doc-id>/<doc-id>.md` | 原文，一个 doc-id 一个目录，只读不改写；行号就是 locator，放进来后**不许再动行** |
+| 2 | `03-processing/<doc-id>/candidate-ledger.jsonl` | 先列候选，一行一对象，含 `state`（pending/applied/blocked/deferred/duplicate_skipped）与 `decision` |
+| 3 | `03-processing/<doc-id>/summary.md` | 分诊表：Q1 通过 / 不足 / 挂起，各自理由 |
+| 4 | `04-knowledge/<type>/*.yaml` | 过 Q1 的才建卡，一卡一文件，一卡一提交 |
+| 5 | `04-knowledge/other-pool/`、`migrations/` | 装不进 13 类的入池；裁决写 migrations |
+| 6 | `05-outputs/graph/` | 跑 `build_graph.py` 生成 |
+
+- 原文一旦进 `02-sources/` 就是冻结件；要改文本另开 doc-id，不要原地改行号，否则已建卡的 `locator` 全部失效。
+- 候选账本先于卡片。台账里没有的对象，不应直接出现在 `04-knowledge/`。
+- 图谱密度 = 卡里写了多少引用，不是材料有多少关系。当前 48 张卡只有 8 条边、33 张孤立，属正常：`related_unit_refs` 只记材料明示的关系，不补推。
+
+## 8. 已知未做
+
+- 关系层只有指针，没有谓词。图谱的边名取字段名（`related_unit` / `actor`），不是语义谓词，「前驱 / 后继」这类关系画不出来。
 - 发现层未做。
 - 核验状态不派生。
-- 13 类中 5 类有卡（term 34 / person 5 / place 3 / event 3 / work 2，共 47 张），8 类空：
+- 13 类中 5 类有卡（term 34 / person 6 / place 3 / event 3 / work 2，共 48 张），8 类空：
   civilization / family / institution / polity / architecture / archive / publication / procedure。
   polity 与 architecture 各有 4 个对象因必填字段在材料中填不出而挂起，不是没扫到。
 - publication 规则已就位，未实测。

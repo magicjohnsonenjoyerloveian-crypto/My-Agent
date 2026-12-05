@@ -1,0 +1,15 @@
+unit_id: "wrk-0238"
+label: "APeople's Charter, 1933 年"
+label_alt:
+  - value: "人民宪章（A People's Charter，1933）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 115"
+  quote: "就像鼓励他创办了一个比其本人更为成功的世纪行会的拉斯金一样，马克穆多对于社会哲学的兴趣比对现实政治中日常事务的兴趣要更多。尽管这种社会定位后来激发他写出了许多关于社会改革方面书籍，比如《人民宪章》（APeople's Charter, 1933 年)，但看起来并没有影响他作为世纪行会创办人的行为和动机。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《APeople's Charter, 1933 年》，该处原文作：“比如《人民宪章》（APeople's Charter, 1933 年)，但看起来并没有影响他作为世纪行会创办人的行为和动机”。 依据：行 115"
+version: 1
+evidence_status: 二次

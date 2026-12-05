@@ -1,0 +1,15 @@
+unit_id: "ins-0027"
+label: "凯尔姆斯哥特印刷厂"
+label_alt:
+  - value: "凯尔姆斯科特印刷所（Kelmscott Press）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 163"
+  quote: "比亚兹莱的第一个重要委托是在1893年，来自于出版商丹特（J.M.Dent），他热切希望将威廉·莫里斯的凯尔姆斯哥特印刷厂(Kelmscott Press）的书籍装饰风格用于大众读者的书籍中。尽管比亚兹莱在为托马斯·马洛礼爵士（Sir Tomas Malory）的中世纪传说《亚瑟王之死》(Le Morte d'Arthur)所绘制的插图中，以结实的黑色块与姿态优雅的细长线所形成的均衡开创了新形式的基础，但该书的整体设计却不过是莫里斯雕版印刷方法的模仿。实际上，《亚瑟王之死》实在激起了莫里斯的怒火，以至于几乎使他采取法律手段对付这位出版商。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及凯尔姆斯哥特印刷厂，该处原文作：“于出版商丹特（J.M.Dent），他热切希望将威廉·莫里斯的凯尔姆斯哥特印刷厂(Kelmscott Press）的书籍装饰风格用于大众读者的书籍中”。 依据：行 163"
+version: 1
+evidence_status: 二次

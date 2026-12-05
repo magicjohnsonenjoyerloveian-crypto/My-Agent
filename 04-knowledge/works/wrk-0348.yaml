@@ -1,0 +1,15 @@
+unit_id: "wrk-0348"
+label: "Italian Design: 1870 to the Present"
+label_alt:
+  - value: "意大利设计：1870年至今"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 399"
+  quote: "Sparke, Penny. Italian Design: 1870 to the Present. London: Thames and Hudson, 1988."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Sparke, Penny 的《Italian Design: 1870 to the Present》一条书目，出版项作“London: Thames and Hudson, 1988.”。 依据：行 399"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0256"
+label: "Should We Stop TeachingArt?"
+label_alt:
+  - value: "我们应该停止教艺术吗（Should We Stop Teaching Art?，1911）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 218"
+  quote: "Press）出版了他的《竞争性行业中的工艺》(Craftsmanship in Competitive Industry) —书,4 推动了艺术与手工艺运动中道德价值观的统一。“艺术与手工艺运动起初的目标是制造有用的物品，”他写道，“并且使其良好和使其具有美感。对于运动的领导者而言，善与美是同义词。”作为对工业规则的反抗，阿什比相信，艺术与手工艺将使公众回到“生活的真实，回到对手和大脑的运用，你们的工业机械已经剥夺了你们超过一半的人口。”到1911年，在他写作《我们应该停止教艺术吗？》(Should We Stop TeachingArt?）时，阿什比已经来到了在现代生活中机器居于中心地位的时代，他承认任何新式艺术教育体系都不得不顾及它。在后来的几年里，当他做英国托管巴勒斯坦的顾问时，他推翻了这一看法。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Should We Stop TeachingArt?》，该处原文作：“在他写作《我们应该停止教艺术吗？》(Should We Stop TeachingArt?）时，阿什比已经来到了在现代生活中机器居于中心地位的时代，他承认任何新式艺术教育体系都不得不顾及它”。 依据：行 218"
+version: 1
+evidence_status: 二次

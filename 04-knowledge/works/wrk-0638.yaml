@@ -1,0 +1,15 @@
+unit_id: "wrk-0638"
+label: "HanimlaraMahsus Gazete"
+label_alt:
+  - value: "女子公报（Hanimlara Mahsus Gazete）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 348"
+  quote: "在所有批量刊发的出版物中，廉价的妇女画报非常流行，例如《女子公报》（HanimlaraMahsus Gazete)。历史学家伊丽莎白·弗赖尔森(Elizabeth Frierson)把这些杂志看作对于无处不在的欧洲制造商的一种抵触，因为它们会促销土耳其工厂生产的并由当地零售商销售的产品，这些杂志也会推广土耳其医生以及其他行业人员的服务。土耳其制药公司和化妆品公司的广告会满纸都是华美的书法，而手套、扇子、服装生产商则会使用插图。当然，土耳其妇女也有描绘，尽管穿得很严实，她们也很少会是全身，以免她们会显得过于魅惑。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《HanimlaraMahsus Gazete》，该处原文作：“例如《女子公报》（HanimlaraMahsus Gazete)”。 依据：行 348"
+version: 1
+evidence_status: 二次

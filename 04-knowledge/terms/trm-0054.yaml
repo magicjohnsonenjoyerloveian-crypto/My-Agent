@@ -1,0 +1,11 @@
+unit_id: trm-0054
+label: "婆罗米（Brahmi）字母"
+provenance:
+- citation: full2/full2.md
+  locator: "行 97"
+  quote: "形式变化后形成了阿拉伯和希伯来字母以及可能的印度婆罗米（Brahmi）字母，而人们对于后者还存在相当大的争议。"
+  paraphrase: null
+definition: "印度婆罗米字母是材料提及的可能由腓尼基字母形式变化而来的字母系统，但材料明确指出学界对此存在相当大争议，不写成确证派生关系。"
+term_kind: "概念"
+version: 1
+evidence_status: 二次

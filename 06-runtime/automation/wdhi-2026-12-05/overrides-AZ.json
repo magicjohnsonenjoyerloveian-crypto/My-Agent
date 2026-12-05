@@ -1,0 +1,1687 @@
+{
+  "cand-wdhi-0321": {
+    "label": "吉萨大金字塔",
+    "line": 119,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「吉萨」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载建造年代"
+      ]
+    ],
+    "extra": "该处仅以金字塔作为赫特弗瑞丝家具的出土地点，称其为「金字塔的建造者法老基奥普斯」之墓域。"
+  },
+  "cand-wdhi-0324": {
+    "label": "图坦卡蒙陵墓",
+    "line": 121,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载建造年代"
+      ]
+    ],
+    "extra": "源文仅载其于 1922 年被发现、内藏家具与木质王座，未载营建年代。"
+  },
+  "cand-wdhi-0330": {
+    "label": "克诺索斯宫殿",
+    "line": 138,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "plc-0004",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载建造年代"
+      ]
+    ],
+    "basis": "编者概括",
+    "extra": "源文称弥诺斯王的宫殿位于克诺索斯。"
+  },
+  "cand-wdhi-0332": {
+    "label": "斐斯托斯（Phaistos）宫殿群",
+    "line": 140,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「克里特岛」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载建造年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "斐斯托斯宫殿群",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文述卡马瑞斯神圣洞穴洞口可俯瞰该宫殿群。"
+  },
+  "cand-wdhi-0440": {
+    "label": "帕特农神庙",
+    "line": 10,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「希腊」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载建造年代"
+      ]
+    ],
+    "extra": "源文以帕特农神庙作为希腊建筑比例与结构平衡的例证。"
+  },
+  "cand-wdhi-0589": {
+    "label": "巴黎圣母院",
+    "line": 86,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文载教堂建筑黄金时代始于12世纪、持续150余年，未载单体起讫"
+      ]
+    ],
+    "extra": "源文将其列为 12 世纪起教堂建筑黄金时代所建大教堂之一。"
+  },
+  "cand-wdhi-0590": {
+    "label": "沙特尔大教堂",
+    "line": 86,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「沙特尔」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文载教堂建筑黄金时代始于12世纪、持续150余年，未载单体起讫"
+      ]
+    ],
+    "extra": "源文将其列为 12 世纪起教堂建筑黄金时代所建大教堂之一。"
+  },
+  "cand-wdhi-0591": {
+    "label": "鲁昂大教堂",
+    "line": 86,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「鲁昂」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文载教堂建筑黄金时代始于12世纪、持续150余年，未载单体起讫"
+      ]
+    ],
+    "extra": "源文将其列为 12 世纪起教堂建筑黄金时代所建大教堂之一。"
+  },
+  "cand-wdhi-0698": {
+    "label": "西安帝陵",
+    "line": 19,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「西安」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载建造年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "秦始皇帝陵",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文以该帝陵出土的兵马俑说明秦代陶俑的规模化生产。"
+  },
+  "cand-wdhi-0844": {
+    "label": "大清真寺",
+    "line": 160,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "plc-0056",
+    "phases": [
+      [
+        "670",
+        "670",
+        "始建",
+        "源文作「建造于670年左右」"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "凯鲁万大清真寺",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "奥卡巴清真寺",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Mosque of Uqba",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其为阿拉伯建筑技术与设计的代表，位于如今的突尼斯，约 670 年建。"
+  },
+  "cand-wdhi-0989": {
+    "label": "凡尔赛宫",
+    "line": 129,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎城外」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载营建年代"
+      ]
+    ],
+    "extra": "源文述勒·布朗等为其制造全系列奢华家具与室内物件。"
+  },
+  "cand-wdhi-0990": {
+    "label": "镜厅",
+    "line": 127,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎城外的凡尔赛宫」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "凡尔赛宫镜厅",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Galerie des Glaces",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文仅载其为凡尔赛宫内厅，与 1688 年玻璃板材工艺相关。"
+  },
+  "cand-wdhi-1016": {
+    "label": "无双宫",
+    "line": 153,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1541",
+        "1541",
+        "始建",
+        "源文作亨利八世1541年建成"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Nonesuch Palace",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文以该宫解释英国家具「无双柜」的得名。"
+  },
+  "cand-wdhi-1071": {
+    "label": "维滕堡城堡教堂",
+    "line": 205,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「维滕堡」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文仅载1517年路德于此张贴论纲"
+      ]
+    ],
+    "extra": "源文仅载 1517 年路德在该教堂门上张贴《九十五条论纲》。"
+  },
+  "cand-wdhi-1218": {
+    "label": "托普卡皮宫殿",
+    "line": 480,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "plc-0038",
+    "phases": [
+      [
+        "1465",
+        "1465",
+        "始建",
+        "源文作1465年建成"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Topkapi Palace",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其类似小型城池，鼎盛时近四千人居住。"
+  },
+  "cand-wdhi-1219": {
+    "label": "泰姬陵",
+    "line": 480,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「印度」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文仅载建成于路易十四始建凡尔赛工程前数年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Taj Mahal",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文以其为可与托普卡皮宫殿对比的另一大型建筑工程，由沙贾汗建成。"
+  },
+  "cand-wdhi-1241": {
+    "label": "苏丹艾哈迈德（Ahmed）清真寺",
+    "line": 494,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "plc-0038",
+    "phases": [
+      [
+        "1609",
+        "1616",
+        "始建",
+        "源文作1609至1616年建成"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "苏丹艾哈迈德清真寺",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文以其为伊兹尼克瓷砖大量应用的显眼例证。"
+  },
+  "cand-wdhi-1245": {
+    "label": "苏雷曼尼亚（Suleymaniye）清真寺",
+    "line": 505,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "plc-0038",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "苏雷曼尼亚清真寺",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文以其周边金属工坊区说明「苏雷曼尼亚火盆」的产地。"
+  },
+  "cand-wdhi-1646": {
+    "label": "克里夫顿吊桥",
+    "line": 44,
+    "fn": "交通",
+    "cond": "未载",
+    "site": "unresolved: 源文载「克里夫顿」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "始建",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Cliffton Suspension Bridge",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称布鲁内尔设计的这座吊桥塔楼灵感来自埃及纪念性建筑。"
+  },
+  "cand-wdhi-1656": {
+    "label": "塞昂宫",
+    "line": 57,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Syon House",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文以塞昂宫与奥斯特利庄园并举为亚当的室内设计项目。"
+  },
+  "cand-wdhi-1657": {
+    "label": "奥斯特利庄园",
+    "line": 57,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Osterley Park",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文以奥斯特利庄园与塞昂宫并举为亚当的室内设计项目。"
+  },
+  "cand-wdhi-1828": {
+    "label": "工业圣殿",
+    "line": 435,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「法国」，库内无 plc 卡",
+    "phases": [
+      [
+        "1798",
+        "1798",
+        "始建",
+        "源文作1798年为第一届官方工业博览会设计建造"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Temple of Industry",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其为 1798 年第一届官方工业博览会而建。"
+  },
+  "cand-wdhi-2038": {
+    "label": "水晶宫",
+    "line": [
+      66,
+      11
+    ],
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「伦敦」，库内无 plc 卡",
+    "phases": [
+      [
+        "1851",
+        "1851",
+        "始建",
+        "源文作1851年5月启用"
+      ]
+    ],
+    "extra": "源文称其为第一届世界博览会主场馆，帕克斯顿设计的铁与玻璃建筑，名出《Punch》编辑的讽刺评论。"
+  },
+  "cand-wdhi-2063": {
+    "label": "草莓山庄",
+    "line": 51,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Strawberry Hill",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称沃普尔此宅充斥对哥特样式的仿制。"
+  },
+  "cand-wdhi-2071": {
+    "label": "议会大厦",
+    "line": 57,
+    "fn": "行政",
+    "cond": "未载",
+    "site": "unresolved: 源文载「伦敦」，库内无 plc 卡",
+    "phases": [
+      [
+        "1837",
+        "1860",
+        "始建",
+        "源文作1837年始建、1860年完工"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "英国议会大厦",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Houses of Parliament",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称巴里与普金合作设计，普金负责哥特式装潢与上议院室内。"
+  },
+  "cand-wdhi-2097": {
+    "label": "阿尔汉布拉宫",
+    "line": 98,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「格拉纳达」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "阿尔罕布拉宫",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文经琼斯《阿尔汉布拉宫的平面、立面、截面与细节》一书述及其彩色灰泥板与装饰。"
+  },
+  "cand-wdhi-2239": {
+    "label": "红屋",
+    "line": [
+      50,
+      43
+    ],
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「贝克斯利希斯」，库内无 plc 卡",
+    "phases": [
+      [
+        "1859",
+        "1859",
+        "始建",
+        "源文作1859年由韦伯设计"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Red House",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其以朴素红砖建造，为莫里斯夫妇第一处私人住所。"
+  },
+  "cand-wdhi-2292": {
+    "label": "白屋",
+    "line": 143,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1878",
+        "1878",
+        "始建",
+        "源文作1878年由戈德温设计"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "White House",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称戈德温为惠斯勒设计此住所。"
+  },
+  "cand-wdhi-2346": {
+    "label": "佩里克罗夫特屋",
+    "line": 186,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Perrycroft House",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称沃塞因此类风格极简的乡村别墅而闻名。"
+  },
+  "cand-wdhi-2351": {
+    "label": "汤恩比大厦",
+    "line": 188,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「东伦敦」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "汤恩比馆",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Toynbee Hall",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称阿什比在此居住并组织学习拉斯金著作的小组。"
+  },
+  "cand-wdhi-2548": {
+    "label": "加尼叶歌剧院",
+    "line": 21,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "巴黎加尼叶歌剧院",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Charles Garnier's Opera",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文以它为奥斯曼巴黎改造的标志建筑。"
+  },
+  "cand-wdhi-2553": {
+    "label": "蓬马歇（Bon Marché)",
+    "line": [
+      23,
+      19
+    ],
+    "fn": "商业",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1875",
+        "1875",
+        "始建",
+        "图11.01载楼梯为1875年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "蓬巴歇",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称其以钢铁与玻璃构建现代化室内，为百货商店引领文化与商业融合的例证。"
+  },
+  "cand-wdhi-2562": {
+    "label": "机器画廊",
+    "line": 29,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1878",
+        "1878",
+        "始建",
+        "源文作1878年展览中的建筑"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "1878年巴黎博览会机器馆",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Galerie des Machines",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其以铁与玻璃构成，陈列蒸汽机与发电机。"
+  },
+  "cand-wdhi-2564": {
+    "label": "埃菲尔铁塔",
+    "line": [
+      34,
+      31
+    ],
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1889",
+        "1889",
+        "始建",
+        "源文作1889年博览会建筑"
+      ]
+    ],
+    "extra": "源文称其为 1889 年博览会两个象征性建筑物之一，由埃菲尔构想。"
+  },
+  "cand-wdhi-2567": {
+    "label": "机械馆",
+    "line": 31,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1889",
+        "1889",
+        "始建",
+        "源文作1889年博览会建筑"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "1889年巴黎博览会机器馆",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Galerie des Machines",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其由杜特与康泰明合作设计，用 15000 个铁制构件。"
+  },
+  "cand-wdhi-2702": {
+    "label": "奥地利议会大厅",
+    "line": 167,
+    "fn": "行政",
+    "cond": "未载",
+    "site": "plc-0099",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "奥地利议会大厦",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称其为汉森设计、位于环城大道上的新文艺复兴历史主义建筑。"
+  },
+  "cand-wdhi-2717": {
+    "label": "罗马-瑟其（Rome-Cerchi）发电厂",
+    "line": 182,
+    "fn": "生产",
+    "cond": "未载",
+    "site": "unresolved: 源文载「罗马」，库内无 plc 卡",
+    "phases": [
+      [
+        "1886",
+        "1886",
+        "始建",
+        "源文作1886年建立"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "罗马-瑟其发电厂",
+        "script": "zh",
+        "kind": "异写"
+      },
+      {
+        "value": "Rome-Cerchi",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其为第一个供应大城市电力的发电厂。"
+  },
+  "cand-wdhi-2744": {
+    "label": "布雷拉宫",
+    "line": 214,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「米兰」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Brera Palace",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称米兰的工业展览在此举行，1830 年起成为机器样品的永久展览。"
+  },
+  "cand-wdhi-2777": {
+    "label": "1888年哥本哈根博览会主展馆",
+    "line": 245,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「哥本哈根」，库内无 plc 卡",
+    "phases": [
+      [
+        "1888",
+        "1888",
+        "始建",
+        "源文作1888年博览会主场馆"
+      ]
+    ],
+    "basis": "编者概括",
+    "extra": "源文称由马丁·厄若普设计，融合铁玻璃与老北欧风格。"
+  },
+  "cand-wdhi-2896": {
+    "label": "塔塞尔公馆",
+    "line": [
+      39,
+      45
+    ],
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「布鲁塞尔」，库内无 plc 卡",
+    "phases": [
+      [
+        "1893",
+        "1893",
+        "始建",
+        "图12.01载1893年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "塔塞尔住宅",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Hôtel Tassel",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称霍塔在其中以鞭形线铁构件形成连续室内空间。"
+  },
+  "cand-wdhi-2901": {
+    "label": "居住的房子",
+    "line": 59,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「于克勒」，库内无 plc 卡",
+    "phases": [
+      [
+        "1895",
+        "1896",
+        "始建",
+        "源文作1895至1896年间建造"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Bloemenwerf",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "布鲁门韦夫住宅",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称凡·德·维尔德为自己与妻子设计此宅并自做全部家具与室内。"
+  },
+  "cand-wdhi-2928": {
+    "label": "贝郎榭公寓",
+    "line": 137,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1895",
+        "1898",
+        "始建",
+        "源文作1895至1898年间设计"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "贝朗热公寓",
+        "script": "zh",
+        "kind": "异写"
+      },
+      {
+        "value": "Castel Béranger",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称吉玛德为其设计门、铁铜阳台与庭院铸铁喷泉。"
+  },
+  "cand-wdhi-2929": {
+    "label": "地铁入口",
+    "line": 139,
+    "fn": "交通",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1900",
+        "1913",
+        "始建",
+        "源文作1900至1913年间安装"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "巴黎地铁入口",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称其为巴黎地铁公司设计的模块化铸铁、瓷与玻璃预制构件，组合成逾 140 个出口。"
+  },
+  "cand-wdhi-2955": {
+    "label": "阿姆斯特丹证券交易所",
+    "line": 214,
+    "fn": "商业",
+    "cond": "未载",
+    "site": "unresolved: 源文载「阿姆斯特丹」，库内无 plc 卡",
+    "phases": [
+      [
+        "1897",
+        "1903",
+        "始建",
+        "源文作1897至1903年间设计"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Amsterdam Beurs",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其突出的是建造结构而非装饰。"
+  },
+  "cand-wdhi-2972": {
+    "label": "格拉斯哥艺术学院",
+    "line": [
+      251,
+      246
+    ],
+    "fn": "教育",
+    "cond": "未载",
+    "site": "unresolved: 源文载「格拉斯哥」，库内无 plc 卡",
+    "phases": [
+      [
+        "1896",
+        "1909",
+        "始建",
+        "源文作1896年获设计项目、负责至1909年；图12.14作1896—1899年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "格拉斯哥艺术学院校舍",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称其正面石块群与高大工作室窗形成不同于大陆新艺术的情感。"
+  },
+  "cand-wdhi-2974": {
+    "label": "希尔住宅",
+    "line": 255,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "山屋",
+        "script": "zh",
+        "kind": "别名"
+      },
+      {
+        "value": "Hill House",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其为麦金托什为出版人布兰奇设计，外观简洁性与沃塞乡村别墅一致。"
+  },
+  "cand-wdhi-2978": {
+    "label": "柳茶茶馆",
+    "line": 263,
+    "fn": "商业",
+    "cond": "未载",
+    "site": "unresolved: 源文载「格拉斯哥」，库内无 plc 卡",
+    "phases": [
+      [
+        "1901",
+        "1917",
+        "始建",
+        "源文作1901至1917年间克兰斯顿委托设计四个茶馆"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Willow Tea Rooms",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "柳树茶室",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称其装饰元素表现杨柳树与杨柳叶。"
+  },
+  "cand-wdhi-2999": {
+    "label": "艾薇拉工作室",
+    "line": 332,
+    "fn": "商业",
+    "cond": "未载",
+    "site": "unresolved: 源文载「慕尼黑」，库内无 plc 卡",
+    "phases": [
+      [
+        "1897",
+        "1898",
+        "始建",
+        "源文作1897至1898年间设计"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Atelier Elvira",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "埃尔维拉照相馆",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称恩代尔为慕尼黑摄影师的工作室设计其装饰立面。"
+  },
+  "cand-wdhi-3007": {
+    "label": "婚礼塔",
+    "line": 347,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「达姆施塔特」，库内无 plc 卡",
+    "phases": [
+      [
+        "1898",
+        "1899",
+        "始建",
+        "源文作1898至1899年间受邀建造"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Hochzeitsturm",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称奥布里兹受邀建造这座大型展览空间及工作室与艺术家居室。"
+  },
+  "cand-wdhi-3008": {
+    "label": "伯恩斯住宅",
+    "line": 347,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「达姆施塔特」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "basis": "编者概括",
+    "extra": "源文称伯恩斯在此设计自己的家，家具、陶瓷、灯具与天花板装饰协调一致。"
+  },
+  "cand-wdhi-3014": {
+    "label": "维也纳分离派展览馆",
+    "line": 363,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "plc-0088",
+    "phases": [
+      [
+        "1898",
+        "1898",
+        "始建",
+        "源文作1898年开放"
+      ]
+    ],
+    "basis": "编者概括",
+    "extra": "源文称奥布里兹设计的这座建筑顶部为献给艺术的金属球，被维也纳人戏称卷心菜。"
+  },
+  "cand-wdhi-3022": {
+    "label": "普科斯多夫疗养院",
+    "line": 379,
+    "fn": "医疗",
+    "cond": "未载",
+    "site": "unresolved: 源文载「维也纳市郊」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Purkersdorf Sanatorium",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "普克斯多夫疗养院",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称其为霍夫曼第一个以建筑委托统合工作室全部职员的项目。"
+  },
+  "cand-wdhi-3026": {
+    "label": "斯托克雷特宫",
+    "line": 391,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「布鲁塞尔」，库内无 plc 卡",
+    "phases": [
+      [
+        "1904",
+        "1911",
+        "始建",
+        "源文作1904至1911年间布置"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Palais Stoclet",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "斯托克莱宫",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称其为霍夫曼为比利时商人斯特克利特设计的豪华别墅。"
+  },
+  "cand-wdhi-3031": {
+    "label": "斯坦纳住宅",
+    "line": 403,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1910",
+        "1910",
+        "始建",
+        "源文作1910年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Steiner House",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "施泰纳住宅",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称卢斯在其中试图将质朴的信念应用于实践。"
+  },
+  "cand-wdhi-3032": {
+    "label": "古德曼与萨拉齐(Goldman & Salatsch)男士用品店",
+    "line": 403,
+    "fn": "商业",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1910",
+        "1910",
+        "始建",
+        "源文作1910年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Goldman & Salatsch 建筑",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称卢斯为其做室内设计，显示对木头与皮革处理法的喜爱。"
+  },
+  "cand-wdhi-3064": {
+    "label": "维特拉斯科",
+    "line": 473,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「赫尔辛基城外」，库内无 plc 卡",
+    "phases": [
+      [
+        "1902",
+        "1902",
+        "始建",
+        "源文作1902年修建"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Hvitträsk",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "Hvitträsk住宅",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称其为格塞利乌斯、林格伦与沙里宁自用的住所与工作室群。"
+  },
+  "cand-wdhi-3077": {
+    "label": "卡萨·文森",
+    "line": 495,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴塞罗那」，库内无 plc 卡",
+    "phases": [
+      [
+        "1883",
+        "1885",
+        "始建",
+        "源文作1883—1885年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Casa Vicens",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "维森斯之家",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文将其列为巴塞罗那中产委托高迪设计的住宅之一。"
+  },
+  "cand-wdhi-3078": {
+    "label": "卡萨·卡尔文特",
+    "line": 495,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴塞罗那」，库内无 plc 卡",
+    "phases": [
+      [
+        "1898",
+        "1900",
+        "始建",
+        "源文作1898—1900年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Casa Calvet",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "卡尔维特之家",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文图12.31载其长椅为高迪 1900 年设计。"
+  },
+  "cand-wdhi-3079": {
+    "label": "卡萨·巴特罗",
+    "line": 495,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴塞罗那」，库内无 plc 卡",
+    "phases": [
+      [
+        "1904",
+        "1906",
+        "始建",
+        "源文作1904—1906年"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Casa Batlló",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "巴特罗之家",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文将其列为巴塞罗那中产委托高迪设计的住宅之一。"
+  },
+  "cand-wdhi-3080": {
+    "label": "圣家族大教堂",
+    "line": 497,
+    "fn": "祭祀",
+    "cond": "存",
+    "site": "unresolved: 源文载「巴塞罗那」，库内无 plc 卡",
+    "phases": [
+      [
+        "1883",
+        "1926",
+        "扩建",
+        "源文作高迪自1883年工作至1926年去世、至今仍未完工"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Catedral de la Sagrada Familia",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "圣家堂",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称其至今仍未完工，塔尖与内部拱门令人联想欧洲哥特教堂。"
+  },
+  "cand-wdhi-3081": {
+    "label": "戈埃尔公园",
+    "line": 495,
+    "fn": "其他",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴塞罗那」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Parc Güell",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "桂尔公园",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称其喷泉外形像龙、广场被弯曲马赛克台阶环绕。"
+  },
+  "cand-wdhi-3297": {
+    "label": "林德赫斯特",
+    "line": 147,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「哈德逊河畔的纽约市」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Lyndhurst",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "林德赫斯特别墅",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称戴维斯为波尔丁的哥特复兴风格别墅设计入口处的桌与椅。"
+  },
+  "cand-wdhi-3348": {
+    "label": "罗比住宅",
+    "line": [
+      325,
+      327
+    ],
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「芝加哥」，库内无 plc 卡",
+    "phases": [
+      [
+        "1908",
+        "1910",
+        "始建",
+        "源文作1908至1910年建成"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Robie House",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称赖特为其设计餐厅套件家具。"
+  },
+  "cand-wdhi-3642": {
+    "label": "弗兰特纳克饭店",
+    "line": 99,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「魁北克市」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "弗龙特纳克酒店",
+        "script": "zh",
+        "kind": "异写"
+      },
+      {
+        "value": "Château Frontenac",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其为 CPR 在范·霍恩领导下建造的两座大型饭店之一。"
+  },
+  "cand-wdhi-3643": {
+    "label": "班芙温泉酒店",
+    "line": 99,
+    "fn": "居住",
+    "cond": "未载",
+    "site": "unresolved: 源文载「加拿大西部」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Banff Springs",
+        "script": "en",
+        "kind": "外文"
+      }
+    ],
+    "extra": "源文称其为 CPR 在西部建造的大型饭店。"
+  },
+  "cand-wdhi-3755": {
+    "label": "达尼丁展览建筑",
+    "line": [
+      296,
+      291
+    ],
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「达尼丁」，库内无 plc 卡",
+    "phases": [
+      [
+        "1889",
+        "1889",
+        "始建",
+        "图14.16载1889年"
+      ]
+    ],
+    "basis": "编者概括",
+    "extra": "源文称该博览会举办于 1889 至 1890 年，图注归建筑于希斯洛普。"
+  },
+  "cand-wdhi-3968": {
+    "label": "开罗街道",
+    "line": 323,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文载「巴黎」，库内无 plc 卡",
+    "phases": [
+      [
+        "1889",
+        "1889",
+        "始建",
+        "源文作1889年建起"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "1889年巴黎博览会开罗街道",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称其为按原物尺寸重建的埃及街景，用以呈现「机械文明未曾染指的阿拉伯专区」。"
+  },
+  "cand-wdhi-4134": {
+    "label": "婆罗浮屠寺庙",
+    "line": 213,
+    "fn": "祭祀",
+    "cond": "未载",
+    "site": "unresolved: 源文载「爪哇岛」，库内无 plc 卡",
+    "phases": [
+      [
+        null,
+        null,
+        "未载",
+        "源文未载营建年代"
+      ]
+    ],
+    "extra": "源文以其建筑与雕刻作为爪哇设计传统的例证。"
+  },
+  "cand-wdhi-4219": {
+    "label": "涡轮机工厂",
+    "line": 152,
+    "fn": "生产",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1909",
+        "1909",
+        "始建",
+        "源文作1909年设计"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "AEG涡轮机厂",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称贝伦斯与伯恩哈德合作，以大块石料堆砌于钢结构框架中。"
+  },
+  "cand-wdhi-4225": {
+    "label": "玻璃展台",
+    "line": 179,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1914",
+        "1914",
+        "始建",
+        "源文作1914年制造联盟展会"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "布鲁诺·陶特玻璃馆",
+        "script": "zh",
+        "kind": "别名"
+      }
+    ],
+    "extra": "源文称陶特为德国玻璃工业设计，体现谢尔巴特的神秘主义哲学。"
+  },
+  "cand-wdhi-4272": {
+    "label": "立体派宅院",
+    "line": 303,
+    "fn": "展示",
+    "cond": "未载",
+    "site": "unresolved: 源文未载",
+    "phases": [
+      [
+        "1912",
+        "1912",
+        "始建",
+        "源文作1912年沙龙展出"
+      ]
+    ],
+    "alt": [
+      {
+        "value": "Maison Cubiste",
+        "script": "en",
+        "kind": "外文"
+      },
+      {
+        "value": "立体派之家",
+        "script": "zh",
+        "kind": "异写"
+      }
+    ],
+    "extra": "源文称其内部三室、全尺寸外观，由 12 位艺术家协作、马尔领头。"
+  }
+}

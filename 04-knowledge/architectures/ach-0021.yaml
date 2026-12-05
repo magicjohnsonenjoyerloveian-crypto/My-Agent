@@ -1,0 +1,27 @@
+unit_id: "ach-0021"
+label: "奥斯特利庄园"
+label_alt:
+  - value: "Osterley Park"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 57"
+  quote: "作为新晋富人阶层室内装饰设计师，亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园(Osterley Park)的项目。他的空间布局开阔，通风良好，并在其中安置好古典雕塑的复制品和自己设计的新古典主义风格家具，而后者广泛借鉴了古典形式（彩图19）。亚当内饰风格的标志性特点是，即便是最细微的细节也都统一于整体设计框架之中。"
+  paraphrase: null
+site_ref: "unresolved: 源文未载"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及奥斯特利庄园，该处原文作：“亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园(Osterley Park)的项目”。源文以奥斯特利庄园与塞昂宫并举为亚当的室内设计项目。 依据：行 57"
+version: 1
+evidence_status: 二次

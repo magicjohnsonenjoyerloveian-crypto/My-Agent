@@ -1,0 +1,16 @@
+unit_id: "wrk-0957"
+label: "制造联盟椅子争论漫画"
+label_alt:
+  - value: "制造联盟椅子争论漫画（Karl Arnold，1914）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 186"
+  quote: "图17.11：卡尔·阿诺德，同步画派，1914年8月3日。版权信息： Courtesy http://www.simplicissimus.info/© DACS 2014"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「制造联盟椅子争论漫画」，该处原文作：“图17.11：卡尔·阿诺德，同步画派，1914年8月3日。”。 依据：行 186"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,383 @@
+全库卡片数 3398 | applied 候选数 3360
+
+==============================================================================
+[1] cand-wdhi-0090  凯尔经
+    locator: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L51-L60
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full.md 下已有 30 张卡
+       events/evt-0004.yaml  1851年水晶宫展览  loc=['行 61']
+       institutions/ins-0016.yaml  芝加哥伊利诺伊大学  loc=['行 3']
+       institutions/ins-0017.yaml  国际平面设计协会  loc=['行 19']
+       persons/per-0039.yaml  刘易斯·芒福德  loc=['行 7']
+       persons/per-0040.yaml  保罗·罗萨  loc=['行 9']
+       persons/per-0041.yaml  泰利·史密斯  loc=['行 9']
+       persons/per-0042.yaml  弗朗西斯·D.K.京  loc=['行 9']
+       persons/per-0043.yaml  马克·哲伯克  loc=['行 9']
+       persons/per-0044.yaml  维克拉姆帝亚·普拉卡什  loc=['行 9']
+       persons/per-0045.yaml  阿诺德·佩西  loc=['行 9']
+       persons/per-0046.yaml  克莱夫·迪尔洛特  loc=['行 17']
+       persons/per-0047.yaml  约翰·克里斯·琼斯  loc=['行 35']
+       persons/per-0048.yaml  R.巴克敏斯特·富勒  loc=['行 35']
+       persons/per-0049.yaml  亨利·科尔  loc=['行 61']
+       persons/per-0050.yaml  约翰·拉斯金  loc=['行 69']
+       persons/per-0051.yaml  托马斯·卡莱尔  loc=['行 69']
+       persons/per-0052.yaml  威廉·莫里斯  loc=['行 69']
+       terms/trm-0063.yaml  能人  loc=['行 43']
+       terms/trm-0064.yaml  工艺美术运动  loc=['行 69']
+       terms/trm-0065.yaml  新艺术运动  loc=['行 69']
+==============================================================================
+[2] cand-wdhi-0492  维吉尔梵蒂冈抄本
+    locator: 02-sources/full3/full3.md:L101-L116
+  A) 全库卡片命中 2 张
+       persons/per-0394.yaml  label=维吉尔  alt=[]  命中=['维吉尔']
+       works/wrk-0147.yaml  label=维吉尔田园诗集  alt=[]  命中=['维吉尔']
+  B) 账本 applied 同名 2 项
+       cand-wdhi-1706  label=维吉尔（Virgil）  unit=person  target=None  命中=['维吉尔', 'Virgil']
+       cand-wdhi-1707  label=维吉尔作品合刊（巴斯克维尔1757年版）  unit=publication  target=None  命中=['维吉尔']
+  C) 同源文件 full3.md 下已有 82 张卡
+       architectures/ach-0005.yaml  帕特农神庙  loc=['行 10']
+       events/evt-0006.yaml  79年维苏威火山爆发  loc=['行 100']
+       persons/per-0094.yaml  柏拉图  loc=['行 8']
+       persons/per-0095.yaml  波留克列特斯  loc=['行 10', '行 18']
+       persons/per-0096.yaml  伯里克利  loc=['行 14']
+       persons/per-0097.yaml  普鲁塔克  loc=['行 18']
+       persons/per-0098.yaml  菲狄亚斯  loc=['行 18']
+       persons/per-0099.yaml  罗慕路斯·奥古斯都  loc=['行 20']
+       persons/per-0100.yaml  阿里斯托芬  loc=['行 24']
+       persons/per-0101.yaml  亚里士多德  loc=['行 24']
+       persons/per-0102.yaml  埃克塞基亚斯  loc=['行 26']
+       persons/per-0103.yaml  欧弗洛尼奥斯  loc=['行 26']
+       persons/per-0104.yaml  拜占庭的菲隆  loc=['行 48', '行 50']
+       persons/per-0105.yaml  特西比乌斯  loc=['行 48', '行 50']
+       persons/per-0106.yaml  阿基米德  loc=['行 48', '行 56']
+       persons/per-0107.yaml  亚历山大的希罗  loc=['行 48', '行 50']
+       persons/per-0108.yaml  查士丁尼  loc=['行 69']
+       persons/per-0109.yaml  亚当·卢卡斯  loc=['行 74']
+       persons/per-0110.yaml  康斯坦丁  loc=['行 132']
+       persons/per-0111.yaml  R.J.霍伯  loc=['行 144']
+==============================================================================
+[3] cand-wdhi-0596  维拉尔绘画集
+    locator: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L93-L100
+  A) 全库卡片命中 2 张
+       persons/per-0128.yaml  label=维拉尔·德·奥内库尔  alt=[]  命中=['维拉尔', '奥内库尔']
+       works/wrk-0851.yaml  label=维拉尔永动机图  alt=[]  命中=['维拉尔']
+  B) 账本 applied 同名 2 项
+       cand-wdhi-0583  label=维拉尔·德·奥内库尔  unit=person  target=None  命中=['维拉尔', '奥内库尔']
+       cand-wdhi-0597  label=维拉尔永动机图  unit=work  target=None  命中=['维拉尔']
+  C) 同源文件 full4.md 下已有 83 张卡
+       architectures/ach-0006.yaml  巴黎圣母院  loc=['行 86']
+       architectures/ach-0007.yaml  沙特尔大教堂  loc=['行 86']
+       architectures/ach-0008.yaml  鲁昂大教堂  loc=['行 86']
+       events/evt-0007.yaml  1388年英国反污染立法  loc=['行 76']
+       institutions/ins-0025.yaml  本笃会  loc=['行 17']
+       institutions/ins-0026.yaml  西多会  loc=['行 17']
+       persons/per-0120.yaml  亨利·皮雷纳  loc=['行 21']
+       persons/per-0121.yaml  小林恩·怀特  loc=['行 25']
+       persons/per-0122.yaml  康拉德·凯泽  loc=['行 29']
+       persons/per-0123.yaml  阿拉贡的凯萨琳  loc=['行 33']
+       persons/per-0124.yaml  亨利八世  loc=['行 33']
+       persons/per-0125.yaml  达戈贝特  loc=['行 53']
+       persons/per-0126.yaml  丢勒  loc=['行 62']
+       persons/per-0127.yaml  吉姆·佩尔  loc=['行 74', '行 199']
+       persons/per-0128.yaml  维拉尔·德·奥内库尔  loc=['行 78', '行 94', '行 96']
+       persons/per-0129.yaml  罗吉尔·培根  loc=['行 78']
+       persons/per-0130.yaml  罗伯特·格罗斯泰斯特  loc=['行 80']
+       persons/per-0131.yaml  AW. N.普金  loc=['行 90', '行 92']
+       persons/per-0132.yaml  沃尔特·格罗皮乌斯  loc=['行 92']
+       persons/per-0133.yaml  李奥纳多·达·芬奇  loc=['行 94']
+==============================================================================
+[4] cand-wdhi-0615  杜罗之书（Book of Durrow）
+    locator: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L101-L110
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full4.md 下已有 83 张卡
+       architectures/ach-0006.yaml  巴黎圣母院  loc=['行 86']
+       architectures/ach-0007.yaml  沙特尔大教堂  loc=['行 86']
+       architectures/ach-0008.yaml  鲁昂大教堂  loc=['行 86']
+       events/evt-0007.yaml  1388年英国反污染立法  loc=['行 76']
+       institutions/ins-0025.yaml  本笃会  loc=['行 17']
+       institutions/ins-0026.yaml  西多会  loc=['行 17']
+       persons/per-0120.yaml  亨利·皮雷纳  loc=['行 21']
+       persons/per-0121.yaml  小林恩·怀特  loc=['行 25']
+       persons/per-0122.yaml  康拉德·凯泽  loc=['行 29']
+       persons/per-0123.yaml  阿拉贡的凯萨琳  loc=['行 33']
+       persons/per-0124.yaml  亨利八世  loc=['行 33']
+       persons/per-0125.yaml  达戈贝特  loc=['行 53']
+       persons/per-0126.yaml  丢勒  loc=['行 62']
+       persons/per-0127.yaml  吉姆·佩尔  loc=['行 74', '行 199']
+       persons/per-0128.yaml  维拉尔·德·奥内库尔  loc=['行 78', '行 94', '行 96']
+       persons/per-0129.yaml  罗吉尔·培根  loc=['行 78']
+       persons/per-0130.yaml  罗伯特·格罗斯泰斯特  loc=['行 80']
+       persons/per-0131.yaml  AW. N.普金  loc=['行 90', '行 92']
+       persons/per-0132.yaml  沃尔特·格罗皮乌斯  loc=['行 92']
+       persons/per-0133.yaml  李奥纳多·达·芬奇  loc=['行 94']
+==============================================================================
+[5] cand-wdhi-0616  林迪斯法恩福音书（Lindisfarne Gospels）
+    locator: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L101-L110
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full4.md 下已有 83 张卡
+       architectures/ach-0006.yaml  巴黎圣母院  loc=['行 86']
+       architectures/ach-0007.yaml  沙特尔大教堂  loc=['行 86']
+       architectures/ach-0008.yaml  鲁昂大教堂  loc=['行 86']
+       events/evt-0007.yaml  1388年英国反污染立法  loc=['行 76']
+       institutions/ins-0025.yaml  本笃会  loc=['行 17']
+       institutions/ins-0026.yaml  西多会  loc=['行 17']
+       persons/per-0120.yaml  亨利·皮雷纳  loc=['行 21']
+       persons/per-0121.yaml  小林恩·怀特  loc=['行 25']
+       persons/per-0122.yaml  康拉德·凯泽  loc=['行 29']
+       persons/per-0123.yaml  阿拉贡的凯萨琳  loc=['行 33']
+       persons/per-0124.yaml  亨利八世  loc=['行 33']
+       persons/per-0125.yaml  达戈贝特  loc=['行 53']
+       persons/per-0126.yaml  丢勒  loc=['行 62']
+       persons/per-0127.yaml  吉姆·佩尔  loc=['行 74', '行 199']
+       persons/per-0128.yaml  维拉尔·德·奥内库尔  loc=['行 78', '行 94', '行 96']
+       persons/per-0129.yaml  罗吉尔·培根  loc=['行 78']
+       persons/per-0130.yaml  罗伯特·格罗斯泰斯特  loc=['行 80']
+       persons/per-0131.yaml  AW. N.普金  loc=['行 90', '行 92']
+       persons/per-0132.yaml  沃尔特·格罗皮乌斯  loc=['行 92']
+       persons/per-0133.yaml  李奥纳多·达·芬奇  loc=['行 94']
+==============================================================================
+[6] cand-wdhi-0621  贝里公爵的豪华祈祷书（Les Très Riches Heures）
+    locator: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L111-L116
+  A) 全库卡片命中 1 张
+       persons/per-0134.yaml  label=贝里公爵（Duc du Berry）  alt=[]  命中=['贝里公爵']
+  B) 账本 applied 同名 1 项
+       cand-wdhi-0619  label=贝里公爵（Duc du Berry）  unit=person  target=None  命中=['贝里公爵']
+  C) 同源文件 full4.md 下已有 83 张卡
+       architectures/ach-0006.yaml  巴黎圣母院  loc=['行 86']
+       architectures/ach-0007.yaml  沙特尔大教堂  loc=['行 86']
+       architectures/ach-0008.yaml  鲁昂大教堂  loc=['行 86']
+       events/evt-0007.yaml  1388年英国反污染立法  loc=['行 76']
+       institutions/ins-0025.yaml  本笃会  loc=['行 17']
+       institutions/ins-0026.yaml  西多会  loc=['行 17']
+       persons/per-0120.yaml  亨利·皮雷纳  loc=['行 21']
+       persons/per-0121.yaml  小林恩·怀特  loc=['行 25']
+       persons/per-0122.yaml  康拉德·凯泽  loc=['行 29']
+       persons/per-0123.yaml  阿拉贡的凯萨琳  loc=['行 33']
+       persons/per-0124.yaml  亨利八世  loc=['行 33']
+       persons/per-0125.yaml  达戈贝特  loc=['行 53']
+       persons/per-0126.yaml  丢勒  loc=['行 62']
+       persons/per-0127.yaml  吉姆·佩尔  loc=['行 74', '行 199']
+       persons/per-0128.yaml  维拉尔·德·奥内库尔  loc=['行 78', '行 94', '行 96']
+       persons/per-0129.yaml  罗吉尔·培根  loc=['行 78']
+       persons/per-0130.yaml  罗伯特·格罗斯泰斯特  loc=['行 80']
+       persons/per-0131.yaml  AW. N.普金  loc=['行 90', '行 92']
+       persons/per-0132.yaml  沃尔特·格罗皮乌斯  loc=['行 92']
+       persons/per-0133.yaml  李奥纳多·达·芬奇  loc=['行 94']
+==============================================================================
+[7] cand-wdhi-0944  达·芬奇致米兰公爵申请信
+    locator: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L65-L74
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full6.md 下已有 256 张卡
+       architectures/ach-0011.yaml  凡尔赛宫  loc=['行 129']
+       architectures/ach-0012.yaml  镜厅  loc=['行 127']
+       architectures/ach-0013.yaml  无双宫  loc=['行 153']
+       architectures/ach-0014.yaml  维滕堡城堡教堂  loc=['行 205']
+       architectures/ach-0015.yaml  托普卡皮宫殿  loc=['行 480']
+       architectures/ach-0016.yaml  泰姬陵  loc=['行 480']
+       architectures/ach-0017.yaml  苏丹艾哈迈德（Ahmed）清真寺  loc=['行 494']
+       architectures/ach-0018.yaml  苏雷曼尼亚（Suleymaniye）清真寺  loc=['行 505']
+       institutions/ins-0028.yaml  荷兰东印度公司  loc=['行 109']
+       institutions/ins-0029.yaml  法国东印度公司  loc=['行 123']
+       institutions/ins-0031.yaml  莱顿大学  loc=['行 446']
+       institutions/ins-0032.yaml  牛津大学出版社  loc=['行 466']
+       institutions/ins-0033.yaml  梅蒂奇出版社  loc=['行 555']
+       institutions/ins-0034.yaml  传信善会（Propaganda Fide）  loc=['行 555']
+       institutions/ins-0066.yaml  军械厂  loc=['行 81']
+       institutions/ins-0067.yaml  哥白林厂  loc=['行 127']
+       institutions/ins-0068.yaml  阿尔丁出版社  loc=['行 307']
+       institutions/ins-0069.yaml  皇家印刷局  loc=['行 421']
+       institutions/ins-0070.yaml  艾尔塞维尔家族  loc=['行 446']
+       institutions/ins-0071.yaml  松奇诺  loc=['行 454']
+==============================================================================
+[8] cand-wdhi-1111  韵文圣诗（Psalter-Hymnal）
+    locator: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L289-L298
+  A) 全库卡片命中 1 张
+       works/wrk-0266.yaml  label=Psalter  alt=['圣诗集（Psalter，Essex House，1902）']  命中=['Psalter']
+  B) 账本 applied 同名 1 项
+       cand-wdhi-2434  label=圣诗集（Psalter，Essex House，1902）  unit=publication  target=None  命中=['Psalter']
+  C) 同源文件 full6.md 下已有 256 张卡
+       architectures/ach-0011.yaml  凡尔赛宫  loc=['行 129']
+       architectures/ach-0012.yaml  镜厅  loc=['行 127']
+       architectures/ach-0013.yaml  无双宫  loc=['行 153']
+       architectures/ach-0014.yaml  维滕堡城堡教堂  loc=['行 205']
+       architectures/ach-0015.yaml  托普卡皮宫殿  loc=['行 480']
+       architectures/ach-0016.yaml  泰姬陵  loc=['行 480']
+       architectures/ach-0017.yaml  苏丹艾哈迈德（Ahmed）清真寺  loc=['行 494']
+       architectures/ach-0018.yaml  苏雷曼尼亚（Suleymaniye）清真寺  loc=['行 505']
+       institutions/ins-0028.yaml  荷兰东印度公司  loc=['行 109']
+       institutions/ins-0029.yaml  法国东印度公司  loc=['行 123']
+       institutions/ins-0031.yaml  莱顿大学  loc=['行 446']
+       institutions/ins-0032.yaml  牛津大学出版社  loc=['行 466']
+       institutions/ins-0033.yaml  梅蒂奇出版社  loc=['行 555']
+       institutions/ins-0034.yaml  传信善会（Propaganda Fide）  loc=['行 555']
+       institutions/ins-0066.yaml  军械厂  loc=['行 81']
+       institutions/ins-0067.yaml  哥白林厂  loc=['行 127']
+       institutions/ins-0068.yaml  阿尔丁出版社  loc=['行 307']
+       institutions/ins-0069.yaml  皇家印刷局  loc=['行 421']
+       institutions/ins-0070.yaml  艾尔塞维尔家族  loc=['行 446']
+       institutions/ins-0071.yaml  松奇诺  loc=['行 454']
+==============================================================================
+[9] cand-wdhi-1359  新历史与好政府（图7.03所引手稿）
+    locator: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L53-L58
+  A) 全库卡片命中 1 张
+       persons/per-0320.yaml  label=古阿曼·波马·德·阿亚拉  alt=[]  命中=['波马']
+  B) 账本 applied 同名 1 项
+       cand-wdhi-1360  label=古阿曼·波马·德·阿亚拉（图注绘者）  unit=person  target=None  命中=['波马']
+  C) 同源文件 full7.md 下已有 154 张卡
+       institutions/ins-0030.yaml  英国东印度公司  loc=['行 7']
+       institutions/ins-0035.yaml  耶稣会  loc=['行 95']
+       institutions/ins-0036.yaml  坎布里奇印刷厂  loc=['行 159']
+       institutions/ins-0037.yaml  内务府  loc=['行 319']
+       institutions/ins-0076.yaml  卡萨·德·胡安·克伦伯格  loc=['行 89']
+       persons/per-0314.yaml  伊瓦尔  loc=['行 15', '行 17']
+       persons/per-0315.yaml  奥佐拉  loc=['行 15']
+       persons/per-0316.yaml  埃希基  loc=['行 15']
+       persons/per-0317.yaml  荷南·科尔蒂斯  loc=['行 41']
+       persons/per-0318.yaml  弗朗西斯科·皮萨罗  loc=['行 43']
+       persons/per-0319.yaml  蒙特苏马二世  loc=['行 51']
+       persons/per-0320.yaml  古阿曼·波马·德·阿亚拉  loc=['行 56', '行 69']
+       persons/per-0321.yaml  贝尔纳迪奥·德·萨哈贡  loc=['行 67', '行 77']
+       persons/per-0322.yaml  安东尼奥·德·埃斯皮诺萨  loc=['行 91']
+       persons/per-0323.yaml  阿隆索·德·莫利纳  loc=['行 91']
+       persons/per-0324.yaml  佩德罗·欧恰特  loc=['行 91', '行 93']
+       persons/per-0325.yaml  梅尔吉奥  loc=['行 91']
+       persons/per-0326.yaml  安东尼奥·里卡多  loc=['行 93']
+       persons/per-0327.yaml  安东尼奥·伊西多尔·达·丰塞卡  loc=['行 97']
+       persons/per-0328.yaml  卡洛斯·哈布雷  loc=['行 97']
+==============================================================================
+[10] cand-wdhi-1374  新西班牙风物通志
+    locator: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L59-L68
+  A) 全库卡片命中 1 张
+       persons/per-0321.yaml  label=贝尔纳迪奥·德·萨哈贡  alt=[]  命中=['萨哈贡']
+  B) 账本 applied 同名 1 项
+       cand-wdhi-1373  label=贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagun）  unit=person  target=None  命中=['Sahag', '萨哈贡']
+  C) 同源文件 full7.md 下已有 154 张卡
+       institutions/ins-0030.yaml  英国东印度公司  loc=['行 7']
+       institutions/ins-0035.yaml  耶稣会  loc=['行 95']
+       institutions/ins-0036.yaml  坎布里奇印刷厂  loc=['行 159']
+       institutions/ins-0037.yaml  内务府  loc=['行 319']
+       institutions/ins-0076.yaml  卡萨·德·胡安·克伦伯格  loc=['行 89']
+       persons/per-0314.yaml  伊瓦尔  loc=['行 15', '行 17']
+       persons/per-0315.yaml  奥佐拉  loc=['行 15']
+       persons/per-0316.yaml  埃希基  loc=['行 15']
+       persons/per-0317.yaml  荷南·科尔蒂斯  loc=['行 41']
+       persons/per-0318.yaml  弗朗西斯科·皮萨罗  loc=['行 43']
+       persons/per-0319.yaml  蒙特苏马二世  loc=['行 51']
+       persons/per-0320.yaml  古阿曼·波马·德·阿亚拉  loc=['行 56', '行 69']
+       persons/per-0321.yaml  贝尔纳迪奥·德·萨哈贡  loc=['行 67', '行 77']
+       persons/per-0322.yaml  安东尼奥·德·埃斯皮诺萨  loc=['行 91']
+       persons/per-0323.yaml  阿隆索·德·莫利纳  loc=['行 91']
+       persons/per-0324.yaml  佩德罗·欧恰特  loc=['行 91', '行 93']
+       persons/per-0325.yaml  梅尔吉奥  loc=['行 91']
+       persons/per-0326.yaml  安东尼奥·里卡多  loc=['行 93']
+       persons/per-0327.yaml  安东尼奥·伊西多尔·达·丰塞卡  loc=['行 97']
+       persons/per-0328.yaml  卡洛斯·哈布雷  loc=['行 97']
+==============================================================================
+[11] cand-wdhi-1452  艾穆孜纳玛（Hamzanama）插图手抄本
+    locator: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L275-L286
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full7.md 下已有 154 张卡
+       institutions/ins-0030.yaml  英国东印度公司  loc=['行 7']
+       institutions/ins-0035.yaml  耶稣会  loc=['行 95']
+       institutions/ins-0036.yaml  坎布里奇印刷厂  loc=['行 159']
+       institutions/ins-0037.yaml  内务府  loc=['行 319']
+       institutions/ins-0076.yaml  卡萨·德·胡安·克伦伯格  loc=['行 89']
+       persons/per-0314.yaml  伊瓦尔  loc=['行 15', '行 17']
+       persons/per-0315.yaml  奥佐拉  loc=['行 15']
+       persons/per-0316.yaml  埃希基  loc=['行 15']
+       persons/per-0317.yaml  荷南·科尔蒂斯  loc=['行 41']
+       persons/per-0318.yaml  弗朗西斯科·皮萨罗  loc=['行 43']
+       persons/per-0319.yaml  蒙特苏马二世  loc=['行 51']
+       persons/per-0320.yaml  古阿曼·波马·德·阿亚拉  loc=['行 56', '行 69']
+       persons/per-0321.yaml  贝尔纳迪奥·德·萨哈贡  loc=['行 67', '行 77']
+       persons/per-0322.yaml  安东尼奥·德·埃斯皮诺萨  loc=['行 91']
+       persons/per-0323.yaml  阿隆索·德·莫利纳  loc=['行 91']
+       persons/per-0324.yaml  佩德罗·欧恰特  loc=['行 91', '行 93']
+       persons/per-0325.yaml  梅尔吉奥  loc=['行 91']
+       persons/per-0326.yaml  安东尼奥·里卡多  loc=['行 93']
+       persons/per-0327.yaml  安东尼奥·伊西多尔·达·丰塞卡  loc=['行 97']
+       persons/per-0328.yaml  卡洛斯·哈布雷  loc=['行 97']
+==============================================================================
+[12] cand-wdhi-1556  神奈川条约（Convention of Kanagawa）
+    locator: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L377-L394
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full7.md 下已有 154 张卡
+       institutions/ins-0030.yaml  英国东印度公司  loc=['行 7']
+       institutions/ins-0035.yaml  耶稣会  loc=['行 95']
+       institutions/ins-0036.yaml  坎布里奇印刷厂  loc=['行 159']
+       institutions/ins-0037.yaml  内务府  loc=['行 319']
+       institutions/ins-0076.yaml  卡萨·德·胡安·克伦伯格  loc=['行 89']
+       persons/per-0314.yaml  伊瓦尔  loc=['行 15', '行 17']
+       persons/per-0315.yaml  奥佐拉  loc=['行 15']
+       persons/per-0316.yaml  埃希基  loc=['行 15']
+       persons/per-0317.yaml  荷南·科尔蒂斯  loc=['行 41']
+       persons/per-0318.yaml  弗朗西斯科·皮萨罗  loc=['行 43']
+       persons/per-0319.yaml  蒙特苏马二世  loc=['行 51']
+       persons/per-0320.yaml  古阿曼·波马·德·阿亚拉  loc=['行 56', '行 69']
+       persons/per-0321.yaml  贝尔纳迪奥·德·萨哈贡  loc=['行 67', '行 77']
+       persons/per-0322.yaml  安东尼奥·德·埃斯皮诺萨  loc=['行 91']
+       persons/per-0323.yaml  阿隆索·德·莫利纳  loc=['行 91']
+       persons/per-0324.yaml  佩德罗·欧恰特  loc=['行 91', '行 93']
+       persons/per-0325.yaml  梅尔吉奥  loc=['行 91']
+       persons/per-0326.yaml  安东尼奥·里卡多  loc=['行 93']
+       persons/per-0327.yaml  安东尼奥·伊西多尔·达·丰塞卡  loc=['行 97']
+       persons/per-0328.yaml  卡洛斯·哈布雷  loc=['行 97']
+==============================================================================
+[13] cand-wdhi-1910  美英巴黎条约（1783年，Treaty of Paris）
+    locator: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L521-L534
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 0 项
+  C) 同源文件 full8.md 下已有 278 张卡
+       architectures/ach-0019.yaml  克里夫顿吊桥  loc=['行 44']
+       architectures/ach-0020.yaml  塞昂宫  loc=['行 57']
+       architectures/ach-0021.yaml  奥斯特利庄园  loc=['行 57']
+       architectures/ach-0022.yaml  工业圣殿  loc=['行 435']
+       events/evt-0008.yaml  1798年法国工业博览会  loc=['行 435']
+       events/evt-0009.yaml  法国大革命  loc=['行 435']
+       institutions/ins-0038.yaml  基督教知识宣传协会  loc=['行 107']
+       institutions/ins-0040.yaml  迪多铸字厂  loc=['行 462']
+       institutions/ins-0041.yaml  丹豪瑟家具厂  loc=['行 479']
+       institutions/ins-0042.yaml  帝国瓷器工厂  loc=['行 502']
+       institutions/ins-0043.yaml  东正教最高教务委员会（Most Holy Synod）  loc=['行 517']
+       institutions/ins-0044.yaml  第二届大陆会议  loc=['行 531']
+       institutions/ins-0045.yaml  鲍德温机车制造公司  loc=['行 561']
+       institutions/ins-0046.yaml  新英格兰制造与机械艺术促进会  loc=['行 572']
+       institutions/ins-0047.yaml  汉密尔顿制造公司  loc=['行 598']
+       institutions/ins-0078.yaml  英国艺术协会  loc=['行 34']
+       institutions/ins-0079.yaml  伦敦机械学院  loc=['行 36']
+       institutions/ins-0080.yaml  伊特鲁里亚工厂  loc=['行 91']
+       institutions/ins-0081.yaml  沃伦  loc=['行 299']
+       institutions/ins-0082.yaml  波士顿字体和铅版铸造厂  loc=['行 380']
+==============================================================================
+[14] cand-wdhi-1911  美国1790年专利法（来源所指）
+    locator: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L521-L534
+  A) 全库卡片命中 0 张
+  B) 账本 applied 同名 1 项
+       cand-wdhi-3266  label=帕尔默假腿（1846专利图语境）  unit=term  target=None  命中=['专利']
+  C) 同源文件 full8.md 下已有 278 张卡
+       architectures/ach-0019.yaml  克里夫顿吊桥  loc=['行 44']
+       architectures/ach-0020.yaml  塞昂宫  loc=['行 57']
+       architectures/ach-0021.yaml  奥斯特利庄园  loc=['行 57']
+       architectures/ach-0022.yaml  工业圣殿  loc=['行 435']
+       events/evt-0008.yaml  1798年法国工业博览会  loc=['行 435']
+       events/evt-0009.yaml  法国大革命  loc=['行 435']
+       institutions/ins-0038.yaml  基督教知识宣传协会  loc=['行 107']
+       institutions/ins-0040.yaml  迪多铸字厂  loc=['行 462']
+       institutions/ins-0041.yaml  丹豪瑟家具厂  loc=['行 479']
+       institutions/ins-0042.yaml  帝国瓷器工厂  loc=['行 502']
+       institutions/ins-0043.yaml  东正教最高教务委员会（Most Holy Synod）  loc=['行 517']
+       institutions/ins-0044.yaml  第二届大陆会议  loc=['行 531']
+       institutions/ins-0045.yaml  鲍德温机车制造公司  loc=['行 561']
+       institutions/ins-0046.yaml  新英格兰制造与机械艺术促进会  loc=['行 572']
+       institutions/ins-0047.yaml  汉密尔顿制造公司  loc=['行 598']
+       institutions/ins-0078.yaml  英国艺术协会  loc=['行 34']
+       institutions/ins-0079.yaml  伦敦机械学院  loc=['行 36']
+       institutions/ins-0080.yaml  伊特鲁里亚工厂  loc=['行 91']
+       institutions/ins-0081.yaml  沃伦  loc=['行 299']
+       institutions/ins-0082.yaml  波士顿字体和铅版铸造厂  loc=['行 380']

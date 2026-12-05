@@ -1,0 +1,11 @@
+unit_id: "trm-0121"
+label: "scrittore"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 104"
+  quote: "中世纪美学还体现于精装插图本中复杂的书法和插图。公元初年（Christian era），大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工。除了抄写员花费大量时间按照预定格式制作手写文本的修士和修女，饰稿员或插图师负责绘制装饰和文本配图。另外，第三类工种作家(scrittore)，兼有编辑和书稿制作负责人的职责。作家的另一项任务则是排版及指出哪些地方需要添加配图。"
+  paraphrase: null
+definition: "原文称手稿在缮写室中制作，人员有基本分工：修士与修女任抄写员，饰稿员或插图师负责装饰与配图，第三类工种作家（scrittore）兼有编辑和书稿制作负责人职责，并负责排版及标出需配图之处。 依据：行 104"
+term_kind: "概念"
+version: 1
+evidence_status: 二次

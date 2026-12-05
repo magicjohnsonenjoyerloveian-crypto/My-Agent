@@ -1,0 +1,15 @@
+unit_id: "wrk-0290"
+label: "The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory"
+label_alt:
+  - value: "工艺美术运动：起源、理想及对设计理论的影响"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 379"
+  quote: "Naylor, Gillian. The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory. Cambridge, MA: MIT Press, 1971."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Arts and Crafts Movement: A Study of Its Sources, Ideals, and Influence on Design Theory》，该处原文作：“”。 依据：行 379"
+version: 1
+evidence_status: 二次

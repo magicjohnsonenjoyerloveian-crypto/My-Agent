@@ -1,0 +1,15 @@
+unit_id: "wrk-0334"
+label: "Ephemeris"
+label_alt:
+  - value: "新闻（Ephemeris，维也纳1790）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 325"
+  quote: "系统化印刷直到独立战争时才在希腊开始采用。第一份希腊文报纸《新闻》（Ephemeris)出现于1790年，尽管它出版于维也纳而不是多数希腊人生活的奥斯曼帝国。同样在国外印刷的是文艺杂志《学者赫尔墨斯》(Hermesthe Scholar)，它表达了希腊启蒙运动(GreekEnlightenment）的思想，该运动试图将欧洲启蒙运动的价值观和理想转译到希腊世界中。许多在欧洲国家的大学中学习的希腊年轻人返回国家后，在推动启蒙运动价值观的过程中发挥了积极作用。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Ephemeris》，该处原文作：“第一份希腊文报纸《新闻》（Ephemeris)出现于1790年，尽管它出版于维也纳而不是多数希腊人生活的奥斯曼帝国”。 依据：行 325"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,17 @@
+unit_id: "per-0014"
+label: "胡夫"
+label_alt:
+  - value: "Cheops"
+    script: "en"
+    kind: "外文"
+  - value: "基奥普斯"
+    script: "zh"
+    kind: "异写"
+provenance:
+- citation: full2/full2.md
+  locator: "行 119"
+  quote: "在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。"
+  paraphrase: null
+summary: "原文以「基奥普斯（Cheops，译者注：即法老胡夫）」指称，记为金字塔建造者、赫特弗瑞丝之子。保留译者注的别称线索，不补在位年。 依据：行 119"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0187"
+label: "塔拉什基诺"
+label_alt:
+  - value: "塔拉什基诺工坊（Talashkino）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 457"
+  quote: "紧密追随阿布拉姆采沃的是另一个复杂的工作室“塔拉什基诺”（Talashkino），由玛利亚·台尼舍娃公主(Princess Maria Tenisheva, 1867—1928)大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建。塔拉什基诺中有木工、刺绣和陶瓷工作室以及一个在莫斯科的零售店。为指导工作室，台尼舍娃公主引入了艺术家谢尔盖·马留汀（Sergei Maliutin, 18591937年）。他在1891年设计并绘画了第一套俄罗斯套娃（matrioshka）。然而，与阿布拉姆采沃的木工工作室相比不太一样的是，塔拉什基诺工作室运营的目的不是为了盈利。相反，塔拉什基诺遵循一种更为浪漫主义和道德化的动机，通过它的零售店复制并散布表现为物质形式的俄罗斯特色的精髓。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及塔拉什基诺，该处原文作：“紧密追随阿布拉姆采沃的是另一个复杂的工作室“塔拉什基诺”（Talashkino），由玛利亚·台尼舍娃公主(Princess Maria Tenisheva, 1867—1928)大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建”。 依据：行 457"
+version: 1
+evidence_status: 二次

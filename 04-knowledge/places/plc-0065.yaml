@@ -1,0 +1,15 @@
+unit_id: "plc-0065"
+label: "美因茨"
+label_alt:
+  - value: "美因茨（Mainz）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 167"
+  quote: "虽然活字印刷术起源于大约1045年的中国，而德国美因茨（Mainz）的约翰·古腾堡（JohannGutenberg，13981468年）在 15 世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法。正如中国的活字印刷术由雕版印刷术改进而来，古腾堡也是受到了欧洲早期雕版印刷的影响。人们在木板上雕出图画或文字后用墨水涂抹，因此这种方法也被称为凸版印刷。"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及美因茨，该处原文作：“虽然活字印刷术起源于大约1045年的中国，而德国美因茨（Mainz）的约翰·古腾堡（JohannGutenberg，13981468年）在 15 世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法”。 依据：行 167"
+version: 1
+evidence_status: 二次

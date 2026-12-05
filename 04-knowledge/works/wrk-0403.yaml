@@ -1,0 +1,15 @@
+unit_id: "wrk-0403"
+label: "The Graphic Work of Alphonse Mucha"
+label_alt:
+  - value: "The Graphic Work of Alphonse Mucha（Jiří Mucha编，1973）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 582"
+  quote: "Mucha, Jiri, ed. The Graphic Work of Alphonse Mucha. New York: St. Martin's Press, 1973."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Mucha, Jiri, ed 的《The Graphic Work of Alphonse Mucha》一条书目，出版项作“New York: St. Martin's Press, 1973.”。 依据：行 582"
+version: 1
+evidence_status: 二次

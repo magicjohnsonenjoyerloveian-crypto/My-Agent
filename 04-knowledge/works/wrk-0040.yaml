@@ -1,0 +1,15 @@
+unit_id: "wrk-0040"
+label: "Bevelled Rim Bowls"
+provenance:
+- citation: "02-sources/full2/full2.md"
+  locator: "行 266"
+  quote: "Beale, Thomas Wight, \"Bevelled Rim Bowls"
+  paraphrase: null
+- citation: "02-sources/full2/full2.md"
+  locator: "行 268"
+  quote: "and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978)."
+  paraphrase: null
+work_kind: "其他"
+summary: "本章参考文献著录 Thomas Wight Beale 的论文，标题跨行 266 与行 268：Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.，刊于 Journal of Near Eastern Studies 37, no. 4 (October 1978)。候选原标为完整标题，因源文断行，按行 266 逐字改标。 依据：行 266"
+version: 1
+evidence_status: 二次

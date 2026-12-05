@@ -1,0 +1,15 @@
+unit_id: "wrk-0552"
+label: "Treaty of Waitangi"
+label_alt:
+  - value: "怀唐伊条约（Treaty of Waitangi，1840）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 267"
+  quote: "在英国海军军官和探险家詹姆斯·库克(James Cook)中尉在 1769 年至 1770 年之间的那次航行之后，以英国人为主的欧洲人就开始登陆新西兰。毛利人管欧洲人叫“帕奇哈”(Pakeha)，这个称谓的含意没有确切的口头或书面记录。1840年，英国王室和一些毛利酋长签署了《怀唐伊条约》(Treaty of Waitangi)，这被看作是新西兰的建国文献。它使新西兰成为英国殖民地，并且给予英国名义上的主权。毛利人获得了不列颠臣民的权利，他们的土地、森林、渔场和其他宝贵财产受到保护。毛利人土地所有权得到承认。条约有英语和毛利语两种版本，而对于他们所达成的共识的解读也有所不同，这种分歧一直持续到今天。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Treaty of Waitangi》，该处原文作：“英国王室和一些毛利酋长签署了《怀唐伊条约》(Treaty of Waitangi)，这被看作是新西兰的建国文献”。 依据：行 267"
+version: 1
+evidence_status: 二次

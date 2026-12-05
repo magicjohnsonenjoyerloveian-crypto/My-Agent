@@ -1,0 +1,15 @@
+unit_id: "wrk-0666"
+label: "La Tipografía Mexicana de la Era Industrial"
+label_alt:
+  - value: "La Tipografía Mexicana de la Era Industrial（Luisa Martínez Leal，1999）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 450"
+  quote: "Martínez Leal, Luisa, \"La Tipografía Mexicana de la Era Industrial,\" MM1:Un Año de Diseñarte. UAM Azcapotzalco, Mexico(1999)."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《La Tipografía Mexicana de la Era Industrial》，该处原文作：“”。 依据：行 450"
+version: 1
+evidence_status: 二次

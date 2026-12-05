@@ -1,0 +1,15 @@
+unit_id: "ins-0262"
+label: "汤森·加利克公司"
+label_alt:
+  - value: "Tonson Garlick Company"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 289"
+  quote: "尽管大多数城镇都有木匠为当地市场生产家具，但也有些公司在用机械手段批量生产家具。其中有奥克兰的汤森·加利克公司（TonsonGarlick Company），建于1876年。公司出版了细致的产品目录，不仅描绘了为住宅的每一个房间所设计的家具，而且还有为办公室、教堂以及公共建筑所设计的家具。一家更老牌的批量生产家具的公司是斯库拉和奇瑟姆公司（Scoullar andChisholm），1863年建于达尼丁，当时用的是另一个名字。他们生产的东西和汤森·加利克公司生产的没有太大区别。格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins)曾经指出，这些公司对历史家具原型的一知半解，他们利用这些造型来吸引大量的消费者。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及汤森·加利克公司，该处原文作：“其中有奥克兰的汤森·加利克公司（TonsonGarlick Company），建于1876年”。 依据：行 289"
+version: 1
+evidence_status: 二次

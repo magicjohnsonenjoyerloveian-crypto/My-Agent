@@ -1,0 +1,16 @@
+unit_id: "wrk-1022"
+label: "杂种狗"
+label_alt:
+  - value: "《杂种狗》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 415"
+  quote: "杜尚的语言表达的主要主张是艺术可以是一个想法，也可以是一个对象。艺术家实际上不需要做任何事，但可以简单地宣布一件事，甚至是一种姿态，他认为“现成品”即是艺术。他向纽约独立艺术家协会(New York's Society ofIndependent Artists）组织的一个展览提交了一个瓷质小便池，将这一说法推到极限。小便池上，杜尚签署了“杂种狗”，但被拒绝了。然而，艺术家在一本名为《盲人》(The Blind Man）的杂志上记录了整个事件。在巴黎，阿波利奈尔收到了杜尚的文件，写了一篇支持性文章，他讨论了艺术提升日常物品质量的能力。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「杂种狗」，该处原文作：“小便池上，杜尚签署了“杂种狗”，但被拒绝了”。 依据：行 415"
+version: 1
+evidence_status: 二次

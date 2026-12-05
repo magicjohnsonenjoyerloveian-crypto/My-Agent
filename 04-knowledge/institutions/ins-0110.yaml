@@ -1,0 +1,15 @@
+unit_id: "ins-0110"
+label: "利伯提公司"
+label_alt:
+  - value: "利伯提公司（Liberty & Co.）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 220"
+  quote: "## ·利伯提公司"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及利伯提公司，该处原文作：“## ·利伯提公司”。 依据：行 220"
+version: 1
+evidence_status: 二次

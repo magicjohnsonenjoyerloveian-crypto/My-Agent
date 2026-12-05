@@ -1,0 +1,15 @@
+unit_id: "plc-0089"
+label: "图拉"
+label_alt:
+  - value: "图拉（Tula）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 509"
+  quote: "图 8.19：黄铜俄式水壶，图拉(Tula)泛京（Vankin)工厂，19 世纪下半叶。"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及图拉，该处原文作：“图 8.19：黄铜俄式水壶，图拉(Tula)泛京（Vankin)工厂，19 世纪下半叶”。 依据：行 509"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0216"
+label: "High Victorian Design: A Study of the Exhibits of 1851"
+label_alt:
+  - value: "维多利亚盛期设计：1851年展品研究"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 298"
+  quote: "Pevsner, Nikolaus. High Victorian Design: A Study of the Exhibits of 1851. London: Architectural Press, 1951."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Pevsner, Nikolaus 的《High Victorian Design: A Study of the Exhibits of 1851》一条书目，出版项作“London: Architectural Press, 1951.”。 依据：行 298"
+version: 1
+evidence_status: 二次

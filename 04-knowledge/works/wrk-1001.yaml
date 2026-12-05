@@ -1,0 +1,15 @@
+unit_id: "wrk-1001"
+label: "在晚上，躺在床上，她阅读着来自前方她的炮兵的信"
+label_alt:
+  - value: "《在晚上，躺在床上，她阅读着来自前方她的炮兵的信》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 302"
+  quote: "在1919年题为“在晚上，躺在床上，她阅读着来自前方她的炮兵的信”(In the Evening,Lying on Her Bed, She Reread the Letter from HerArtilleryman at the Front)的诗歌中，他扩展了他创作“嘈杂”文本的渴望。其中，马里内蒂色情地描绘了一个裸体女人拱着臀部躺在床上。这首来自前方的诗以刺耳的词汇描述了现实的生活，也强调了她身上的冲突。马里内蒂彻底打碎了之前的排版页面，取而代之的是创建了一种视觉构成，融合了语言、声音、富有表现力的标志和混乱的形状，这成为一种新形式的排版形式，比打印页面更接近立体派拼贴（图18.13）。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及在晚上，躺在床上，她阅读着来自前方她的炮兵的信，该处原文作：“在1919年题为“在晚上，躺在床上，她阅读着来自前方她的炮兵的信”(In the Evening,Lying on Her Bed, She Reread the Letter from HerArtilleryman at the Front)的诗歌中，他扩展了他创作“嘈杂”文本的渴望”。 依据：行 302"
+version: 1
+evidence_status: 二次

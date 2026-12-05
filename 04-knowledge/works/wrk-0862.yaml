@@ -1,0 +1,15 @@
+unit_id: "wrk-0862"
+label: "加入或灭亡"
+label_alt:
+  - value: "加入或灭亡（Join or Die）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 268"
+  quote: "图7.13：本杰明·富兰克林，《加入或灭亡》，政治漫画，1754年。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及加入或灭亡，该处原文作：“图7.13：本杰明·富兰克林，《加入或灭亡》，政治漫画，1754年”。 依据：行 268"
+version: 1
+evidence_status: 二次

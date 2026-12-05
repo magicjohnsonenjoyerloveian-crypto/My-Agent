@@ -1,0 +1,16 @@
+unit_id: "wrk-0896"
+label: "巴黎歌剧院化装舞会海报"
+label_alt:
+  - value: "巴黎歌剧院化装舞会海报（谢雷，1894）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 75"
+  quote: "几年后，随着所运用色彩数量的快速增加，谢雷特逐渐简化了他的创作。在他1894年为由歌剧院（Téâtre de l’Opéra)举办的化装舞会所画的狂欢节海报中，谢雷特在前景中表现了一个戴面具的女性形象，一个小丑所羡慕的，以逐渐模糊的狂欢者为背景的女性形象。强烈的红色或黄色色点与前面戴面具女人的粉色长裙和海报上大量涂抹的蓝色形成鲜明对比（彩图35）。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「巴黎歌剧院化装舞会海报」，该处原文作：“在他1894年为由歌剧院（Téâtre de l’Opéra)举办的化装舞会所画的狂欢节海报中，谢雷特在前景中表现了一个戴面具的女性形象，一个小丑所羡慕的，以逐渐模糊的狂欢者为背景的女性形象。”。 依据：行 75"
+version: 1
+evidence_status: 二次

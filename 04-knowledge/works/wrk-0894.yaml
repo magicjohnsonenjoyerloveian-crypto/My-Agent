@@ -1,0 +1,16 @@
+unit_id: "wrk-0894"
+label: "工作室封面"
+label_alt:
+  - value: "工作室第30期封面（1895）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 327"
+  quote: "图10.16：奥博利·比亚兹莱，《工作室》封面，1895年。版权信息：V&A Images/Alamy"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「工作室封面」，该处原文作：“图10.16：奥博利·比亚兹莱，《工作室》封面，1895年。”。 依据：行 327"
+version: 1
+evidence_status: 二次

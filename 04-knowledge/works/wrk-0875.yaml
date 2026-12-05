@@ -1,0 +1,15 @@
+unit_id: "wrk-0875"
+label: "泡泡"
+label_alt:
+  - value: "泡泡（Bubbles）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 235"
+  quote: "在这幅海报中，图画与剧本标题共同营造出视觉效果。但是大部分英国广告商在19世纪晚期并没有考虑到如何将图片和文字融合在一起，他们更喜欢从声名卓著的学院派画家那里购买绘画后添加上文字了事。皮尔斯肥皂（PearsSoap）公司就是这种保守做法的典型代表，他们从约翰·埃弗雷特·米莱斯爵士(Sir JohnEverett Millais)那里购买了-幅内容感性的绘画《泡泡》（Bubbles)，上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景。皮尔斯公司在购入这幅画之后将公司名添加上去制成宣传海报(图9.10），而且还将这幅画用在广告中，登载于《伦敦新闻画报》上。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及泡泡，该处原文作：“verett Millais)那里购买了-幅内容感性的绘画《泡泡》（Bubbles)，上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景”。 依据：行 235"
+version: 1
+evidence_status: 二次

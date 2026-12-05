@@ -1,0 +1,15 @@
+unit_id: "wrk-0695"
+label: "Deutsche Gewerbekunst"
+label_alt:
+  - value: "Deutsche Gewerbekunst（Naumann）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 138"
+  quote: "弗里德里希·瑙曼成为德意志制造联盟的一员是因为他认为审美问题对于社会和政治十分重要，同时他也期望德国文化能够适应机械时代的脚步。1907年10月制造联盟成立之时，瑙曼参加了在慕尼黑举行的成立大会，同时帮助订立了联盟章程。他还制作了联盟最初的宣传手册《德国实用艺术》(Deutsche Gewerbekunst)。在这份手册中，瑙曼引用了很多艺术家和工匠们的观点。他认为制造联盟应该提升劳动力价值，维护工人利益，并扭转资本主义观念中才存在的观点，即手工技艺无用。他还将制造联盟与海军联盟相提并论。作为一个饱含激情的支持者，瑙曼认为制造联盟在提升德国经济力量上正如海军联盟在促进德国在世界政治中扮演更强大的军事角色方面所起的作用。他与卡尔·施密特（KarSchmidt,1873—1948年)一起完善了联盟的组织蓝图。卡尔·施密特是德累斯顿工作室(DresdnerWerkstatten）的创立者，工作室聘用了德国的些优秀家具设计师，拥有最先进的机械技术，主旨是为大众市场生产相对便宜的优质家具和其他家庭产品。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Deutsche Gewerbekunst》，该处原文作：“他还制作了联盟最初的宣传手册《德国实用艺术》(Deutsche Gewerbekunst)”。 依据：行 138"
+version: 1
+evidence_status: 二次

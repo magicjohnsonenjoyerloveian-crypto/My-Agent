@@ -1,0 +1,15 @@
+unit_id: "wrk-0632"
+label: "飞影阁画报"
+label_alt:
+  - value: "飞影阁画报（1890线索）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 273"
+  quote: "1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》，与前者形成竞争。他得到周幕桥（1868—1922年）的帮助，此人后来成为上海月份牌画家的佼佼者之一。吴友如19世纪后期对于现代生活场景和美女的描绘一定对数年之后中国月份牌中那些身处现代场景中的妖媚女子的形象产生了影响。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《飞影阁画报》，该处原文作：“创立《飞影阁画报》，与前者形成竞争”。 依据：行 273"
+version: 1
+evidence_status: 二次

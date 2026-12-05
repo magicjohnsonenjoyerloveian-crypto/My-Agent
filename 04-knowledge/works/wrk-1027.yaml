@@ -1,0 +1,15 @@
+unit_id: "wrk-1027"
+label: "我需要你加入美军"
+label_alt:
+  - value: "山姆大叔征兵海报"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 75"
+  quote: "图19.05：詹姆斯·蒙哥马利·弗拉格，“我需要你加入美军”，海报，1917年。版权信息：Library of Congress, LC-DIG-ppmsc-03521"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及我需要你加入美军，该处原文作：“图19.05：詹姆斯·蒙哥马利·弗拉格，“我需要你加入美军”，海报，1917年”。 依据：行 75"
+version: 1
+evidence_status: 二次

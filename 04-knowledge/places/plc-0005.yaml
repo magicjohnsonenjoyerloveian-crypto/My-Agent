@@ -1,0 +1,15 @@
+unit_id: "plc-0005"
+label: "美索不达米亚"
+label_alt:
+  - value: "Mesopotamia"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 13"
+  quote: "归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚，即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区。"
+  paraphrase: null
+place_kind: "区域"
+summary: "原文将美索不达米亚定位于底格里斯河和幼发拉底河附近，即今叙利亚和土耳其的一部分、伊拉克的大部分地区；并称其南部的苏美尔是首个出现文字的早期文明地。区域概述不等同单一政权。 依据：行 13"
+version: 1
+evidence_status: 二次

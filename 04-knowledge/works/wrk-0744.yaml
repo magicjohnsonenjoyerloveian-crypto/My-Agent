@@ -1,0 +1,15 @@
+unit_id: "wrk-0744"
+label: "Henry Ford: Mass Production Modernism, and Design"
+label_alt:
+  - value: "Henry Ford: Mass Production, Modernism, and Design"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 714"
+  quote: "Batchelor, Ray. Henry Ford: Mass Production Modernism, and Design. Manchester and New York: Manchester University Press (Studies in Design and Material Culture), 1994."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Batchelor, Ray 的《Henry Ford: Mass Production Modernism, and Design》一条书目，出版项作“Manchester and New York: Manchester University Press (Studies in Design and Material Culture), 1994.”。 依据：行 714"
+version: 1
+evidence_status: 二次

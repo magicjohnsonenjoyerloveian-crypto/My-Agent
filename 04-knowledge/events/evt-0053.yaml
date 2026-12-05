@@ -1,0 +1,20 @@
+unit_id: "evt-0053"
+label: "1914年科隆德意志制造联盟展览"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 179"
+  quote: "1914年，制造联盟已经壮大到足以独立组织展会，从展位的设计中可以看出它范围之广，涵盖了沃尔特·格罗皮乌斯(Walter Gropius，1883—1969年）和阿道夫·迈耶（AdolphMeyer,1881—1929年）设计的理性风格的工厂模型和亨利·凡·德·维尔德做的更传统的写实风格的剧院设计；还有建筑师布鲁诺·陶特(BrunoTaut,1880—1938）为德国玻璃工业设计的展现作家保罗·谢尔巴特(Paul Scheerbart，1863—1915年）所创作的神秘主义哲学的小型玻璃展台（图17.10）。"
+  paraphrase: null
+  label_basis: "编者概括"
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 332"
+  quote: "面对1912年手工艺展览协会的金融失败，以及社会对其主要操作方式重大改变的不予考虑，一个由设计师、教育者以及制造商组成的组织开始为一个更能得到潜在大量产品响应的新组织规划计划，尽管他们对此有保留意见。他们之中有哈利·皮奇《伦敦地铁》（LondonUnderground)宣传主任弗兰克·皮克(FrankPick，1878—1941年），家具制造商和零售商安布罗斯·海奥(Ambrose Heal)，银匠哈罗德·斯塔博（Harold Stabler， 1872— 1945 年）和中央工艺美术学校（TheCentral School of Artsand Crafts）的校长弗莱德·里奇（Fred Burridge，1869—1945年）。集团高级政治家是威廉·莱斯比（William Lethaby），“做好需要做的事”的信条是他们的试金石。尽管德意志制造联盟是这些人思想的来源，而且一部分人参观了1914年的科隆展览会，但他们生产工业模型比德意志制造联盟有更多的保留。对于莱斯比来说，工业品在现代社会是必不可少的，但它们缺乏个性，而且技艺较少。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1914"
+  to: "1914"
+summary: "源文未给专名，本卡 label 取编者概括名「1914年科隆德意志制造联盟展览」，该处原文作：“1914年，制造联盟已经壮大到足以独立组织展会，从展位的设计中可以看出它范围之广，涵盖了沃尔特·格罗皮乌斯(Walter Gropius……”。 另见行 332。 依据：行 179"
+version: 1
+evidence_status: 二次

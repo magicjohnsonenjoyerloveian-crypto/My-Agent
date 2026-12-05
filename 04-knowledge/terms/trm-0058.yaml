@@ -1,0 +1,16 @@
+unit_id: "trm-0058"
+label: "奥贝德碗"
+provenance:
+- citation: full2/full2.md
+  locator: "行 18"
+  quote: "图 2.01: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 15"
+  quote: "在奥贝德时期，工匠们创造了彩陶，包括广泛分布在整个地区深度各异的碗(图2.01)。"
+  paraphrase: null
+definition: "图注标为叙利亚Tell Abr出土、公元前4500年的奥贝德碗；正文记奥贝德时期工匠创造的彩陶包括广泛分布于该地区、深度各异的碗。图注中的《Tell Abr》照录，不作出版物解；制作/上釉细节见正文对彩陶两道工序的说明。 依据：行 18"
+term_kind: "器物名"
+version: 1
+evidence_status: 二次
+

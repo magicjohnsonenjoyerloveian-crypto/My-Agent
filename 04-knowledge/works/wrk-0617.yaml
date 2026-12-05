@@ -1,0 +1,15 @@
+unit_id: "wrk-0617"
+label: "RevistaModerna"
+label_alt:
+  - value: "现代评论（Revista Moderna）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 42"
+  quote: "胡里奥·鲁拉斯(Julio Ruelas,1870—1907年)采取了另一种画插图的方式。他是自1898年至1911年在墨西哥城发行的《现代评论》（RevistaModerna）的首席插画家。《现代评论》呈现了当时最为先进的现代思想，也包括文学和诗歌。鲁拉斯原本是在墨西哥学习绘画，但他的家人把他送到德国，让他在卡尔斯鲁厄大学完成学业。在那里，他受到象征主义画家马克斯·克林格尔(Max Klinger)、法兰兹·冯·斯托克（Franzvon Stuck）以及19世纪德国浪漫主义画家阿诺德·博科林（Arnold Böcklin）的影响。除了为诗歌绘制插图外，鲁拉斯也为杂志设计刊头、装"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《RevistaModerna》，该处原文作：“他是自1898年至1911年在墨西哥城发行的《现代评论》（RevistaModerna）的首席插画家”。 依据：行 42"
+version: 1
+evidence_status: 二次

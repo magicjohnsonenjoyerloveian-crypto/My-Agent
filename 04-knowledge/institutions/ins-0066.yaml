@@ -1,0 +1,15 @@
+unit_id: "ins-0066"
+label: "军械厂"
+label_alt:
+  - value: "威尼斯军械厂（Arsenal）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 81"
+  quote: "威尼斯还是造船业的重要中心城市。这里的军械厂（Arsenal）建成于1104年左右，主要用作威尼斯海军维修船只的船坞。新军械厂（NewArsenal)于1320年建成，比老厂更大、效率更高。造船工人专门从事大型单层甲板的划桨帆船的建造。军械厂采用了领先的工业化手段，例如劳动力分配、采用标准件制造，甚至建成了一条水道生产线—船只主体在水道中移动，依序完成各制造阶段的工作。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及军械厂，该处原文作：“这里的军械厂（Arsenal）建成于1104年左右，主要用作威尼斯海军维修船只的船坞”。 依据：行 81"
+version: 1
+evidence_status: 二次

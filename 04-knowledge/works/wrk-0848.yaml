@@ -1,0 +1,12 @@
+unit_id: "wrk-0848"
+label: "赫格索石碑浮雕"
+provenance:
+- citation: "02-sources/full3/full3.md"
+  locator: "行 43"
+  quote: "图3.02：赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。  "
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「赫格索石碑浮雕」，该处原文作：“图3.02：赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。”。 依据：行 43"
+version: 1
+evidence_status: 二次

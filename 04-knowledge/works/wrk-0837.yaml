@@ -1,0 +1,15 @@
+unit_id: "wrk-0837"
+label: "The House of Krupp: The Steel Dynasty that Armed the Nazis"
+label_alt:
+  - value: "Batty, The House of Krupp"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 99"
+  quote: "Batty, Peter. The House of Krupp: The Steel Dynasty that Armed the Nazis. With a new afterword by the author. New York: Cooper Square Press, 2001(c.1966)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Batty, Peter 的《The House of Krupp: The Steel Dynasty that Armed the Nazis》一条书目，出版项作“With a new afterword by the author. New York: Cooper Square Press, 2001(c.1966).”。 依据：行 99"
+version: 1
+evidence_status: 二次

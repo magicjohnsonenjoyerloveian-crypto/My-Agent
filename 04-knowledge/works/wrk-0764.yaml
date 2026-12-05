@@ -1,0 +1,15 @@
+unit_id: "wrk-0764"
+label: "视觉诗"
+label_alt:
+  - value: "《视觉诗》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 91"
+  quote: "“文字海洋”是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇。其他的诗篇中最出名的也许是《雨》（IlPleut），里面文字的排布就像一大片雨水（图18.07）。还有《心灵、王冠和镜子》（Coeur Coronne et Miroir)，这首诗篇由三个独立的文本组成，它们之间与标题对象相关；《小车》（La Petite Auto)是一篇关于旅行的诗篇，它的编排格式就像一辆沿着道路行驶的汽车；而在《心在淌血的鸽子与喷泉》"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《视觉诗》，该处原文作：“文字海洋”是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇”。 依据：行 91"
+version: 1
+evidence_status: 二次

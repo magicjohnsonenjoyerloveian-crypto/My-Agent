@@ -1,0 +1,15 @@
+unit_id: "wrk-0642"
+label: "Uma Introdução à História do Design"
+label_alt:
+  - value: "Uma Introdução à História do Design（Rafael Cardoso Denis，1999）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 382"
+  quote: "Denis, Rafael Cardoso. Uma Introdução à História do Design. São Paulo: Editora Edgard Blücher, 1999."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Denis, Rafael Cardoso 的《Uma Introdução à História do Design》一条书目，出版项作“São Paulo: Editora Edgard Blücher, 1999.”。 依据：行 382"
+version: 1
+evidence_status: 二次

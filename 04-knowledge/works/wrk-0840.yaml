@@ -1,0 +1,15 @@
+unit_id: "wrk-0840"
+label: "James Montgomery Flagg"
+label_alt:
+  - value: "Meyer, James Montgomery Flagg"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 105"
+  quote: "Meyer, Susan E. James Montgomery Flagg. New York: Watson-Guptill Publications, 1974."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Meyer, Susan E 的《James Montgomery Flagg》一条书目，出版项作“New York: Watson-Guptill Publications, 1974.”。 依据：行 105"
+version: 1
+evidence_status: 二次

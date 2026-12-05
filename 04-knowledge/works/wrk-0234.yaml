@@ -1,0 +1,15 @@
+unit_id: "wrk-0234"
+label: "The Lesser Arts"
+label_alt:
+  - value: "次要艺术（The Lesser Arts，1877）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 97"
+  quote: "在他的企业里，莫里斯成功打破了他1877年在题为“次要艺术”(The Lesser Arts)的演讲中所声称的美术与装饰艺术之间的等级。在该演讲中，他尖锐批评了亨利·科尔的设计学校给学生们所教授的机械方法。莫里斯认为，他反对的是对观察和经验无可取代这一规则的灌输。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Lesser Arts》，该处原文作：“莫里斯成功打破了他1877年在题为“次要艺术”(The Lesser Arts)的演讲中所声称的美术与装饰艺术之间的等级”。 依据：行 97"
+version: 1
+evidence_status: 二次

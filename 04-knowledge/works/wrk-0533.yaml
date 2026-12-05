@@ -1,0 +1,15 @@
+unit_id: "wrk-0533"
+label: "The Furniture of Thomas Day; A Reevaluation"
+label_alt:
+  - value: "The Furniture of Thomas Day: A Reevaluation（Jonathan Prown，1998）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 1007"
+  quote: "Prown, Jonathan, \"The Furniture of Thomas Day; A Reevaluation,\" Winterthur Portfolio 33, no. 4(Winter 1998)."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Furniture of Thomas Day; A Reevaluation》，该处原文作：“”。依据：行 1007"
+version: 1
+evidence_status: 二次

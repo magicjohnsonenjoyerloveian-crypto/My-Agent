@@ -1,0 +1,27 @@
+unit_id: "ach-0024"
+label: "草莓山庄"
+label_alt:
+  - value: "Strawberry Hill"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 51"
+  quote: "式风格不仅仅是一种简单的图形样式。这与贺瑞斯·沃普尔(Horace Walpole)早期的观点相左，后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制。相反，普金强调的是建筑结构的重要性，并且主张装饰应被用来丰富结构而不是简单充当装饰的功能。1835年，普金加入天主教，他穷尽其职业生涯致力于创造出能够表达出中世纪般强烈信念的设计，且不仅仅限于教堂建筑，装饰品和家具也力求有所体现。普金全身心投入到了天主教礼拜仪式的意义探寻中，他设计了很多与弥撒有关的仪式用具，如祭坛布、教堂的彩色玻璃、烛台、圣餐杯等等。"
+  paraphrase: null
+site_ref: "unresolved: 源文未载"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及草莓山庄，该处原文作：“这与贺瑞斯·沃普尔(Horace Walpole)早期的观点相左，后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制”。源文称沃普尔此宅充斥对哥特样式的仿制。 依据：行 51"
+version: 1
+evidence_status: 二次

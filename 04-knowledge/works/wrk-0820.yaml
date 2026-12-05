@@ -1,0 +1,15 @@
+unit_id: "wrk-0820"
+label: "Le Livre Futuriste"
+label_alt:
+  - value: "Lista, Le Livre Futuriste"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 511"
+  quote: "—Le Livre Futuriste: De la Libération du Mot au Poème Tactile. Modena: Editions Panini, 1984."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Le Livre Futuriste》，该处原文作：“”。 依据：行 511"
+version: 1
+evidence_status: 二次

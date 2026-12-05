@@ -1,0 +1,15 @@
+unit_id: "wrk-0390"
+label: "Art Nouveau 1890 1914"
+label_alt:
+  - value: "Art Nouveau 1890—1914（Greenhalgh编，2000）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 548"
+  quote: "Greenhalgh, Paul, ed. Art Nouveau 1890 1914. New York: Harry N. Abrams, 2000."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Greenhalgh, Paul, ed 的《Art Nouveau 1890 1914》一条书目，出版项作“New York: Harry N. Abrams, 2000.”。 依据：行 548"
+version: 1
+evidence_status: 二次

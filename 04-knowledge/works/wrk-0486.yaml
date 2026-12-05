@@ -1,0 +1,15 @@
+unit_id: "wrk-0486"
+label: "Chicago Furniture: Art, Craft & Industry, 1833—1933"
+label_alt:
+  - value: "Chicago Furniture: Art, Craft & Industry, 1833—1933（Sharon Darling，1984）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 887"
+  quote: "Darling, Sharon. Chicago Furniture: Art, Craft & Industry, 1833—1933. New York and London: W."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Darling, Sharon 的《Chicago Furniture: Art, Craft & Industry, 1833—1933》一条书目，出版项作“New York and London: W.”。 依据：行 887"
+version: 1
+evidence_status: 二次

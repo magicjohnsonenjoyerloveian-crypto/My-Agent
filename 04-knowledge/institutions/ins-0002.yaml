@@ -1,0 +1,15 @@
+unit_id: "ins-0002"
+label: "中央工艺美术学院"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md"
+  locator: "行 3"
+  quote: "以中央工艺美术学院为主的一些学者为设计呐喊"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md"
+  locator: "行 5"
+  quote: "柳冠中先生，1966年中央工艺美术学院建筑装饰系毕业，1980年工业设计研究生毕业，1981至1984年在德国国立斯图加特造型艺术学院进修工业设计。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "序文将其与设计教育及柳冠中、王明旨的求学联系起来；1980年代有其学者为设计呐喊。不补现今校名、隶属或合并时间。 依据：行 3"
+version: 1
+evidence_status: 二次

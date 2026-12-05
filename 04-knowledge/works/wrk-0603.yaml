@@ -1,0 +1,15 @@
+unit_id: "wrk-0603"
+label: "The Oxford Illustrated History of New Zealand"
+label_alt:
+  - value: "The Oxford Illustrated History of New Zealand（Keith Sinclair编，1990）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 446"
+  quote: "Sinclair, Keith, ed. The Oxford Illustrated History of New Zealand. Auckland, Oxford, New York, Melbourne: Oxford University Press, 1990."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Sinclair, Keith, ed 的《The Oxford Illustrated History of New Zealand》一条书目，出版项作“Auckland, Oxford, New York, Melbourne: Oxford University Press, 1990.”。 依据：行 446"
+version: 1
+evidence_status: 二次

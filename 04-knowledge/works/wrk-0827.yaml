@@ -1,0 +1,15 @@
+unit_id: "wrk-0827"
+label: "The Vortex in the Machine"
+label_alt:
+  - value: "Marchiò, The Vortex in the Machine"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 531"
+  quote: "Marchiò, Robert Baronti, \"The Vortex in the Machine: Futurism in England,\" Günther Bergius in International Futurism in Arts and Literature, ed. Günter Berghaus. Berlin and New York: Walter de Gruyter, 2000."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Vortex in the Machine》，该处原文作：“”。 依据：行 531"
+version: 1
+evidence_status: 二次

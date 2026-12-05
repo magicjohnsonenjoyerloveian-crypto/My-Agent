@@ -1,0 +1,29 @@
+全库卡片数 3424 | 账本 applied 3797 | pending 834 | 批数 9
+
+命中统计:
+  零命中                  560
+  有全库卡命中               258
+  有 target_refs        16
+  relation-skip        13
+  仅账本命中                3
+
+分布 (candidate_type / km / unit_type):
+  evidence       undetermined         none           220
+  evidence       potential_duplicate  none           188
+  unit           undetermined         person         126
+  unit           undetermined         publication    111
+  unit           undetermined         institution    74
+  unit           undetermined         term           55
+  relation       existing_target      none           13
+  unit           undetermined         work           12
+  unit           undetermined         archive        7
+  unit           undetermined         place          6
+  unit           undetermined         polity         6
+  unit           undetermined         architecture   5
+  unit           existing_target      institution    2
+  unit           potential_duplicate  publication    2
+  unit           potential_duplicate  term           2
+  unit           undetermined         event          2
+  unit           existing_target      term           1
+  unit           potential_duplicate  institution    1
+  unit           potential_duplicate  procedure      1

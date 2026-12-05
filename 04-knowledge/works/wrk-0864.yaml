@@ -1,0 +1,15 @@
+unit_id: "wrk-0864"
+label: "舞蹈时刻"
+label_alt:
+  - value: "舞蹈时刻（Dancing Hours）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 96"
+  quote: "图8.06：约翰·弗拉克斯曼，《舞蹈时刻》，粗陶器，约书亚·威治伍德与其子，英国，约17761778年。  "
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及舞蹈时刻，该处原文作：“图8.06：约翰·弗拉克斯曼，《舞蹈时刻》，粗陶器，约书亚·威治伍德与其子，英国，约17761778年”。 依据：行 96"
+version: 1
+evidence_status: 二次

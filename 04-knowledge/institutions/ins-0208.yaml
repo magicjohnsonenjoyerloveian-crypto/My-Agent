@@ -1,0 +1,15 @@
+unit_id: "ins-0208"
+label: "手艺人工坊"
+label_alt:
+  - value: "手艺人工坊（Craftsman Workshops／United Crafts）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 221"
+  quote: "1857—1942年）不像特里格斯那样激进，但他也将设计视作一种具有社会责任的活动，他试图修正工艺美术工坊理念，使其适应于中产阶级市场的家具生产。他去过英国和欧陆，见过一些工艺美术运动和新艺术运动的设计翘楚和实业精英，在1901年回国后，斯蒂克利重建了他在纽约锡拉丘兹的公司。他起初叫它联合工艺(UnitedCrafts)，但很快又更名为手艺人工坊（CraftsmanWorkshops）。按他的话说，他想要“推广莫里斯所建立的原则，无论是在艺术层面上，还是在社会主义层面上”。尽管斯蒂克利的公司在严格意义上并不是一家社会主义企业，但它有一个员工利益共享计划，提供的工作环境也优于那些大型的家具制造厂。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及手艺人工坊，该处原文作：“他起初叫它联合工艺(UnitedCrafts)，但很快又更名为手艺人工坊（CraftsmanWorkshops）”。 依据：行 221"
+version: 1
+evidence_status: 二次

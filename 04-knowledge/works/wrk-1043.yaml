@@ -1,0 +1,15 @@
+unit_id: "wrk-1043"
+label: "美英巴黎条约"
+label_alt:
+  - value: "美英巴黎条约（1783年，Treaty of Paris）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 531"
+  quote: "1776年7月，第二届大陆会议发表了《独立宣言》，北美殖民地宣布从英国独立。然而，直到1783年英国在美国独立战争中战败签署《美英巴黎条约》（Treaty of Paris)后，才承认了美国独立的事实。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及美英巴黎条约，该处原文作：“然而，直到1783年英国在美国独立战争中战败签署《美英巴黎条约》（Treaty of Paris)后，才承认了美国独立的事实”。 依据：行 531"
+version: 1
+evidence_status: 二次

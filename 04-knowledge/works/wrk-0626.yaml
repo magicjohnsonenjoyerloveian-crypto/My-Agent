@@ -1,0 +1,15 @@
+unit_id: "wrk-0626"
+label: "太阳"
+label_alt:
+  - value: "太阳（Taiyo，1895）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 224"
+  quote: "始于1895年的《太阳》（Taiyo）是杂志中的典范，其插图完全采用横断面木版印刷，但最终被照相平版印刷所取代。历史学家约翰·克拉克（John Clark）指出，杂志在日本的现代转型中起了重要的作用，因为它们涉及新的阅读方式。它们没有去印刷少量的书面材料供读者摄取，而是将视觉材料和文字结合在一起，印出大体量的信息。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《太阳》，该处原文作：“始于1895年的《太阳》（Taiyo）是杂志中的典范，其插图完全采用横断面木版印刷，但最终被照相平版印刷所取代”。 依据：行 224"
+version: 1
+evidence_status: 二次

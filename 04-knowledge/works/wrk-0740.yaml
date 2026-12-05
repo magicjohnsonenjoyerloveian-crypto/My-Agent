@@ -1,0 +1,15 @@
+unit_id: "wrk-0740"
+label: "Maria Montessori:ABiography"
+label_alt:
+  - value: "Maria Montessori: A Biography（Rita Kramer）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 588"
+  quote: "《奥利维缇的设计过程，1908-1978年》(Design Process Olivetti, 1908—1978) 和锡 比尔·基雷尔（Sybil Kicherer）的《奥利维缇：公司设计管理的研究》（Olivetti: A Study of theCorporate Management of Design)都是这个意大利公司重要的历史介绍，而E.M.斯坦丁（E.M. Standing）的自传《玛利亚·蒙台梭利：她的生活和职业》(Maria Montessori: Her Life andWork）以及丽塔·克雷默（Rita Kramer）的《玛利亚·蒙台梭利：传记》（Maria Montessori:ABiography）补充了蒙台梭利在她的书《儿童的发现》(The Discovery of the Child)中表达的观点。乔纳森·格兰特(Jonathan Grant)在他的《俄罗斯的大生意：后俄罗斯帝国时代的普梯洛夫公司，1868—1917 年》(Big Business in Russia:The Putilov Company in Late Imperial Russia,1868—1917)中，讨论了俄罗斯的普梯洛夫工厂。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Maria Montessori:ABiography》，该处原文作：“传记》（Maria Montessori:ABiography）补充了蒙台梭利在她的书《儿童的发现》(The Discovery of the Child)中表达的观点”。 依据：行 588"
+version: 1
+evidence_status: 二次

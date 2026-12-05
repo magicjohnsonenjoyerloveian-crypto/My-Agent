@@ -1,0 +1,15 @@
+unit_id: "plc-0072"
+label: "库斯科"
+label_alt:
+  - value: "库斯科（Cuzco）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 43"
+  quote: "12世纪，印加在现今隶属秘鲁的库斯科(Cuzco）建都。到了15世纪，印加已经发展成为一个超过1,200万人口的帝国。1533年，它被另一位西班牙探险家弗朗西斯科·皮萨罗(Francisco Pizarro)征服。次年，巴西沦为葡萄牙殖民地。"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及库斯科，该处原文作：“12世纪，印加在现今隶属秘鲁的库斯科(Cuzco）建都”。 依据：行 43"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0300"
+label: "Essays and Lectures"
+label_alt:
+  - value: "文章与演讲（Essays and Lectures，Wilde）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 401"
+  quote: "Wilde, Oscar. Essays and Lectures. New York and London: Garland Publishing, 1978."
+  paraphrase: null
+work_kind: "文集"
+summary: "参考文献列 Wilde, Oscar 的《Essays and Lectures》一条书目，出版项作“New York and London: Garland Publishing, 1978.”。 依据：行 401"
+version: 1
+evidence_status: 二次

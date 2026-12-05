@@ -1,0 +1,15 @@
+unit_id: "wrk-0405"
+label: "Art Nouveau Bing: Paris Style 1900"
+label_alt:
+  - value: "Art Nouveau Bing: Paris Style 1900（Gabriel P. Weisberg，1986）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 586"
+  quote: "Weisberg, Gabriel P. Art Nouveau Bing: Paris Style 1900. New York: Harry N. Abrams, 1986"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Weisberg, Gabriel P 的《Art Nouveau Bing: Paris Style 1900》一条书目，出版项作“New York: Harry N. Abrams, 1986”。 依据：行 586"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0302"
+label: "William Morris as Designer"
+label_alt:
+  - value: "威廉·莫里斯与凯尔姆斯科特"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 399"
+  quote: "Watkinson, Ray. William Morris as Designer. New York: Van Nostrand Reinhold, 1983."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Watkinson, Ray 的《William Morris as Designer》一条书目，出版项作“New York: Van Nostrand Reinhold, 1983.”。 依据：行 399"
+version: 1
+evidence_status: 二次

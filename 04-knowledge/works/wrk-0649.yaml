@@ -1,0 +1,15 @@
+unit_id: "wrk-0649"
+label: "The Graphic Spirit of Japan"
+label_alt:
+  - value: "The Graphic Spirit of Japan（Richard S. Thornton，1991）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 400"
+  quote: "Thornton, Richard S. The Graphic Spirit of Japan. New York: Van Nostrand Reinhold, 1991."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Thornton, Richard S 的《The Graphic Spirit of Japan》一条书目，出版项作“New York: Van Nostrand Reinhold, 1991.”。 依据：行 400"
+version: 1
+evidence_status: 二次

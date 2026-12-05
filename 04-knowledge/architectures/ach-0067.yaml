@@ -1,0 +1,27 @@
+unit_id: "ach-0067"
+label: "开罗街道"
+label_alt:
+  - value: "1889年巴黎博览会开罗街道"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 323"
+  quote: "在整个19世纪，别致的景观，富于东方韵味的建筑和古迹的复制一直都是阿拉伯国家在其他欧洲展会中的特征。1889年，一条照原物尺寸的开罗街道在巴黎建起，这是一种套路，意在呈现一个机械文明未曾染指的阿拉伯专区。在1893年的芝加哥世界哥伦比亚博览会上也有类似的表现，还有1900年的巴黎博览会。一位名为艾哈迈德·扎基（Ahmad Zaki）的埃及知识分子曾哀叹那里缺少向世人昭告埃及工业和商业的展览。西方人眼中的阿拉伯图像一直都是奇特的和欠发达的，而这非常应和展览组会的口味。把这些欠发达的国家罗曼蒂克一番总比把它们当成潜在的竞争对手惬意得多。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「巴黎」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "展示"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1889"
+      to: "1889"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1889年建起"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及开罗街道，该处原文作：“1889年，一条照原物尺寸的开罗街道在巴黎建起，这是一种套路，意在呈现一个机械文明未曾染指的阿拉伯专区”。源文称其为按原物尺寸重建的埃及街景，用以呈现「机械文明未曾染指的阿拉伯专区」。 依据：行 323"
+version: 1
+evidence_status: 二次

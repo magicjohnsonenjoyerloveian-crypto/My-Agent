@@ -1,0 +1,15 @@
+unit_id: "ins-0019"
+label: "设计史学会"
+label_alt:
+  - value: "设计史学会（英国）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/总论/full.md"
+  locator: "行 31"
+  quote: "设计史学会是在教育学背景下出现的。因此，最初的设计史叙述被用来当作课堂教材。这其中包括潘尼·斯帕克(Penny Sparke)的《20世纪的设计与文化导论》(Introduction to Design andCulture in the 20th Century)、安·费勒比(AnnFerebee）的《从工业时代到现在的设计历史》(A History of Design from the Industrial Era to thePresent)、约翰·赫斯克特(John Heskett)的《工业设计》（Industrial Design）和菲利普·梅格斯(Philip Meggs)的《平面设计史》（A Historyof Graphic Design)，以及开放大学使用的开创性系列教材集中介绍了1890至1939年间的现代建筑史和设计史。鉴于这些书籍是课程材料而非学术书籍，它们的叙述针对的是设计学专业的学生和其他对设计学有一般兴趣的读者，而不是学者。从本质上说，这些文本形成了设计史学叙述的最初框架，但这并没有涉及广泛的学术史中需要解决的复杂问题。但是有一个例外，巴德研究中心(Bard Graduate Center)的帕特·克拉姆(PatKirkham）和苏珊·韦伯（Susan Weber）近期编辑出版的《设计史：1400—2000年的装饰艺术和物质文化》(History of Design: Decorative Artsand Material Culture1400—2000)突破了先前设计史叙述中的边界桎梏。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及设计史学会，该处原文作：“设计史学会是在教育学背景下出现的”。 依据：行 31"
+version: 1
+evidence_status: 二次

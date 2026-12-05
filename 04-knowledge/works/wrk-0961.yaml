@@ -1,0 +1,16 @@
+unit_id: "wrk-0961"
+label: "德意志制造联盟展览海报"
+label_alt:
+  - value: "1911年制造联盟展览海报（Ehmcke）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 237"
+  quote: "图17.15：弗里茨·海尔姆斯·艾姆克，德意志制造联盟展览，海报，1911年。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「德意志制造联盟展览海报」，该处原文作：“图17.15：弗里茨·海尔姆斯·艾姆克，德意志制造联盟展览，海报，1911年。”。 依据：行 237"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0529"
+label: "Grand Rapids Furniture at the Time of the Centennial"
+label_alt:
+  - value: "Grand Rapids Furniture at the Time of the Centennial（Ken Ames，1975）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 997"
+  quote: "Ames, Ken, “Grand Rapids Furniture at the Time of the Centennial,\" Winterthur Portfolio 10 (1975)."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Grand Rapids Furniture at the Time of the Centennial》，该处原文作：“”。依据：行 997"
+version: 1
+evidence_status: 二次

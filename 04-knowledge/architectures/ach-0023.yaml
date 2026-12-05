@@ -1,0 +1,27 @@
+unit_id: "ach-0023"
+label: "水晶宫"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 66"
+  quote: "图 9.03：约瑟夫·帕克斯顿，水晶宫，伦敦，1851年。版权信息：Image Asset Management Ltd/Alamy"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 11"
+  quote: "“水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑的讽刺评论。这次博览会由一批设计学科领域的改革者策划组织，领头人是英国官员亨利·科尔（Henry Cole）以及维多利亚女王的丈夫阿尔伯特（Albert）亲王。鉴于英国的经济增长主要依靠出口规模的扩大，他们将这次世博会看作将本国产品推入世界市场的一条渠道。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「伦敦」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "展示"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1851"
+      to: "1851"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1851年5月启用"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及水晶宫，该处原文作：“水晶宫，伦敦，1851年”。源文称其为第一届世界博览会主场馆，帕克斯顿设计的铁与玻璃建筑，名出《Punch》编辑的讽刺评论。 依据：行 66"
+version: 1
+evidence_status: 二次

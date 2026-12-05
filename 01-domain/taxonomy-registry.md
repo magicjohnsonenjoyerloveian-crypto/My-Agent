@@ -97,6 +97,8 @@
 
 > claim 不作为 knowledge unit 目录存在。
 
+> changeset AK（2026-12-05）：`claim-registry.yml` 字段表见 `01-intake/ingest/references/claim-registry-schema.md`。`evidence` 记录仅由 `verify collect` 产生；intake 阶段抽取的「来源线索」写入 `04-knowledge/quality/source-lead-log.jsonl` 或并入既有卡 `provenance`，**不写 evidence 记录、不新增 evidence 类型**（B1b 裁决，见 `04-knowledge/migrations/2026-12-03-b1b-evidence-ref-decision.md`）。`source-lead-log.jsonl` 不是 evidence 类型，不计入 13 类统计。
+
 ## 五、类型变更流程
 
 1. 在 work package 中提出类型候选，说明现有 13 类为何无法表达。

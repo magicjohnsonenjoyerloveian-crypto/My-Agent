@@ -1,0 +1,11 @@
+unit_id: "trm-0327"
+label: "曲面金属铅版"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 407"
+  quote: "1815年，印刷速度记录再次刷新。这是源于威廉·柯珀（William Cowper，生卒年不详）用纸胶模具（papier-màché mold）制作的曲面金属铅版。模具源自手持活字，继而制造出金属铅版。通过将铅版包裹在圆筒上再进行上墨的流程，每小时的印刷数量就可以获得极大提升。1827年，《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购了一款四缸蒸汽印刷机，双侧可以每小时各四千份的速度印刷。高速蒸汽印刷机实现了印刷过程的机械化，并且淘汰了大部分印刷匠。然而，排字过程在19世纪末整行铸造排字机发明之前仍靠手工程序解决。"
+  paraphrase: null
+term_kind: "器物名"
+definition: "原文称1815年印刷速度记录再次刷新，源于威廉·柯珀用纸胶模具（papier-màché mold）制作的曲面金属铅版：模具源自手持活字，继而铸出金属铅版，把铅版包裹在圆筒上再上墨，每小时印量获得极大提升。 依据：行 407"
+version: 1
+evidence_status: 二次

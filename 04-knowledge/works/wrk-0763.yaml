@@ -1,0 +1,15 @@
+unit_id: "wrk-0763"
+label: "立体主义画家"
+label_alt:
+  - value: "《立体主义画家》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 51"
+  quote: "在所有的先锋派运动中，立体主义对商业艺术和图形设计的影响最大。立体主义是一场兴起于法国的运动，虽然不是所有参与运动的艺术家都来自法国。正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire)，一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》(Les Peintres cubistes)(The CubistPainters)写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”。阿波利奈尔指出，立体主义者不会用自然主义风格描绘他们作品的主体对象，而是构造一个新的词汇去描述一个人像或静止的生命，他的构图有自己的布局合理性所在。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《立体主义画家》，该处原文作：“在他1913年出版的论文集《立体主义画家》(Les Peintres cubistes)(The CubistPainters)写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新””。 依据：行 51"
+version: 1
+evidence_status: 二次

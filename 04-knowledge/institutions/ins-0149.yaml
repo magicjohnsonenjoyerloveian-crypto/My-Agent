@@ -1,0 +1,15 @@
+unit_id: "ins-0149"
+label: "恩斯托·布雷达公司"
+label_alt:
+  - value: "埃内斯托·布雷达公司（Ernesto Breda & Co.）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 207"
+  quote: "在1861至1884年间，意大利铁路公司购买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期。两个主要供货商制造了意大利的机车，桑佩多纳(Sampierdarena)的安萨尔多（Ansaldo)厂生产了大部分（图11.11），还有南部的在那不勒斯的皮塔萨（Pietarsa）厂。然而，在偏爱意大利产品的1885年内铁路法的激励下，市场不确定性因素减少，一些新的机车厂家，如成立于1881 年的佛朗哥·托西公司（Franco Tosi &Co.）和成立于1886年的恩斯托·布雷达公司(Ernesto Breda & Co.)，发展出生产蒸汽机车、锅炉和铁路设备的新技术。到1900年，意大利的机车产品已经自给自足，它们的产品质量跟欧"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及恩斯托·布雷达公司，该处原文作：“公司（Franco Tosi &Co.）和成立于1886年的恩斯托·布雷达公司(Ernesto Breda & Co.)，发展出生产蒸汽机车、锅炉和铁路设备的新技术”。 依据：行 207"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0816"
+label: "Futurist Manifestos"
+label_alt:
+  - value: "Apollonio, Futurist Manifestos"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 503"
+  quote: "Apollonio, Umbro, ed. Futurist Manifestos. New York: Viking Press (The Documents of Modern Art), 1970."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Apollonio, Umbro, ed 的《Futurist Manifestos》一条书目，出版项作“New York: Viking Press (The Documents of Modern Art), 1970.”。 依据：行 503"
+version: 1
+evidence_status: 二次

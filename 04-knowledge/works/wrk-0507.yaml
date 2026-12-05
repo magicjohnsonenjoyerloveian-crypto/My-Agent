@@ -1,0 +1,15 @@
+unit_id: "wrk-0507"
+label: "Design in the USA"
+label_alt:
+  - value: "Design in the USA（Jeffrey L. Meikle，2005）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 945"
+  quote: "Meikle, Jeffrey L. Design in the USA. Oxford: Oxford University Press (Oxford History of Art), 2005."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Meikle, Jeffrey L 的《Design in the USA》一条书目，出版项作“Oxford: Oxford University Press (Oxford History of Art), 2005.”。 依据：行 945"
+version: 1
+evidence_status: 二次

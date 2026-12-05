@@ -1,0 +1,19 @@
+unit_id: "plc-0084"
+label: "煤溪谷"
+label_alt:
+  - value: "煤溪谷（Coalbrookdale）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 7"
+  quote: "1709年，什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比（1678—1717年）成功地从烧"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 28"
+  quote: "图 8.02：理查德·特里维西克，煤溪谷蒸汽火车头，1803年。版权信息：GL Archive/Alamy"
+  paraphrase: null
+place_kind: "区域"
+summary: "源文述及煤溪谷，该处原文作：“1709年，什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比（1678—1717年）成功地从烧”。 另见行 28。 依据：行 7"
+version: 1
+evidence_status: 二次

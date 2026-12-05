@@ -1,0 +1,15 @@
+unit_id: "wrk-0443"
+label: "Chapters in the History of the Arts and Crafts Movement"
+label_alt:
+  - value: "工艺美术运动史篇章（Chapters in the History of the Arts and Crafts Movement）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 985"
+  quote: "Triggs, Oscar Lovell. Chapters in the History of the Arts and Crafts Movement. New York: Benjamin Blom, 1971(c. 1902)."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Triggs, Oscar Lovell 的《Chapters in the History of the Arts and Crafts Movement》一条书目，出版项作“New York: Benjamin Blom, 1971(c. 1902).”。 依据：行 985"
+version: 1
+evidence_status: 二次

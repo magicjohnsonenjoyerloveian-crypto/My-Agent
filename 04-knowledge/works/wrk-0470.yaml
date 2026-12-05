@@ -1,0 +1,15 @@
+unit_id: "wrk-0470"
+label: "Modern Art"
+label_alt:
+  - value: "现代艺术（Modern Art，J. M. Bowles刊物）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 709"
+  quote: "尽管罗杰斯为芝加哥小型印刷所打工，他当时居住在波士顿。他从印第安纳波利斯到了那儿，为 J.M. 鲍尔斯(J. M. Bowles)的杂志《现代艺术》（Modern Art）做兼职版式设计师。该杂志为 L. 普朗公司（L. Prang and Company）所并购。罗杰斯在去波士顿之前就已经看到了凯姆斯科特印书，这完全改变了他对于书籍设计的观念。他从莫里斯的设计中了解到，书不能单纯是靠美化，"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Modern Art》，该处原文作：“为 J.M. 鲍尔斯(J. M. Bowles)的杂志《现代艺术》（Modern Art）做兼职版式设计师”。 依据：行 709"
+version: 1
+evidence_status: 二次

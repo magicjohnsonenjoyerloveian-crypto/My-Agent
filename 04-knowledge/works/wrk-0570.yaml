@@ -1,0 +1,15 @@
+unit_id: "wrk-0570"
+label: "The Agricultural Implement Industry in Canada: A Study of Competition"
+label_alt:
+  - value: "The Agricultural Implement Industry in Canada（W. G. Phillips，1956）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 372"
+  quote: "Phillips, W. G. The Agricultural Implement Industry in Canada: A Study of Competition. Toronto: University of Toronto Press, 1956."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Phillips, W. G 的《The Agricultural Implement Industry in Canada: A Study of Competition》一条书目，出版项作“Toronto: University of Toronto Press, 1956.”。依据：行 372"
+version: 1
+evidence_status: 二次

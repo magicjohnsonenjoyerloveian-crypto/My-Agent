@@ -1,0 +1,15 @@
+unit_id: "ins-0295"
+label: "设计与产业协会"
+label_alt:
+  - value: "设计与工业协会（DIA，1915）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 334"
+  quote: "1915年，设计与产业协会（DIA，Designand Industries Association）成立，目的是使朴素诚信的商品以平实的价格面向公众。该组织的座右铭是“适用性”（fitness for purpose），这标志着其重点是普通和有用而不是独特和奢侈。莱斯比在一次纪念设计与产业协会成立的演讲时说道：“设计不是好奇地扭曲各种形式或一些残暴的强行拼合，它应该以合适的意义，按照自己的顺序结束。”设计与产业协会的早期活动之一是像德意志制造联盟一样，在展览中让委员会说服厂家生产满足设计与产业协会目标相同的货物。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及设计与产业协会，该处原文作：“1915年，设计与产业协会（DIA，Designand Industries Association）成立，目的是使朴素诚信的商品以平实的价格面向公众”。 依据：行 334"
+version: 1
+evidence_status: 二次

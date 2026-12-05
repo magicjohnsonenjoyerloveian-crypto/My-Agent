@@ -1,0 +1,18 @@
+unit_id: "evt-0029"
+label: "费城百年博览会"
+label_alt:
+  - value: "费城百年博览会（1876）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 61"
+  quote: "在1876年的费城百年博览会上，美国开始炫耀其制造业。百年博览会是为纪念美国独立一百周年而策划的，是一场大规模的产品交易会，吸引了国内外13,720个参展者。它从许多方面来讲都是一个大事件，至少它改变了其他工业国先前将美国看作是一个二流国家的认知，美国以其不同凡响的技术发明能力让它们对该国刮目相看。"
+  paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: "1876"
+  to: "1876"
+summary: "源文述及费城百年博览会，该处原文作：“在1876年的费城百年博览会上，美国开始炫耀其制造业”。 依据：行 61"
+version: 1
+evidence_status: 二次

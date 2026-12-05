@@ -1,0 +1,15 @@
+unit_id: "ins-0138"
+label: "奥地利原创曲木家具公司"
+label_alt:
+  - value: "奥地利原创曲木家具公司（Original Austrian Bentwood Furniture Company）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 155"
+  quote: "在1852至1869年间，索耐特的专利赋予他的公司以生产曲木家具的独家权利，不过一旦专利过期，其他维也纳公司如贾科布公司(Jacob)和约瑟夫·科恩（Joseph Kohn）以及奥地利原创曲木家具公司（Original Austrian BentwoodFurniture Company）就会拷贝索耐特的设计，并有竞争力地在国内和国外市场上销售。到1893年，有超过50家曲木家具公司遍及欧洲以及俄罗斯。索耐特通过引进附加设计、用其他材料制作，邀请公认的建筑师和设计师为他们生产独家产品，从而保持公司运营。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及奥地利原创曲木家具公司，该处原文作：“司(Jacob)和约瑟夫·科恩（Joseph Kohn）以及奥地利原创曲木家具公司（Original Austrian BentwoodFurniture Company）就会拷贝索耐特的设计，并有竞争力地在国内和国外市场上销售”。 依据：行 155"
+version: 1
+evidence_status: 二次

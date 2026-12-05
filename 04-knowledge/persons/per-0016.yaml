@@ -1,0 +1,10 @@
+unit_id: "per-0016"
+label: "秦始皇"
+provenance:
+- citation: full2/full2.md
+  locator: "行 216"
+  quote: "中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作“小篆”，比之前的字体更为抽象。"
+  paraphrase: null
+summary: "原文将秦始皇与公元前2世纪统一文字相联系，此阶段文字称小篆，较此前字体更为抽象。仅据所引来源，不补其他史实。 依据：行 216"
+version: 1
+evidence_status: 二次

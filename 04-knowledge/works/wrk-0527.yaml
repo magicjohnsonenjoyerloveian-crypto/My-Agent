@@ -1,0 +1,15 @@
+unit_id: "wrk-0527"
+label: "American Graphic Art"
+label_alt:
+  - value: "American Graphic Art（Frank Weitenkampf）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 989"
+  quote: "Weitenkampf, Frank. American Graphic Art. New York: Johnson Reprint Company, 1970 (c. 1924)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Weitenkampf, Frank 的《American Graphic Art》一条书目，出版项作“New York: Johnson Reprint Company, 1970 (c. 1924).”。 依据：行 989"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0677"
+label: "A Grammar of the Thai"
+label_alt:
+  - value: "泰式语法（A Grammar of the Thai，1828）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 226"
+  quote: "如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。一个法国牧师在1662年出版了几本以罗马字母写就的暹罗语祷告书，但是第一本以暹罗字母表出版的书《泰式语法》(A Grammar of the Thai)是1828年由英国人詹姆士·娄（James Low）发行的。这本书实际上是在印度加尔各答的浸会出版社出品的，使用一种1816年在缅甸使用过的字体印刷。加尔各答出版社和暹罗字体随后被卖给美国公理会差会（ABCFM），并由名为丹·比奇·布莱德利（Dr. Dan Beach Bradley，1804—1873年）的传教士代表公理会于1835年带回暹罗。作为将使用暹罗字母表印刷出版的技术引入暹罗的第一人，布莱德利建立了一个充满活力的出版企业，其出版物涉及很多领域，由日历至王室公告再至暹罗的第一份周报。周报持续发行一年，后来被双周刊《曼谷记录者》(Bangkok Recorder)替代，该刊物创办于1844年，1845年开始刊登广告。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《A Grammar of the Thai》，该处原文作：“但是第一本以暹罗字母表出版的书《泰式语法》(A Grammar of the Thai)是1828年由英国人詹姆士·娄（James Low）发行的”。 依据：行 226"
+version: 1
+evidence_status: 二次

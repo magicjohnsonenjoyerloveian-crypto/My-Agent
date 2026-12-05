@@ -1,0 +1,15 @@
+unit_id: "wrk-0399"
+label: "Godoli"
+label_alt:
+  - value: "Paris 1900: Architecture and Design（Borsi、Godoli，1978）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 572"
+  quote: "Borsi, Franco and E. Godoli. Paris 1900: Architecture and Design. New York: Rizzoli, 1978."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Borsi, Franco and E 的《Godoli》一条书目，出版项作“Paris 1900: Architecture and Design. New York: Rizzoli, 1978.”。 依据：行 572"
+version: 1
+evidence_status: 二次

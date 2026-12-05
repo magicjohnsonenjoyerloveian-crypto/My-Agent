@@ -1,0 +1,16 @@
+unit_id: "wrk-1020"
+label: "安替比林先生小说封面设计"
+label_alt:
+  - value: "《安替比林先生的第一次天体冒险》封面"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 403"
+  quote: "图18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面，《安替比林先生的第一次天体冒险》，1916年。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「安替比林先生小说封面设计」，该处原文作：“图18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面，《安替比林先生的第一次天体冒险》，1916年。”。 依据：行 403"
+version: 1
+evidence_status: 二次

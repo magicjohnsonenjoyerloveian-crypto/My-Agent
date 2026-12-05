@@ -1,0 +1,15 @@
+unit_id: "wrk-0818"
+label: "Futurismo e Futurismi"
+label_alt:
+  - value: "Hulten, Futurismo e Futurismi"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 507"
+  quote: "Hulten, Pontus, ed. Futurismo e Futurismi. Milan: Bompiani, 1986."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Hulten, Pontus, ed 的《Futurismo e Futurismi》一条书目，出版项作“Milan: Bompiani, 1986.”。 依据：行 507"
+version: 1
+evidence_status: 二次

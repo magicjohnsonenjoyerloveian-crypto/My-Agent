@@ -1,0 +1,15 @@
+unit_id: "wrk-0519"
+label: "The American Shakers and Their Furniture"
+label_alt:
+  - value: "The American Shakers and Their Furniture（John G. Shea，1971）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 971"
+  quote: "Shea, John G. The American Shakers and Their Furniture. New York: Van Nostrand Reinhold, 1971."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Shea, John G 的《The American Shakers and Their Furniture》一条书目，出版项作“New York: Van Nostrand Reinhold, 1971.”。 依据：行 971"
+version: 1
+evidence_status: 二次

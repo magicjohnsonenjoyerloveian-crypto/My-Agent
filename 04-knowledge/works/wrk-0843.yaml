@@ -1,0 +1,15 @@
+unit_id: "wrk-0843"
+label: "The Poster: A Worldwide Survey and History"
+label_alt:
+  - value: "Weill, The Poster: A Worldwide Survey and History"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 111"
+  quote: "Weill, Alain. The Poster: A Worldwide Survey and History. Boston: G. K. Hall & Co., 1985."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Weill, Alain 的《The Poster: A Worldwide Survey and History》一条书目，出版项作“Boston: G. K. Hall & Co., 1985.”。 依据：行 111"
+version: 1
+evidence_status: 二次

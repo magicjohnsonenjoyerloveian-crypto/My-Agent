@@ -1,0 +1,15 @@
+unit_id: "wrk-0866"
+label: "麻鹬"
+label_alt:
+  - value: "麻鹬（The Curlew，比威克插图）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 304"
+  quote: "图 8.09：托马斯·比威克，“麻鹬”(The Curlew)，摘自《英国乌类史》，1794—1804年。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及麻鹬，该处原文作：“图 8.09：托马斯·比威克，“麻鹬”(The Curlew)，摘自《英国乌类史》，1794—1804年”。 依据：行 304"
+version: 1
+evidence_status: 二次

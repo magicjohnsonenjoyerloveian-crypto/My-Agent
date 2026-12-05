@@ -1,0 +1,15 @@
+unit_id: "ins-0266"
+label: "皇家印刷所"
+label_alt:
+  - value: "巴西皇家印刷所（1808语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 98"
+  quote: "1807年，为躲避拿破仑·波拿巴对葡萄牙的侵略，国王若昂六世逃到里约热内卢。他随身带去几台印刷机。在他的指令下，印刷业在巴西得以正式发展。若昂一到里约，就建立起一座皇家印刷所。印刷所在1808年出版了第一份巴西报纸，即《里约热内卢公报》（Gazeta de Rio deJaneiro），尽管这份报纸汲取了以前在葡萄牙和英国新闻界出现过的文章。这些文章代表的是已经成立的观点，而不是一种独立的视角。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及皇家印刷所，该处原文作：“若昂一到里约，就建立起一座皇家印刷所”。 依据：行 98"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "plc-0053"
+label: "瓦拉纳西"
+label_alt:
+  - value: "瓦拉纳西（Varanasi）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md"
+  locator: "行 143"
+  quote: "图 5.07：在北方邦城市瓦拉纳西（Varanasi)附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪。版权信息：Robert Preston Photography/Alamy"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及瓦拉纳西，该处原文作：“图 5.07：在北方邦城市瓦拉纳西（Varanasi)附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪”。 依据：行 143"
+version: 1
+evidence_status: 二次

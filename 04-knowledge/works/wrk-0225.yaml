@@ -1,0 +1,15 @@
+unit_id: "wrk-0225"
+label: "London's Female School of Design, 1842—1857"
+label_alt:
+  - value: "Fanny McIan and London's Female School of Design, 1842—1857"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 320"
+  quote: "London's Female School of Design, 1842—1857:"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《London's Female School of Design, 1842—1857》，该处原文作：“”。 依据：行 320"
+version: 1
+evidence_status: 二次

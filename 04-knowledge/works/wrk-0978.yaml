@@ -1,0 +1,15 @@
+unit_id: "wrk-0978"
+label: "单簧管"
+label_alt:
+  - value: "《单簧管》（Still Life with Tenora）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 68"
+  quote: "图18.04：乔治·布拉克，《单簧管》，1913年。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及单簧管，该处原文作：“图18.04：乔治·布拉克，《单簧管》，1913年”。 依据：行 68"
+version: 1
+evidence_status: 二次

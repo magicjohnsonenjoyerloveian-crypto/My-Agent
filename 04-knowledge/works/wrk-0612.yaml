@@ -1,0 +1,15 @@
+unit_id: "wrk-0612"
+label: "Canadian Pacific Poster Art, 1881—1955"
+label_alt:
+  - value: "Canadian Pacific Poster Art, 1881—1955（展览资料）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 464"
+  quote: "Canadian Pacific Poster Art, 1881—1955: An Exhibition of Posters by Canadian Pacific Corporate Archives/L'Art de l'Affiche au Canadien Pacifique de 1881 à 1955. Montreal: Canadian Pacific Corporate Archives, n.d."
+  paraphrase: null
+work_kind: "图"
+summary: "文献综述述及《Canadian Pacific Poster Art, 1881—1955》，该处原文作：“”。 依据：行 464"
+version: 1
+evidence_status: 二次

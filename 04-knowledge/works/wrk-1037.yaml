@@ -1,0 +1,12 @@
+unit_id: "wrk-1037"
+label: "达·芬奇致米兰公爵申请信"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 67"
+  quote: "在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师。在皇家王室的正式注册中，他被列为“公爵阁下的画师与工程师”（painter and engineer ofthe duke)。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「达·芬奇致米兰公爵申请信」，该处原文作：“在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师”。 依据：行 67"
+version: 1
+evidence_status: 二次

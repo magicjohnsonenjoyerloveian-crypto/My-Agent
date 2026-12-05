@@ -1,0 +1,15 @@
+unit_id: "wrk-0445"
+label: "The Philistine"
+label_alt:
+  - value: "非利士人（The Philistine，1895）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 305"
+  quote: "式进行手工印刷。在1895年，他创办了《非利士人》（The Philistine），这一刊物由一本小众的文学杂志演化成为他自身思想的传播媒介，他信手拈来，将这些思想与拉斯金等人的文字调和在一起。《非利士人》十分通俗易懂，但它还是将新的艺术思想带给了全国各地的读者们。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Philistine》，该处原文作：“他创办了《非利士人》（The Philistine），这一刊物由一本小众的文学杂志演化成为他自身思想的传播媒介，他信手拈来，将这些思想与拉斯金等人的文字调和在一起”。 依据：行 305"
+version: 1
+evidence_status: 二次

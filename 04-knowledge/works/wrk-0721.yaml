@@ -1,0 +1,15 @@
+unit_id: "wrk-0721"
+label: "Die Reimann-Schule in Berlin"
+label_alt:
+  - value: "Die Reimann-Schule in Berlin（Albert Riemann）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 652"
+  quote: "Riemann, Albert. Die Reimann-Schule in Berlin. Berlin, Verlag Bruno Hessling, 1966."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Riemann, Albert 的《Die Reimann-Schule in Berlin》一条书目，出版项作“Berlin, Verlag Bruno Hessling, 1966.”。 依据：行 652"
+version: 1
+evidence_status: 二次

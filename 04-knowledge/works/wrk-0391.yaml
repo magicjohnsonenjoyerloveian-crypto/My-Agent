@@ -1,0 +1,15 @@
+unit_id: "wrk-0391"
+label: "Art Nouveau: International and National Styles in Europe"
+label_alt:
+  - value: "Art Nouveau: International and National Styles in Europe（Howard，1996）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 550"
+  quote: "Howard, Jeremy. Art Nouveau: International and National Styles in Europe. Manchester and New York: Manchester University Press, 1996."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Howard, Jeremy 的《Art Nouveau: International and National Styles in Europe》一条书目，出版项作“Manchester and New York: Manchester University Press, 1996.”。 依据：行 550"
+version: 1
+evidence_status: 二次

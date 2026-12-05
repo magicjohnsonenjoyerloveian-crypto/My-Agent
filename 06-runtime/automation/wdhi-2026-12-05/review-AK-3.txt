@@ -1,0 +1,503 @@
+### AK-3 · 共 100 项（claim 100 / evidence 0）
+建议值仅为线索，最终以逐条审阅为准；未列入 overrides 的项视为审阅通过。
+
+[001] cand-wdhi-1362 | synthetic_claim | km=novel
+  S: 作者比较贝宁宫廷控制、刚果实用品交换和学徒传承，并述奴隶贸易损失。
+  L: 非洲工匠组织与强制人口流失
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 不以进口奢侈品掩盖强制迁移；所有工匠仅为王室服务不泛化到整个非洲。
+
+[002] cand-wdhi-1363 | synthetic_claim | km=novel
+  S: 作者讨论交易、地位与造型，并概括性别化分工和农业兼业。
+  L: 阿桑特砝码与工艺社会角色
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 性别联系不变、不愿创新等判断不作为普遍事实。
+
+[003] cand-wdhi-1364 | factual_claim | km=novel
+  S: 作者讨论头枕、编织垫及椅凳的护发、实用和仪式功能。
+  L: 家具的身体用途与权威象征
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 29→35跨图续接；椅作王座始于欧洲与早章古代王座语境有张力，未外核。
+
+[004] cand-wdhi-1365 | factual_claim | km=novel
+  S: 作者描述西班牙征服、疾病和资源剥削，并承认当地已有复杂工艺。
+  L: 征服与原住民生产
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 玛雅单一帝国、巴西1534殖民及西班牙没有手工艺意识等概括需核。
+
+[005] cand-wdhi-1366 | factual_claim | km=novel
+  S: 作者并列太阳石的历法、祭祀及权力解释，讨论阿兹特克和印加陶器。
+  L: 历法雕刻与陶器象征
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 最有可能、一些学者及可能祭台的限定保留，Tonatiuh仅作来源神话指称不建历史人物。
+
+[006] cand-wdhi-1367 | synthetic_claim | km=novel
+  S: 作者讨论结绳记录被摧毁及原住民、非洲和混血工匠的培训与晋升限制。
+  L: 结绳记录与殖民工坊
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 销毁动机为来源解释，不能将宗教联系或族群身份当低效率证据。
+
+[007] cand-wdhi-1396 | synthetic_claim | km=novel
+  S: 作者比较萨哈贡与阿亚拉的记录、图文及殖民批判。
+  L: 殖民手稿的不同立场
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 69→85姓名续接；残酷与正义疑缺字，不写为阿亚拉支持虐待。
+
+[008] cand-wdhi-1397 | historiographic_claim | km=novel
+  S: 作者讨论合同、移居、字模制作及宗教世俗出版。
+  L: 美洲印刷的传教与企业网络
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 首家、首本、可考与已知的证据范围分别保留，未具名首份公告不造确定书目。
+
+[009] cand-wdhi-1398 | synthetic_claim | km=novel
+  S: 作者列举拉美刊物及不同出版形式。
+  L: 期刊和报纸的地区传播
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 所列年份未外核，不能把所有列举日期定为确证创刊年。
+
+[010] cand-wdhi-1399 | evaluative_claim | km=novel
+  S: 作者通过树皮船、帐篷和木雕说明材料、迁移及象征设计。
+  L: 原住民材料与结构知识
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 相对不高技术是来源评价，设计受启发保留可能限定。
+
+[011] cand-wdhi-1400 | synthetic_claim | km=novel
+  S: 125行讨论西南陶工织工与西北木雕。
+  L: 原住民工艺中的女性与地区差异
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 句首和装备等都是她们装饰的对象缺上下文，不补指代或扩大到所有群体。
+
+[012] cand-wdhi-1420 | synthetic_claim | km=novel
+  S: 作者引波特和杰尼根讨论多种技艺与劳动安排。
+  L: 被奴役工匠与殖民地生产
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 获自由后的劳动与受奴役关系区分，出借收入不能写成工匠自得报酬。
+
+[013] cand-wdhi-1421 | factual_claim | km=novel
+  S: 作者将清教徒、节制消费、家庭劳动和自给生活联系。
+  L: 宗教移民与家庭生产
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 移民人数及王室不控制生产的概括未核，不抹去殖民强制关系。
+
+[014] cand-wdhi-1422 | interpretive_claim | km=novel
+  S: 作者讨论重量、手柄及使用姿态，强调生活需求推动渐进改进。
+  L: 斧镰改良与日常劳动
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 殖民者与原住民创新高低的比较是作者判断；不将效率数字当实验结果。
+
+[015] cand-wdhi-1423 | evaluative_claim | km=novel
+  S: 作者讨论财富、地位、欧洲风格和温莎椅不同场合的使用。
+  L: 殖民地家具市场分化
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 原始造型和典雅等评价保留来源归属，实际所有阶层覆盖未核。
+
+[016] cand-wdhi-1424 | factual_claim | km=novel
+  S: 作者以坎布里奇印刷和海湾圣诗描述英属殖民地出版。
+  L: 殖民地早期印刷的书目界限
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 不能将第一本书扩展为整个美洲首本，前文已述拉美印刷。
+
+[017] cand-wdhi-1444 | factual_claim | km=novel
+  S: 作者讨论宗教、公文、表单和贸易票据，并联系官员对政治传播的担忧。
+  L: 殖民地印刷的业务与审查
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 原住民语言传教、字体来源及市场扩张各有范围，不推为所有印刷品同一功能。
+
+[018] cand-wdhi-1445 | synthetic_claim | km=novel
+  S: 作者比较早期报纸、稳定发行、双栏报头及伦敦样式。
+  L: 报刊传播与版面惯例
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 187→259跨图续文接回，停刊与监禁等因果未外核。
+
+[019] cand-wdhi-1446 | factual_claim | km=novel
+  S: 作者讨论字号、油墨、行距、空白、分隔线和1758三栏版面。
+  L: 富兰克林的报纸与广告设计
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 265→272续句保留，广告创新优先权未核，不把刊登等同全部设计者。
+
+[020] cand-wdhi-1447 | factual_claim | km=novel
+  S: 作者以断蛇解释殖民地联合及政治传播。
+  L: 政治漫画的殖民地团结寓意
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 美国首份为可能；1754漫画目的不据后来的独立叙事直接确定。
+
+[021] cand-wdhi-1458 | factual_claim | km=novel
+  S: 作者称16世纪孟加拉生产的出口被褥采用古典、圣经、葡萄牙士兵及印度题材，以适应欧洲顾客。
+  L: 孟加拉织物的出口纹样适应
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 仅记录作者描述，不推断全部产品或全部顾客均如此。
+
+[022] cand-wdhi-1459 | evaluative_claim | km=novel
+  S: 作者通过绘画、纺织、木器、珠宝、武器、金属及玉器工坊，说明宫廷对工艺生产的组织和审美影响。
+  L: 莫卧儿宫廷赞助与工艺组织
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 两位波斯管理者未具名；浮华与偏爱珠宝属于来源评价，不外推整个时代。
+
+[023] cand-wdhi-1468 | evaluative_claim | km=novel
+  S: 作者认为皇家财富支持的专业工坊不利新设计和流水线发展，并批评混合家具重精细装饰而欠创造力。
+  L: 皇家工坊与混合家具的作者评价
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 保留评价主体；不将该判断转写成印度工匠缺乏创造力的客观事实。
+
+[024] cand-wdhi-1475 | evaluative_claim | km=novel
+  S: 作者称印度木工善于复制英国船型，并援引伊尔凡·哈比卜说明导航设备和铁材质量方面的依赖。
+  L: 苏拉特造船技术与外部供应依赖
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 对应0883哈比布；任何船型及手艺优于英国等概括未经验证，铆接与嵌缝比较待核。
+
+[025] cand-wdhi-1476 | synthetic_claim | km=novel
+  S: 作者将印度棉织品流行、英国羊毛业压力、1720及1721年两项禁令与英国棉纺业发展联系起来。
+  L: 棉织品贸易与英国限制政策
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 禁令日期、对象、是否禁止全部进口及经济因果均待核，不生成确定法律事件。
+
+[026] cand-wdhi-1480 | synthetic_claim | km=novel
+  S: 作者称明代官窑主要服务宫廷、较少贸易，并将青花装饰流行联系到宫廷趣味。
+  L: 明代官窑与宫廷趣味
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 关联0708明朝及0702青花瓷；摒弃宋代单色瓷是概括性表述，不认定所有窑业停止单色瓷生产。
+
+[027] cand-wdhi-1481 | synthetic_claim | km=novel
+  S: 作者认为蓝色颜料多来自波斯，并将青花瓷的发展部分联系到波斯陶瓷风格。
+  L: 青花瓷蓝料与波斯交流
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 材料来源、技术与风格影响需分开，原文釉与蓝料用语待核，不能确定单一发明来源。
+
+[028] cand-wdhi-1482 | factual_claim | km=novel
+  S: 作者以景德镇的模块化生产和一位18世纪早期耶稣会传教士关于70名工匠的记述，说明制瓷分工。
+  L: 景德镇瓷器的生产分工
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 关联0703及0758；传教士未具名，人数为转述；流水线不自动等于现代机械装配线。
+
+[029] cand-wdhi-1483 | synthetic_claim | km=novel
+  S: 作者称专业工坊组合有限的纹样模块，西方商人提供图案，部分素色瓷器运到欧洲后再装饰。
+  L: 瓷器装饰模块与跨地区加工
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 工序及完成后装饰的措辞待核；兵马俑只是模块组合类比，不推翻0757对其非装配线的限定。
+
+[030] cand-wdhi-1484 | factual_claim | km=novel
+  S: 作者列举欧洲、印度、暹罗、缅甸、波斯和近东市场，并指出部分瓷器带阿拉伯铭文。
+  L: 青花瓷的多地区出口
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 各地出口规模与具体年代未核；不能把清代欧洲流行理解为清以前没有贸易。
+
+[031] cand-wdhi-1488 | synthetic_claim | km=novel
+  S: 作者称明清家具以国内需求为主，同时提到宫廷和出口家具，由不同技艺工坊分工制作。
+  L: 明清家具的市场与工坊分工
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 317行不销往国外与319行出口家具存在概括张力，保留例外，不写成从无出口。
+
+[032] cand-wdhi-1489 | synthetic_claim | km=novel
+  S: 作者将文人简约内敛的家具审美与宫廷趣味对照，并提到农村木匠制作地方风格家具。
+  L: 文人家具审美与地方制作
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 皇帝猜忌导致文人审美的因果为作者论述，未外核；不泛化为所有文人或所有宫廷家具。
+
+[033] cand-wdhi-1495 | factual_claim | km=novel
+  S: 来源称李渔强调自然、简朴、原创和陈设变更，反对拥塞陈列，并认为有用物品的适当布置也能形成美感。
+  L: 李渔的家居陈设观
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 明确是本书对其思想的归纳，未用本段替代对《闲情偶寄》原文的核验。
+
+[034] cand-wdhi-1510 | synthetic_claim | km=novel
+  S: 作者把权力转移与京都以外手工及金属技艺发展联系起来，描述师傅带少量徒弟的作坊和按专长划分的工匠。
+  L: 幕府时期工艺扩散与作坊组织
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 关联0774京都与0779镰仓幕府；卷轴画未具名，不生成虚构作品。
+
+[035] cand-wdhi-1511 | factual_claim | km=novel
+  S: 作者将开放市场、改变行会组织、免税及融资规范同商业发展联系起来。
+  L: 织田信长的商业政策与统一进程
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 自由市场和农业转商业属于来源概括，不等于全面废除农业或现代自由市场制度。
+
+[036] cand-wdhi-1512 | evaluative_claim | km=novel
+  S: 作者用安宅船和朱印船分别说明海战装备与跨地区商船设计，并提到暹罗木材及造船质量。
+  L: 战国船舶与海外贸易的设计交流
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 所有将军拥有几百艘船等概括待核；军事舰与贸易船用途区分。
+
+[037] cand-wdhi-1517 | evaluative_claim | km=novel
+  S: 作者将抵御蒙古入侵时刀锋损伤、刀刃改良及战国实用武器变化联系起来。
+  L: 战争需求与日本刀剑改良
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 346接348，165是页码；黄金时期为评价，彩图18未查看，不能据此证明材质变化。
+
+[038] cand-wdhi-1518 | synthetic_claim | km=novel
+  S: 来源称1543年葡萄牙船带来火绳枪，1550年前后日本大量生产，并用于统一战争与1592年侵略朝鲜。
+  L: 火绳枪传入与日本战争
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 步枪与火绳枪不能直接视作同义；未具名岛屿不补名称，信长率先使用的优先权待核。
+
+[039] cand-wdhi-1526 | factual_claim | km=novel
+  S: 作者称镰仓时期陶器用于佛教祭典，室町时期又生产茶碗、盘碟、瓶等国内消费用品。
+  L: 濑户陶器的用途变化
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 用途变化不意味着早期没有日用器或后来没有宗教器。
+
+[040] cand-wdhi-1527 | factual_claim | km=novel
+  S: 作者描述独立茶室、分开的出入口、低门表达谦恭、庭院石灯和不对称器具。
+  L: 千利休的茶室与器具审美
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 本段未指明具体建筑，不虚构单体建筑；放弃中国设计及极简风格为来源归纳。
+
+[041] cand-wdhi-1530 | synthetic_claim | km=novel
+  S: 作者将家纹从贵族私人物品上的区分标识，扩展到战场及商会、寺院等组织身份标识。
+  L: 家纹的识别功能与传播
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 不直接套用现代商标权，皇室菊花与德川蜀葵植物译名需核。
+
+[042] cand-wdhi-1532 | evaluative_claim | km=novel
+  S: 作者称11世纪寺院木版宗教印刷受费用和教育水平限制，书籍多集中于大型寺院。
+  L: 寺院印刷的资源与受众限制
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 不是日本印刷始于11世纪的确定断言；须与前章早期佛教印刷区分，进步甚微是作者评价。
+
+[043] cand-wdhi-1546 | synthetic_claim | km=novel
+  S: 来源把设备及活字技术的移入与丰臣秀吉侵朝、献给天皇和1593年印书相联系。
+  L: 朝鲜印刷技术进入日本的战争背景
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 关联1502；未来幕府将军称谓及第一批书籍的范围待核，不据此确定日本印刷始年。
+
+[044] cand-wdhi-1547 | factual_claim | km=novel
+  S: 作者描述光悦、素庵印本使用贵重纸张、插图和云母装饰，以日语文学面向鉴赏者，同时存在廉价出版。
+  L: 日本鉴赏型与大众型出版并存
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 与0898科尼克基观点相关；装饰特点不推定为每一册均具备。
+
+[045] cand-wdhi-1548 | factual_claim | km=novel
+  S: 作者以字形数量、书法差异、排版和雕版复用成本解释木制活字及雕版的选择。
+  L: 日本活字与雕版选择的成本解释
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 关联0753木活字；1650年代废弃活字与18世纪复兴是概括，不能解释为所有机构同时停止。
+
+[046] cand-wdhi-1554 | synthetic_claim | km=novel
+  S: 378接387，作者描述刻版、印刷、装订的专业分工，以及彩印在小说、绘本和戏院宣传中的扩展。
+  L: 江户木版印刷分工与彩印市场
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 17至18世纪传播范围及黄金时期为作者概括；皇家绘画等题材译语待核。
+
+[047] cand-wdhi-1558 | contested_claim | km=novel
+  S: 作者将工艺质量联系到资源稀缺，将闭关政策联系到科学技术发展差距，同时提及中国与荷兰贸易持续。
+  L: 日本贸易、对外限制与技术发展的作者解释
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 因果与追赶叙述属于作者解释，不确定为锁国期间没有科学技术发展。
+
+[048] cand-wdhi-1564 | interpretive_claim | km=novel
+  S: 作者把13世纪早期活字、木材条件及铸钟、造像、造币经验联系起来，并指出金属活字出现后仍有木活字使用。
+  L: 朝鲜金属活字的材料与工艺背景
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 材料短缺因果未核；中国活字并非仅硬木，排版印刷源于东亚的范围须区别各技术。
+
+[049] cand-wdhi-1565 | synthetic_claim | km=novel
+  S: 作者将1446年推广字母与提高识字率联系起来，并提到妇女及通俗小说作者的使用。
+  L: 朝鲜语字母的推广与读者群
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 不由本段推断其他群体不用字母，也不把妇女识字状况一概而论。
+
+[050] cand-wdhi-1618 | factual_claim | km=novel
+  S: 作者将纽克曼抽水机、瓦特改良及博尔顿经营相联系，并列1787年棉纺织动力应用。
+  L: 蒸汽动力推广与纺织生产扩张
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 首次应用或全部工厂采用的范围未核，不能据此断言此前不存在蒸汽纺织。
+
+[051] cand-wdhi-1619 | synthetic_claim | km=novel
+  S: 作者讨论机械化降低部分技能需求与岗位，同时指出工厂扩张带来更多就业，并涉及童工和长工时。
+  L: 工厂分工、劳动替代与岗位增长
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 不同阶段和范围区分，不把岗位减少与扩张就业简单相互抵消；劳动法缺位概括待核。
+
+[052] cand-wdhi-1620 | evaluative_claim | km=novel
+  S: 作者将中产消费需求、产品质量诉求和设计改革联系起来，并列发明家、工程师、技工、建筑师、艺术家参与设计。
+  L: 工业生产、消费市场与设计分工
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 工厂未立即取代手工艺；五类为作者分析框架，不作为所有设计活动的排他分类。
+
+[053] cand-wdhi-1627 | synthetic_claim | km=novel
+  S: 作者将高压蒸汽、小型轻量锅炉和轨道承重联系起来，并讨论技术性能与外观的关注差异。
+  L: 移动蒸汽机的重量与轨道约束
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 并非可直接采用的工程设计参数；所有蒸汽从烟囱排出等表述待核。
+
+[054] cand-wdhi-1640 | synthetic_claim | km=novel
+  S: 作者描述史蒂芬孙从机车扩展到铁路、桥梁和车辆，另以艺术协会及机械学院说明创新奖励和工人教育。
+  L: 铁路发展中的设计组织与教育支持
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 八台订单、1841年七百多家机构均为来源数字，统计范围未核。
+
+[055] cand-wdhi-1647 | evaluative_claim | km=novel
+  S: 作者将布鲁内尔的父辈指导、法国学习、社会资源与跨领域铁路及海外项目机会联系起来，并与史蒂芬孙对比。
+  L: 布鲁内尔的教育资源与工程实践
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联0132、1622；对史蒂芬孙知识与机会不足的评价不作为全面传记结论。
+
+[056] cand-wdhi-1649 | factual_claim | km=novel
+  S: 作者描述行会衰落后工坊主掌握培训晋升，以及批发、直销、定制和专业零售并行的生产销售组织。
+  L: 家具工坊的培训、分工与销售组织
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 不推断行会完全消失；乡村工匠多技能与城市专业分工并存。
+
+[057] cand-wdhi-1658 | synthetic_claim | km=novel
+  S: 作者描述开阔空间、古典复制雕塑、家具与细节统一，并将其风格与考古及欧洲装饰经验联系起来。
+  L: 亚当室内设计的整体协调
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 开阔通风与设计协调是来源概括，未测量具体建筑；不确认全部家具由其亲手制造。
+
+[058] cand-wdhi-1659 | synthetic_claim | km=novel
+  S: 作者称家具生产端女性较少，而销售端有女性参与，包括在伦敦销售印度家具。
+  L: 家具销售中的女性参与
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 仅保留来源的相对描述，不推断生产端完全无女性或替其补数量。
+
+[059] cand-wdhi-1665 | evaluative_claim | km=novel
+  S: 作者讨论古典、哥特及中国元素的混合，并推测进口中国瓷器可能推动中国风。
+  L: 家具中的历史借用与中国风传播
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联0592哥特式；不恰当装饰为作者评价，瓷器影响保留可能性。
+
+[060] cand-wdhi-1671 | factual_claim | km=novel
+  S: 作者以齐本德尔等的产品目录说明风格推广、出口及新古典趣味传播，并指出工坊主更多承担管理而非所有制作设计。
+  L: 家具目录传播与工坊主角色
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 目录影响与市场因果未经独立验证，不把所有工坊主都视为不参与设计。
+
+[061] cand-wdhi-1679 | synthetic_claim | km=novel
+  S: 作者描述水力机械、600多工人的分工，以及以不同部件和装饰组合多种商品满足各类品位。
+  L: 博尔顿的生产分工与产品组合
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 工人数、时间及规模未外核；无设计合作记载不能推导为没有其他设计参与者。
+
+[062] cand-wdhi-1693 | synthetic_claim | km=novel
+  S: 作者称威治伍德在既有分工基础上进一步分析工序、明确职责，以维持产品统一，并结合王室支持拓展市场。
+  L: 威治伍德的劳动细分与产品一致性
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 机器工人是其管理目标的比喻，不意味着自动化机器人或绝不出错。
+
+[063] cand-wdhi-1694 | evaluative_claim | km=novel
+  S: 作者描述白色浮雕分别制模后与器身组合，以及雇用艺术家为多种器具提供可复用模型。
+  L: 陶瓷浮雕模块与外部艺术设计
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 艺术家散漫等因果为来源评价，不能据此概括整个职业群体；未核每件实物工艺。
+
+[064] cand-wdhi-1699 | evaluative_claim | km=novel
+  S: 作者描述伦敦陈列室及目录接受订单、工厂组装寄送，并强调质量、公关和分销而非低价竞争。
+  L: 威治伍德的订购、分销与竞争策略
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 不将按订单生产推断为完全零库存，竞争效果及原创地位为来源解释；彩图21未查看。
+
+[065] cand-wdhi-1711 | synthetic_claim | km=novel
+  S: 作者将卡斯隆的字体专注与巴斯克维尔对纸张、墨水、排版及全流程的关注作对比。
+  L: 卡斯隆与巴斯克维尔的印刷取向比较
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1165、1428、1439；第一种工业时代字体和解放英国印刷等说法为未核概括。
+
+[066] cand-wdhi-1712 | synthetic_claim | km=novel
+  S: 作者称其减少繁复边框和插图，采用中轴布局与较多留白，并认为其在法意反响优于英国。
+  L: 巴斯克维尔的版面简化与接受
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 亚当兄弟只是审美比较，不证明直接合作或影响关系；未外核接受史。
+
+[067] cand-wdhi-1717 | synthetic_claim | km=novel
+  S: 作者比较凸版图文同次印刷与铜版图像、凸版文字分步印刷，并将木刻雕版描述为19世纪重要图像媒介。
+  L: 木刻雕版与文字合版印刷
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 是工序比较，不表示每本书都只印一次或所有铜版均遵循相同制作流程。
+
+[068] cand-wdhi-1724 | synthetic_claim | km=novel
+  S: 作者将商品生产、字体和木刻应用与大众传播联系起来，列图书、报刊、海报及商业名片等媒介。
+  L: 印刷技术、大众传播与广告增长
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 广告是工业革命必然产物为作者解释，不推断工业革命之前没有广告。
+
+[069] cand-wdhi-1725 | synthetic_claim | km=novel
+  S: 作者介绍首字母下沉、大写、指向标志和星号，并对比报纸编辑的图像限制与传单海报的自由使用。
+  L: 报刊广告的视觉强调与图像限制
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 已有图书排印方法的移用不视为霍顿独创；报刊态度不泛化为全部编辑。
+
+[070] cand-wdhi-1734 | interpretive_claim | km=novel
+  S: 作者认为把靴面表现为镜面是19世纪广告中常见的视觉和文字夸张策略。
+  L: 鞋油广告的视觉夸张
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 为作者对表现手法的解读，不是鞋油真实反射性能的证明。
+
+[071] cand-wdhi-1753 | synthetic_claim | km=novel
+  S: 作者将画师和雕刻师制作广告单、票据等与后来的广告设计联系起来，并描述1740年街头广告及1780年张贴职业。
+  L: 商业印刷与广告设计职业的发展
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 最早广告设计师及职业时间界点未核，不能由例证认定此前没有户外广告。
+
+[072] cand-wdhi-1754 | factual_claim | km=novel
+  S: 作者将宣传需求、大号铸字、粗黑体及埃及体的形态变化联系起来。
+  L: 海报需求与展示字体变化
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 两英寸和大十倍数值待核，市场需求不是唯一已验证因果。
+
+[073] cand-wdhi-1769 | synthetic_claim | km=novel
+  S: 作者讨论卡斯隆、费金斯及索罗古德的不同版本，列grotesques、哥特体和无衬线等称呼。
+  L: 无衬线字体命名与传播
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1745索罗古德、1747费金斯；哥特体在这里不等于0592建筑风格，受前一年字体影响的推论待核。
+
+[074] cand-wdhi-1770 | evaluative_claim | km=novel
+  S: 作者描述沿中轴堆叠不同字型字号，以大字突出重要信息，并评论后期混杂影响阅读。
+  L: 海报字体组合与信息层级
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 与1115马努蒂乌斯的比较不作为绝对排版规则；19世纪末可读性评价不泛化到所有海报。
+
+[075] cand-wdhi-1786 | synthetic_claim | km=novel
+  S: 作者援引贝尼格和罗宾认为时间线影响普莱费尔，并将绘图技能、启蒙思想与数据图示结合。
+  L: 时间线经验与普莱费尔图表实践
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 影响和思想因果为来源解释，未由图形相似直接证明传播关系。
+
+[076] cand-wdhi-1787 | synthetic_claim | km=novel
+  S: 作者援引巴洛称早期图解保留原始数据，而1801年第三版省略，另讨论折页数量与图表方法扩展。
+  L: 统计图解的版本与数据呈现
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 省略出于自信是作者解释；原始数据是否全部省略和页数比例未核。
+
+[077] cand-wdhi-1799 | synthetic_claim | km=novel
+  S: 作者将泰晤士报资金支持、康尼格改良及后续机器与速度、发行量和劳动变化联系起来。
+  L: 印刷机械化与报刊生产能力
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1722泰晤士报；每小时千份、四千份及淘汰大部分工人未核，手工排字与机器压印区分。
+
+[078] cand-wdhi-1804 | factual_claim | km=novel
+  S: 作者将平版表面图文区域、凸起活字或木版，以及凹槽承墨的金属版区分。
+  L: 平版、凸版与凹版的图文着墨比较
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 为来源的概念比较，不等于已验证的完整制版和操作步骤。
+
+[079] cand-wdhi-1805 | evaluative_claim | km=novel
+  S: 作者描述初期将石版看作廉价替代品的态度，以及1830年代后插图书、标签和海报应用。
+  L: 英国石版印刷的接受与商业应用
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 拉斯金1857年反对意见关联0094，应归于个人而非技术质量事实。
+
+[080] cand-wdhi-1806 | synthetic_claim | km=novel
+  S: 作者将19世纪上半叶传媒技术和形式发展与工业革命下的城市商业扩展相联系。
+  L: 大众传媒与城市商业公共生活
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 英国经济强国地位的因果为本书宏观解释，不以此段证明单一决定因素。
+
+[081] cand-wdhi-1819 | synthetic_claim | km=novel
+  S: 作者把英国的不干涉及法国宫廷主导与企业、中产阶级和设计职业空间作比较。
+  L: 英法工业支持与设计职业的作者比较
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 政治经济因果及政策概括未核，不认定两国所有行业具有同一发展路径。
+
+[082] cand-wdhi-1820 | synthetic_claim | km=novel
+  S: 作者以赞助人、画师和雕塑师参与说明瓷塑及餐具花瓶生产，并提及贵族和中产客户。
+  L: 塞佛尔的宫廷赞助与多样化产品
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 丘比特、牧羊女、宁芙及鸟类均为题材，未具名实物不逐项虚构作品；彩图22未查看。
+
+[083] cand-wdhi-1821 | factual_claim | km=novel
+  S: 作者描述异域木材、珍珠母和象牙镶嵌，并将洛可可向新古典转变部分归于古城发掘及启蒙思想。
+  L: 法国家具的材料与审美转变
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联0482、0483古城和1485螺钿；郁金香、紫罗兰可能为木种译名，不能理解为直接用花朵制作结构。
+
+[084] cand-wdhi-1835 | factual_claim | km=novel
+  S: 作者在讨论资本和市场限制的同时，强调革命前工业增长、革命后恢复及博览会的促进作用。
+  L: 法国工业的制度、竞争与展览语境
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 保留与421段政策比较的不同层次；俘获战俘来仿造船只的措辞待核，不补为确定技术转移路径。
+
+[085] cand-wdhi-1841 | synthetic_claim | km=novel
+  S: 作者介绍可组合的凸版装饰部件及皇家收购，并将吕斯风格置于格朗让传统与新古典之间。
+  L: 吕斯的模块装饰与皇家资助
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1151、1152及1807路易十五；风格位置为作者判断，禁止出售范围未核。
+
+[086] cand-wdhi-1855 | synthetic_claim | km=novel
+  S: 作者比较迪多与富尼尔风格，讨论平滑纸张、点制、强对比字体及简洁版面。
+  L: 迪多家族的纸张、测量与版面实践
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 编织纸张译法待核；与1439巴斯克维尔的相似不证明直接采用同一工艺。
+
+[087] cand-wdhi-1861 | synthetic_claim | km=novel
+  S: 作者描述接受过程缓慢，并称面向英语读者的通用体系1932年开始使用，后来扩展多语种。
+  L: 布莱叶系统的传播与语言适配
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 1932通用范围与标准身份未核，不推断此前英语用户无盲文或所有语言同年统一。
+
+[088] cand-wdhi-1867 | synthetic_claim | km=novel
+  S: 作者将工业活动带来的中产财富、分散的小型家具生产与比德迈厄风格的发展联系起来。
+  L: 中产消费与中欧家具生产
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 影响及时机不成熟均为来源解释；彩图23未查看，不凭文字确认具体实物。
+
+[089] cand-wdhi-1868 | synthetic_claim | km=novel
+  S: 作者认为丹豪瑟以统一视觉风格组织完整产品线，而齐本德尔等按多种既定风格回应顾客。
+  L: 丹豪瑟与伦敦家具工坊的产品策略比较
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1466齐本德尔；不推断齐本德尔所有产品均无原创设计。
+
+[090] cand-wdhi-1871 | synthetic_claim | km=novel
+  S: 作者将罗马体与迪多、博多尼及古典主义联系，并引未具名学者以浪漫主义解读尖角体。
+  L: 瓦尔鲍姆字体的古典与浪漫主义解读
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 是风格解释，不证明民族精神可由字形直接推定，也不补学者姓名。
+
+[091] cand-wdhi-1877 | factual_claim | km=novel
+  S: 作者描述宗教、宫廷和私人委托支持，及其受巴斯克维尔留白影响而简化装饰的设计方向。
+  L: 博多尼的书籍设计与赞助网络
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1439巴斯克维尔；帕尔玛公爵祖辈曾雇达芬奇的说法未核，不建立确定家族关系。
+
+[092] cand-wdhi-1886 | synthetic_claim | km=novel
+  S: 作者将造船、冶金、军服及军备生产与军事需求、外国专家和本国人才训练联系起来。
+  L: 俄罗斯军事工业与设计人才培养
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 农民农奴的征召与自愿就业区分；舰船比例及英国援助范围未经核实。
+
+[093] cand-wdhi-1887 | synthetic_claim | km=novel
+  S: 作者描述从异域人物题材转向俄罗斯族群、市民和农民形象，并解释其浪漫主义民族象征。
+  L: 瓷塑中的民族题材与社会想象
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 保留作者及历史生产者视角，不把民族灵魂当群体固有事实；研究与文学作品的表述差异待核。
+
+[094] cand-wdhi-1896 | factual_claim | km=novel
+  S: 作者描述大众市场黄铜产品及贵族市场的银和珐琅装饰版本。
+  L: 俄式茶壶的市场分层
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 仅记录材料和客户差异，不推断全部普通家庭均可获得此器物。
+
+[095] cand-wdhi-1906 | synthetic_claim | km=novel
+  S: 作者将民用字形、非宗教读物及报纸的发展与彼得的国家现代化计划联系起来。
+  L: 彼得时期文字改革与世俗出版
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1879彼得大帝；传播效果为作者解释，不认定改革前没有世俗出版。
+
+[096] cand-wdhi-1907 | factual_claim | km=novel
+  S: 作者认为彼得的军事目标进展较大，而农业、农奴制及中产阶级成长限制了经济现代化。
+  L: 军事现代化与俄罗斯经济结构的作者评价
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 不可能完成及农业为障碍属于来源宏观判断，不视为无条件历史规律。
+
+[097] cand-wdhi-1914 | synthetic_claim | km=novel
+  S: 作者讨论英国风格的传播、北方节省劳力机械与南方种植园中的被奴役工匠劳动。
+  L: 殖民地工艺与劳动制度的区域差异
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 南方大部分工匠身份等数量概括未核，强制劳动不能表述为自由就业选择。
+
+[098] cand-wdhi-1917 | synthetic_claim | km=novel
+  S: 作者将轧棉效率提升、棉花供应及种植园经济扩张联系到奴隶制的强化。
+  L: 轧棉效率、棉花贸易与奴隶制扩张
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 英国四分之三用量缺时间与统计范围；合理的制度是来源措辞，不作规范性认可，单一技术因果待核。
+
+[099] cand-wdhi-1918 | factual_claim | km=novel
+  S: 来源称机器易于仿制，使惠特尼多次面临专利侵权。
+  L: 惠特尼轧棉机的专利与仿制
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 未列专利号、诉讼及裁判，不推定每起仿制均已被法律认定侵权。
+
+[100] cand-wdhi-1928 | factual_claim | km=novel
+  S: 作者描述其统筹产品、工序、设备及订单，并明确其非零件标准化首创者。
+  L: 惠特尼的制造组织与互换性边界
+  P: 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命… | U: 关联1912惠特尼；订单数量与完成时间未核，限定比仅称大规模生产更重要。
+

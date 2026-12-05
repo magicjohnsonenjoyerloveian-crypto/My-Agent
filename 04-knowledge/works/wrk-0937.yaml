@@ -1,0 +1,15 @@
+unit_id: "wrk-0937"
+label: "来自曼利的小男孩"
+label_alt:
+  - value: "来自曼利的小男孩（Little Boy from Manly，1905图示）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 234"
+  quote: "图14.13：利文斯顿·“跳”·霍普金斯，《来自曼利的小男孩》，素描，1905年。版权信息：National Library of Australia"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及来自曼利的小男孩，该处原文作：“图14.13：利文斯顿·“跳”·霍普金斯，《来自曼利的小男孩》，素描，1905年”。 依据：行 234"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0643"
+label: "Posada: El Genio de la Estampa"
+label_alt:
+  - value: "Posada: El Genio de la Estampa（2010）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 384"
+  quote: "Posada: El Genio de la Estampa. Aguascalientes: Instituto Cultural de Aguascalientes, 2010."
+  paraphrase: null
+work_kind: "图"
+summary: "文献综述述及《Posada: El Genio de la Estampa》，该处原文作：“”。 依据：行 384"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0735"
+label: "Harry Peach: Dryad and the DIA"
+label_alt:
+  - value: "Harry Peach: Dryad and the DIA（Pat Kirkham）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 688"
+  quote: "Kirkham, Pat. Harry Peach: Dryad and the DIA. London: The Design Council, 1986."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Kirkham, Pat 的《Harry Peach: Dryad and the DIA》一条书目，出版项作“London: The Design Council, 1986.”。 依据：行 688"
+version: 1
+evidence_status: 二次

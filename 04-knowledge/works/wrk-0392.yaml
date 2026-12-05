@@ -1,0 +1,15 @@
+unit_id: "wrk-0392"
+label: "The Flowering of Art Nouveau Graphics"
+label_alt:
+  - value: "The Flowering of Art Nouveau Graphics（Julia King，1990）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 552"
+  quote: "King, Julia. The Flowering of Art Nouveau Graphics. Salt Lake City: Peregrine Smith Books, 1990."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 King, Julia 的《The Flowering of Art Nouveau Graphics》一条书目，出版项作“Salt Lake City: Peregrine Smith Books, 1990.”。 依据：行 552"
+version: 1
+evidence_status: 二次

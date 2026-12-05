@@ -1,0 +1,15 @@
+unit_id: "wrk-0725"
+label: "Un Demi-Siècle de Signalisation Routière: Naissance et Évolution du Panneau de Signalisation Routière en France,"
+label_alt:
+  - value: "Un Demi-Siècle de Signalisation Routière（Marina Duhamel）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 662"
+  quote: "Duhamel, Marina. Un Demi-Siècle de Signalisation Routière: Naissance et Évolution du Panneau de Signalisation Routière en France,"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Duhamel, Marina 的《Un Demi-Siècle de Signalisation Routière: Naissance et Évolution du Panneau de Signalisation Routière en France,》一条书目，出版项源文未完。 依据：行 662"
+version: 1
+evidence_status: 二次

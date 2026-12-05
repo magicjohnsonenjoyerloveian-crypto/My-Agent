@@ -1,0 +1,15 @@
+unit_id: "wrk-0723"
+label: "Peter Behrens: Architect and Designer"
+label_alt:
+  - value: "Peter Behrens: Architect and Designer（Alan Windsor）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 656"
+  quote: "Windsor, Alan. Peter Behrens: Architect and Designer. New York: Whitney Library of Design 1981."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Windsor, Alan 的《Peter Behrens: Architect and Designer》一条书目，出版项作“New York: Whitney Library of Design 1981.”。 依据：行 656"
+version: 1
+evidence_status: 二次

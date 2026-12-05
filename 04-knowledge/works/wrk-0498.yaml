@@ -1,0 +1,15 @@
+unit_id: "wrk-0498"
+label: "A History of the American People"
+label_alt:
+  - value: "A History of the American People（Paul Johnson，1997）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 923"
+  quote: "Johnson, Paul. A History of the American People. London: Weidenfeld & Nicholson, 1997."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Johnson, Paul 的《A History of the American People》一条书目，出版项作“London: Weidenfeld & Nicholson, 1997.”。 依据：行 923"
+version: 1
+evidence_status: 二次

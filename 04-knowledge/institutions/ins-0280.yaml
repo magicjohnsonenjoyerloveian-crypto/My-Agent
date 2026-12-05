@@ -1,0 +1,15 @@
+unit_id: "ins-0280"
+label: "赛兰普·米申出版社"
+label_alt:
+  - value: "赛兰普·米申出版社（Serampore Mission Press）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 114"
+  quote: "同年，东印度公司成立了自己的出版社。1781年，威尔肯被委任为出版社负责人。卡玛卡后来加人到他的工作，帮助他建立了模版铸造厂，在这里，除孟加拉语之外的其他语音也可以铸刻。1786年，威尔肯回到英国，在这里他完成了《梵语语法》(A Grammar of the SanskritLanguage)。威尔设计和铸刻了梵文字母表，但很遗憾，后来在他家的一场火灾中丢失了。1800年，卡玛卡加入了赛兰普·米申出版社(Serampore MissionPress)，这家出版社由一位来自英国的浸礼会传教士威廉·克里（WilliamCarey，1761—1834年）创立。这个出版社不但用孟加拉文出版圣经文学作品。最早是凯里(Carey)翻译的《马太福音》(Book of Matthew)，还出版了相当多的白话文课本。1803年，卡玛卡为凯里出版的《梵文语法》设计和铸刻了他自己的梵文字母铅字。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及赛兰普·米申出版社，该处原文作：“1800年，卡玛卡加入了赛兰普·米申出版社(Serampore MissionPress)，这家出版社由一位来自英国的浸礼会传教士威廉·克里（WilliamCarey，1761—1834年）创立”。 依据：行 114"
+version: 1
+evidence_status: 二次

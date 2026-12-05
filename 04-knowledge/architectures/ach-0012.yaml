@@ -1,0 +1,30 @@
+unit_id: "ach-0012"
+label: "镜厅"
+label_alt:
+  - value: "凡尔赛宫镜厅"
+    script: "zh"
+    kind: "别名"
+  - value: "Galerie des Glaces"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 127"
+  quote: "在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。意大利富裕的资产阶级聚集在罗马，路易十四从他们那里借鉴了整合性室内装饰的思路，即一间房中的所有家具都要和谐地融人一个共同的审美体之中。1665年，路易要求科博特在巴黎市郊的圣安东尼（Saint-Antoine）街区建立间制镜工厂，到了1688年，这家工厂的工人发明了一种制作各种形状玻璃板材的方法，为之后宏伟的凡尔赛宫（Palace of Versailles，路易在巴黎城外的城堡)镜厅(Galerie des Glaces)的建成创造了可能。三年之后，在路易十四的要求下，科博特将原先生产挂毯的哥白林（Gobelins）厂改造成了家具工厂。查尔斯·勒·布朗（CharlesLe Brun，1619—1690年)在1663年任主事。勒·布朗曾研习过绘画，在为路易十四效力期间，他于1660年成为“首席国王画师”，同年，他为路易十四和玛利亚·特丽莎(Maria Theresa)王后回到巴黎设计了凯旋门。作为许多作家的友人，他也设计了很多图书的卷头插画。勒·布朗扩大了由财政部长尼古拉斯·福格（NicolasFouquet,1615—1680年）设立的挂毯工坊，将其改造成了一家生产家具、挂毯和艺术品的工厂。1667年，哥白林厂的地位被提升为“皇家家具工厂之冠”(ManufactureRoyale des Meubles dela Couronne)。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「巴黎城外的凡尔赛宫」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及镜厅，该处原文作：“路易在巴黎城外的城堡)镜厅(Galerie des Glaces)的建成创造了可能”。源文仅载其为凡尔赛宫内厅，与 1688 年玻璃板材工艺相关。 依据：行 127"
+version: 1
+evidence_status: 二次

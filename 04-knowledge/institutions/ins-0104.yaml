@@ -1,0 +1,15 @@
+unit_id: "ins-0104"
+label: "第十五"
+label_alt:
+  - value: "第十五（The Fifteen）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 176"
+  quote: "虽然有着对于日本版画和艺术运动设计师们的装饰艺术的呼吁，以及惠斯勒和王尔德对为艺术而艺术观念的推广，拉斯金和莫里斯的观点还是在19世纪80年代不断传播。1884年，工作于诺曼·肖（Norman Shaw）设计事务所的一群年轻设计师和设计助理决定成立“艺术工作者协会”（Art Workers’Guild），以促进艺术家、建筑师、手工艺人之间的合作，相对于更加专业的组织，如“皇家艺术学会”（the Royal Societyof Arts)和“伦敦建筑师协会”(the Institute ofBritish Architects），提供另一种选择。一群被称作“第十五”(TheFifteen)的艺术家加入该协会，他们由路易斯·戴依组织起来讨论对于日常生活而言艺术与设计之间的关系。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及第十五，该处原文作：“一群被称作“第十五”(TheFifteen)的艺术家加入该协会，他们由路易斯·戴依组织起来讨论对于日常生活而言艺术与设计之间的关系”。 依据：行 176"
+version: 1
+evidence_status: 二次

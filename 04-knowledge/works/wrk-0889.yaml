@@ -1,0 +1,15 @@
+unit_id: "wrk-0889"
+label: "吉原的麻雀"
+label_alt:
+  - value: "吉原的麻雀（Yoshiwara Sparrows）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 157"
+  quote: "日本装饰艺术的有益影响在英国还可见于印刷行业以及家具、壁纸和纺织品中。这在19世纪60至70年代儿童书籍的插图中最为明显，尤其是被称作“玩具书”（Toy-Books）的低龄读者图画书。其中最好的例子是由彩色印刷商艾德蒙·伊文斯（Edmund Evans）生产，瓦尔特·克兰（Walter Crane， 1845—1915 年)为之绘制插图的玩具书。还是孩童时，克兰就在著名木刻家威廉·吉姆斯·林顿（W.J. Linton）那里做学徒。从1863年所认识的伊文斯那里，克兰学习了复杂的木版彩印，这种方式自从19世纪30年代以后在商业印刷中成为可能。这或许激起了他对自19世纪50年代起流入英国的色彩丰富的日本木版印刷品的兴趣。克兰为伊文斯设计并绘制了大量玩具书，包括各种启蒙书、童话故事以及他自己所写的故事。《仙船》(The Fairy Ship, 1869 年)以强烈的不对称构图和大胆的用色显示出其与日本版画的密切关系（彩图33），尤其是男子服装上绘有鸟和动物的风俗画如国芳（Kuniyoshi)的《吉原的麻雀》(Yoshiwara Sparrows)。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及吉原的麻雀，该处原文作：“子服装上绘有鸟和动物的风俗画如国芳（Kuniyoshi)的《吉原的麻雀》(Yoshiwara Sparrows)”。 依据：行 157"
+version: 1
+evidence_status: 二次

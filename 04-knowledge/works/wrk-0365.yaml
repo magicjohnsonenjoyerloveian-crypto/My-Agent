@@ -1,0 +1,15 @@
+unit_id: "wrk-0365"
+label: "植物及其装饰化应用"
+label_alt:
+  - value: "植物及其装饰应用（La Plante et ses Applications Ornementales，1897）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 182"
+  quote: "格拉谢特所有的平面作品以及他设计的家具、壁纸，等等，都被看作是装饰艺术，该理念是格拉谢特在设计师范学校(Normal Schoolfor Design Instruction）授课时的一个主题，该校成立于1881年，是一所私立艺术学校。作为教师，就像吉玛德和葛莱一样，格拉谢特将自然的植物看作是装饰的一个源泉，并将他的理论发表于1897年面世的《植物及其装饰化应用》（LaPlante et ses Applications Ornamentales)—本书中。三年前，他已经为印刷行业出版了来自于他标本书中关于细节繁杂的题头、尾花和源自于自然装饰的三打套装书《字体装饰》（OrnamentsTypographiques，1894年)。他对自然形式的直接参照类似于葛莱的做法，但与吉玛德的“抽象自然主义”不同，吉玛德在图形上的突破主要是他为地铁设计的指示牌，以及为推销贝郎榭公寓所设计的海报上的字体，这些字体实在是太怪异，以至于不能转化为铁铸字体。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《植物及其装饰化应用》，该处原文作：“并将他的理论发表于1897年面世的《植物及其装饰化应用》（LaPlante et ses Applications Ornamentales)—本书中”。 依据：行 182"
+version: 1
+evidence_status: 二次

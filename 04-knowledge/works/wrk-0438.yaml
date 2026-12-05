@@ -1,0 +1,15 @@
+unit_id: "wrk-0438"
+label: "一个美国佬石匠的旅行、观察与经历"
+label_alt:
+  - value: "一个美国佬石匠的旅行、观察与经历（1852）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 19"
+  quote: "(Horatio Greenough, 1805—1852 年)提出了个早期论点，将简洁视作美国设计美学的根基。在其主要关于建筑的著述中，格里诺批判古典样式与哥特样式的复兴，为一种基于实用与功能的建筑做出辩护。在一篇写于1831年的论文中，他将造船描述为建筑师的范例，因为船只的设计与功能完美地融合。在之后的一篇文章中，格里诺面向自然，将进化适应的法则看作对设计很有用处的一则隐喻。在出版于1852年，一部名为《一个美国佬石匠的旅行、观察与经历》（TheT'ravels, Observations, and Experience of a YankeeStonecutter）的文集中，格里诺充分地表达了他的观点。这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function)。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《一个美国佬石匠的旅行、观察与经历》，该处原文作：“一部名为《一个美国佬石匠的旅行、观察与经历》（TheT'ravels, Observations, and Experience of a YankeeStonecutter）的文集中，格里诺充分地表达了他的观点”。 依据：行 19"
+version: 1
+evidence_status: 二次

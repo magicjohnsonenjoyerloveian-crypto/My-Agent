@@ -48,7 +48,10 @@ TRACKING = {
     "evidence_status", "confidence", "consensus",
     "last_verified", "review_due", "version",
 }
-PROVENANCE_KEYS = {"citation", "locator", "quote", "paraphrase", "evidence_ref"}
+PROVENANCE_KEYS = {
+    "citation", "locator", "quote", "paraphrase", "evidence_ref",
+    "label_basis",  # changeset AJ：源文无专名时标注 label 为编者概括
+}
 LABEL_ALT_KEYS = {"value", "script", "kind"}
 NON_FIELDS = {
     "ref", "refs", "string", "text", "map", "int", "number", "date",
@@ -189,7 +192,7 @@ def list_fields(text: str, type_name: str) -> set[str]:
 
 
 COVERAGE = (
-    "本校验覆盖：必填键存在性、卡内字段越界、ref 可解析、label ⊆ quote、"
+    "本校验覆盖：必填键存在性、卡内字段越界、ref 可解析、label ⊆ quote（term 例外，见 changeset AI）、"
     "locator 前缀、summary 长度。"
 )
 NOT_COVERED = (
@@ -344,7 +347,8 @@ def required_issues(doc: dict, type_name: str, text: str, rel: str) -> list[str]
     return issues
 
 
-def label_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
+def label_issues(doc: dict, text: str, rel: str,
+                 unit_type: str | None = None) -> tuple[list[str], list[str]]:
     failures: list[str] = []
     warnings: list[str] = []
     label = doc.get("label")
@@ -357,6 +361,29 @@ def label_issues(doc: dict, text: str, rel: str) -> tuple[list[str], list[str]]:
     ]
     line = line_of(text, "label") or "<key absent>"
     if any(label in quote for quote in quotes):
+        return failures, warnings
+
+    basis = [
+        item.get("label_basis")
+        for item in (doc.get("provenance") or [])
+        if isinstance(item, dict)
+    ]
+    if any(isinstance(b, str) and b.strip() == "编者概括" for b in basis):
+        body = " ".join(str(doc.get(k) or "") for k in ("summary", "definition"))
+        if "源文未给专名" not in body:
+            failures.append(
+                f"label {rel}:{line}: label_basis=编者概括 但正文未注明「源文未给专名」"
+            )
+            return failures, warnings
+        warnings.append(
+            f"label {rel}:{line}: 编者概括名（源文无专名，changeset AJ）; 专名未校验"
+        )
+        return failures, warnings
+
+    if unit_type == "term":
+        warnings.append(
+            f"label {rel}:{line}: not quote substring; term 允许规范化术语（changeset AI）; 专名未校验"
+        )
         return failures, warnings
 
     numbers = re.findall(r"\d+", label)
@@ -700,7 +727,7 @@ def main() -> int:
             continue
         rel = str(path.relative_to(ROOT)).replace("\\", "/")
         required_failures.extend(required_issues(data, type_name, text, rel))
-        lf_label, lw_label = label_issues(data, text, rel)
+        lf_label, lw_label = label_issues(data, text, rel, type_name)
         label_failures.extend(lf_label)
         warnings.extend(lw_label)
         rf, rw = ref_issues(data, text, rel, unit_ids)

@@ -1,0 +1,30 @@
+unit_id: "ach-0071"
+label: "立体派宅院"
+label_alt:
+  - value: "Maison Cubiste"
+    script: "en"
+    kind: "外文"
+  - value: "立体派之家"
+    script: "zh"
+    kind: "异写"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 303"
+  quote: "善用色彩者在装饰艺术社会圈中其实有着很重要的位置，并持续为年度的沙龙展览提供源源不断的设计和新理念。艺术历史学家南锡·特洛伊（Nancy Troy）提到他记忆犹新的一个项目，那就是在1912年沙龙展出的立体派宅院(MaisonCubiste）。相比弗朗西斯·乔代恩展出了两居的布局方式，立体派宅院这个项目内部由三个房间组成，并且采用全尺寸的外观，这个项目总共有12位艺术家和立体派艺术家协作完成，并且由设计师安德烈·马尔(AndréMare, 1885—1932年)领头。由艺术家雷蒙德·杜尚-维伦（RaymondDuchamp-Villon，1876—1918年）设计的对称外观基于经典的小平面元素，可以参照立体派艺术家对光滑平面中平面的远景和量的一种替代产物。但是展示馆中的三居其实是设计的折中产物，家具、地毯和陶瓷都使用厚重的颜色和粗犷的艺术形式。这个项目对外观和内部的设计可能是对引人巴黎的绘画和雕塑，对20世纪法国艺术形式的冲击一种最直观的体现。这种影响一直持续到20世纪20年代都未停止，持续地与形式更简化的“建设者”思想，和埃米尔·雅克·鲁尔曼(Emile-Jacques Ruhlmann)这种选择采用几个世纪前法国风格的艺术家的艺术风格保持一种竞争。"
+  paraphrase: null
+site_ref: "unresolved: 源文未载"
+footprint_area: null
+storey_count: null
+function_primary: "展示"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1912"
+      to: "1912"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1912年沙龙展出"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及立体派宅院，该处原文作：“那就是在1912年沙龙展出的立体派宅院(MaisonCubiste）”。源文称其内部三室、全尺寸外观，由 12 位艺术家协作、马尔领头。 依据：行 303"
+version: 1
+evidence_status: 二次

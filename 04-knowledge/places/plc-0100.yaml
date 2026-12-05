@@ -1,0 +1,19 @@
+unit_id: "plc-0100"
+label: "大急流城"
+label_alt:
+  - value: "大急流城（Grand Rapids）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 169"
+  quote: "家具制作行业原本集中在东北部，尤其是纽约、费城和波士顿，而到了举办百年博览会的时候，这个行业已经扩展到了中西部。其生产中心是密歇根州的大急流城。这里有富饶的材用林地，附近还有河流，可以用来发电。大急流城在内战之后建立的第一个大型的家具企业就是凤凰制造公司（Phoenix ManufacturingCompany），它由威廉·伯基（WilliamBerke，生卒年不详）创建于1868年。其他早期成立的公司包括维德科姆家具公司（WiddicombFurmitureCompany），演变成为酒店套房生产商的纳尔逊-马特公司（Nelson-Matterand Company），伯基和盖伊公司（BerkeyandGay）以及到1900年时已经在生产3,000种样式家具的大急流城座椅公司（Grand RapidsChair Company）。大急流城的这些公司生产了所有的历史和当代样式的家具，并且充当了全国商业利润的领头羊。在70年代，买家们开始光顾大急流城的工厂，这推动了该城每半年举办一次家具交易会，从而大大促进了贸易的发展。"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 171"
+  quote: "在大急流城的厂家之中，没有谁在意历史细节的准确性，而诸如希腊式、文艺复兴式或伊斯特莱克式之类的名称都被无差别施用。家具常常做得过于巨大，装饰过多，而做工良莠不齐。大急流城的公司们为中产阶级市场和工人阶级市场生产家具，因而他们乐于使用机器，牺牲掉手工工艺的品质，以换取机器生产所带来的高产量和低成本。卧室组件是大急流城厂家的主打产品，但是他们也生产全套的起居室和餐厅的家具，以及学校和办公室的专用家具。"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及大急流城，该处原文作：“其生产中心是密歇根州的大急流城”。 另见行 171。 依据：行 169"
+version: 1
+evidence_status: 二次

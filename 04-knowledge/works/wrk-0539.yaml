@@ -1,0 +1,15 @@
+unit_id: "wrk-0539"
+label: "The Quebec Magazine"
+label_alt:
+  - value: "魁北克杂志（The Quebec Magazine）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 67"
+  quote: "加拿大印刷业的发展归功于一些个体企业家。他们来到没有印刷业的地方，带去了自己的机器，并且在那里开业，提供广告单、传单以及其他商业材料的印刷业务。有些还创建了报纸和杂志。加拿大第一台手动印刷机是在1751年从波士顿带到哈利法克斯的。人们用它印出了英属北美殖民地的首批报纸之一，即英文的《哈利法克斯公报》（Halifax Gazette）。这份正规的英国政府出版物于次年开始发行。除了文字内容之外，该报还包含了第一则正式的广告，这是一份黄油出售公告。1764年，第一份双语报纸《魁北克公报》（Quebec Gazette/GazettedeQuébec）出版，最早的法语杂志《商业与文学公报》(Gazette du Commerce et Litèrature)出现在1778年，而第一个英语杂志范本出版于1789年，名为《新斯科舍杂志与比较文学评论》(Nova Scotia Magazine and Comparative ReviewofLiterature）。最初，报纸和杂志都是不带插图的。《魁北克杂志》(The Quebec Magazine)于1792年开始出版，带有钢版版画，是这片土地上最早的画报。尽管大多数印刷企业都因商而建，但其中也有些是为传播宗教教义的，如《克里语音律的赞美诗》(Cree Syllabic HymnBook），它由卫理公会派牧师詹姆斯·埃文斯(James Evans，1801—1846年)于1841年印刷出版。由于克里语的口语音节没有现成的字样，埃文斯就用他在旧茶叶盒子里找到的铅衬做出单体的字块。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Quebec Magazine》，该处原文作：“《魁北克杂志》(The Quebec Magazine)于1792年开始出版，带有钢版版画，是这片土地上最早的画报”。 依据：行 67"
+version: 1
+evidence_status: 二次

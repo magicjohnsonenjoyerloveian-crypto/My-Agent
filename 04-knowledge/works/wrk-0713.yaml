@@ -1,0 +1,15 @@
+unit_id: "wrk-0713"
+label: "Graphic Design in Germany, 18901945"
+label_alt:
+  - value: "Graphic Design in Germany, 1890—1945（Jeremy Aynsley）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 628"
+  quote: "Aynsley, Jeremy. Graphic Design in Germany, 18901945. London: Thames and Hudson, 2000."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Aynsley, Jeremy 的《Graphic Design in Germany, 18901945》一条书目，出版项作“London: Thames and Hudson, 2000.”。 依据：行 628"
+version: 1
+evidence_status: 二次

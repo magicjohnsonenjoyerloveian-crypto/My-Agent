@@ -1,0 +1,15 @@
+unit_id: "wrk-0494"
+label: "The Decorative Designs of Frank Lloyd Wright"
+label_alt:
+  - value: "The Decorative Designs of Frank Lloyd Wright（David A. Hanks，1979）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 915"
+  quote: "Hanks, David A. The Decorative Designs of Frank Lloyd Wright. New York: E. P. Dutton, 1979."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Hanks, David A 的《The Decorative Designs of Frank Lloyd Wright》一条书目，出版项作“New York: E. P. Dutton, 1979.”。 依据：行 915"
+version: 1
+evidence_status: 二次

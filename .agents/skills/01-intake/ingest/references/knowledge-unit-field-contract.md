@@ -38,6 +38,8 @@
 
 - 全库唯一名称字段，替代 `title`、`name_en`、`name_zh`、`name_original`、`aliases`、`historical_names`。
 - 必填，字符串；允许重名，不作唯一键。
+- term 类型例外：`label` 允许为规范化术语，不要求逐字出现在 `provenance[].quote` 中（依据 changeset AI，2026-12-05）。其余 12 类仍要求 `label` 为所选 quote 的逐字子串。`quote` 本身必须逐字来自源文，此项不放宽。
+- 源文无专名例外：当源文只以通称指称该对象、全库无其专名时，`label` 允许取编者概括名，但必须在 `provenance[]` 中标 `label_basis: 编者概括`，且 `summary`（term 为 `definition`）正文须写明「源文未给专名」（依据 changeset AJ，2026-12-05）。未标注、或标注了但正文未注明的，仍按非逐字判 FAIL。此项同样不放宽 `quote` 的逐字要求。
 
 ### 2.3 label_alt
 
@@ -49,7 +51,7 @@
 ### 2.4 provenance
 
 - 必填数组，至少 1 条。
-- 每项五键：`citation` / `locator` / `quote` / `paraphrase` / `evidence_ref`。
+- 每项五键：`citation` / `locator` / `quote` / `paraphrase` / `evidence_ref`；另有可选第六键 `label_basis`，仅取 `编者概括`（见 §2.2，依据 changeset AJ）。
 - `quote` 与 `paraphrase` 至少一项非 `null`；两者皆 `null` 的条目无效，删除。
 - 旧 `sources` 字段映射见第三节。
 
@@ -302,7 +304,7 @@ derived_from: {}
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
 | `authority_bearer_refs` | ref[] | 是 | 持有统治权的主体。持不出即尚未达到可建 unit 的程度 |
-| `legitimation` | enum | 是 | 世袭 / 受命 / 推举 / 征服 / 契约 / 混合 |
+| `legitimation` | enum | 是 | 世袭 / 受命 / 推举 / 征服 / 契约 / 混合 / 未载 |
 | `succession_rule` | enum \| null | 否 | 父死子继 / 兄终弟及 / 选举 / 指定 / 无定制 |
 | `jurisdiction_territory_refs` | ref[] | 否 | 辖域。材料未载则省略，不得填 `[]`（`[]` = 明示无辖域） |
 | `jurisdiction_note` | text (≤120) | 否 | 辖域的人口 / 范围补充。仅陈述事实，不得评价 |
@@ -312,6 +314,8 @@ derived_from: {}
 | `related_unit_refs` | ref[] | 否 | 跨类型关联 |
 | `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
 | `derived_from` | map | 否 | 按 #11 + 补丁 1 |
+
+**「未载」取值（AJ-2）**：`legitimation` 允许取「未载」，**仅当源文未言及权力正当性来源**；填「未载」时 `summary` 须写明，不得据此推定任何正当性类型。`authority_bearer_refs` 无统治主体线索时用 `unresolved: 源文未载`（P1 已允许）。依据 changeset AJ，2026-12-05。
 
 已删除的字段及理由：
 
@@ -359,8 +363,8 @@ derived_from: {}
 | `site_ref` | ref | 是 | 所在地点 → `plc-`。无地点即非建筑 |
 | `footprint_area` | number \| null | 否 | 占地，单位平方米；缺失 `null`，不填 0 |
 | `storey_count` | int \| null | 否 | 层数；缺失 `null`，不填 0 |
-| `function_primary` | enum | 是 | 居住 / 祭祀 / 行政 / 仓储 / 防御 / 生产 / 交通 |
-| `condition` | enum | 是 | 存 / 残 / 毁 / 已改建 / 仅存基址 |
+| `function_primary` | enum | 是 | 居住 / 祭祀 / 行政 / 仓储 / 防御 / 生产 / 交通 / 展示 / 商业 / 教育 / 医疗 / 其他 / 未载 |
+| `condition` | enum | 是 | 存 / 残 / 毁 / 已改建 / 仅存基址 / 未载 |
 | `related_unit_refs` | ref[] | 否 | 跨类型关联 |
 | `summary` | text (≤300) | 否 | 本类型唯一叙述出口 |
 | `derived_from` | map | 否 | 按 #11 + 补丁 1 |
@@ -377,12 +381,18 @@ derived_from: {}
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
 | `period` | `{from, to}` | 是 | 该期起讫（#8 时段型） |
-| `change_kind` | enum | 是 | 始建 / 扩建 / 重修 / 改建 / 废毁 |
+| `change_kind` | enum | 是 | 始建 / 扩建 / 重修 / 改建 / 废毁 / 未载 |
 | `sponsor_ref` | ref \| null | 否 | 营建主体 → `pol-` / `ins-` |
 | `note` | text (≤120) | 否 | |
 | `evidence_ref` | ref | 是 | |
 
 约束：`construction_phases` 至少 1 项。营建分期是建筑的核心信息，缺失即该 unit 不成立。
+
+**「未载」取值（AJ-1）**：`function_primary` / `condition` / `change_kind` 允许取「未载」，**仅当源文确无相应线索**；填「未载」时 `summary` 须写明源文未载该项，不得以「未载」代替可从源文判定的取值。`site_ref` 无地点线索时用 `unresolved: 源文未载`（R1 已允许）。`construction_phases[].evidence_ref` 无独立证据单元时用 `unresolved: 源文未载`。依据 changeset AJ，2026-12-05。
+
+**「展示 / 商业 / 教育 / 医疗 / 其他」取值（AJ-2）**：原枚举未覆盖博览会时代以降的公共建筑类型，故扩充五个值。`展示` 用于博览会场馆、展览馆、展会临时建筑与展台、演出场馆；`商业` 用于百货商店、交易所、茶馆咖啡馆、营业性工作室、旅店；`教育` 用于学校、艺术学院、培训机构；`医疗` 用于疗养院、医院；`其他` 用于公园、园林、纪念碑等上列均不贴切的公共游憩/纪念物。**「其他」只表示类型不在枚举内，不得用来代替「未载」**——源文确无线索仍取「未载」并写明。依据 changeset AJ-2，2026-12-05。
+
+**`site_ref` 库内缺卡的写法（AJ-2）**：源文载明所在地、但 `04-knowledge/places/` 无对应 `plc-` 卡时，写 `unresolved: 源文载「<地点原文>」，库内无 plc 卡`。不得因缺卡而改填「源文未载」。
 
 #### `function_history[]` — 功能变更
 
@@ -527,7 +537,7 @@ derived_from: {}
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
 | `work_ref` | ref | 是 | 所属著作 → `wrk-` |
-| `medium` | enum | 是 | `刻本` / `抄本` / `活字` / `石印` / `影印` / `数字` |
+| `medium` | enum | 是 | `刻本` / `抄本` / `活字` / `石印` / `影印` / `数字` / `其他` |
 | `issued_at` | `{from, to}` | 否 | 刊行时刻 |
 | `publisher_ref` | ref \| null | 否 | → `ins-` / `per-` |
 | `abstract` | text (≤500) | 否 | **本类型唯一叙述出口**（#9 白名单指定为 `abstract`，非 `summary`） |
@@ -539,10 +549,18 @@ derived_from: {}
 | # | 规则 |
 |---|---|
 | K1 | `work_ref` 必须解析至 `wrk-`，不得用 `unresolved:` 绕过（版本必有著作归属） |
-| K2 | `medium` 必填；不得以「未知」占位，未载则整条不成立 |
+| K2 | `medium` 必填；不得以「未知」占位，未载则整条不成立。`其他` 仅用于源文未载具体刊印形态、但确有版本实体者，须在 `abstract` 中写明依据，不得作为缺省值 |
 | B1 | `publisher_ref` 必须解析至 `ins-` / `per-`，或用 `unresolved:` |
 
 建卡前提：`work_ref` 必须解析成功。缺对应 `wrk-` 时不建卡，候选账本 `state: pending`，`reason` 写明缺哪张 `wrk-`（对象名 + 需要什么材料）。`work_ref: unresolved:<原文>` 一律 FAIL，不放行。
+
+**work_ref 入口与书目条目的类型裁决**
+
+- 候选若只给出书名 / 篇名 / 刊名（著作本身），按 §6.8 裁决为 `work`（`wrk-`），不建 `publication`；此类卡不含 `work_ref` / `medium`。
+- 候选若明确为某著作的具体版本 / 刊本（如某年某出版社印本），须先确保对应 `wrk-` 卡存在，再建 `pub-` 卡，`work_ref` 指向该 `wrk-`；不得用 `unresolved:` 或空引用绕过。
+- `publication.work_ref` 的解析目标只能是本库内真实存在的 `wrk-` unit；缺目标时该候选保持 `pending`，`reason` 写明缺哪张 `wrk-`。
+- 本条不放松 K1 / G1：G1 的「`work_ref` 解析失败一律 FAIL」与 K1 的「不得用 `unresolved:` 绕过」继续有效。
+- 类型裁决由 Agent 依 `apply-gates.md` §一.6 完成；机械覆盖检查不替代该判断。守卫 `check_apply` 的 `effective_type = unit_type or payload_type` 允许 Agent 以 `--unit-type` 显式声明重裁决后的类型。
 
 ### 6.11 term（trm-）
 
@@ -555,6 +573,8 @@ derived_from: {}
 | `derived_from` | map | 否 | |
 
 注意：term 是唯一以 `definition` 必填的类型。理由：术语没有定义即不构成术语 unit，这与「禁止编造」不冲突——定义来自材料，无材料则不建 unit。
+
+**label 与 quote 的关系（AI-1）**：term 的 `label` 是术语的命名，源文常以描述性措辞表达同一概念，因此 term 的 `label` 不要求逐字命中 `quote`；但 `quote` 仍须为源文原句，且 `definition` 叙述的事实必须能在该句中找到对应。校验口径见 `validate_body_template.py` 的 `label_issues()`，非逐字 term 记 warning 而非 failure。
 
 #### term 类型级校验
 

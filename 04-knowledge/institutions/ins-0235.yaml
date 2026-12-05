@@ -1,0 +1,15 @@
+unit_id: "ins-0235"
+label: "梅西公司"
+label_alt:
+  - value: "梅西公司（Massey，1847前身）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 42"
+  quote: "1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司(Massey-Harris)。这两家公司掌控了加拿大农用机具产业的大半，而且它们都涉及机械收割设备的生产。到了19世纪80年代，它们已开始着手减少对美国专利的依赖。哈里斯公司以自身的一些革新著称，例如专为捆扎麦秆的开放式捆扎机，它在与梅西公司的竞赛中胜出。开放式捆扎机优于早先的后部闭合式捆扎机，其长处在于，无论麦秆的长度如何，它都可以对谷物进行切割。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及梅西公司，该处原文作：“1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司(Massey-Harris)”。 依据：行 42"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0839"
+label: "American Genesis: A Century of Invention and Technological Enthusiasm"
+label_alt:
+  - value: "Hughes, American Genesis"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 103"
+  quote: "Hughes, Thomas P. American Genesis: A Century of Invention and Technological Enthusiasm, 18701970. New York: Viking, 1989."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《American Genesis: A Century of Invention and Technological Enthusiasm》，该处原文作：“”。 依据：行 103"
+version: 1
+evidence_status: 二次

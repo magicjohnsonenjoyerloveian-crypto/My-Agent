@@ -1,0 +1,15 @@
+unit_id: "ins-0256"
+label: "纽波特铁路工厂"
+label_alt:
+  - value: "纽波特铁路工厂（Newport Railway Workshops）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 186"
+  quote: "一开始，铁路和铁路车辆都靠进口，但到了80年代，大多数设备就可以在本地生产了。火车机车的主要生产商是凤凰铸铁厂（PhoenixFoundry），它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单，并在两年后发送了他的第一辆机车。到了1883年，该厂已经完成了100辆机车，四年后又完成了100辆。当然，其设计并非原创。大多仿造由国外其他公司设计建造的进口机车。除了铁路机车，凤凰铸铁厂还为西澳采矿工业生产大型设备。凤凰最主要的竞争者是纽波特铁路工厂（Newport RailwayWorkshops），它于1882年前后在墨尔本附近开"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及纽波特铁路工厂，该处原文作：“凤凰最主要的竞争者是纽波特铁路工厂（Newport RailwayWorkshops），它于1882年前后在墨尔本附近开”。 依据：行 186"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0471"
+label: "The Centaur"
+label_alt:
+  - value: "杉多尔／半人马（The Centaur，1915版本）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 729"
+  quote: "这种超越在他的第二种字体杉多尔中表现出来，这是在蒙台涅12年之后设计的。尽管又一次依靠了詹森的先例，罗杰斯还是创造出一种精美的字体，青出于蓝而胜于蓝。罗杰斯设计了莫里斯·德·盖兰(Maurice de Guérin)的散文集《杉多尔》(The Centaur)，杉多尔字体正是由此命名。在这本书中，罗杰斯对于源字体的拓展说明了他是如何考虑文字和行距、页边以及装饰之间的微妙关系的，这正是它们共同构成了页面（图13.23）。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Centaur》，该处原文作：“罗杰斯设计了莫里斯·德·盖兰(Maurice de Guérin)的散文集《杉多尔》(The Centaur)，杉多尔字体正是由此命名”。 依据：行 729"
+version: 1
+evidence_status: 二次

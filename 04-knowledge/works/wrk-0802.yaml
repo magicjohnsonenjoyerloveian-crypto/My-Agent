@@ -1,0 +1,15 @@
+unit_id: "wrk-0802"
+label: "The Theory of the Avant-Garde"
+label_alt:
+  - value: "Poggioli, The Theory of the Avant-Garde"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 469"
+  quote: "Poggioli, Renato. The Theory of the Avant-Garde. Cambridge, MA, and London: Belknap Press of Harvard University Press, 1968."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Poggioli, Renato 的《The Theory of the Avant-Garde》一条书目，出版项作“Cambridge, MA, and London: Belknap Press of Harvard University Press, 1968.”。 依据：行 469"
+version: 1
+evidence_status: 二次

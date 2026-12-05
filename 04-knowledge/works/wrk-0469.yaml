@@ -1,0 +1,15 @@
+unit_id: "wrk-0469"
+label: "哈珀彩色精装新图版圣经"
+label_alt:
+  - value: "哈珀彩色精装新图版圣经（1843—1846）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 699"
+  quote: "哈珀公司注重书籍的外在品质，它在这方面出类拔萃，如出版于1843至1846年之间的《哈珀彩色精装新图版圣经》(Harper's Illuminatedand New Pictorial Bible)。这本书包含1600 幅历史版画，由画家约瑟夫·A.亚当斯（JosephA. Adams，1803—1880年）绘制。其中1,400多幅出自于约翰·加兹比·查普曼(John GadsbyChapman，1808—1889年）的原创。尽管书的布局像许多19世纪的书籍一样拥挤，但它的规模，精致华丽的彩色封面以及54次的印数都在说明着它在出版业的雄心在那个时代是不同凡响的。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《哈珀彩色精装新图版圣经》，该处原文作：“如出版于1843至1846年之间的《哈珀彩色精装新图版圣经》(Harper's Illuminatedand New Pictorial Bible)”。 依据：行 699"
+version: 1
+evidence_status: 二次

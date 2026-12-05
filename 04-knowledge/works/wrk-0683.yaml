@@ -1,0 +1,15 @@
+unit_id: "wrk-0683"
+label: "India by Design: Colonial History and Cultural Display"
+label_alt:
+  - value: "India by Design: Colonial History and Cultural Display（Saloni Mathur，2007）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 277"
+  quote: "Mathur, Saloni. India by Design: Colonial History and Cultural Display. Berkeley, Los Angeles, and London: University of California Press, 2007."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Mathur, Saloni 的《India by Design: Colonial History and Cultural Display》一条书目，出版项作“Berkeley, Los Angeles, and London: University of California Press, 2007.”。 依据：行 277"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,16 @@
+unit_id: "wrk-0893"
+label: "木马封面"
+label_alt:
+  - value: "伊米奇的木马封面（1884）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 247"
+  quote: "印刷在手工纸上的《木马》有着以宽页边距和雅致字体排印所形成的得体版面设计。马克穆多、赫伯特·豪恩（Herbert Horme）和希文·伊米奇为文章设计木版插图、首字母和相关配饰。伊米奇做出了颇为耗费的黑白线书脊，上面是一位骑在马背上的骑士，或许是作为对莫里斯中世纪兴趣的致敬（图10.11）。基里安·内勒认为《木马》已经成为向欧洲大陆介绍英国设计和设计思想的杂志。它同样成为欧洲大陆其他小杂志的样板，如比利时的《当下及以后》（VanNu en Straks)，可能还有维也纳的《圣春》(VerSacrum)和德国的《潘》(Pan)和《青年》(Jugend)。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「木马封面」，该处原文作：“印刷在手工纸上的《木马》有着以宽页边距和雅致字体排印所形成的得体版面设计。”。 依据：行 247"
+version: 1
+evidence_status: 二次

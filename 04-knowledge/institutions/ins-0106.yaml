@@ -1,0 +1,15 @@
+unit_id: "ins-0106"
+label: "家庭艺术与工业协会"
+label_alt:
+  - value: "家庭艺术与工业协会（Home Arts and Industries Association）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 182"
+  quote: "1884年，全体成员为男性的“艺术工作者协会”成立的同一年，一群基本为中产阶级的女性成立了“家庭艺术与工业协会”（the HomeArts and Industries Association)。该协会以慈善事业的方式运作，其目的是将手工艺方面的知识，包括各种老手艺的恢复，带给与城市里的艺术知识相隔绝的乡村和小城镇。尽管并不是明确地指向某个女性追随者，但该组织确实给许多女性提供了重要的培训资源，她们极可能来自于工人阶级以及中产阶级。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及家庭艺术与工业协会，该处原文作：“术工作者协会”成立的同一年，一群基本为中产阶级的女性成立了“家庭艺术与工业协会”（the HomeArts and Industries Association)”。 依据：行 182"
+version: 1
+evidence_status: 二次

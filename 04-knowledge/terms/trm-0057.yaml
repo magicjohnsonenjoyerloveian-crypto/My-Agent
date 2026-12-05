@@ -1,0 +1,11 @@
+unit_id: trm-0057
+label: "印章上的标记"
+provenance:
+- citation: full2/full2.md
+  locator: "行 160"
+  quote: "许多印章上的标记似乎是尚未破译的文字，迄今为止，仅确定了400到600个字符。"
+  paraphrase: null
+definition: "印度河流域印章上的标记。材料称其似乎是尚未破译的文字，已确定400到600个字符，主要为象形文字，亦有抽象字符；不写作已证实的书写系统。"
+term_kind: "概念"
+version: 1
+evidence_status: 二次

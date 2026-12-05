@@ -1,0 +1,15 @@
+unit_id: "wrk-0460"
+label: "New YorkHerald"
+label_alt:
+  - value: "纽约先驱报（New York Herald）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 522"
+  quote: "Gordon Bennett)的《纽约先驱报》(New YorkHerald)第一个将新闻图画作为其报道的一部分。贝内特试图使他的报纸卓尔不群，能够报道当天任何地点发生的新闻，而且他还以足量的木版插画强调了这种编辑策略。报纸发展了“图画故事”并且在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼。在美国，《先驱报》也开启了描绘在世的人先例，只要这些人被牵涉到当天的新闻之中。尽管贝内特的对手们因为这个批评他，他还继续这样做，直到1850年左右。他不再印图片，因为他倾向于用报纸上的空间刊载更多的新闻和付费广告。从1850年至19世纪80年代，全国首要的日报报纸刊载的新闻图像都很少，将图片新闻留给了那些周刊，当约瑟夫·普利策(Joseph Pulitzer)的《纽约世界报》(New York World)在 80 年代重启图片印刷以增加发行量时，公众都为之震惊，觉得新奇。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《New YorkHerald》，该处原文作：“的《纽约先驱报》(New YorkHerald)第一个将新闻图画作为其报道的一部分”。 依据：行 522"
+version: 1
+evidence_status: 二次

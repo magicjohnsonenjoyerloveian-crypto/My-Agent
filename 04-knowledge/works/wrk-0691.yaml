@@ -1,0 +1,15 @@
+unit_id: "wrk-0691"
+label: "A Century of Thai Graphic Design"
+label_alt:
+  - value: "A Century of Thai Graphic Design（Anake Nawigamune，2000）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 305"
+  quote: "Nawigamune, Anake. A Century of Thai Graphic Design. Bangkok: River Books, 2000."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Nawigamune, Anake 的《A Century of Thai Graphic Design》一条书目，出版项作“Bangkok: River Books, 2000.”。 依据：行 305"
+version: 1
+evidence_status: 二次

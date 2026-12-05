@@ -1,0 +1,15 @@
+unit_id: "ins-0146"
+label: "斯柯达厂"
+label_alt:
+  - value: "斯柯达工厂（Škoda Works）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 188"
+  quote: "在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克(Czechoslovakia)。除了捷克语言与捷克文化的复兴之外，还有一种创建工厂的声势。作为现代工业化进程的一部分，一条布拉格和维也纳之间的铁路在1845年开通。在所有工厂中，或许最为成功的是在比尔森成立的一家由艾米·瑞特·凡·斯柯达(Emil Ritter von Škoda， 1839—1900年）创办的工厂。斯柯达是一名德国工程师和工业家，他将一个自己工作了三年的小机器厂转变为一个主要的军备生产企业，在许多其他产品中生产了一种给奥地利陆军的新型机枪（图11.10）。到1899年，他已经积累起一系列机器厂、锻造厂和模具店，并将它们合并为斯柯达厂（Skoda Works）。在“—战”和“二战”期间，该公司是几个主要武器生产商之一。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及斯柯达厂，该处原文作：“到1899年，他已经积累起一系列机器厂、锻造厂和模具店，并将它们合并为斯柯达厂（Skoda Works）”。 依据：行 188"
+version: 1
+evidence_status: 二次

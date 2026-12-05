@@ -1,0 +1,15 @@
+unit_id: "wrk-0974"
+label: "亚维农的少女"
+label_alt:
+  - value: "《亚维农的少女》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 55"
+  quote: "对很多学者而言，毕加索1906年创作的绘画作品《亚维农的少女》(Les Demoiselles d'Avignon)首次为深层次的立体主义技巧提供一个基础。他所呈现的是五个来自巴塞罗那红灯区的妓女，毕加索用多切面的方法描绘女性的身体，并把她们置于棱角分明的背景中。这幅画用了不止一种透视画法，毕加索把对一个女性直接的视图和一张小桌子的部分俯视图结合起来。他同时在画中混合了几张抽象的非洲面具，其中一张是正面图，然而面具下的身体部分则是人的背部图。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及亚维农的少女，该处原文作：“对很多学者而言，毕加索1906年创作的绘画作品《亚维农的少女》(Les Demoiselles d'Avignon)首次为深层次的立体主义技巧提供一个基础”。 依据：行 55"
+version: 1
+evidence_status: 二次

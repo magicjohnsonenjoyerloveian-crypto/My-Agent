@@ -1,0 +1,31 @@
+unit_id: "ach-0045"
+label: "格拉斯哥艺术学院"
+label_alt:
+  - value: "格拉斯哥艺术学院校舍"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 251"
+  quote: "图 12.14：查尔斯·雷尼·麦金托什，格拉斯哥艺术学院，1896—1899年。"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 246"
+  quote: "1896年，在成功获得新格拉斯哥艺术学院大楼的设计项目后，麦金托什开始把自己定义为一名建筑师，他负责这个项目的阳台设计一直到1909年（图12.14）。建筑正面不对称的石块群，成排的高大工作室窗户，其形式暗示着神秘的、崛起的铁窗框，引入了一种与大陆上的新艺术有着极大不同的情感。对于麦金托什而言，装饰是有节制的，严格从属于建筑甚至是一件家具的结构。在他为格拉斯哥艺术学院所做的设计中，麦金托什和纽伯瑞，后者坚信以艺术与手工艺的方式整合室内和室外元素，尝试使有限数量的装饰主题在金属工艺制品、家具，甚至是图书馆照明设施中实现一致。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「格拉斯哥」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "教育"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1896"
+      to: "1909"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1896年获设计项目、负责至1909年；图12.14作1896—1899年"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及格拉斯哥艺术学院，该处原文作：“格拉斯哥艺术学院，1896—1899年”。源文称其正面石块群与高大工作室窗形成不同于大陆新艺术的情感。 依据：行 251"
+version: 1
+evidence_status: 二次

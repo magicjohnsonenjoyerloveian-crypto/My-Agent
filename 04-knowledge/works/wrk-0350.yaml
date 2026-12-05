@@ -1,0 +1,15 @@
+unit_id: "wrk-0350"
+label: "Fragile Innovation: Episodes in Greek Design History"
+label_alt:
+  - value: "脆弱的创新：希腊设计史片段"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 405"
+  quote: "Yagou, Artemis. Fragile Innovation: Episodes in Greek Design History. Copyright Artemis Yagou 2011."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Yagou, Artemis 的《Fragile Innovation: Episodes in Greek Design History》一条书目，出版项作“Copyright Artemis Yagou 2011.”。 依据：行 405"
+version: 1
+evidence_status: 二次

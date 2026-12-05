@@ -1,0 +1,15 @@
+unit_id: "wrk-0913"
+label: "艺术爱好者之家"
+label_alt:
+  - value: "艺术爱好者之家竞赛方案（Haus eines Kunstfreundes，1901）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 253"
+  quote: "版权信息：Brotch Travel/Alamy也纳人以同样的热情接纳，玛格丽特麦金托什的妻子，二人经常合作，在她的作品中显示出了一种更为神秘和折中的情感，她的视觉形式参考了包括凯尔特神话（Celtic mythology）、象征主义绘画、日本艺术和奥博利·比亚兹莱的图画。在1901年的竞赛项目“艺术爱好者之家”(Haus eines Kunstfreundes)中，麦金托什对于这两种情感的结合很明显，该项目由达姆施塔特(Darmstadt)的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration)的出版商亚历山大·科赫(Alexander Koch, 186C—1939年）发起。对于音乐室的建议平衡了直线型垂直元素的强烈理性，这种理性特征在椅背、花架以及支撑着对称式排列的方形设备的照明设备中很明显，室内设计中拉长的托洛普式女人的曲线形象使墙显得优雅。玫瑰图案被嵌入照明灯具中，并以其他形式分布于房间总体设计中。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及艺术爱好者之家，该处原文作：“在1901年的竞赛项目“艺术爱好者之家”(Haus eines Kunstfreundes)中，麦金托什对于这两种情感的结合很明显，该项目由达姆施塔特(Darmstadt)的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration)的出版商亚历山大·科赫(Alexander Koch, 186C—1939年）发起”。 依据：行 253"
+version: 1
+evidence_status: 二次

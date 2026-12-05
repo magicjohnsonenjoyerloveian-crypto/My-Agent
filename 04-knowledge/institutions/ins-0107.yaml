@@ -1,0 +1,15 @@
+unit_id: "ins-0107"
+label: "手工艺的号角"
+label_alt:
+  - value: "手工艺号角协会（Clarion Guild of Handicraft）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 184"
+  quote: "提供给女性学习手工艺技术的其他机会，尤其是来自于中产阶级的女性，还包括“手工艺的号角”(Clarion Guild of Handicraft）协会所办的工作室。该协会由一位化名为朱丽叶·道森(Julia Dawson）的女性于1902年成立。协会在英格兰许多地方成立了小组，那些在“手工艺的号角”工作室接受训练的人，并不全是女性，他们可以在协会的展览上出售作品获得委托，到1905年，每一届都有超过1,000件展品。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及手工艺的号角，该处原文作：“习手工艺技术的其他机会，尤其是来自于中产阶级的女性，还包括“手工艺的号角”(Clarion Guild of Handicraft）协会所办的工作室”。 依据：行 184"
+version: 1
+evidence_status: 二次

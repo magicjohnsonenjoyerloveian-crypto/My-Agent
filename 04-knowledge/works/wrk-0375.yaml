@@ -1,0 +1,15 @@
+unit_id: "wrk-0375"
+label: "The Poor LittleRichMan"
+label_alt:
+  - value: "可怜的小富翁（Poor Little Rich Man）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 401"
+  quote: "作为“维也纳工作室”的艺术指导，霍夫曼和穆萨用艺术包围他们顾客的倾向被霍夫曼的对手阿道夫·卢斯（Adolf Loos，1870—1933年）所讽刺。卢斯是一位维也纳建筑师，在返回奥地利之前曾在美国待过三年。卢斯不喜欢艺术性的做作，尤其反对“分离派”所信奉的整体性艺术观念。作为一名才华横溢的记者，他在维也纳的“自由新闻”(Freie Presse）上发表了一系列讽刺19世纪90年代的维也纳建筑和设计的文章。在他的寓言“可怜的小富翁”(The Poor LittleRichMan）中，卢斯通过描述一个富人买了一双拖鞋却不被建筑师允许穿，因为它们与他的装饰相冲突，嘲笑了霍夫曼想要掌控室内整个美学氛围的想法。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Poor LittleRichMan》，该处原文作：“在他的寓言“可怜的小富翁”(The Poor LittleRichMan）中，卢斯通过描述一个富人买了一双拖鞋却不被建筑师允许穿，因为它们与他的装饰相冲突，嘲笑了霍夫曼想要掌控室内整个美学氛围的想法”。 依据：行 401"
+version: 1
+evidence_status: 二次

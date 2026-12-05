@@ -1,0 +1,23 @@
+unit_id: "ach-0011"
+label: "凡尔赛宫"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 129"
+  quote: "勒·布朗是工匠群体的管理者，织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件(彩图13)。其中的代表是雅克·瓦伦丁·方丹(Jacques Valentin Fontaine，生卒年不详），他获得了“国王铁匠”(serrurier de roi)的称号，出版了三本介绍铁艺工作的插图手册，其中一本《新研究》(Nouveau Livre d'Etudes)中有制作铁制涡卷叶片装饰的插图介绍。除了指导哥白林厂的工作，勒·布朗继续自己的设计工作，如小圆桌（guéridons）、挂链（portières，于门上或房屋人口处放置使用）、镜子和挂毯。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「巴黎城外」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及凡尔赛宫，该处原文作：“织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件(彩图13)”。源文述勒·布朗等为其制造全系列奢华家具与室内物件。 依据：行 129"
+version: 1
+evidence_status: 二次

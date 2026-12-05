@@ -1,0 +1,15 @@
+unit_id: "wrk-0882"
+label: "手绘牡丹图案"
+label_alt:
+  - value: "凯特·福克纳牡丹图案（1880）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 61"
+  quote: "图10.02：凯特·福克纳，手绘牡丹图案，1880年。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及手绘牡丹图案，该处原文作：“图10.02：凯特·福克纳，手绘牡丹图案，1880年”。 依据：行 61"
+version: 1
+evidence_status: 二次

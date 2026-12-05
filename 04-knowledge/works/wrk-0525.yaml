@@ -1,0 +1,15 @@
+unit_id: "wrk-0525"
+label: "American Book Design and William Morris"
+label_alt:
+  - value: "American Book Design and William Morris（Susan Otis Thompson，1977）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 983"
+  quote: "Thompson, Susan Otis. American Book Design and William Morris. New York and London: R. R. Bowker Company, 1977"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Thompson, Susan Otis 的《American Book Design and William Morris》一条书目，出版项作“New York and London: R. R. Bowker Company, 1977”。 依据：行 983"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0534"
+label: "获奖名册"
+label_alt:
+  - value: "多伦多工业展获奖名册（1885）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 59"
+  quote: "19世纪50年代，加拿大的手工艺和装饰艺术在一些地区性博览会展出，例如安大略省的金斯顿农业博览会。这一类展览会在安大略省的不同城市轮流举办。1878年，多伦多主办该博览会，共吸引了100,000多名参观者。组织者们图 14.04：多伦多工业展览会，获奖名册封面，1885年。版权信息： Canadian National Exhibition Archives, Prize List Collection, 1885游说各方，使多伦多成为永久主办地，自1879年后实施。起初的多伦多工业展览会后来成为加拿大国家博览会，每年举办一次（图14.04）。加拿大直到1967年才举办了世界性博览会，这就是蒙特利尔博览会。同时，国家博览会也充当了该国各类产品的秀场，包括工艺和美术，农产品和工业产品。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《获奖名册》，该处原文作：“获奖名册封面，1885年”。 依据：行 59"
+version: 1
+evidence_status: 二次

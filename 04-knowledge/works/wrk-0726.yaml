@@ -1,0 +1,15 @@
+unit_id: "wrk-0726"
+label: "Paul Poiret"
+label_alt:
+  - value: "Paul Poiret（Alice Mackrell，1990）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 666"
+  quote: "Mackrell, Alice. Paul Poiret. London: B. T Batsford, 1990."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Mackrell, Alice 的《Paul Poiret》一条书目，出版项作“London: B. T Batsford, 1990.”。 依据：行 666"
+version: 1
+evidence_status: 二次

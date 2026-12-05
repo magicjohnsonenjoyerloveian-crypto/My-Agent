@@ -1,0 +1,15 @@
+unit_id: "wrk-0341"
+label: "Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and"
+label_alt:
+  - value: "短暂的景观：1851—1939年国际博览会"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 367"
+  quote: "Greenhalgh, Paul. Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Greenhalgh, Paul 的《Ephemeral Vistas: The Expositions Universelles, Great Exhibitions and》一条书目，出版项源文未完。 依据：行 367"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: "wrk-0550"
+label: "墨尔本潘趣"
+label_alt:
+  - value: "墨尔本潘趣（Melbourne Punch）"
+    script: "zh"
+    kind: "别名"
+  - value: "MelbournePunch"
+    script: "en"
+    kind: "异写"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 212"
+  quote: "除了报纸，还有大批的期刊，从幽默杂志到带插图的周刊和月刊，一应俱全。首批期刊包括始发于1855年的《墨尔本潘趣》(MelbournePunch)，它几乎是《伦敦先驱报》（LondonForerunner）的翻版（图14.11）。不同版本的《潘趣》出现在澳大利亚其他城市，包括《悉"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《墨尔本潘趣》，该处原文作：“首批期刊包括始发于1855年的《墨尔本潘趣》(MelbournePunch)，它几乎是《伦敦先驱报》（LondonForerunner）的翻版（图14.11）”。依据：行 212"
+version: 1
+evidence_status: 二次

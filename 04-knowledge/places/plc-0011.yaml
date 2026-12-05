@@ -1,0 +1,11 @@
+unit_id: "plc-0011"
+label: "奥杜韦峡谷"
+provenance:
+- citation: "02-sources/full1/full1.md"
+  locator: "行 37"
+  quote: "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。"
+  paraphrase: null
+place_kind: "山川"
+summary: "源文述及奥杜韦峡谷，该处原文作：“学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具”。 依据：行 37"
+version: 1
+evidence_status: 二次

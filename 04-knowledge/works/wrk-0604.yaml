@@ -1,0 +1,15 @@
+unit_id: "wrk-0604"
+label: "Paste Up: A Century of New Zealand Poster Art"
+label_alt:
+  - value: "Paste Up: A Century of New Zealand Poster Art（Hamish Thompson，2003）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 448"
+  quote: "Thompson, Hamish. Paste Up: A Century of New Zealand Poster Art. Auckland: Random House, 2003(a Godwit Book)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Thompson, Hamish 的《Paste Up: A Century of New Zealand Poster Art》一条书目，出版项作“Auckland: Random House, 2003(a Godwit Book).”。 依据：行 448"
+version: 1
+evidence_status: 二次

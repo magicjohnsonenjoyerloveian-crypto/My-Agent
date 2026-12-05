@@ -1,0 +1,15 @@
+unit_id: "wrk-0337"
+label: "HellenikosTachydromos"
+label_alt:
+  - value: "希腊邮报（Hellenikos Tachydromos）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 345"
+  quote: "(Salpinx Hellenike)，首次发行于1821年。许多报纸是双语的，其中《希腊邮报》（HellenikosTachydromos）起初在1836年是一周两期，包含一些最早的报纸广告。其中的大部分是简单的宣告，主要是印刷业者宣布成立了新印刷企业；出版商或翻译宣告新书和报纸；销售人员推销各种商品。如同玛利亚·尼古拉斯（MariaNicholas）所展示出来的，这些广告的设计受流行的维多利亚风格的影响，尽管他们在尝试装饰时起初是很温和的。大部分广告只是方块形的文字稿件，虽然从19世纪40年代开始，一些广告出现了边界和不同画家的装饰。19世纪时广告中的一种主流产品是菲克斯啤酒（Fix Beer），一种由一位巴伐利亚人所制造的啤酒，他在奥森国王到来时进入了希腊。这种啤酒最开始在王室很受欢迎，后来很快在整个希腊赢得热衷者。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《HellenikosTachydromos》，该处原文作：“其中《希腊邮报》（HellenikosTachydromos）起初在1836年是一周两期，包含一些最早的报纸广告”。 依据：行 345"
+version: 1
+evidence_status: 二次

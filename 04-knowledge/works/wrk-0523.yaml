@@ -1,0 +1,15 @@
+unit_id: "wrk-0523"
+label: "Ten Years: Women in Design, Chicago"
+label_alt:
+  - value: "Ten Years: Women in Design, Chicago（1988）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 979"
+  quote: "Ten Years: Women in Design, Chicago. Chicago: Women in Design, 1988."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 （该书目行无作者，为机构出版物） 的《Ten Years: Women in Design, Chicago》一条书目，出版项作“Chicago: Women in Design, 1988.”。依据：行 979"
+version: 1
+evidence_status: 二次

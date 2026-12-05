@@ -1,0 +1,12 @@
+unit_id: "wrk-0851"
+label: "维拉尔永动机图"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 96"
+  quote: "维拉尔的绘画集让我们认识到他是一位从建筑、机械装置到艺术，对万物都充满好奇心的艺术家。这位兴趣广泛的画家通过绘画和素描来发展和表达其所好。维拉尔并不是所处时代的典型代表，但他展现出了尽可能塑造世界的想法。从图4.04：维拉尔·德·奥内库尔永动机。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「维拉尔永动机图」，该处原文作：“从图4.04：维拉尔·德·奥内库尔永动机。”。 依据：行 96"
+version: 1
+evidence_status: 二次

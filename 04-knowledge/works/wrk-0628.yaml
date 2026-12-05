@@ -1,0 +1,15 @@
+unit_id: "wrk-0628"
+label: "马关条约"
+label_alt:
+  - value: "马关条约（1895）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 252"
+  quote: "中日战争的后果之一是签订于1895年的《马关条约》。它使得外国工厂在各通商口岸的建设合法化了，尽管此前一些工厂已经建立起来。对于外国工业的限制一旦取消，生产消费品的工厂便开始增多了，这些产品包括化妆品、肥皂以及食品和家具。最初，这些工厂将货物销售给住在口岸城市的外国人，后来则开始向新兴的中国市场供货了。这种商品的流通对于1911清亡后消费文化的培养是十分重要的。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《马关条约》，该处原文作：“中日战争的后果之一是签订于1895年的《马关条约》”。 依据：行 252"
+version: 1
+evidence_status: 二次

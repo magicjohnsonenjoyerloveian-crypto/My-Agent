@@ -1,0 +1,19 @@
+unit_id: "per-0013"
+label: "赫特弗瑞丝"
+label_alt:
+  - value: "Hetepheres"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 119"
+  quote: "在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 121"
+  quote: "在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）和法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333—公元前1323年）之间的千年时间里，皇室家具的风格基本没有变化。"
+  paraphrase: null
+summary: "王后，法老基奥普斯（胡夫）之母；其家具在吉萨大金字塔附近出土，含镀金扶手椅、轿子、木制头靠、床与储物箱。原文（行 121）将其生活时代置于第四王朝（公元前2686—公元前2613年），此处照录，生卒不由家具推定。 依据：行 119"
+version: 1
+evidence_status: 二次
+

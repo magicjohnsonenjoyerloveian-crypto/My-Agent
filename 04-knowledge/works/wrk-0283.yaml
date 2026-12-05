@@ -1,0 +1,15 @@
+unit_id: "wrk-0283"
+label: "The Arts & Crafts Movement in Europe and America: Design for the Modern World"
+label_alt:
+  - value: "欧洲和美国的工艺美术运动：为现代世界设计"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 361"
+  quote: "Kaplan, Wendy, ed The Arts & Crafts Movement in Europe and America: Design for the Modern World. London: Thames and Hudson, 2004."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Arts & Crafts Movement in Europe and America: Design for the Modern World》，该处原文作：“”。 依据：行 361"
+version: 1
+evidence_status: 二次

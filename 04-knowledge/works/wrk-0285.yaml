@@ -1,0 +1,15 @@
+unit_id: "wrk-0285"
+label: "Utopian Craftsmen"
+label_alt:
+  - value: "乌托邦手工艺人：从科茨沃尔德到芝加哥"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 365"
+  quote: "Lambourne, Lionel. Utopian Craftsmen: The"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Utopian Craftsmen》，该处原文作：“”。 依据：行 365"
+version: 1
+evidence_status: 二次

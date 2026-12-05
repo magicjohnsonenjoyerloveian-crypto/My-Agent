@@ -1,0 +1,15 @@
+unit_id: "wrk-0267"
+label: "The Claims of Decorative Art"
+label_alt:
+  - value: "装饰艺术的主张（The Claims of Decorative Art，1892）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 312"
+  quote: "在莱斯比被任命为中央工艺美术学校联合校长前的1893年，艺术工作者协会的另一位创办人瓦尔特·克兰（Walter Crane）成为曼彻斯特艺术学校设计教学的负责人。五年后，他受邀担任新成立的伦敦皇家艺术学院院长。克兰，像路易斯·戴依一样，是一位书籍设计方面的高产作者。1892年，他出版了《装饰艺术的主张》(The Claims of Decorative Art)；1898 年，他关于设计的演讲集以《设计的基础》（The BasesofDesign）面世。他在皇家艺术学院所引入课程的详细版《线与形》(Line and Form)出版于1900年，这使他成为当时英国最重要的设计教育家。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Claims of Decorative Art》，该处原文作：“他出版了《装饰艺术的主张》(The Claims of Decorative Art)；1898 年，他关于设计的演讲集以《设计的基础》（The BasesofDesign）面世”。 依据：行 312"
+version: 1
+evidence_status: 二次

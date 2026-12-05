@@ -1,0 +1,16 @@
+unit_id: "wrk-0950"
+label: "奥斯本庄园接待处装饰"
+label_alt:
+  - value: "奥斯本庄园接待厅装饰（Bhai Ram Singh，1890—1891）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 71"
+  quote: "图16.03：拜·朗姆·孙，奥斯本庄园官方接待处，1890—1891年。版权信息：UIG via Getty Images"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「奥斯本庄园接待处装饰」，该处原文作：“图16.03：拜·朗姆·孙，奥斯本庄园官方接待处，1890—1891年。”。 依据：行 71"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0907"
+label: "大都会体"
+label_alt:
+  - value: "Métropolitain地铁标牌字样"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 152"
+  quote: "中；尽管它们在车站与车站之间的表现很相似，但是又有着显而易见的改变。吉玛德的字体启迪了巴黎字体铸造厂贝尔蒂尔和杜雷公司(Berthierand Durey），他们以此为基础，于1905 年发布一种大写字体，被称作大都会体(Metropolitaines)（图12.10)。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及大都会体，该处原文作：“y），他们以此为基础，于1905 年发布一种大写字体，被称作大都会体(Metropolitaines)（图12.10)”。 依据：行 152"
+version: 1
+evidence_status: 二次

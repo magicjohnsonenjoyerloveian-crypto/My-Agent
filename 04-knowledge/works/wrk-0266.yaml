@@ -1,0 +1,15 @@
+unit_id: "wrk-0266"
+label: "Psalter"
+label_alt:
+  - value: "圣诗集（Psalter，Essex House，1902）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 298"
+  quote: "艾塞克斯大厦印刷厂印刷了一些文学书籍，阿什比也出版了他自己关于设计的写作，尤其是他对于手工艺行会和学校经验的记述，一本关于拉斯金和莫里斯教学的小书，还有他1908年的《工艺与竞争性产业》(Craftsmanship andCompetitive Industry)。艾塞克斯大厦印刷厂所出的主要作品是1902年印刷的用16世纪白话英语写作的《圣诗集》（Psalter)。阿什比为每一首赞美诗都设计了一种板面格式，它包括罗马数"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Psalter》，该处原文作：“艾塞克斯大厦印刷厂所出的主要作品是1902年印刷的用16世纪白话英语写作的《圣诗集》（Psalter)”。 依据：行 298"
+version: 1
+evidence_status: 二次

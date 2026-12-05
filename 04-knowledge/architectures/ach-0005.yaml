@@ -1,0 +1,23 @@
+unit_id: "ach-0005"
+label: "帕特农神庙"
+provenance:
+- citation: "02-sources/full3/full3.md"
+  locator: "行 10"
+  quote: "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。事实上，大多数工匠都是奴隶或者被解放的奴隶，他们从家族中的长辈那里学习手艺或者从购买他们的主人那里习得技艺。尽管如此，希腊文化中手工匠人的角色与苏美尔或埃及文化中的不同，前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「希腊」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文未载建造年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及帕特农神庙，该处原文作：“例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）”。源文以帕特农神庙作为希腊建筑比例与结构平衡的例证。 依据：行 10"
+version: 1
+evidence_status: 二次

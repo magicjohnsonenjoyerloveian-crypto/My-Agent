@@ -1,0 +1,15 @@
+unit_id: "wrk-0930"
+label: "双姝"
+label_alt:
+  - value: "双姝（The Twins，Chap Book海报）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 805"
+  quote: "布拉德利还从斯通和金博尔公司接到了很多项目，尤其是一系列宣传《小伙子》杂志的招贴。这些招贴在主题上富于变化，有曲线飞扬的两名女性，布拉德利称其为“双姝”（TheTwins），也有黑白相间的飞马。对于每幅招贴，布拉德利都画了不同的字样，并使它们与画面融为一体。他既博采众长又自成一家，工艺美术运动的装饰，比亚兹莱的平面黑白块面，以及穆夏的法国招贴都成为他灵感的源泉。布拉德利为斯通和金博尔公司做的平版印刷招贴，为汤姆·霍尔（TomHall)的小说《心若号角》（HeartsAre Trumps)做的广告都体现出他使插图与字体珠联璧合的才能，在同行中独树一帜（彩图49）。布拉德利并没有用图像淹没字体。相反，他给予两者均等的视觉重量，以优美的描线平衡了大体积的字样。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及双姝，该处原文作：“这些招贴在主题上富于变化，有曲线飞扬的两名女性，布拉德利称其为“双姝”（TheTwins），也有黑白相间的飞马”。 依据：行 805"
+version: 1
+evidence_status: 二次

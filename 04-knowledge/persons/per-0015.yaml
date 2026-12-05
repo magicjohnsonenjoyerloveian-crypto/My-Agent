@@ -1,0 +1,26 @@
+unit_id: "per-0015"
+label: "莎拉·艾兰"
+label_alt:
+  - value: "Sarah Allan"
+    script: "en"
+    kind: "外文"
+  - value: "艾伦"
+    script: "zh"
+    kind: "异写"
+provenance:
+- citation: full2/full2.md
+  locator: "行 178"
+  quote: "然而，诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议，艾兰教授认为，商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期，是考古发现能证实存在的第一个朝代。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 180"
+  quote: "如莎拉·艾兰所说，发掘工作揭示了一个带有围墙的中央宫殿在内的有序城市结构。道路也显露出车轮的痕迹。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 182"
+  quote: "莎拉·艾兰认为有些未经装饰的大小不一的青铜器是盛酒具。"
+  paraphrase: null
+summary: "学者。原文引其观点：商朝而非夏朝是考古可证实的最早朝代（行 178）；二里头发掘揭示带围墙的中央宫殿与车辙（行 180）；部分无装饰青铜器为盛酒具（行 182）。书目亦译「艾伦」，同一 Sarah Allan 署名线索；未读其原著。 依据：行 178"
+version: 1
+evidence_status: 二次
+

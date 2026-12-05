@@ -18,7 +18,7 @@
 unit_id:            # 必填 · string · 前缀见 types.yaml（fam-/arv-/pol-/ach-/per-/ins-/plc-/wrk-/pub-/trm-/prc-/evt-）
 label:              # 必填 · string · 主名，允许重名
 label_alt:          # 可选 · array<{value: string, script: string, kind: enum}>；kind ∈ 别名|异写|外文|旧称|副题|原名
-provenance:         # 必填 · array，至少 1 条；每条: citation(必填 string) / locator(可选 string) / quote(可选 string) / paraphrase(可选 string) / evidence_ref(可选 ref)；quote 与 paraphrase 至少一项非空
+provenance:         # 必填 · array，至少 1 条；每条: citation(必填 string) / locator(可选 string) / quote(可选 string) / paraphrase(可选 string) / evidence_ref(可选 ref) / label_basis(可选 enum 仅「编者概括」，源文无专名时标，见契约 §2.2 changeset AJ)；quote 与 paraphrase 至少一项非空
 
 ### 追踪层（六项全可选；仅在通过核验后填，未核验则整块省略）
 
@@ -162,7 +162,7 @@ label:              # 必填
 label_alt:          # 可选
 provenance:         # 必填
 work_ref:           # 必填 · ref → wrk-（不得用 unresolved:）
-medium:             # 必填 · enum 刻本|抄本|活字|石印|影印|数字
+medium:             # 必填 · enum 刻本|抄本|活字|石印|影印|数字|其他
 issued_at:          # 可选 · {from,to}
 publisher_ref:      # 可选 · ref|null → ins-/per-
 abstract:           # 可选 · text ≤500（本类型叙述出口，非 summary）

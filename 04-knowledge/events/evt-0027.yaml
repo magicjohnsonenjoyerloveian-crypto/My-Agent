@@ -1,0 +1,15 @@
+unit_id: "evt-0027"
+label: "1897年布鲁塞尔刚果展览"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 65"
+  quote: "1885年，比利时国王利奥波德（KingLeopold of Belgium)取得了对于刚果自由邦的领地权，并使之成为比利时在非洲中部的殖民地。1897年，一个专属于刚果的特殊展览在大型的布鲁塞尔国际博览会上开幕。刚果展的创作者是比利时的主要新艺术建筑师和设计师。凡·德·维尔德和瑟瑞-博威一同在展览上设计和建造展厅，以展出使比利时殖民地企业显得荣耀的物品和原料（图12.03）。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1897"
+  to: "1897"
+summary: "源文未给专名，本卡 label 取编者概括名「1897年布鲁塞尔刚果展览」，该处原文作：“1897年，一个专属于刚果的特殊展览在大型的布鲁塞尔国际博览会上开幕”。 依据：行 65"
+version: 1
+evidence_status: 二次

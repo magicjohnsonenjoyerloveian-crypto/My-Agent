@@ -1,0 +1,23 @@
+unit_id: "ach-0002"
+label: "图坦卡蒙陵墓"
+provenance:
+- citation: "02-sources/full2/full2.md"
+  locator: "行 121"
+  quote: "在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）和法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333—公元前1323年）之间的千年时间里，皇室家具的风格基本没有变化。于1922年发现的图坦卡蒙陵墓中满是家具和其他物品。其中值得一提的是他的木质王座，饰以丰富的叙事性绘画（彩图3），椅靠背装饰着华丽灿烂的法老和王后的浮雕象。王座扶手为镂空雕刻的眼镜蛇神的形象，眼镜蛇神两翼尾端装饰着一个铭刻有象形文字的椭圆形，象形文字含义为“上下埃及之王”。在王座扶手前端装饰着狮头和狮腿熊爪，因而也强化了王座拟人化的象征意义。精致的装饰既有叙事性又包含象征性，暗示着它作为国王身份的标志且超越普通人的重要性。这种象征含义是为法老的现世和来世所准备的，埃及人相信在墓中陪葬的东西可用于死后的世界。"
+  paraphrase: null
+site_ref: "unresolved: 源文未载"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文未载建造年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及图坦卡蒙陵墓，该处原文作：“于1922年发现的图坦卡蒙陵墓中满是家具和其他物品”。源文仅载其于 1922 年被发现、内藏家具与木质王座，未载营建年代。 依据：行 121"
+version: 1
+evidence_status: 二次

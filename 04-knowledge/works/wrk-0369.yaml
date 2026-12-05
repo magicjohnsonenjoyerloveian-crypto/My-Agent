@@ -1,0 +1,15 @@
+unit_id: "wrk-0369"
+label: "Kunst en Maatschappij"
+label_alt:
+  - value: "艺术与社会（Kunst en Maatschappij，1903荷译本）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 228"
+  quote: "除迪塞霍夫之外，新艺术风格的书籍设计师只设计封面和装帧而不是书页的设计。一种较少对书进行装饰的方法以德·罗斯（Sjoerd H. DeRoos，1877—1962年）的作品为例，对他而言，字体排印和书页设计要比封面重要。他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》(Kunst en Maatschappij)的荷兰语转译版。当时，荷兰印刷厂没有多少现代字体，莫里斯书籍的出版商选择了佩格诺公司的法国格罗塞体，这种字体被德·罗斯在后来的设计项目中放弃。尽管受到了莫里斯的高标准的强烈影响，德·罗斯舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式。这种方式由美国的布鲁斯·罗杰斯(Bruce Rogers)和乌普代克（D. B. Updike）和英格兰的艾莫瑞·沃克(Emory Walker）提出。由于这些影响，一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Kunst en Maatschappij》，该处原文作：“他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》(Kunst en Maatschappij)的荷兰语转译版”。 依据：行 228"
+version: 1
+evidence_status: 二次

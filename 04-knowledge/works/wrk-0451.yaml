@@ -1,0 +1,15 @@
+unit_id: "wrk-0451"
+label: "圣马特奥县历史图册"
+label_alt:
+  - value: "圣马特奥县历史图册（Illustrated History of San Mateo County）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 461"
+  quote: "在西海岸，格拉夫顿·泰勒·布朗（GraftonTyler Brown， 1841—1918 年）在1867 年建立了自己的平版印刷公司，名为G.T.布朗公司（G.T.Brown &Co.）。他是一位黑人，父母是宾夕法尼亚获得自由的奴隶。布朗加入了黑人向加利福尼亚移民的队伍，想在那里碰碰运气，这个新兴经济带的探矿、采矿和土地开发等行业发展十分迅速。他很有可能和德国出生的石版画家C.C.基克尔（C. C. Kuchel, 1820—约 1865 年)—起去了旧金山地区，并且是为基克尔工作的第一位黑人职业画家。尽管布朗更乐于去描画荒野以及城市和农场，但他也做石版印刷公司的典型的商业性业务，如空白单据、股票、标签、乐谱、信纸以及采矿地图和街道地图等。他最为雄心勃勃的项目是《圣马特奥县历史图册》（Illustrated"
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《圣马特奥县历史图册》，该处原文作：“他最为雄心勃勃的项目是《圣马特奥县历史图册》（Illustrated”。 依据：行 461"
+version: 1
+evidence_status: 二次

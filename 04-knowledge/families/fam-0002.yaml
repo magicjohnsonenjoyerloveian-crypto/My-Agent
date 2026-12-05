@@ -1,0 +1,18 @@
+unit_id: "fam-0002"
+label: "巴努·穆萨兄弟"
+label_alt:
+  - value: "巴努·穆萨三兄弟（Banu Musa）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 171"
+  quote: "大约在750—1250年，期间被称作伊斯兰的黄金时代，这一时期阿拉伯数学家、科学家及发明家设想并制作了一些特别的机械设备，远早于欧洲类似设备设计或出现的时间。历史学家亚当·卢卡斯曾写道，水磨最早于7世纪传入地中海地区。阿拉伯人在9世纪时已经开始广泛应用水平和垂直的水磨。11世纪十字军东征时期，伊斯兰世界各个地区都已经在使用水磨。它们同许多农业和工业活动有关，包括研磨谷物、稻谷脱壳、清洗或漂洗衣物、锯木、造纸纸浆及压碎矿石等。9世纪的巴努·穆萨兄弟—贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉(JafarMuhammad ibn Musa ibn Shakir,约 803—873 年)、艾哈迈德·伊本·穆萨伊本·夏奇拉(Ahmadibn Musa ibn Shakir, 803—873 年)和奥哈桑·伊本·穆萨伊本·夏奇拉(al-Hasan ibn Musa ibn"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 173"
+  quote: "Shakir,810—873年)活跃在几何学和数学领域。850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of IngeniousDevices）。他们收集了希腊、中国、印度及波斯早期数学家、科学家和工程师创作的文本，从中挑选优质作品予以改进，同时他们自己也发明了许多设备。尽管他们将拜占庭菲隆和亚历山大希罗视作楷模，但是其成就已远远超越了这些前辈。"
+  paraphrase: null
+summary: "源文述及巴努·穆萨兄弟，该处原文作：“9世纪的巴努·穆萨兄弟—贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉……”。 另见行 173。 依据：行 171"
+version: 1
+evidence_status: 二次

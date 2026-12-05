@@ -1,0 +1,15 @@
+unit_id: "wrk-0393"
+label: "Treasury of Authentic Art Nouveau Alphabets, Decorative Initials, Monograms, Frames and Ornaments"
+label_alt:
+  - value: "Treasury of Authentic Art Nouveau Alphabets（Petzendorfer编，1984）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 554"
+  quote: "Petzendorfer, Ludwig, ed. Treasury of Authentic Art Nouveau Alphabets, Decorative Initials, Monograms, Frames and Ornaments. New York: Dover Publications, 1984."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Petzendorfer, Ludwig, ed 的《Treasury of Authentic Art Nouveau Alphabets, Decorative Initials, Monograms, Frames and Ornaments》一条书目，出版项作“New York: Dover Publications, 1984.”。 依据：行 554"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0589"
+label: "A Concise History of Australia, 3rd ed"
+label_alt:
+  - value: "A Concise History of Australia（Stuart Macintyre，2009第3版）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 416"
+  quote: "Macintyre, Stuart. A Concise History of Australia, 3rd ed. Cambridge: Cambridge University Press, 2009."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Macintyre, Stuart 的《A Concise History of Australia, 3rd ed》一条书目，出版项作“Cambridge: Cambridge University Press, 2009.”。 依据：行 416"
+version: 1
+evidence_status: 二次

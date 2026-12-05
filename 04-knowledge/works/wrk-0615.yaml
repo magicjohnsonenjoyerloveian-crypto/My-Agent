@@ -1,0 +1,15 @@
+unit_id: "wrk-0615"
+label: "El Renacimiento"
+label_alt:
+  - value: "文艺复兴（El Renacimiento，1869）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 34"
+  quote: "在甘氏编辑出版的1849年《墨西哥专辑》(ElAlbum Mexicano，图15.01）中，他将多种装饰字体呈现在页面上，两边饰以站在基座上的纪念碑式人像，他们托着花丛，形成边框的拱顶。类似的受到文艺复兴或巴洛克风格启示的装饰手法在甘布里多其他的扉页设计中也非常明显。这种手法还出现在迪亚斯·德·莱昂内·怀特（Díazde Leóny White)作于1869年的评论《文艺复兴》(El Renacimiento）的扉页上。像甘氏一样，这位印刷商也是这本评论的编辑者和出版者。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《El Renacimiento》，该处原文作：“这种手法还出现在迪亚斯·德·莱昂内·怀特（Díazde Leóny White)作于1869年的评论《文艺复兴》(El Renacimiento）的扉页上”。 依据：行 34"
+version: 1
+evidence_status: 二次

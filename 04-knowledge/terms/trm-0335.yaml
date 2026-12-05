@@ -1,0 +1,11 @@
+unit_id: "trm-0335"
+label: "点制系统"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 460"
+  quote: "迪多家族的字体和书籍设计与富尼尔·勒·热纳的洛可可风格倾向相反。该家族在弗朗西斯·迪多（François Didot,1689—1757 年)1713 年建立巴黎印刷和图书销售生意后，开始对法国排版和图书设计施加影响。其子弗朗西斯·安布鲁瓦兹(François-Ambroise，1730—1804年)也取得了一系列成就。他为法国印刷业引入了一种光滑的编织纸张，这与巴斯克维尔在英国的做法相似。他还改良了富尼尔·勒·热纳的版式测量系统和点制系统（point system)，这样就可以用点来测量确认字体，而非用传统上的“大、小”(petit-romain，小罗马体；gros-romain，大罗马体）来区分字号。点制系统最终被世界各地的铸字工人所采用并进一步完善。"
+  paraphrase: null
+term_kind: "概念"
+definition: "原文称弗朗西斯·安布鲁瓦兹改良了富尼尔·勒·热纳的版式测量系统与点制系统（point system），可用点来测量确认字体，而非用传统的\"大、小\"（petit-romain 小罗马体、gros-romain 大罗马体）区分字号；点制系统最终被世界各地铸字工人采用并进一步完善。 依据：行 460"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0368"
+label: "Le Premier Livredes Cachets, Margues et Monogrammes"
+label_alt:
+  - value: "印章、商标与字母组合第一集（Le Premier Livre des Cachets, Marques et Monogrammes，1901）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 202"
+  quote: "奥理奥勒与出版公司拉鲁斯（Larousse)发展出了长期的关系，他为该公司的月刊亲手绘制了封面字体，后来又扩大到为其他出版公司的书籍（彩图39）和活页乐谱设计封面，这将插图和字体结合了起来，他为一家流行歌曲出版商以诺（Enoch）公司完成了超过200个封面设计。他熟练掌握了石印技术，并以此为凭借逐渐为他的商业插图获得了认可。批评家特别注意到了他对装饰的强烈爱好。大概是通过他对日本版画艺术家创造出来以标记他们作品的个人签名的兴趣，奥理奥勒开始为他的艺术家朋友和其他客户设计图案式组合字母。从1901年的《印章、标志和图案式组合字母第一书》(Le Premier Livredes Cachets, Margues et Monogrammes)开始，他出版了两本这方面内容的书。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Le Premier Livredes Cachets, Margues et Monogrammes》，该处原文作：“标志和图案式组合字母第一书》(Le Premier Livredes Cachets, Margues et Monogrammes)开始，他出版了两本这方面内容的书”。 依据：行 202"
+version: 1
+evidence_status: 二次

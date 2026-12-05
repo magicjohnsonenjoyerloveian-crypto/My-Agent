@@ -1,0 +1,15 @@
+unit_id: "wrk-0418"
+label: "Ornamental Posters of the Vienna Secession"
+label_alt:
+  - value: "Ornamental Posters of the Vienna Secession（1974）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 620"
+  quote: "Koschatzky, Walter and Horst-Herbert Kossatz. Ornamental Posters of the Vienna Secession. London: Academy Editions, 1974."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Koschatzky, Walter and Horst-Herbert Kossatz 的《Ornamental Posters of the Vienna Secession》一条书目，出版项作“London: Academy Editions, 1974.”。 依据：行 620"
+version: 1
+evidence_status: 二次

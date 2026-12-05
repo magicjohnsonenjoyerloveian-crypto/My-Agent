@@ -1,0 +1,12 @@
+unit_id: "trm-0061"
+label: "古文（古代图形文字）"
+provenance:
+- citation: full2/full2.md
+  locator: "行 208"
+  quote: "与甲骨文相关的一种文字是古文（古代图形文字），它是一种在商朝晚期和周朝早期铭文中发现的文字。"
+  paraphrase: null
+definition: "原文称与甲骨文相关的一种文字，见于商朝晚期与周朝早期铭文，亦称古代图形文字。label 采用源文逐字形式「古文（古代图形文字）」。 依据：行 208"
+term_kind: "概念"
+version: 1
+evidence_status: 二次
+

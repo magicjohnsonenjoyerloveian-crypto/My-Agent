@@ -1,0 +1,24 @@
+unit_id: "evt-0050"
+label: "殖民文化与印度文明展会"
+label_alt:
+  - value: "殖民地与印度展览（伦敦，1886）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 85"
+  quote: "对印度本土匠人装饰技巧的推崇是基于保护印度传统文化完整性的一种发自本心的愿望，但是相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在伦敦成功召开并且吸引了550万参观者。印度展区位于展会的中心位置，它将印度描绘成一个遍布奢华宫殿和乐观匠人的珍稀宝地，在这块宝地之上匠人们用他们的手工技巧创造了一个美好的世界（图16.04）。展会的标志是瓜廖尔大门石刻，人们把它从印度装船运到展会，并把它用作展览中宫殿分会场的入口。这个大门的想法来自J.B.基思（J. B. Keith，生卒年不详），印度"
+  paraphrase: null
+  label_basis: "编者概括"
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 88"
+  quote: "图16.04：在地毯织机工作的印度织工，殖民文化与印度文明展会，伦敦，1886年7月。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1886"
+  to: "1886"
+summary: "源文未给专名，本卡 label 取编者概括名「殖民文化与印度文明展会」，该处原文作：“但是相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在伦敦成功召开并且吸引了550万参观者”。 另见行 88。 依据：行 85"
+version: 1
+evidence_status: 二次

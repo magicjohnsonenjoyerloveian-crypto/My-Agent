@@ -1,0 +1,15 @@
+unit_id: "wrk-0645"
+label: "Kanban: The Art of the Japanese Shop Sign"
+label_alt:
+  - value: "Kanban: The Art of the Japanese Shop Sign（1991）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 390"
+  quote: "Levy, Dana, Lea Sneider, and Frank B. Gibney. Kanban: The Art of the Japanese Shop Sign. San Francisco: Chronicle Books, 1991."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Levy, Dana, Lea Sneider, and Frank B. Gibney 的《Kanban: The Art of the Japanese Shop Sign》一条书目，出版项作“San Francisco: Chronicle Books, 1991.”。 依据：行 390"
+version: 1
+evidence_status: 二次

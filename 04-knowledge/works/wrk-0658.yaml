@@ -1,0 +1,15 @@
+unit_id: "wrk-0658"
+label: "Ottoman Manufacturing in the Age of the Industrial Revolution"
+label_alt:
+  - value: "Ottoman Manufacturing in the Age of the Industrial Revolution（Donald Quataert，1993）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 428"
+  quote: "Quataert, Donald. Ottoman Manufacturing in the Age of the Industrial Revolution. Cambridge, New York, Melbourne: Cambridge University Press, 1993."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Quataert, Donald 的《Ottoman Manufacturing in the Age of the Industrial Revolution》一条书目，出版项作“Cambridge, New York, Melbourne: Cambridge University Press, 1993.”。 依据：行 428"
+version: 1
+evidence_status: 二次

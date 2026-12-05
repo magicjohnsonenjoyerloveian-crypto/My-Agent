@@ -1,0 +1,15 @@
+unit_id: "wrk-0265"
+label: "丹弗圣经"
+label_alt:
+  - value: "多夫斯圣经（Doves Bible，1903—1905）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 292"
+  quote: "丹弗印刷厂所印制书的书页有一种经典的纯洁，装帧新颖而优雅。沃克为印刷厂设计的罗马字体源于尼古拉斯·詹森(Nicolas Jenson)16世纪的原型“普林尼”（Pliny）。就和凯尔姆斯哥特印刷厂一样，丹弗印刷厂出版了约50部书。其最大成果是五卷本《丹弗圣经》（Doves"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《丹弗圣经》，该处原文作：“其最大成果是五卷本《丹弗圣经》（Doves”。 依据：行 292"
+version: 1
+evidence_status: 二次

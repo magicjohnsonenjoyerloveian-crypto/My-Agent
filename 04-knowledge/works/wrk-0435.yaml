@@ -1,0 +1,15 @@
+unit_id: "wrk-0435"
+label: "De la Aplicación del Arte a la Industria: La Regeneración de las Manufacturas Artisticas Barcelonenesas en el s. XIX ,"
+label_alt:
+  - value: "De la aplicación del arte a la industria（Vicente Maestre论文）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 676"
+  quote: "Maestre, Vicente, “De la Aplicación del Arte a la Industria: La Regeneración de las Manufacturas Artisticas Barcelonenesas en el s. XIX ,\" in Anna Calvera and Miquel Mallol, eds. Historiar desde la Perifera: Historia e Historias del Diseño/Design History Seen from Abroad: History and Histories of Design. Barcelona: Universitat de Barcelona, 2001"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Maestre, Vicente 的《De la Aplicación del Arte a la Industria…》一条书目，收入 Calvera 与 Mallol 编 Historiar desde la Perifera（Barcelona: Universitat de Barcelona, 2001）。 依据：行 676"
+version: 1
+evidence_status: 二次

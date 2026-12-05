@@ -1,0 +1,15 @@
+unit_id: "wrk-0212"
+label: "History of Industrial Design, Vol. 2"
+label_alt:
+  - value: "工业设计史第二卷：1851—1918，世界大商场"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 276"
+  quote: "History of Industrial Design, Vol. 2: 1851— 1918, The Great Emporium of the World. Milan: Electa, 1990."
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《History of Industrial Design, Vol. 2》，该处原文作：“”。 依据：行 276"
+version: 1
+evidence_status: 二次

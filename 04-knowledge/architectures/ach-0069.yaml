@@ -1,0 +1,27 @@
+unit_id: "ach-0069"
+label: "涡轮机工厂"
+label_alt:
+  - value: "AEG涡轮机厂"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 152"
+  quote: "贝伦斯为德国通用电力公司设计的第一个建筑是展馆和展台。他在1908年所做的第一届德国船舶建筑展会（Schiffbau-Austellung）的展馆看起来像一座经典的小庙宇。帕拉第奥式的六边形外形，其中的一面是经典的山花，另一面是类似与窗口形状呼应的高垂直窗口。然而，奠定贝伦斯工业建筑师声望的设计是其在1909年所设计的涡轮机工厂。在与工程师卡尔·伯恩哈德(Karl Bernhard，1856—1930年）的合作之下，这个建筑由大块石料堆砌在钢结构框架中。这种堆砌是不连贯的，中间夹杂着大的钢框架玻璃窗来构成小的独立车间，这种做法贯彻着劳依里克斯的网格设计理念。"
+  paraphrase: null
+site_ref: "unresolved: 源文未载"
+footprint_area: null
+storey_count: null
+function_primary: "生产"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1909"
+      to: "1909"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1909年设计"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及涡轮机工厂，该处原文作：“然而，奠定贝伦斯工业建筑师声望的设计是其在1909年所设计的涡轮机工厂”。源文称贝伦斯与伯恩哈德合作，以大块石料堆砌于钢结构框架中。 依据：行 152"
+version: 1
+evidence_status: 二次

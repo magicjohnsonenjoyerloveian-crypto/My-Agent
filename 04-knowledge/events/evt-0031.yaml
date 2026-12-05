@@ -1,0 +1,19 @@
+unit_id: "evt-0031"
+label: "加拿大联邦建立"
+label_alt:
+  - value: "加拿大联邦建立（1867语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 18"
+  quote: "代，就已决定支持他们获得完全独立了。1867年，联邦得以确立，它将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来，构成了加拿大自治领地。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "制度变更"
+occurred_at:
+  from: "1867"
+  to: "1867"
+summary: "源文未给专名，本卡 label 取编者概括名「加拿大联邦建立」，该处原文作：“1867年，联邦得以确立，它将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来，构成了加拿大自治领地”。 依据：行 18"
+version: 1
+evidence_status: 二次

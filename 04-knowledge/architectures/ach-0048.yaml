@@ -1,0 +1,30 @@
+unit_id: "ach-0048"
+label: "艾薇拉工作室"
+label_alt:
+  - value: "Atelier Elvira"
+    script: "en"
+    kind: "外文"
+  - value: "埃尔维拉照相馆"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 332"
+  quote: "1862—1927年）在慕尼黑展示了一系列被一些人宣称是“新应用艺术的诞生”的刺绣。在1894年返回慕尼黑之前，奥布里斯特已经在佛罗伦萨经营着一个刺绣工作室。他就像其他艺术家，如法国的埃米尔·盖勒那样孜孜不倦地研究自然，从中获取了对于装饰的理解。被他这种想法所触动的人有奥古斯特·恩代尔（AugustEndell，1871—1925年），他在认识奥布里斯特之后放弃了学术研究而变成一名艺术家。在1897至1898年间，恩代尔为一个慕尼黑摄影师的工作室“艾薇拉工作室”（AtelierElvira）设计的建筑外观和室内设计无疑应被列人宾的“为艺术而艺术”一类里。当时的批评家指责建筑外观上变幻不定的石膏“龙”装饰与支撑它的朴素无华的建筑之间缺乏关联。在它的室内里，有着耀眼灯光和扭曲花卉图案的起伏楼梯与宾对一种冷静的“实用艺术”的呼吁背道而驰。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「慕尼黑」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "商业"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1897"
+      to: "1898"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1897至1898年间设计"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及艾薇拉工作室，该处原文作：“在1897至1898年间，恩代尔为一个慕尼黑摄影师的工作室“艾薇拉工作室”（AtelierElvira）设计的建筑外观和室内设计无疑应被列人宾的“为艺术而艺术”一类里”。源文称恩代尔为慕尼黑摄影师的工作室设计其装饰立面。 依据：行 332"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0098"
+label: "莫里斯商行"
+label_alt:
+  - value: "莫里斯商行（Morris, Marshall, Faulkner & Co.／Morris & Co.）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 84"
+  quote: "公司还有一个刺绣工作室，生产了一连串的垫子套、床罩，既有零售的也有专门委托的。这项工作由莫里斯的女儿梅(May,1862—1938年)负责，除指导了一些用于她家的刺绣设计外，她成为该主题的首席专家。尽管女性在英国手工艺运动中一般还处于次要地位，但梅与其他女性，诸如乔治亚娜·伯恩-琼斯(Georgiana Burne-Jones）以及福克纳的姊妹几个人一起，成为活跃在莫里斯商行精英群体的一部分。虽然她们在工作中所从事的工作在更宽泛的文化范畴里一般被看作是女红。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及莫里斯商行，该处原文作：“urne-Jones）以及福克纳的姊妹几个人一起，成为活跃在莫里斯商行精英群体的一部分”。 依据：行 84"
+version: 1
+evidence_status: 二次

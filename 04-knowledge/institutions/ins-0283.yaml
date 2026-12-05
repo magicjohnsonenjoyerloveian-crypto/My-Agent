@@ -1,0 +1,15 @@
+unit_id: "ins-0283"
+label: "加尔各答艺术工作室"
+label_alt:
+  - value: "加尔各答艺术工作室（1878）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 139"
+  quote: "吉同他的几名学生一起成立了加尔各答艺术工作室。专注于廉价的广泛受欢迎的神话主题绘画作品，工作室的主题表达的是印度教的神和女神。正如世俗画家柯里尔（Currier）和艾夫斯（Ives）的绘画作品在美国一样，这些画作极受公众欢迎。平版印刷因其画面色彩丰富，已替代了木版和金属雕刻，成为流行图像主要的印刷媒介。除绘画外，加尔各答艺术学校还为学校的孩子们制作了装饰有孟加拉语装饰字母的肖像画、书籍插图和临摹书（彩图55）。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及加尔各答艺术工作室，该处原文作：“吉同他的几名学生一起成立了加尔各答艺术工作室”。 依据：行 139"
+version: 1
+evidence_status: 二次

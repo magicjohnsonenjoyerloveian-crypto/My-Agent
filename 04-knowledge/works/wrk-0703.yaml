@@ -1,0 +1,15 @@
+unit_id: "wrk-0703"
+label: "The Imprint"
+label_alt:
+  - value: "The Imprint（1913语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 368"
+  quote: "1875—1951年）设计运用在一本同名杂志上，爱德华·詹斯顿可能已经就设计方面进行了咨询。《印记》(The Imprint）杂志的目的在于通过强调工艺在印刷每个环节的作用来促进印刷行业发展，包括书法和插图。正如一位作家所说：“梅内尔希望提出实践性的私人出版社福音。”虽然这本杂志存在了不到一年，但它确实引起了广泛的讨论，即关于国营印刷与私人印刷的区别，并且使它的一部分读者有了改进。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Imprint》，该处原文作：“《印记》(The Imprint）杂志的目的在于通过强调工艺在印刷每个环节的作用来促进印刷行业发展，包括书法和插图”。 依据：行 368"
+version: 1
+evidence_status: 二次

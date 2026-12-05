@@ -1,0 +1,15 @@
+unit_id: "wrk-0771"
+label: "拉谢巴"
+label_alt:
+  - value: "《拉谢巴》（Lacerba）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 310"
+  quote: "图18.14：乔凡尼帕皮尼和索菲奇，《拉谢巴》，封面，1914年。版权信息： Beinecke Rare Book and Manuscript Library, YaleUniversity"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《拉谢巴》，该处原文作：“《拉谢巴》，封面，1914年”。 依据：行 310"
+version: 1
+evidence_status: 二次

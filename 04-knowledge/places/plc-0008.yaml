@@ -1,0 +1,15 @@
+unit_id: "plc-0008"
+label: "哈拉帕"
+label_alt:
+  - value: "Harappa"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 152"
+  quote: "许多工具和陶器来源于早期的哈拉帕（Harappan）文化，该文化随后沿印度河下游发展出更为发达的城市，即哈拉帕（Harappa）、摩亨佐达罗（Mohenjo-Daro）和昌胡达罗（Chanhu-Daro）。"
+  paraphrase: null
+place_kind: "城"
+summary: "原文列哈拉帕为印度河下游由哈拉帕文化发展出的更为发达的城市之一（另两处为摩亨佐达罗、昌胡达罗）。城市与考古文化不等同。 依据：行 152"
+version: 1
+evidence_status: 二次

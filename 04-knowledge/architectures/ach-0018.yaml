@@ -1,0 +1,27 @@
+unit_id: "ach-0018"
+label: "苏雷曼尼亚（Suleymaniye）清真寺"
+label_alt:
+  - value: "苏雷曼尼亚清真寺"
+    script: "zh"
+    kind: "异写"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 505"
+  quote: "火盆是普通百姓和贵族都要使用的一件金属制品，它是由铜、黄铜或其他金属材质制成的小型火炉。人们使用火盆燃烧煤炭给房屋加热或做饭。虽然火盆是由阿拉伯人最早使用的，但是土耳其人将其改进成了一种重要的加热工具。在奥斯曼帝国时期，伊斯坦布尔的苏雷曼尼亚（Suleymaniye）清真寺周围地区曾是锻造金属的工坊聚集区，那里生产出了高质量的金属制品和火盆，并且传播到了奥斯曼帝国的各个角落。因为其出色的工匠技艺和吸引目光的外观，它们被称为“苏雷曼尼亚火盆”，且造型多种多样。最常见的产品是有四只脚、钟形盖子的圆身低火盆，另外还有六角形或八角形的盆身可供选择。"
+  paraphrase: null
+site_ref: "plc-0038"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及苏雷曼尼亚（Suleymaniye）清真寺，该处原文作：“在奥斯曼帝国时期，伊斯坦布尔的苏雷曼尼亚（Suleymaniye）清真寺周围地区曾是锻造金属的工坊聚集区，那里生产出了高质量的金属制品和火盆，并且传播到了奥斯曼帝国的各个角落”。源文以其周边金属工坊区说明「苏雷曼尼亚火盆」的产地。 依据：行 505"
+version: 1
+evidence_status: 二次

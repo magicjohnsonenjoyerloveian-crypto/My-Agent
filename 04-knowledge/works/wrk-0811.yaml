@@ -1,0 +1,15 @@
+unit_id: "wrk-0811"
+label: "The Dada Painters and Poets: An Anthology, 2nd ed"
+label_alt:
+  - value: "Motherwell, The Dada Painters and Poets"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 491"
+  quote: "Motherwell, Robert, ed. The Dada Painters and Poets: An Anthology, 2nd ed. Cambridge, MA, and London: Belknap Press of the Harvard University Press, 1981(c. 1951)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Motherwell, Robert, ed 的《The Dada Painters and Poets: An Anthology, 2nd ed》一条书目，出版项作“Cambridge, MA, and London: Belknap Press of the Harvard University Press, 1981(c. 1951).”。 依据：行 491"
+version: 1
+evidence_status: 二次

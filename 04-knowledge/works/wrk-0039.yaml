@@ -1,0 +1,11 @@
+unit_id: "wrk-0039"
+label: "A Short History of Africa"
+provenance:
+- citation: "02-sources/full2/full2.md"
+  locator: "行 254"
+  quote: "Oliver, Robert and J. D. Fage. A Short History of Africa. Baltimore: Penguin Books (Penguin African Library), 1962."
+  paraphrase: null
+work_kind: "其他"
+summary: "本章参考文献著录 Oliver, Robert and J. D. Fage 合著《A Short History of Africa》，Baltimore: Penguin Books (Penguin African Library), 1962。候选原标「非洲简史」在源文无逐字形式，按源文逐字改标为英文题名。 依据：行 254"
+version: 1
+evidence_status: 二次

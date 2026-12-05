@@ -1,0 +1,15 @@
+unit_id: "wrk-0946"
+label: "西人制衣图"
+label_alt:
+  - value: "西人制衣图（Foreigner Making Clothes）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 194"
+  quote: "版画还充当了向日本人介绍西方风俗习惯的手段。活跃于横滨地区的木版画家歌川芳虎(Utagawa Yoshikazu，生卒年不详）专门画这类题材的作品。他的《西人制衣图》（ForeignerMaking Clothes）呈现了这样一幅画面：一位西方妇女坐在缝纫机旁，而一位或许是她丈夫的男子带着他们的两个孩子坐在后面。背景中还有另一名女子在熨衣服。艺术史家朱莉娅·米奇·佩卡里克（JuliaMeech-Pekarik）指出：这种版画实则是美国刊物《弗兰克·莱斯利新闻画报》(Frank Leslie's Illustrated Newspaper) 上面两幅插图的拼合。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及西人制衣图，该处原文作：“他的《西人制衣图》（ForeignerMaking Clothes）呈现了这样一幅画面：一位西方妇女坐在缝纫机旁，而一位或许是她丈夫的男子带着他们的两个孩子坐在后面”。 依据：行 194"
+version: 1
+evidence_status: 二次

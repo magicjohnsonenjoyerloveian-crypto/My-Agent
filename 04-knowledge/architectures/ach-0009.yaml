@@ -1,0 +1,27 @@
+unit_id: "ach-0009"
+label: "西安帝陵"
+label_alt:
+  - value: "秦始皇帝陵"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md"
+  locator: "行 19"
+  quote: "中国第一个皇帝秦始皇于公元前221年统一中国，这时中国已经可以熟练地运用大规模的技术生产陶俑。西安帝陵的发现就证明了这个事实，里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01）。负责生产这些陶俑的是具有高度严密组织的官窑。一些印刻在人俑上的名字显示，他们的生产者不是希腊和罗马雕像的创造者那样的雕塑家，而是掌握了如何制造陶瓷模块并将其组合在一起制作陶俑的陶工。每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接。一旦模块的基本形状完成，陶工即用手工添加细节。生产过程不采用装配线，而是小队工人在监工的管理下使用相同的、数量有限的基本部件进行制作。陶俑呈现的各种不同的姿势和状态源于工人的创造性组合方式。例如，两种类型的脚和腿与八种不同的躯干和头部的组合。工人手工添加如眉毛等小细节时，使每个陶俑会略有不同。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「西安」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文未载建造年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及西安帝陵，该处原文作：“西安帝陵的发现就证明了这个事实，里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01）”。源文以该帝陵出土的兵马俑说明秦代陶俑的规模化生产。 依据：行 19"
+version: 1
+evidence_status: 二次

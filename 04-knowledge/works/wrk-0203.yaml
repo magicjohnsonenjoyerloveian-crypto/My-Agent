@@ -1,0 +1,15 @@
+unit_id: "wrk-0203"
+label: "十九世纪工业艺术"
+label_alt:
+  - value: "十九世纪的工业艺术（The Industrial Arts of the Nineteenth Century）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 175"
+  quote: "起初，相比新闻报纸或周刊来说，艺术总监的功能更清晰地定位于大规模发行的插画图书。马修·迪格比·怀亚特(Matthew Digby Wyatt)的《十九世纪工业艺术》(The Industrial Art ofthe Nineteenth Century)是一个典型案例，这是一套两卷的作品集，收录了水晶宫博览会的产品图片。这套书在1851年到1853年被分部出版，每部分都依时发行来维持公众的兴趣。20名艺术家组成的队伍在博览会上绘出展品，以确保图片被按时制作出来。之后，平版印刷工解构图画，将其转印到石质平板上后付印。怀亚特维持着整个生产流程的正常运转，同时也要自己处理绘图印刷和排版的细节问题。最终，《十九世纪工业艺术》成为评估水晶宫博览会展品的一个无价宝库。相比博览会目录所用的木刻雕版，怀亚特使用的彩色雕版在展现产品上更为生动，细节的还原度也更高。此类图书以及期刊的制作规模更大且复杂度更高，这无疑需要艺术总监掌控全程，在下一个世纪的发展中，这一角色成为出版流程中不可或缺的一部分。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《十九世纪工业艺术》，该处原文作：“马修·迪格比·怀亚特(Matthew Digby Wyatt)的《十九世纪工业艺术》(The Industrial Art ofthe Nineteenth Century)是一个典型案例，这是一套两卷的作品集，收录了水晶宫博览会的产品图片”。 依据：行 175"
+version: 1
+evidence_status: 二次

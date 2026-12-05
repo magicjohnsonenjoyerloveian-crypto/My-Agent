@@ -1,0 +1,15 @@
+unit_id: "wrk-0727"
+label: "Poiret"
+label_alt:
+  - value: "Poiret（Palmer White，1973）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 670"
+  quote: "White, Palmer. Poiret. New York: Clarkson N. Potter, 1973."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Poiret》，该处原文作：“”。 依据：行 670"
+version: 1
+evidence_status: 二次

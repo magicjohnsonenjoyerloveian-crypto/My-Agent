@@ -1,0 +1,15 @@
+unit_id: "ins-0083"
+label: "麦森"
+label_alt:
+  - value: "麦森陶瓷工厂（Meissen）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 421"
+  quote: "鉴于英国君主政体对于工业发展采取的不干涉政策，工程师、发明家、制造商和艺术家向设计师的转型都有着相当开放的空间；而法国君主和其朝廷对国家的持续统治，使得为企业发展和中产阶级的崛起提供的支持较少。在路易十五和路易 十六(Louis XV and Louis XVI)统治时期，距凡尔赛不远的塞佛尔（Sèvres）陶瓷工厂是法国产业的支柱之一。1753年，路易十五将其收为己有，这家工厂也成为最后一家皇家制造工厂。它很可能是模仿1710年成立的德国麦森(Meissen）工厂建造而成，最初生产德累斯顿细瓷器（Dresden china)的复制品。麦森瓷器在塞佛尔工厂崛起前垄断了欧洲市场。两家工厂都不得不与自中国进口的产品竞争，而且他们仿制的约书亚·威治伍德新古典主义风格装饰器还要面对“原版”的激烈竞争。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及麦森，该处原文作：“它很可能是模仿1710年成立的德国麦森(Meissen）工厂建造而成，最初生产德累斯顿细瓷器（Dresden china)的复制品”。 依据：行 421"
+version: 1
+evidence_status: 二次

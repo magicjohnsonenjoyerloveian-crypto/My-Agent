@@ -1,0 +1,15 @@
+unit_id: "wrk-0586"
+label: "Australians at Home: A Documentary History of the Australian Domestic Interiors from 1788 to 1914"
+label_alt:
+  - value: "Australians at Home（Terence Lane、Jessie Searle，1990）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 408"
+  quote: "Lane, Terence and Jessie Searle. Australians at Home: A Documentary History of the Australian Domestic Interiors from 1788 to 1914. Introduction by Jessie Searle. Melbourne, Oxford, Auckland, New York: Oxford University Press, 1990."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Lane, Terence and Jessie Searle 的《Australians at Home: A Documentary History of the Australian Domestic Interiors from 1788 to 1914》一条书目，出版项作“Introduction by Jessie Searle. Melbourne, Oxford, Auckland, New York: Oxford University Press, 1990.”。 依据：行 408"
+version: 1
+evidence_status: 二次

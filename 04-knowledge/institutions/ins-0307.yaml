@@ -1,0 +1,15 @@
+unit_id: "ins-0307"
+label: "法西斯党派"
+label_alt:
+  - value: "意大利国家法西斯党"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 330"
+  quote: "与文具相对应，未来主义最激进阶段的结论，发生在1918年第一次世界大战结束后。在这一时期，马里内蒂是意大利的一位参战战士，但他没有把未来主义与特定的政治活动联系起来。在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派，试图使未来主义成为一个更公开的政治运动。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及法西斯党派，该处原文作：“在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派，试图使未来主义成为一个更公开的政治运动”。 依据：行 330"
+version: 1
+evidence_status: 二次

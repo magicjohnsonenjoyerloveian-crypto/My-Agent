@@ -1,0 +1,15 @@
+unit_id: "ins-0122"
+label: "德意志制造联盟"
+label_alt:
+  - value: "德意志制造联盟（Deutscher Werkbund）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 324"
+  quote: "到英国访问的外国人来自于欧洲大陆、美国甚至英属的边远帝国，他们在回国之后推动了艺术与手工艺的理想。这场运动在德国特别有影响，尤其是在经过赫曼·穆特修斯（HermannMuthesius（1861—1927年）的宣传之后。1896年，已经意识到英国成就的普鲁士贸易局（thePrussian Board of Trade)送穆特修斯到英国学习。依托于德国驻伦敦大使馆的他怀抱着学习英国建筑的信念，几年后，他回到德国，写作了大量关于英国建筑和设计的文章，其中的大部分收录在他1904至1905年间的庞大三卷本研究著作《英国的房子》中。在致力于将德国艺术与产业联合起来的“德意志制造联盟”在1907年的建立中，"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及德意志制造联盟，该处原文作：“在致力于将德国艺术与产业联合起来的“德意志制造联盟”在1907年的建立中”。 依据：行 324"
+version: 1
+evidence_status: 二次

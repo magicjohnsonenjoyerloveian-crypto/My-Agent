@@ -1,0 +1,15 @@
+unit_id: "wrk-0822"
+label: "Futurism"
+label_alt:
+  - value: "Tisdall and Bozzolla, Futurism"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 515"
+  quote: "Tisdall, Caroline and Angelo Bozzolla Futurism. New York and Toronto: Oxford University Press, 1978."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Futurism》，该处原文作：“”。 依据：行 515"
+version: 1
+evidence_status: 二次

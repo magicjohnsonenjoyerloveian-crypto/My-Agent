@@ -1,0 +1,15 @@
+unit_id: "wrk-0499"
+label: "The Art That is Life"
+label_alt:
+  - value: "The Art That Is Life（Wendy Kaplan，1987）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 925"
+  quote: "Kaplan, Wendy, \"The Art That is Life\": The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Kaplan, Wendy 的《The Art That is Life》一条书目，出版项作“: The Arts & Crafts Movement in America, 1875—1920. Boston: Little Brown, 1987.”。 依据：行 925"
+version: 1
+evidence_status: 二次

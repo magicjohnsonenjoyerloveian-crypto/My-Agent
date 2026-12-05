@@ -1,0 +1,15 @@
+unit_id: "ins-0154"
+label: "奈舍制椅厂"
+label_alt:
+  - value: "奈舍制椅厂（Nässjö Chair Factory）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 256"
+  quote: "1863年开始首次在瑞典生产出来。被一些人认为是瑞典此类工厂中最古老的哈格夫斯制椅厂(Hagafors Chair Factory)，开始以在英格兰和美国受欢迎的温莎椅为基础生产伯奇伍德纺锤背椅（birchwood spindle-back chair），但它实际上是由后来成为斯堪的纳维亚最大的纺锤背椅生产商奈舍制椅厂(Nässjö Chair Factory)生产的。这些椅子首先出口到挪威和丹麦，在20世纪中叶，奈舍的产品以爱贝克斯椅（IbexChair）为名出口到了英国。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及奈舍制椅厂，该处原文作：“r），但它实际上是由后来成为斯堪的纳维亚最大的纺锤背椅生产商奈舍制椅厂(Nässjö Chair Factory)生产的”。 依据：行 256"
+version: 1
+evidence_status: 二次

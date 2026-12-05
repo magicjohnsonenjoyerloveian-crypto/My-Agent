@@ -1,0 +1,15 @@
+unit_id: "wrk-0271"
+label: "英国之家"
+label_alt:
+  - value: "英国的房子（穆特修斯，1904—1905）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 124"
+  quote: "穆特修斯的思想是1896年至1903年间在他担任德国驻伦敦使馆的建筑专员期间形成的。在英国的那段时间，他向德国传回了英国的建筑、手工艺和设计的常规报告。其目的在于将英国最成功的实践经验与德国现状相结合。回到德国之后，穆特修斯于1904年出版了极具影响力的三册书：《英国之家》(Das Englische Haus)。在这几册书中，他详细地列举并描述了英国的艺术、手工艺、唯美主义文艺思潮、建筑、室内设计和家具设计，同时呈现了一部关于英国1851年“世界博览会”的编年史，包括皮金（Pugin）"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《英国之家》，该处原文作：“《英国之家》(Das Englische Haus)”。 依据：行 124"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0171"
+label: "Greek Font Society"
+label_alt:
+  - value: "希腊字体学会（Greek Font Society）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 427"
+  quote: "Greek Font Society, http://www. greekfontsociety.gr(accessed March 15, 2012)."
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及Greek Font Society，该处原文作：“Greek Font Society, http://www. greekfontsociety.gr(accessed March 15, 2012).”。 依据：行 427"
+version: 1
+evidence_status: 二次

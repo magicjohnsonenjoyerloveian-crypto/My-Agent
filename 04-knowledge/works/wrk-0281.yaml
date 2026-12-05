@@ -1,0 +1,15 @@
+unit_id: "wrk-0281"
+label: "Art, Furniture and Artistic Conservatories"
+label_alt:
+  - value: "艺术、家具与艺术性温室"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 357"
+  quote: "Godwin, E. W. Art, Furniture and Artistic Conservatories. New York and London: Garland Publishing, 1978."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Art, Furniture and Artistic Conservatories》，该处原文作：“”。 依据：行 357"
+version: 1
+evidence_status: 二次

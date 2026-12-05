@@ -1,0 +1,15 @@
+unit_id: "wrk-0187"
+label: "Cosmic Imagery: Key Images in the History of Science"
+label_alt:
+  - value: "宇宙意象（Cosmic Imagery: Key Images in the History of Science）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 620"
+  quote: "Barrow, John D. Cosmic Imagery: Key Images in the History of Science. New York: W. W. Norton, 2008."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Barrow, John D 的《Cosmic Imagery: Key Images in the History of Science》一条书目，出版项作“New York: W. W. Norton, 2008.”。 依据：行 620"
+version: 1
+evidence_status: 二次

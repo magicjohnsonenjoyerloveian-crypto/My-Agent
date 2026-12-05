@@ -1,0 +1,15 @@
+unit_id: "wrk-0804"
+label: "The Delaunays, Apollinaire and Cendrars"
+label_alt:
+  - value: "Cohen, The Delaunays, Apollinaire and Cendrars"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 473"
+  quote: "Cohen, Arthur A. The Delaunays, Apollinaire and Cendrars. New York: The Cooper Union School of Architecture, 1972."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Delaunays, Apollinaire and Cendrars》，该处原文作：“”。 依据：行 473"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0876"
+label: "皮尔斯公司的肥皂"
+label_alt:
+  - value: "皮尔斯泡泡广告（1888）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 242"
+  quote: "图9.10：约翰·埃弗雷特·米莱斯，《皮尔斯公司的肥皂》，海报，1888 年。版权信息：Victoria and Albert Museum， London"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及皮尔斯公司的肥皂，该处原文作：“图9.10：约翰·埃弗雷特·米莱斯，《皮尔斯公司的肥皂》，海报，1888 年”。 依据：行 242"
+version: 1
+evidence_status: 二次

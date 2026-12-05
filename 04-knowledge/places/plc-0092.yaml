@@ -1,0 +1,19 @@
+unit_id: "plc-0092"
+label: "莫斯科"
+label_alt:
+  - value: "莫斯科（Moscow）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 517"
+  quote: "彼得大帝的这一做法促进了文学作品的广泛传播，而相比宗教书籍，这些作品更关注大众世俗生活。由于不满足于单纯的语言改革，彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸《新闻》（Vedomosti）。这份报纸由1533年成立的国立莫斯科印刷厂（Moscow PrintYard）印制出版。1721年东正教最高教务委员会（Most Holy Synod）接管之前．该厂出版了上百本各种类型的图书。"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 515"
+  quote: "直到1725年去世时彼得大帝也没能建成瓷器厂，但他确实对绘画和出版很感兴趣，并在这一领域有相当建树。1491年，第一本斯拉夫文活字印刷的图书在克拉科夫（Cracow）由一位波兰印刷商印制，其字模由德国雕刻家制作。不幸的是，由于天主教牧师的反对，这本书并未在俄罗斯成功发行。1517年至1519年间，第一本斯拉夫文字的《圣经》在布拉格（Prague）交付印刷；1564年，第一本斯拉夫文书籍《使徒行传》(Acts and Epistles of the Apostles)在莫斯科交付印刷。1700年，彼得大帝引入一种简化的“国民字母表”替代古教会斯拉夫语的早期宗教文字，同时他还下令除宗教读物外的所有书籍都必须用此方式进行印刷。"
+  paraphrase: null
+place_kind: "城"
+summary: "源文述及莫斯科，该处原文作：“这份报纸由1533年成立的国立莫斯科印刷厂（Moscow PrintYard）印制出版”。 另见行 515。 依据：行 517"
+version: 1
+evidence_status: 二次

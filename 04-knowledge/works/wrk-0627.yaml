@@ -1,0 +1,15 @@
+unit_id: "wrk-0627"
+label: "南京条约"
+label_alt:
+  - value: "南京条约（1842）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 234"
+  quote: "19世纪初期，英国商人的活动范围仅限于广州，20年代和30年代，他们在那里进口鸦片，并销往中国各地。这一行为引发了1840年至1842年之间的鸦片战争，并导致《南京条约》（1842年）的签订。条约的两个主要条款是香港成为英国殖民地以及中国设立五个“通商口岸”上海、宁波、福州、厦门以及广州。它们将开放对外贸易。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《南京条约》，该处原文作：“并导致《南京条约》（1842年）的签订”。 依据：行 234"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0979"
+label: "城市"
+label_alt:
+  - value: "《城市》（The City）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 72"
+  quote: "杂志插图和海报设计的过渡。莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧。追随格里斯的风格，莱热采用丰富的色彩描绘城市生活，他在画的最前面画了一根电线杆，电网的几段，参照海报的构图，公寓楼的一部分和两个看不清脸的人在向前走。这幅图布局规整，也简述了城市的生活感受。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及城市，该处原文作：“莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧”。 依据：行 72"
+version: 1
+evidence_status: 二次

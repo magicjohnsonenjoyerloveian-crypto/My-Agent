@@ -1,0 +1,12 @@
+unit_id: "trm-0060"
+label: "饕餮"
+provenance:
+- citation: full2/full2.md
+  locator: "行 188"
+  quote: "虽然“饕餮”一词可能是用来描述商朝时期的兽面形象，但它也有可能是在较晚年代才被设计出来的。"
+  paraphrase: null
+definition: "原文将其与商朝礼器上的兽面形象相联系，并指出该词可能是较晚年代才被设计出来的；称谓年代保留两说，不写成定论。label 采用源文逐字形式「饕餮」。 依据：行 188"
+term_kind: "概念"
+version: 1
+evidence_status: 二次
+

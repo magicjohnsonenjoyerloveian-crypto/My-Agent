@@ -1,0 +1,1068 @@
+=== RC-5  100 项（cand-wdhi-4303 … cand-wdhi-3894） ===
+裁决口径：A 关联既有卡(applied_attach) / B 真重复(duplicate_skipped) / C 新卡(applied_new) / D 来源线索(applied_lead) / E 暂缓(deferred)
+
+------------------------------------------------------------------------------
+[1] cand-wdhi-4303  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 意大利历史书写与印刷字体复兴
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L402-L421
+  statement: Raffaello Bertieri及Il Risorgimento Grafico、Umanistico／Sinibaldi与Antonio Sinibaldi、Ruano与Ferdinando Ruano的关系见本章。
+  UNC     : Ruano归属原文即未证实；字体与人物同名不等同实体，保留待核。 / 409接415跨图17.23，415末另缺文；图17.23只有OCR；Ruano原文资料未证实保持，printing firms非打印机公司。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。Ruano归属原文即未证实；字体与人物同名不等同实体，保留待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[2] cand-wdhi-4306  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 北欧电气产品与企业发展
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L422-L436
+  statement: 复用Ericsson2799／2800；记录Fisker & Nielsen的Nilfisk1910吸尘器、Gustaf Dalén／AGA及Axel Wenner-Gren／Lux1。
+  UNC     : AGA炉具属后续阶段；1912 Lux与后来Electrolux名称分开，企业经营者不自动等同发明者。 / 429接434；图17.24是金属餐具，橡木疑Acorn样式名误作材质；Koppel1917出生不可能詹森1935前成熟合作；Ericsson建厂年及第2章交叉指向待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。AGA炉具属后续阶段；1912 Lux与后来Electrolux名称分开，企业经营者不自动等同发明者。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[3] cand-wdhi-4308  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 荷兰工艺组织与俄国工业化
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L437-L446
+  statement: 荷兰1904 Nederlandsche Vereeniging voor Ambachts- en Nijverheidskunst及1914 Driebond计划，与俄国Witte、Putilov军工及乡村工艺并置。
+  UNC     : 计划不等于已经成立；Witte1880年代财长日期待核，Putilov与Krupp合同不直接证明子公司关系；Abramtsevo3054、Talashkino3055复用。 / 1904协会、三联盟计划和实际成立分开；444维特1880年代财长日期待核，农耕与工业并存不等于无设计。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。计划不等于已经成立；Witte1880年代财长日期待核，Putilov与Krupp合同不直接证明子公司关系；Abramtsevo3054、Talashkino3055复用。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0255.yaml  label=Workmanship  loc=['行 212']
+  B 账本 applied 同名 1:
+       cand-wdhi-2366  label=工艺（Workmanship，Heal小册子）  unit=publication  target=04-knowledge/works/wrk-0255.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[4] cand-wdhi-4314  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 计时器、制表企业与数据卡的不同用途
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L467-L475
+  statement: Willard Bundy的1888钥匙计时器、Alexander Dey及Dey Time Register、ITR、Computing Scale和Tabulating Machine进入1911 CTR的企业史线索。
+  UNC     : 1915加拿大名称不等同1924总公司更名；计时卡不直接等于穿孔制表卡；Hollerith1881与人口普查阶段待核。 / 470把1915加拿大名称与1924总公司更名混合，1881卡片及十年压一年待核；计时卡与穿孔数据卡不得混同，图17.26对应后文。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。1915加拿大名称不等同1924总公司更名；计时卡不直接等于穿孔制表卡；Hollerith1881与人口普查阶段待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[5] cand-wdhi-4323  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 自动售货和自动餐馆的劳动组织
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L487-L495
+  statement: 来源列伦敦明信片售货、Thomas Adams口香糖机及1902 Philadelphia的Horn & Hardart餐馆，图17.28为1936纽约场景。
+  UNC     : 1888纽约地铁称谓与Quisisana1990时序可疑；前台自助不等于厨房无人；晚期图像不替代开业证据。 / 图17.27右下可见1918而图注1917需区分版权/拍摄年；495 Quisisana1990明显时序冲突，1888纽约地铁称谓待核；无人餐馆仍有厨师，非全无人生产。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。1888纽约地铁称谓与Quisisana1990时序可疑；前台自助不等于厨房无人；晚期图像不替代开业证据。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[6] cand-wdhi-4334  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 美国广告的标准化与品牌人物
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L508-L521
+  statement: 24张纸海报标准、Burr E. Griffin的Fisk Time to Retire、Outcault的Yellow Kid／Buster Brown、N. W. Ayer3474的Morton Salt女孩、Argo、Hazleton与Diamond Mills图像及Smith Brothers／Kellogg包装。
+  UNC     : 盐船疑容器误识，pours非水量增加；Cough Drops为喉糖非药水；种族刻板形象作为历史广告分析，不认可其群体描述；各第一未核。 / 515广告心理学1910与748的1908不同；519盐船图像描述可疑、种族符号不认可；521 Cough Drops不是药水，首家包装销售及易拉罐措辞过宽。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。盐船疑容器误识，pours非水量增加；Cough Drops为喉糖非药水；种族刻板形象作为历史广告分析，不认可其群体描述；各第一未核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[7] cand-wdhi-4340  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : 美国大众杂志与职业插画网络
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L522-L527
+  statement: Coles Phillips、Howard Chandler Christy、James Montgomery Flagg、Franklin Booth及Smith为Collier's、Ladies' Home Journal、Life、Saturday Evening Post等提供封面与内页。
+  UNC     : 背景人物与刊物保留定位，不把全部列举当同一刊同时任职；Life须区分后来同名刊。 / 525强烈女权一面可能漏否定，不据此定政治身份；527 Jessie Smith起始1918待核；品牌人物不同于作者真实身份。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。背景人物与刊物保留定位，不把全部列举当同一刊同时任职；Life须区分后来同名刊。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[8] cand-wdhi-4348  evidence/none  km=undetermined  unit=none  decision=pending
+  label   : ATF字族、手写字形与机械排字竞争
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L552-L572
+  statement: Joseph Phinney、Bradley3490及American Chap-Book3493、1903 Alternate Gothic、1908 News Gothic和Sol Hess在Lanston Monotype的活动构成背景。
+  UNC     : Hess1886生年可疑；Monotype与Linotype不是同一种系统；正文简体极简体可能字宽分类误译。 / 553接566；图17.30中文字体是模仿汉字笔意的拉丁展示体不是汉字字库；555—564 OCR无原图，Hess生年及Monotype/Linotype关系待核，AIGA最初广泛会员不等于纯设计师协会。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。Hess1886生年可疑；Monotype与Linotype不是同一种系统；正文简体极简体可能字宽分类误译。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[9] cand-wdhi-4822  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 65
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/persons/per-0002.yaml ; 04-knowledge/persons/per-0001.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[10] cand-wdhi-4823  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 121
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0031.yaml ; 04-knowledge/persons/per-0003.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[11] cand-wdhi-4824  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 58
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0028.yaml ; 04-knowledge/persons/per-0004.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[12] cand-wdhi-4825  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 58
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0033.yaml ; 04-knowledge/persons/per-0004.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[13] cand-wdhi-4826  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 58
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0028.yaml ; 04-knowledge/persons/per-0006.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[14] cand-wdhi-4827  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 37
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0001.yaml ; 04-knowledge/persons/per-0009.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[15] cand-wdhi-4828  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 97
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0032.yaml ; 04-knowledge/terms/trm-0004.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[16] cand-wdhi-4829  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 80
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0005.yaml ; 04-knowledge/terms/trm-0017.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[17] cand-wdhi-4830  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 54
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0003.yaml ; 04-knowledge/terms/trm-0029.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[18] cand-wdhi-4831  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 58
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0028.yaml ; 04-knowledge/terms/trm-0033.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[19] cand-wdhi-4832  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 146
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0022.yaml ; 04-knowledge/terms/trm-0021.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[20] cand-wdhi-4833  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 109
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0024.yaml ; 04-knowledge/terms/trm-0023.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[21] cand-wdhi-4834  relation/none  km=existing_target  unit=none  decision=approved
+  label   : (无)
+  locator : 行 109
+  旧km.notes: 端点均为既有卡；关系本身未登记正式 relations。
+  target_refs: 04-knowledge/terms/trm-0023.yaml ; 04-knowledge/terms/trm-0020.yaml
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[22] cand-wdhi-4707  unit/institution  km=existing_target  unit=institution  decision=pending
+  label   : 维克斯父子公司
+  locator : 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md:L12-L21
+  summary : 1896年收购生产马克沁机枪的公司，改进机枪并于1912年被英国军队采用为标准机枪。
+  UNC     : 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；21法国弃施耐德改用Mark V等断言待核。仅保留历史描述。
+  旧km.notes: 检索既有4405项候选标签与正式库49份yaml（含隔离1），命中既有候选cand-wdhi-2661；作为证据补证，不重复建卡。
+  target_refs: cand-wdhi-2661 [state=applied target=04-knowledge/institutions/ins-0133.yaml] ; ledger.target_ref=cand-wdhi-2661
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[23] cand-wdhi-4711  unit/institution  km=existing_target  unit=institution  decision=pending
+  label   : 克虏伯公司
+  locator : 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md:L12-L21
+  summary : 德国大炮生产商，成为全球最大军备供应国。
+  UNC     : 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；21法国弃施耐德改用Mark V等断言待核。仅保留历史描述。
+  旧km.notes: 检索既有4405项候选标签与正式库49份yaml（含隔离1），命中既有候选cand-wdhi-2657；作为证据补证，不重复建卡。
+  target_refs: cand-wdhi-2657 [state=applied target=04-knowledge/institutions/ins-0132.yaml] ; ledger.target_ref=cand-wdhi-2657
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [3] 04-knowledge/institutions/ins-0132.yaml  label=克虏伯公司  loc=['行 36']
+  B 账本 applied 同名 1:
+       cand-wdhi-2657  label=克虏伯公司（Krupp）  unit=institution  target=04-knowledge/institutions/ins-0132.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[24] cand-wdhi-4708  unit/term  km=existing_target  unit=term  decision=pending
+  label   : 马克沁机枪
+  locator : 02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md:L12-L21
+  summary : 19世纪广泛使用的机枪，经维克斯减轻重量并改用高强度合金组件。
+  UNC     : 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；21法国弃施耐德改用Mark V等断言待核。仅保留历史描述。
+  旧km.notes: 检索既有4405项候选标签与正式库49份yaml（含隔离1），命中既有候选cand-wdhi-4116；作为证据补证，不重复建卡。
+  target_refs: cand-wdhi-4116 [state=applied target=04-knowledge/terms/trm-0524.yaml] ; ledger.target_ref=cand-wdhi-4116
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [3] 04-knowledge/terms/trm-0524.yaml  label=马克沁机枪  loc=['行 156']
+  B 账本 applied 同名 1:
+       cand-wdhi-4116  label=马克沁机枪（历史设计）  unit=term  target=04-knowledge/terms/trm-0524.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[25] cand-wdhi-3359  unit/institution  km=potential_duplicate  unit=institution  decision=pending
+  label   : 贝尔电话公司（Bell Telephone Company，1877）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L342-L347
+  summary : 本章述电话设备、线路、租售与计费的综合经营。
+  UNC     : 对照cand-wdhi-2803美国贝尔电话公司；不同阶段经营体及后继企业不自动合并。 / 345电报码传信不等于传输原声，347过渡表述需谨慎；电话首创和专利未核；光电话、探测装置、呼吸设备仅历史项目。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。对照cand-wdhi-2803美国贝尔电话公司；不同阶段经营体及后继企业不自动合并。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[26] cand-wdhi-4138  unit/procedure  km=potential_duplicate  unit=procedure  decision=pending
+  label   : 蜡染工艺（爪哇语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L206-L213
+  summary : 本章列染布多次浸染及宫廷工艺背景。
+  UNC     : 213句末缺失，保留不完整，未补防染材料和完整工序。前章2957已提蜡染，本条补本章工艺语境。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅可能公共/集体住宅译法。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。213句末缺失，保留不完整，未补防染材料和完整工序。前章2957已提蜡染，本条补本章工艺语境。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0255.yaml  label=Workmanship  loc=['行 212']
+  B 账本 applied 同名 1:
+       cand-wdhi-2366  label=工艺（Workmanship，Heal小册子）  unit=publication  target=04-knowledge/works/wrk-0255.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[27] cand-wdhi-0084  unit/publication  km=potential_duplicate  unit=publication  decision=pending
+  label   : 设计论述
+  locator : 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L19-L20
+  summary : 原文称Design Discourse是马格林1989年编辑的《设计问题》文献合集。
+  UNC     : 可能与前批《设计问题：历史·理论·批评》存在译本关系，未核完整书目，不直接另建正式卡。
+  旧km.notes: 已检索正式KU、隔离项、类型与领域索引及本包65个既有候选；quality无正式claim/relation登记。可能与前批《设计问题：历史·理论·批评》存在译本关系，未核完整书目，不直接另建正式卡。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[28] cand-wdhi-4396  unit/publication  km=potential_duplicate  unit=publication  decision=pending
+  label   : 200 Years of American Advertising Art（Clarence Hornung）
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L573-L596
+  summary : 书目列George Braziller，1976。
+  UNC     : 与旧3531的200 Years of American Graphic Art题名及作者责任不同，疑同书误引，保留未定而不宣告新书。 / 578接580，592末厄恩斯缺文可对762仅作书目线索；582把两作者各自波烈书混为合著，584编辑误作有限公司，588/594传记误作自传，590 Pulos主副题误拆。 / 716接718、738接740；748与515日期冲突不擅改，752重印年与原出版1911区分；所有书目未独立核查。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。与旧3531的200 Years of American Graphic Art题名及作者责任不同，疑同书误引，保留未定而不宣告新书。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[29] cand-wdhi-0456  unit/term  km=potential_duplicate  unit=term  decision=pending
+  label   : X型折叠椅（希腊）
+  locator : 02-sources/full3/full3.md:L35-L46
+  summary : 原文称其形制简单、轻便，并转引奴隶为主人携带的用途。
+  UNC     : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 与已有埃及折椅trm-0018可能为同一器类的地域例证；不直接新建卡。
+  旧km.notes: 已核正式KU、历史full3账本、权威索引及本包434项候选；历史full3仅非洲范围记录，并未建本章其余对象。只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 与已有埃及折椅trm-0018可能为同一器类的地域例证；不直接新建卡。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[30] cand-wdhi-4137  unit/term  km=potential_duplicate  unit=term  decision=pending
+  label   : wayang皮影（来源扬戏）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L206-L213
+  summary : 本章列剧场用皮制偶影与工匠技能。
+  UNC     : 原词对应待核，不泛化所有wayang类型为皮影。前章2957已在证据中提及wayang，本条为待核类型候选，不覆盖旧证据。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅可能公共/集体住宅译法。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。原词对应待核，不泛化所有wayang类型为皮影。前章2957已在证据中提及wayang，本条为待核类型候选，不覆盖旧证据。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[31] cand-wdhi-0818  unit/architecture  km=undetermined  unit=architecture  decision=pending
+  label   : 沙那阿育王石柱遗迹（图5.07）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L133-L144
+  summary : 图注称位于瓦拉纳西附近，刻有婆罗米文。
+  UNC     : 沙那地名、具体柱址及建筑边界未核，不补定位。
+  旧km.notes: 已检索正式KU、quality及权威索引，并核对本包769项候选的相关姓名、文字和书目。沙那地名、具体柱址及建筑边界未核，不补定位。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/persons/per-0169.yaml  label=阿育  loc=['行 138']
+  B 账本 applied 同名 1:
+       cand-wdhi-0812  label=阿育王（Ashoka）  unit=person  target=04-knowledge/persons/per-0169.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[32] cand-wdhi-0940  unit/architecture  km=undetermined  unit=architecture  decision=pending
+  label   : 领主宫小教堂
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L51-L64
+  summary : 原文作为铜质灯台委托的安装语境。
+  UNC     : 具体教堂名称与建筑层级未定，不推定整座宫殿等于本对象。
+  旧km.notes: 已检索正式KU、quality及索引，核对本包913项候选相关人名、机构、作品和术语；未把背景提及当同对象正式卡。具体教堂名称与建筑层级未定，不推定整座宫殿等于本对象。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[33] cand-wdhi-2354  unit/architecture  km=undetermined  unit=architecture  decision=pending
+  label   : 达姆施塔特公爵府（Ducal Palace）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L187-L202
+  summary : 本章1897年委托背景中的建筑，行会参与家具、灯具和金工。
+  UNC     : 未指定具体宫殿名，不凭常识补全；不把所有建筑归行会。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。未指定具体宫殿名，不凭常识补全；不把所有建筑归行会。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[34] cand-wdhi-4074  unit/architecture  km=undetermined  unit=architecture  decision=pending
+  label   : 瓜廖尔大门（1886伦敦展陈）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L84-L92
+  summary : 本章列石刻门由印度运输，成为展会宫殿展区入口。
+  UNC     : 原件、复制与混合设计关系待核，不声称古迹原门搬迁。 / 85接90版权后；Keith融合教义疑建筑风格译法，2000工匠未核；真人匠人与模型商人不同，报纸赞语为殖民视角。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。原件、复制与混合设计关系待核，不声称古迹原门搬迁。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[35] cand-wdhi-4133  unit/architecture  km=undetermined  unit=architecture  decision=pending
+  label   : 米南加保公共住宅（来源类别）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L206-L213
+  summary : 本章将苏门答腊群体住宅作为设计实例。
+  UNC     : 公共或集体住宅译义未定，不把类别当单栋有地址建筑。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅可能公共/集体住宅译法。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。公共或集体住宅译义未定，不把类别当单栋有地址建筑。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[36] cand-wdhi-1277  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : 苏莱曼大帝传记史书末卷（1558）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L539-L544
+  summary : 原文称五卷王朝史最后一卷，描绘苏莱曼生平。
+  UNC     : 手稿题名、作者和画师未定，不因邻段而归给Nakkas Osman。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1274项候选相关姓名和书目；同姓、研究对象和编译者不合并。手稿题名、作者和画师未定，不因邻段而归给Nakkas Osman。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/persons/per-0286.yaml  label=苏莱曼大帝  loc=['行 484', '行 486']
+  B 账本 applied 同名 1:
+       cand-wdhi-1223  label=苏莱曼大帝（Suleiman）  unit=person  target=04-knowledge/persons/per-0286.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[37] cand-wdhi-1281  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : 印刷的效用（The Utility of Printing，请愿文本）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L545-L552
+  summary : 原文描述呈苏丹请愿书中的论文。
+  UNC     : 先按请愿文本记录，是否另行出版及版本待核。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1274项候选相关姓名和书目；同姓、研究对象和编译者不合并。先按请愿文本记录，是否另行出版及版本待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[38] cand-wdhi-1866  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : 丹豪瑟家具设计图稿群（来源所称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L471-L480
+  summary : 479行以现存2500余张图稿说明设计的多样性。
+  UNC     : 为描述性集合候选，非已核档案馆藏名称；收藏地点、数量及每张归属待核。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1861项候选相关人物、家具、字体和机构。为描述性集合候选，非已核档案馆藏名称；收藏地点、数量及每张归属待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0032.yaml  label=家具  loc=['行 43', '行 45']
+  B 账本 applied 同名 1:
+       cand-wdhi-0163  label=家具（爱德华·卢西·史密斯）  unit=publication  target=04-knowledge/works/wrk-0032.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[39] cand-wdhi-3572  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : Hull-House and the Chicago Arts and Crafts Movement（Sherry Marlette Richmond，1993硕士论文）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L926-L1011
+  summary : 本章列Illinois Chicago艺术史系MA论文。
+  UNC     : 未确认正式出版，暂按学位论文档案候选；Hull-House不译作船体房屋。 / 931接933、991接993；939与941复合题名不要拆书，1007与851所拆两标题为同一论文；不将书目条目当独立已核证据。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。未确认正式出版，暂按学位论文档案候选；Hull-House不译作船体房屋。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0546.yaml  label=Arts and Crafts  loc=['行 170']
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[40] cand-wdhi-3829  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : The Discipline Without a Name（Simon Jackson，1998博士论文）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L431-L472
+  summary : 本章列Monash University博士论文，副题A History of Industrial Design in Australia。
+  UNC     : 未确认正式出版，暂按archive候选，未读取论文。 / 454接456；464/466虽在论文标题下，实为展览资料线索，按载体后续判型；未将列出的文献当作已阅读全文。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。未确认正式出版，暂按archive候选，未读取论文。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[41] cand-wdhi-3830  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : Confronting Design（Christopher Thompson，2003硕士论文）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L431-L472
+  summary : 本章列Auckland University of Technology论文，副题Case Studies in the Design of Ceramics in New Zealand。
+  UNC     : 与Hamish Thompson海报书及前章Thomson职业史不同，未读取论文。 / 454接456；464/466虽在论文标题下，实为展览资料线索，按载体后续判型；未将列出的文献当作已阅读全文。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。与Hamish Thompson海报书及前章Thomson职业史不同，未读取论文。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[42] cand-wdhi-4030  unit/archive  km=undetermined  unit=archive  decision=pending
+  label   : Cinco Decadas de Litografia Comercial no Recife（Edna Lucia Oliveira da Cunha Lima，1998硕士论文）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L413-L468
+  summary : 副题Por Uma Historia das Marcas de Cigarros Registradas em Pernambuco, 1875—1924，里约天主教大学艺术系。
+  UNC     : 正式出版情况未确认，暂按archive候选；未读论文。 / 418接420、438接440、454接456；424的1884出版包含1914研究范围可疑；430/432作者承前，468链接残缺不声称已访问。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。正式出版情况未确认，暂按archive候选；未读论文。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[43] cand-wdhi-2484  unit/event  km=undetermined  unit=event  decision=pending
+  label   : 洛杉矶工艺美术运动展览（2004）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L329-L338
+  summary : 综述提及Kaplan在洛杉矶艺术博物馆策划的展览。
+  UNC     : 具体展名、展期与场馆全称未由正文完整给出。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。具体展名、展期与场馆全称未由正文完整给出。
+  A 全库卡命中 4（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0546.yaml  label=Arts and Crafts  loc=['行 170']
+       [2] 04-knowledge/works/wrk-0255.yaml  label=Workmanship  loc=['行 212']
+       [2] 04-knowledge/terms/trm-0064.yaml  label=工艺美术运动  loc=['行 69']
+       [2] 04-knowledge/terms/trm-0511.yaml  label=美术  loc=['行 174']
+  B 账本 applied 同名 3:
+       cand-wdhi-0097  label=工艺美术运动  unit=term  target=04-knowledge/terms/trm-0064.yaml
+       cand-wdhi-2366  label=工艺（Workmanship，Heal小册子）  unit=publication  target=04-knowledge/works/wrk-0255.yaml
+       cand-wdhi-3674  label=工艺美术（Arts and Crafts，墨尔本1895—1898）  unit=publication  target=04-knowledge/works/wrk-0546.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[44] cand-wdhi-3090  unit/event  km=undetermined  unit=event  decision=pending
+  label   : 1893年第二届奥斯曼国家展览计划
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L505-L508
+  summary : 本章叙述达龙科为拟议展览工作的背景。
+  UNC     : 计划未举办，不以event候选声称已举行。 / Stile Floreale被当意大利人名，实际文内此前作为风格，不能建人卡；国家展明确未举行；低级运用译词不能等同质量差。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。计划未举办，不以event候选声称已举行。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/persons/per-0633.yaml  label=奥斯曼  loc=['行 21']
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[45] cand-wdhi-0093  unit/institution  km=undetermined  unit=institution  decision=approved
+  label   : 肯辛顿博物馆
+  locator : 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L61-L62
+  summary : 原文称科尔创立该馆，搜集和展示各时期优良产品样品以改善设计实践。
+  UNC     : 馆名可能为简称；需与后续章节名称对齐，不直接推定现名。
+  旧km.notes: 已检索正式KU、隔离项、类型与领域索引及本包65个既有候选；quality无正式claim/relation登记。馆名可能为简称；需与后续章节名称对齐，不直接推定现名。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0224.yaml  label=The South Kensington Museum: The Building of the House of Henry Cole  loc=['行 316']
+       [2] 04-knowledge/works/wrk-0883.yaml  label=南肯辛顿博物馆绿色餐厅室内设计  loc=['行 58']
+  B 账本 applied 同名 2:
+       cand-wdhi-2201  label=南肯辛顿博物馆：亨利·科尔之家的建造  unit=publication  target=04-knowledge/works/wrk-0224.yaml
+       cand-wdhi-2248  label=南肯辛顿博物馆绿色餐厅室内设计  unit=work  target=04-knowledge/works/wrk-0883.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[46] cand-wdhi-0648  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 赫拉特书法与细密画学派
+  locator : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L141-L153
+  summary : 原文以地区艺术传统讨论该学派。
+  UNC     : 学派是否构成有组织机构未定，不强写组织性质。
+  旧km.notes: 已检索正式KU、quality及索引，并核对本包614项候选的相关姓名、术语和书目；未发现同对象正式卡。学派是否构成有组织机构未定，不强写组织性质。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/places/plc-0040.yaml  label=赫拉特  loc=['行 146']
+  B 账本 applied 同名 1:
+       cand-wdhi-0647  label=赫拉特（Herat）  unit=place  target=04-knowledge/places/plc-0040.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[47] cand-wdhi-0941  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 蒙特斯卡拉里瓦朗布罗萨修道院
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L51-L64
+  summary : 原文述韦罗基奥为其铸铜钟。
+  UNC     : 修会、修道院和地名组合含混，具体机构身份待核。
+  旧km.notes: 已检索正式KU、quality及索引，核对本包913项候选相关人名、机构、作品和术语；未把背景提及当同对象正式卡。修会、修道院和地名组合含混，具体机构身份待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[48] cand-wdhi-0945  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 佛罗伦萨画师行会
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L65-L74
+  summary : 原文称达·芬奇于1472年加入。
+  UNC     : 组织正式名称与对应行会未核。
+  旧km.notes: 已检索正式KU、quality及索引，核对本包913项候选相关人名、机构、作品和术语；未把背景提及当同对象正式卡。组织正式名称与对应行会未核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/places/plc-0041.yaml  label=佛罗伦萨  loc=['行 167']
+  B 账本 applied 同名 1:
+       cand-wdhi-0659  label=佛罗伦萨  unit=place  target=04-knowledge/places/plc-0041.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[49] cand-wdhi-0988  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 圣安东尼制镜工厂
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L121-L130
+  summary : 原文称1665年在巴黎市郊建立。
+  UNC     : 正式名称、法人沿革及1688玻璃工艺叙述待核。
+  旧km.notes: 已检索正式KU、quality和索引并核对本包967项候选的相关对象。正式名称、法人沿革及1688玻璃工艺叙述待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[50] cand-wdhi-1041  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 福斯特与舍弗印刷合伙业务
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L183-L192
+  summary : 原文述1455年后合伙出版。
+  UNC     : 正式名称、创设日期和最早公司说法待核。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包1011项候选相关姓名、机构、书目与术语。正式名称、创设日期和最早公司说法待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[51] cand-wdhi-1064  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 克伯格印刷出版企业
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L193-L204
+  summary : 原文述纽伦堡生产及多工种分工。
+  UNC     : 24家出版社可能是设备或机构数量误译，规模不写定。
+  旧km.notes: 已检索正式KU、quality及索引，并核对本包1056项候选相关名称；相同经典文本不等同同一版本。24家出版社可能是设备或机构数量误译，规模不写定。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[52] cand-wdhi-1074  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 克拉纳赫维滕堡工坊
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L205-L210
+  summary : 原文述家庭成员与助手参与多类委托。
+  UNC     : 工坊与后来管理的印刷社是否同一机构未定，不强合并。
+  旧km.notes: 已检索正式KU、quality及索引，并核对本包1056项候选相关名称；相同经典文本不等同同一版本。工坊与后来管理的印刷社是否同一机构未定，不强合并。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[53] cand-wdhi-1098  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 苏比亚克本笃会修道院（原文Benedictine）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L289-L298
+  summary : 原文述接待德国印刷匠及1465年起印书。
+  UNC     : 本笃会已为候选0555；此处具体修院名称未明，不自动等同整个修会。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1096项候选相关名字、字体和书目。本笃会已为候选0555；此处具体修院名称未明，不自动等同整个修会。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/institutions/ins-0025.yaml  label=本笃会  loc=['行 17']
+       [2] 04-knowledge/places/plc-0066.yaml  label=苏比亚克  loc=['行 291']
+  B 账本 applied 同名 2:
+       cand-wdhi-0555  label=本笃会  unit=institution  target=04-knowledge/institutions/ins-0025.yaml
+       cand-wdhi-1097  label=苏比亚克（Subiaco）  unit=place  target=04-knowledge/places/plc-0066.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[54] cand-wdhi-1179  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 卢瑟铸字厂（法兰克福）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L439-L448
+  summary : 原文作为印刷商采购字模的来源。
+  UNC     : 具体机构正式名未核，不与马丁·路德人物混同。
+  旧km.notes: 已检索正式KU、quality及索引，核对本包1139项候选相关人物、机构和字体。具体机构正式名未核，不与马丁·路德人物混同。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[55] cand-wdhi-1300  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 黎巴嫩山阿拉伯语印刷所（原文1704）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L553-L564
+  summary : 原文称希腊东正教主教设立，1706—1711约九种书。
+  UNC     : 具体机构、地点和日期待核；梅蒂奇解散不久的时间关系异常。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1274项候选相关姓名和书目；同姓、研究对象和编译者不合并。具体机构、地点和日期待核；梅蒂奇解散不久的时间关系异常。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[56] cand-wdhi-1472  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 果阿印刷厂（来源称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L295-L302
+  summary : 来源把果阿印刷厂描述为葡萄牙人传播宗教读物的早期印刷机构，并提到1556年宣传册。
+  UNC     : 与0968果阿地点不同；机构正式名称、首创地位和成立年仍待核。
+  旧km.notes: 已检索正式KU、quality、运行索引及领域索引，核对本包1449项候选相关名称。与0968果阿地点不同；机构正式名称、首创地位和成立年仍待核。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+       [2] 04-knowledge/places/plc-0064.yaml  label=果阿  loc=['行 93']
+  B 账本 applied 同名 2:
+       cand-wdhi-0968  label=果阿（Goa）  unit=place  target=04-knowledge/places/plc-0064.yaml
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[57] cand-wdhi-1534  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 日本耶稣会印刷机构（本段所指）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  summary : 来源介绍为传教士及学生印制日语、罗马字日语及语言工具书的耶稣会印刷活动。
+  UNC     : 与1383耶稣会宗教团体区分；机构正式名称、迁址及存续时间未定。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。与1383耶稣会宗教团体区分；机构正式名称、迁址及存续时间未定。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+       [2] 04-knowledge/institutions/ins-0035.yaml  label=耶稣会  loc=['行 95']
+  B 账本 applied 同名 2:
+       cand-wdhi-1383  label=耶稣会  unit=institution  target=04-knowledge/institutions/ins-0035.yaml
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[58] cand-wdhi-1561  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 朝鲜印刷处（Printing Office，来源称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L395-L402
+  summary : 来源称国王于1392年设印刷处制作活字和印书。
+  UNC     : 正式机构名及成立年代待核，不补王名或将不同机构合并。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。正式机构名及成立年代待核，不补王名或将不同机构合并。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[59] cand-wdhi-1631  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 史蒂芬孙与合伙人公司（Stephenson and Company，来源称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L29-L36
+  summary : 来源记1823年在皮斯资助下成立制造机车的公司，并提到纽卡斯尔生产。
+  UNC     : 正式企业名称及创办人组合待核，不把乔治个人与法人等同。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1602项候选相关姓名、机械、著作和机构。正式企业名称及创办人组合待核，不把乔治个人与法人等同。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[60] cand-wdhi-1637  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 希普利绘画学校（本段未具正式名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L29-L36
+  summary : 来源称希普利建立绘画学校以培养家具等行业的技术人才。
+  UNC     : 正式校名及成立时间未明，不擅补机构名称。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1602项候选相关姓名、机械、著作和机构。正式校名及成立时间未明，不擅补机构名称。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[61] cand-wdhi-1859  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 国立盲童学校（布莱叶就读语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L469-L470
+  summary : 来源将学校作为布莱叶1824年创制体系的学习背景。
+  UNC     : 正式名称、地址和沿革未给，不补。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1841项候选相关家族、人物、书名和印刷术语。正式名称、地址和沿革未给，不补。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[62] cand-wdhi-1873  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 传道议会出版机构（博多尼学徒语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L485-L494
+  summary : 来源介绍传播天主教读物的出版机构及博多尼早年学习。
+  UNC     : 正式机构名称与宗教组织、出版社关系未明确，不擅补拉丁文名称。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1861项候选相关人物、家具、字体和机构。正式机构名称与宗教组织、出版社关系未明确，不擅补拉丁文名称。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[63] cand-wdhi-1874  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 帕尔玛公爵皇家出版社（来源名称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L485-L494
+  summary : 来源称博多尼1768年起管理此机构，承担官方文书和私人印刷委托。
+  UNC     : 私人印刷厂与皇家出版社措辞并存，机构正式名称、法律地位及退休时间未核。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1861项候选相关人物、家具、字体和机构。私人印刷厂与皇家出版社措辞并存，机构正式名称、法律地位及退休时间未核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[64] cand-wdhi-1892  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 利西岑兄弟茶壶工厂（描述名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L505-L512
+  summary : 来源记兄弟1788年开厂面向市场生产俄式茶壶。
+  UNC     : 年份和正式机构名未核，不与图8.19泛京厂合并。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1878项候选相关人物、工厂及器物。年份和正式机构名未核，不与图8.19泛京厂合并。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[65] cand-wdhi-1894  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 泛京工厂（Vankin，来源拼写）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L505-L512
+  summary : 图8.19将19世纪下半叶黄铜俄式水壶归于图拉泛京厂。
+  UNC     : 译名和英文拼写待核，不据图注推定厂主姓名。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1878项候选相关人物、工厂及器物。译名和英文拼写待核，不据图注推定厂主姓名。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[66] cand-wdhi-1916  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 惠特尼轧棉机工厂（未具正式名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L535-L540
+  summary : 535行称惠特尼申请专利并开设轧棉机生产工厂。
+  UNC     : 机构正式名称、成立时间及合作人未给，不补；与其其他制造业务不自动合并。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1908项候选相关人物、文书、机械和图版。机构正式名称、成立时间及合作人未给，不补；与其其他制造业务不自动合并。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/terms/trm-0347.yaml  label=惠特尼轧棉机  loc=['行 535']
+  B 账本 applied 同名 1:
+       cand-wdhi-1913  label=惠特尼轧棉机（1793年语境）  unit=term  target=04-knowledge/terms/trm-0347.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[67] cand-wdhi-1938  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 麦克尔米克芝加哥工厂（1847年线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L549-L560
+  summary : 来源记1847年建厂及首年销售800台收割机。
+  UNC     : 正式企业名和销量统计范围未核，不直接映射到后来的公司法人。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1931项候选相关人物、机械及车辆；伍德字串与威治伍德不作同人。正式企业名和销量统计范围未核，不直接映射到后来的公司法人。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[68] cand-wdhi-1947  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 皮尔博物馆（本段微型机车订单语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L561-L564
+  summary : 来源将查尔斯·威尔逊·皮尔博物馆列为微型机车需求方。
+  UNC     : 正式机构名、地点与实际经营者未定，不补。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1942项候选相关人物、机构及铁路设备。正式机构名、地点与实际经营者未定，不补。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[69] cand-wdhi-1949  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 波士顿机车制造厂
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L561-L564
+  summary : 561行将该厂列为美国机车制造企业。
+  UNC     : 缺英文正式名，不能仅凭城市定位匹配具体法人。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1942项候选相关人物、机构及铁路设备。缺英文正式名，不能仅凭城市定位匹配具体法人。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[70] cand-wdhi-1960  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : American Institute of the City of New York（来源译美国纽约城市学院）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L565-L574
+  summary : 来源记1830年设立，并介绍工业展览、图书馆和模型收藏。
+  UNC     : 中文学院可能误导，不能匹配为现今纽约城市学院；成立年与机构性质待核。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1954项候选相关人物、船舶、书籍与协会。中文学院可能误导，不能匹配为现今纽约城市学院；成立年与机构性质待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[71] cand-wdhi-2055  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 明顿制造商（Minton）
+  locator : 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md:L25-L36
+  summary : 书中所述科尔茶具制造方。
+  UNC     : 先按制造机构保留，不能仅凭姓氏指定某个个人。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并检索本包2045项旧候选；已人工区分同名人物、作品、机构与版本。先按制造机构保留，不能仅凭姓氏指定某个个人。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[72] cand-wdhi-2086  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 实用艺术部与科学艺术部
+  locator : 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md:L77-L86
+  summary : 本章叙述设计教育行政机构的更名及组织活动。
+  UNC     : 部门沿革待核；不能与拟议学院混同。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并检索本包2045项旧候选；已人工区分同名人物、作品、机构与版本。部门沿革待核；不能与拟议学院混同。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/terms/trm-0404.yaml  label=实用艺术  loc=['行 95']
+  B 账本 applied 同名 1:
+       cand-wdhi-2638  label=实用艺术（Kunstgewerbe）  unit=term  target=04-knowledge/terms/trm-0404.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[73] cand-wdhi-2148  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 皮尔斯肥皂（Pears）
+  locator : 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md:L235-L242
+  summary : 本章用绘画推广肥皂的商业主体。
+  UNC     : 品牌与公司法律实体的对应待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并检索本包2045项旧候选；已人工区分同名人物、作品、机构与版本。品牌与公司法律实体的对应待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0951.yaml  label=皮尔斯肥皂苏丹岩石广告  loc=['行 183']
+  B 账本 applied 同名 1:
+       cand-wdhi-4123  label=皮尔斯肥皂苏丹岩石广告（1887）  unit=work  target=04-knowledge/works/wrk-0951.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[74] cand-wdhi-2339  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 英国建筑师协会（Institute of British Architects）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L173-L186
+  summary : 本章与艺术工作者协会比较的专业组织。
+  UNC     : 原文中文伦敦建筑师协会与英文不完全对应，正式身份待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。原文中文伦敦建筑师协会与英文不完全对应，正式身份待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[75] cand-wdhi-2363  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 肯顿公司（Kenton／Kendon & Company）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L203-L214
+  summary : 本章记1890年成立、1892年结束或转让的家具设计制造商行。
+  UNC     : 拼写、倒闭与转让表述差异保留。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。拼写、倒闭与转让表述差异保留。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[76] cand-wdhi-2443  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 皇家艺术学院（Royal College of Art，伦敦）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L305-L316
+  summary : 本章克兰及莱瑟比任职的设计教育机构。
+  UNC     : 与2147 Royal Academy分开；新成立和领导职衔等原文待核，历史沿革与2047可能有关。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。与2147 Royal Academy分开；新成立和领导职衔等原文待核，历史沿革与2047可能有关。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[77] cand-wdhi-2642  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 德国应用艺术协会（Deutsche Kunstgewerbeverein，来源形式）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L92-L103
+  summary : 本章记1886年拥有41个成员协会的组织网络。
+  UNC     : 正式德文名及总会结构待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。正式德文名及总会结构待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/institutions/ins-0119.yaml  label=艺术协会  loc=['行 322']
+  B 账本 applied 同名 1:
+       cand-wdhi-2452  label=艺术协会（L'Association pour l'Art，比利时）  unit=institution  target=04-knowledge/institutions/ins-0119.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[78] cand-wdhi-2665  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 基尔造船厂（Kiel shipyard，本章所称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L113-L120
+  summary : 本章1896年克虏伯收购线索。
+  UNC     : 具体企业正式名称未给，不补。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。具体企业正式名称未给，不补。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[79] cand-wdhi-2729  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 舒斯塔拉／Nesseldorfer／Tatra企业沿革线索
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L185-L195
+  summary : 本章叙述马车厂、汽车生产及战后更名。
+  UNC     : 法律实体沿革待核，暂不将后期全部车型归早期企业。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。法律实体沿革待核，暂不将后期全部车型归早期企业。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[80] cand-wdhi-2734  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 阿德勒公司（Adler）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L185-L195
+  summary : 本章鲁姆普勒汽车叙述中的德国企业。
+  UNC     : 与Tropfenwagen的具体关系未确认。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。与Tropfenwagen的具体关系未确认。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[81] cand-wdhi-2737  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : Pietarsa工厂（来源拼写）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L196-L212
+  summary : 本章那不勒斯地区机车制造机构。
+  UNC     : 正式厂名及拼写待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。正式厂名及拼写待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[82] cand-wdhi-2742  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 米兰艺术与手工艺促进协会
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L213-L222
+  summary : 本章Società d'Incorragiamento per le Arti e Mestieri di Milano，推动技术培训。
+  UNC     : 1851成立说与前述1830展览关系待核，不自动认定同一机构活动。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。1851成立说与前述1830展览关系待核，不自动认定同一机构活动。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0444.yaml  label=Handicraft  loc=['行 213']
+       [2] 04-knowledge/works/wrk-0255.yaml  label=Workmanship  loc=['行 212']
+  B 账本 applied 同名 2:
+       cand-wdhi-2366  label=工艺（Workmanship，Heal小册子）  unit=publication  target=04-knowledge/works/wrk-0255.yaml
+       cand-wdhi-3329  label=手工艺（Handicraft，波士顿社团刊物）  unit=publication  target=04-knowledge/works/wrk-0444.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[83] cand-wdhi-2746  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 罗马工业博物馆（1874语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L213-L222
+  summary : 本章类似都灵的工业教育机构。
+  UNC     : 正式馆名和成立时间待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。正式馆名和成立时间待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[84] cand-wdhi-2751  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : Porro光学工场／Officina Salmoiraghi
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L213-L222
+  summary : 本章约1865年创立、1870年接管更名的企业线索。
+  UNC     : 原名拉·奥菲那·菲乐特柯尼卡及Ofcina拼写待核，法律沿革不确定。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。原名拉·奥菲那·菲乐特柯尼卡及Ofcina拼写待核，法律沿革不确定。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[85] cand-wdhi-2803  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 美国贝尔电话公司（本章所称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L268-L291
+  summary : 本章爱立信与西门子产品竞争背景企业。
+  UNC     : 未给完整法人名，不自动等同后来的所有Bell企业。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。未给完整法人名，不自动等同后来的所有Bell企业。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[86] cand-wdhi-3018  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 维也纳家庭艺术（Wiener Kunst im Hause，1902）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L366-L377
+  summary : 本章介绍学生设计团体及其室内产品活动。
+  UNC     : 1902组织与1903维也纳工作室的影响方向存在时间疑点。 / 3671902小组与1903工作室启发方向疑倒置；不反机器但保护工匠，区别德国联合会；372接377，图12.24标题提前混入372；彩图42未见。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。1902组织与1903维也纳工作室的影响方向存在时间疑点。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/places/plc-0088.yaml  label=维也纳  loc=['行 479']
+  B 账本 applied 同名 1:
+       cand-wdhi-1863  label=维也纳  unit=place  target=04-knowledge/places/plc-0088.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[87] cand-wdhi-3025  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 雅各布与约瑟夫·科恩公司（Jacob & Josef Kohn）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L378-L389
+  summary : 本章关联弯曲木家具制造与霍夫曼设计。
+  UNC     : 与Thonet企业分离；前章提及作潜在复用线索。 / 381续389跨版权及图；精神分析与疗养需求因果属作者解释非医疗结论；图12.24标题在372版权在381，不误配为穆萨椅。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。与Thonet企业分离；前章提及作潜在复用线索。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[88] cand-wdhi-3042  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 若尔奈陶瓷厂（Zsolnay）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L427-L431
+  summary : 本章讨论匈牙利陶瓷生产和新艺术器物。
+  UNC     : 创办者Niklós/Miklós、1853及亲属关系疑有混淆，暂不确证。 / 428创办人/父女身份链需核；图12.27标咖啡和茶具，链接只见单件花形器物，无法据图确认整套或归属。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。创办者Niklós/Miklós、1853及亲属关系疑有混淆，暂不确证。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[89] cand-wdhi-3260  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : J. A. Fay & Co.
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L62-L72
+  summary : 本章列木材加工机械参展企业。
+  UNC     : 后文J.J. Fay缩写不一致，待核同一经营体。 / 63接65；65引号未闭合；世界最大、首个妇女馆待核；72Hans Reuleux/总警监身份疑误；拟人化修复能力不是自动智能事实。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。后文J.J. Fay缩写不一致，待核同一经营体。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[90] cand-wdhi-3280  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 费城女子设计学校（来源艺术与设计学院）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L108-L121
+  summary : 本章记Sarah Worthington King Peter推动设校及绘画、印刷、图案实践教育。
+  UNC     : 1844建校年待核；与伦敦女子学校区分。 / 113费城1844建校年待核；119接121；学校性别天性与阶级话语为历史引述而非本包认可。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。1844建校年待核；与伦敦女子学校区分。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0206.yaml  label=The Schools of Design  loc=['行 252']
+       [2] 04-knowledge/institutions/ins-0088.yaml  label=设计学校  loc=['行 27']
+  B 账本 applied 同名 1:
+       cand-wdhi-2169  label=设计学校（The Schools of Design）  unit=publication  target=04-knowledge/works/wrk-0206.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[91] cand-wdhi-3362  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 爱迪生电灯公司（Edison Electric Light Company语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L348-L353
+  summary : 本章记公司与配套企业组织整体照明系统。
+  UNC     : 实际公司名称与沿革待核，不与1892通用电气直接等同。 / 首家实验室、1093专利和电灯优先权未核；作者认为形式设计缺失不等于无设计；彩图46未见。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。实际公司名称与沿革待核，不与1892通用电气直接等同。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[92] cand-wdhi-3370  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 西屋电气公司（Westinghouse）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L364-L367
+  summary : 本章记发电、输配电产品与1893展览照明。
+  UNC     : 1884成立年份未核。 / 365接367；首任科研主任Steinmetz及西屋1884成立年未核；特斯拉多项发明不可据概论直接判优先权。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。1884成立年份未核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[93] cand-wdhi-3474  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : N. W. Ayer & Son广告公司
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L748-L763
+  summary : 本章介绍代理、文案、艺术指导与专门广告设计部门。
+  UNC     : Francis Wayland Ayer 1848生却1869与其儿子创办的亲属叙述待核。 / 751称1848生Ayer1869与儿子创办父子公司，亲属主语需核；彩图47未见；761黑人仆役是被分析的种族结构，不是认可。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。Francis Wayland Ayer 1848生却1869与其儿子创办的亲属叙述待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[94] cand-wdhi-3488  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 弗兰克·霍姆斯插图学校
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L789-L799
+  summary : 本章记Goudy 1900教学与学生交往。
+  UNC     : 学校英文全名及创办者未充分给出，不补造。 / 792续799跨布拉德利字体图；图13.27是另一设计师作品，勿归高迪；W.A.Dwiggins首字母疑误。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。学校英文全名及创办者未充分给出，不补造。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0314.yaml  label=L'Illustration  loc=['行 56']
+  B 账本 applied 同名 1:
+       cand-wdhi-2580  label=插图（L'Illustration）  unit=publication  target=04-knowledge/works/wrk-0314.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[95] cand-wdhi-3662  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 沃尔斯利剪毛机公司
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L144-L153
+  summary : 本章记澳大利亚生产与伯明翰企业阶段。
+  UNC     : 1887创业、1889迁公司、1893生产转移应分别核实。 / 145记卒年1889却叙1893迁业，时间矛盾；147接153跨图及版权，不把图14.09犁误配剪毛机。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。1887创业、1889迁公司、1893生产转移应分别核实。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[96] cand-wdhi-3720  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : Troedel & Co.／Troedel and Cooper
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L237-L246
+  summary : 本章列印刷企业及1910更名线索。
+  UNC     : 更名与新建企业关系待核，保留阶段。 / 埃及体等字体分类保留；彩图50未见，1897悉尼展览与墨尔本制作不是一地事件。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。更名与新建企业关系待核，保留阶段。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[97] cand-wdhi-3835  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : Fabrica Progresso a Vapor（里约家具生产商）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L16-L19
+  summary : 本章列本地家具供应企业。
+  UNC     : 名称断词与经营沿革待核。 / 19没有设计师不等于没有设计活动；保留原住民社群、工厂和中产市场差异。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。名称断词与经营沿革待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[98] cand-wdhi-3836  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : Moreiro Carvalho e Cia（来源拼写）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L16-L19
+  summary : 本章列服务巴西本地市场的家具生产商。
+  UNC     : 不据近似拼写改公司名。 / 19没有设计师不等于没有设计活动；保留原住民社群、工厂和中产市场差异。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。不据近似拼写改公司名。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[99] cand-wdhi-3893  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 神户美术学校（来源1876名称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L169-L174
+  summary : 本章称公共工程部创办、属帝国工程学院的美术学校。
+  UNC     : 疑为工部美术学校译名混淆，暂不按神户定位，待核。 / 172神户美术学校疑工部美术学校，不能据译名定地点；bijutsu、kogei译义保持语境，96卷与展览次数未核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。疑为工部美术学校译名混淆，暂不按神户定位，待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/terms/trm-0511.yaml  label=美术  loc=['行 174']
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[100] cand-wdhi-3894  unit/institution  km=undetermined  unit=institution  decision=pending
+  label   : 帝国工程学院（日本，来源称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L169-L174
+  summary : 本章列引进西方技术与工业教育的机构。
+  UNC     : 官方名称及与工部美术学校隶属关系待核。 / 172神户美术学校疑工部美术学校，不能据译名定地点；bijutsu、kogei译义保持语境，96卷与展览次数未核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。官方名称及与工部美术学校隶属关系待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____

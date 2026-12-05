@@ -1,0 +1,15 @@
+unit_id: "wrk-0860"
+label: "苏莱曼大帝的图格拉"
+label_alt:
+  - value: "苏莱曼大帝图格拉（图6.17）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 534"
+  quote: "图6.17：苏莱曼大帝的图格拉。  "
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及苏莱曼大帝的图格拉，该处原文作：“图6.17：苏莱曼大帝的图格拉”。 依据：行 534"
+version: 1
+evidence_status: 二次

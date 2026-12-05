@@ -1,0 +1,15 @@
+unit_id: "wrk-0656"
+label: "A History of the Modern Middle East, 2nd ed"
+label_alt:
+  - value: "A History of the Modern Middle East（William L. Cleveland，2000第2版）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 422"
+  quote: "Cleveland, William L. A History of the Modern Middle East, 2nd ed. Boulder: Westview, 2000."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Cleveland, William L 的《A History of the Modern Middle East, 2nd ed》一条书目，出版项作“Boulder: Westview, 2000.”。 依据：行 422"
+version: 1
+evidence_status: 二次

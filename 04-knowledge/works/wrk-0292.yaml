@@ -1,0 +1,15 @@
+unit_id: "wrk-0292"
+label: "The Ideal Book: Essays and Lectures on the Arts of the Book by William Morris"
+label_alt:
+  - value: "理想的书：莫里斯书籍艺术文章与演讲"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 383"
+  quote: "Peterson, William S., ed. The Ideal Book: Essays and Lectures on the Arts of the Book by William Morris. Berkeley and Los Angeles: University of California Press, 1982."
+  paraphrase: null
+work_kind: "文集"
+summary: "参考文献列 Peterson, William S., ed 的《The Ideal Book: Essays and Lectures on the Arts of the Book by William Morris》一条书目，出版项作“Berkeley and Los Angeles: University of California Press, 1982.”。 依据：行 383"
+version: 1
+evidence_status: 二次

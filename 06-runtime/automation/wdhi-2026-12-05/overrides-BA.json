@@ -1,0 +1,312 @@
+{
+  "cand-wdhi-0377": {
+    "label": "秦朝",
+    "line": 204,
+    "bearer": "unresolved: 源文仅载「法家为秦帝国的统治提供了政治架构」，未载统治主体",
+    "legit": "未载",
+    "extra": "原文称此前并立的家族、宗族与城邦被统一到中央集权政府，该模式为后世朝代沿用。"
+  },
+  "cand-wdhi-0445": {
+    "label": "罗马帝国",
+    "line": [14, 16, 20],
+    "bearer": "unresolved: 源文载「精细的政府机构、行政结构」，未载统治主体",
+    "legit": "未载",
+    "note": "公元2世纪自近东幼发拉底河扩展至非洲北部，最北至苏格兰。",
+    "extra": "原文另载其以罗马法律体系为市场经济提供统一框架，并发展为广阔的贸易区。"
+  },
+  "cand-wdhi-0503": {
+    "label": "拜占庭帝国",
+    "line": 132,
+    "bearer": "unresolved: 源文载康斯坦丁大帝在此重建皇宫，未载其后统治主体",
+    "legit": "未载",
+    "seat": "unresolved: 源文载首都为君士坦丁堡，库内无 ach 卡",
+    "extra": "原文载330年康斯坦丁在此重建皇宫，337年城名改为君士坦丁堡，该城延续至1453年。"
+  },
+  "cand-wdhi-0504": {
+    "label": "萨珊王朝",
+    "line": 134,
+    "alt": [{"value": "Sassanid Empire", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文仅载其铸币使用星月符号，未载统治主体",
+    "legit": "未载",
+    "extra": "原文仅以货币上的星月符号提及该王朝，未载其辖域、都城或统治主体。"
+  },
+  "cand-wdhi-0652": {
+    "label": "塞尔柱王朝",
+    "line": [165, 157],
+    "bearer": "unresolved: 源文载「塞尔柱王朝的统治区域」，未载统治主体",
+    "legit": "未载",
+    "note": "统治区域含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚及小亚细亚穆斯林地区。",
+    "extra": "原文另称其11至13世纪的统治时期为伊斯兰艺术的黄金时代（另见行 157）。"
+  },
+  "cand-wdhi-0653": {
+    "label": "阿拔斯王朝",
+    "line": 163,
+    "alt": [{"value": "Abbasid dynasty", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文仅载其与中国贸易，未载统治主体",
+    "legit": "未载"
+  },
+  "cand-wdhi-0673": {
+    "label": "阿尔图格王朝",
+    "line": 188,
+    "alt": [{"value": "Artuqid", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文载「阿尔图格王朝的三名统治者」，未载具名",
+    "legit": "未载",
+    "note": "11—12世纪统治安纳托利亚东部、叙利亚北部和伊拉克北部地区。",
+    "extra": "原文以其三名统治者的庇护说明工程师艾尔·加扎利的服务对象。"
+  },
+  "cand-wdhi-0700": {
+    "label": "汉朝",
+    "line": [69, 26],
+    "bearer": "unresolved: 源文载汉和帝与朝廷控制的漆器工厂，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文另载汉代漆器由朝廷控制的工厂生产，供皇室和朝廷机构官员使用（另见行 26）。"
+  },
+  "cand-wdhi-0704": {
+    "label": "唐朝",
+    "line": 28,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文以白瓷生产说明唐代陶瓷业的水平，未载其统治主体与辖域。"
+  },
+  "cand-wdhi-0708": {
+    "label": "明朝",
+    "line": 32,
+    "bearer": "unresolved: 源文载「军事指挥官」统辖舰队，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文以明代舰队的规模说明中式帆船在战争等特殊目的上的改良。"
+  },
+  "cand-wdhi-0709": {
+    "label": "宋朝",
+    "line": [40, 36],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "seat": "unresolved: 源文载初都汴梁（今开封）、1127年迁临安（今杭州），库内无 ach 卡",
+    "extra": "原文另载宋初建都汴梁（今开封），1127年因女真攻击南迁临安（今杭州），年表分北宋与南宋。"
+  },
+  "cand-wdhi-0710": {
+    "label": "元朝",
+    "line": 40,
+    "bearer": "unresolved: 源文载忽必烈建立元朝，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文另载忽必烈于1279年灭宋，并在此前八年在南部建立元朝。"
+  },
+  "cand-wdhi-0779": {
+    "label": "镰仓幕府",
+    "line": 105,
+    "bearer": "unresolved: 源文载源赖朝建立军事政府，库内无 per 卡",
+    "legit": "征服",
+    "extra": "原文载源赖朝在长期部落战争胜利后于镰仓建立军事政府，形成持续至1868年的军事力量割据。"
+  },
+  "cand-wdhi-0799": {
+    "label": "笈多王朝（Gupta）",
+    "line": [122, 124],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文另称笈多帝国的古典时期有学者延伸至13世纪早期，其间许多小王国并起、大修印度教寺庙（另见行 124）。"
+  },
+  "cand-wdhi-0801": {
+    "label": "昌德拉（Chandela）王朝",
+    "line": 124,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "seat": "unresolved: 源文载建都克久拉霍（Khajuraho），库内无 ach 卡",
+    "extra": "原文未载其统治主体、辖域与权力来源。"
+  },
+  "cand-wdhi-0803": {
+    "label": "罗湿陀罗拘陀王朝",
+    "line": [130, 126],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文另载其与瞿折罗－普腊蒂哈腊、波罗三王朝争夺北方的控制权（另见行 126）。"
+  },
+  "cand-wdhi-0804": {
+    "label": "瞿折罗－普腊蒂哈腊（Gurjara Pratiharas）",
+    "line": 126,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文仅在三王朝并列处提及，未载其辖域、都城或统治主体。"
+  },
+  "cand-wdhi-0805": {
+    "label": "波罗（Palas）",
+    "line": 126,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文仅在三王朝并列处提及，未载其辖域、都城或统治主体。"
+  },
+  "cand-wdhi-0806": {
+    "label": "德里苏丹国（Delhi Sultanate）",
+    "line": 126,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文以其成立作为印度与穆斯林文化相融合时期的开端。"
+  },
+  "cand-wdhi-0807": {
+    "label": "朱罗(Chola)王朝",
+    "line": [126, 134],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文另载其以雕刻人像的寺庙闻名，其工匠生活见维贾雅·拉马斯瓦米记述（另见行 134）。"
+  },
+  "cand-wdhi-0842": {
+    "label": "倭马亚王朝",
+    "line": [164, 156],
+    "bearer": "unresolved: 源文载「四个哈里发」继穆罕默德指挥军队，未载该王朝统治主体",
+    "legit": "未载",
+    "extra": "原文另载其成立于661年，641年穆斯林征服埃及后由该王朝军队把伊斯兰教引入北非（另见行 156）。"
+  },
+  "cand-wdhi-0843": {
+    "label": "托勒密（Ptolemaic）王朝",
+    "line": 156,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文仅以其被罗马占领前对埃及的改造提及该王朝，未载统治主体与辖域。"
+  },
+  "cand-wdhi-0847": {
+    "label": "法蒂玛（Fatimid）王朝",
+    "line": 164,
+    "bearer": "unresolved: 源文载「法蒂玛（Fatimid）王朝的哈里发」，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文另载埃及在其掌权时期繁荣，成为亚麻布和棉布的主要供应国。"
+  },
+  "cand-wdhi-0848": {
+    "label": "穆拉比特（Almoravid）王朝",
+    "line": 166,
+    "bearer": "unresolved: 源文仅载其军队，未载统治主体",
+    "legit": "未载",
+    "extra": "原文未载其辖域、都城与权力来源，仅记其军队在北非活动并击败加纳帝国。"
+  },
+  "cand-wdhi-0849": {
+    "label": "加纳帝国",
+    "line": [166, 168],
+    "bearer": "unresolved: 源文载「国王」统治并依靠穆斯林学者，库内无 per 卡",
+    "legit": "未载",
+    "seat": "unresolved: 源文载帝国首都为昆比撒勒城（Kumbi Saleh），库内无 ach 卡",
+    "summary": "源文述及加纳帝国，该处原文作：“加纳由索宁克(Soninke)人的先民建立，全盛时期的帝国非常富有。帝国的首都是昆比撒勒城（Kumbi Saleh）”。原文载其以黄金与贸易致富并对过境贸易课税，11世纪中衰落，1230年首都为台克鲁尔所占（另见行 168）。 依据：行 166"
+  },
+  "cand-wdhi-0852": {
+    "label": "马里（Mali）帝国",
+    "line": 168,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文未载其建立年代、辖域与统治主体，仅记其在西非传播文化。"
+  },
+  "cand-wdhi-0915": {
+    "label": "奥斯曼帝国",
+    "line": [5, 11, 474],
+    "bearer": "unresolved: 源文载「奥斯曼（Osmen）」13世纪末建国，库内无 per 卡",
+    "legit": "未载",
+    "note": "巅峰期版图含欧洲东南部、安纳托利亚大部、乌克兰中东部及含埃及的部分北非（另见行 474）。",
+    "seat": "unresolved: 源文载1453年占领君士坦丁堡改名伊斯坦布尔并定都于此，库内无 ach 卡",
+    "extra": "原文另载其奉行扩张主义，为武力征服在武器设计和船舶建设上投入巨大精力。"
+  },
+  "cand-wdhi-1217": {
+    "label": "马木路克苏丹(MamlukSultanate)",
+    "line": 476,
+    "alt": [{"value": "Mamluk Sultanate", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文仅载其军队，未载统治主体",
+    "legit": "未载",
+    "extra": "原文未载其辖域与统治主体，仅记其军队1516至1517年屈服于奥斯曼统治。"
+  },
+  "cand-wdhi-1332": {
+    "label": "莫卧儿王朝",
+    "line": 7,
+    "alt": [{"value": "Mughal", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文载「莫卧儿王朝（Mughal，1526—1857年）的统治者」，未载具名",
+    "legit": "未载",
+    "extra": "原文以其1526—1857年的年代范围与东印度公司掌权说明其后期权力旁落。"
+  },
+  "cand-wdhi-1333": {
+    "label": "贝宁",
+    "line": 15,
+    "alt": [{"value": "Benin", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文载「奥巴（Oba）」掌政权、经济与臣民，库内无 per 卡",
+    "legit": "世袭",
+    "succession": "父死子继",
+    "extra": "原文称其为埃多语（Edo-speaking）王国，位于今尼日利亚南部，政治影响可溯至10世纪并延续至19世纪；王位由伊瓦尔传子奥佐拉、再传奥佐拉之子埃希基。"
+  },
+  "cand-wdhi-1334": {
+    "label": "刚果王国",
+    "line": [13, 19],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文另载葡人到访之前刚果王国已经出现赤土陶器（另见行 19）。"
+  },
+  "cand-wdhi-1339": {
+    "label": "阿桑特王国",
+    "line": 27,
+    "alt": [{"value": "Asenta kingdom", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "seat": "unresolved: 源文载首都库马西（Kumasi），库内无 ach 卡",
+    "extra": "原文另载其首都库马西被分成若干城区，其中有部分即作为专门的工艺作坊区。"
+  },
+  "cand-wdhi-1345": {
+    "label": "阿兹特克（Aztecs）",
+    "line": 41,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "note": "14至16世纪统治墨西哥中部的大部分地区。",
+    "seat": "unresolved: 源文载首都特诺奇提特兰城（Tenochtitlan），库内无 ach 卡",
+    "summary": "源文述及阿兹特克，该处原文作：“阿兹特克使用的语言是纳瓦特尔语（Nahuatl），它在14到16世纪统治了墨西哥中部的大部分地区”。原文载1521年首都特诺奇提特兰城沦陷后，其为西班牙人所征服。 依据：行 41"
+  },
+  "cand-wdhi-1346": {
+    "label": "印加",
+    "line": [43, 41],
+    "alt": [{"value": "Inca", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "note": "15世纪已发展为超过1,200万人口的帝国。",
+    "seat": "unresolved: 源文载12世纪在库斯科（Cuzco）建都，库内无 ach 卡",
+    "extra": "原文载其1533年被西班牙探险家皮萨罗征服，次年巴西沦为葡萄牙殖民地。"
+  },
+  "cand-wdhi-1478": {
+    "label": "清朝",
+    "line": 308,
+    "bearer": "unresolved: 源文未载统治主体",
+    "legit": "未载",
+    "extra": "原文另载其陶瓷工匠建成精细的生产流水线，较明代前辈更易控制生产流程。"
+  },
+  "cand-wdhi-1497": {
+    "label": "室町(Muromachi)时代",
+    "line": 334,
+    "bearer": "unresolved: 源文载足利尊氏为将军并开启该幕府，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文另载权力的转移伴随手工技艺与金属加工工艺外流，这些技术开始出现在京都之外的地方。"
+  },
+  "cand-wdhi-1504": {
+    "label": "德川幕府",
+    "line": [338, 342],
+    "bearer": "unresolved: 源文载德川家康成立德川幕府，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文另载其于丰臣秀吉完成统一后成立，明治天皇直到1868年才重掌大权；朱印船经其授予朱印经营海外贸易（另见行 342）。"
+  },
+  "cand-wdhi-2674": {
+    "label": "奥地利帝国",
+    "line": 130,
+    "bearer": "unresolved: 源文载受哈布斯堡（Hapsburg）家族统治，库内无 fam 卡",
+    "legit": "未载",
+    "extra": "原文另载其自1804年起为哈布斯堡家族统治的领土，1866年奥-普战争失利后被排除在德意志联邦之外。"
+  },
+  "cand-wdhi-2675": {
+    "label": "奥匈帝国",
+    "line": 130,
+    "alt": [{"value": "Austro-Hungarian Empire", "script": "en", "kind": "外文名"}],
+    "bearer": "unresolved: 源文载「弗兰茨·约瑟夫皇帝」，库内无 per 卡",
+    "legit": "未载",
+    "extra": "原文载1867年匈牙利获得与奥地利帝国相等的地位，此后二者联盟被称作双元帝国或奥匈帝国。"
+  },
+  "cand-wdhi-4702": {
+    "label": "同盟国",
+    "line": 7,
+    "bearer": "unresolved: 源文载成员为德国、奥匈帝国与奥斯曼帝国，库内尚无对应 pol 卡",
+    "legit": "未载",
+    "extra": "原文另载协约国于1918年底击败同盟国，战争导致德国、俄罗斯、匈牙利和奥斯曼四大帝国崩溃。"
+  },
+  "cand-wdhi-4703": {
+    "label": "协约国",
+    "line": 7,
+    "bearer": "unresolved: 源文载成员为法国、俄国、意大利、日本等，库内尚无对应 pol 卡",
+    "legit": "未载",
+    "extra": "原文另载1917年美国加入协约国，加拿大、澳大利亚、罗马尼亚、希腊和比利时亦站在其一方，1918年底击败同盟国。"
+  }
+}

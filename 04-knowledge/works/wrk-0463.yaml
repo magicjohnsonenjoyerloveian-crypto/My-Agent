@@ -1,0 +1,15 @@
+unit_id: "wrk-0463"
+label: "Golden Hills News"
+label_alt:
+  - value: "金山新闻（Golden Hills News）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 526"
+  quote: "最早的种群报纸和期刊生产成本很低，读者群相对较小。在50年代早期，中文报纸《金山新闻》（Golden Hills News）的文字部分是用毛笔书写而成的，而后以平版印刷复制，尽管后来的中文报纸都采用金属活字印刷。第一份阿拉伯文报纸名为《美国之星》(Kawkab Amrika)，"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Golden Hills News》，该处原文作：“中文报纸《金山新闻》（Golden Hills News）的文字部分是用毛笔书写而成的，而后以平版印刷复制，尽管后来的中文报纸都采用金属活字印刷”。 依据：行 526"
+version: 1
+evidence_status: 二次

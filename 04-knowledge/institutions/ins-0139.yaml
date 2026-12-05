@@ -1,0 +1,15 @@
+unit_id: "ins-0139"
+label: "奥地利应用艺术博物馆"
+label_alt:
+  - value: "奥地利艺术与工业博物馆"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 176"
+  quote: "1872年，在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆(Budapest Museum of Applied Art)成立。国家艺术与手工艺学院（National Schoolof Arts and Crafts）（后为应用艺术学院，Schoolof Applied Arts）于1880年成立，开设的课程尽可能多地融入英国艺术与手工艺运动的精神，进而试图去创造现代匈牙利风格。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及奥地利应用艺术博物馆，该处原文作：“物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆(Budapest Museum of Applied Art)成立”。 依据：行 176"
+version: 1
+evidence_status: 二次

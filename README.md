@@ -1,8 +1,8 @@
 # My-Agent — 我的个人知识系统
 
-> 状态：Step 1（Agent 层）已完成 · Step 2（Skills）待开始 · Step 3（脚本与测试）待开始
+> 状态：Step 1（Agent 层）与 Step 2（Skills）已完成；Step 3（脚本与门禁）部分落地，`tests/` 仍为空；Step 4《世界设计史 I》摄入包 processing 已 completed，语义验收完成、115 项候选已写回，余下 4636 项 pending 待续；已启用半自动流水线（Agent 裁决 + 脚本机械执行），并完成 work_ref 入口 / publication 类型打通（见 Batch I），连续推进至 Batch K
 > 设计来源：`../COPYS/knowledge-distillation-workflow` v5.3.0
-> 最后更新：2026-12-01
+> 最后更新：2026-12-05
 
 ## 这是什么
 
@@ -49,22 +49,25 @@ My-Agent/
 ├── 03-processing/             摄入覆盖证明与中间产物
 ├── 04-knowledge/
 │   ├── types.yaml             13 类类型注册表（唯一凭据）
-│   ├── units/                 十三类知识元
+│   ├── terms/ persons/ places/ events/ works/   各类型知识元（按 types.yaml 的 dir 分目录）
 │   ├── structure/             四级结构节点
 │   ├── quality/               claim / evidence
+│   ├── audit/                 边界、断点与回归记录
+│   ├── migrations/            决策记录与已知缺口
+│   ├── _quarantine/           不合格卡隔离区
 │   └── other-pool/            未归类暂存池（不是类型）
 ├── 05-outputs/                查询、写作、展示输出
 ├── 06-runtime/                运行状态、治理记录、工作包
-├── scripts/                   Step 3 落地
-└── tests/                     Step 3 落地
+├── scripts/                   build_graph.py、validate_body_template.py、validate_processing_package.py、agent_guard.py
+└── tests/                     （空，尚未落地）
 ```
 
 ## 当前进度
 
 - [x] **Step 1：Agent 层** — 总纲、路由、三个 guards、客户端配置、领域模板
 - [x] **Step 2：Skills** — 18 个 leaf skills + 26 份参考契约，全部通用化
-- [ ] **Step 3：脚本与测试** — 索引、校验、门禁，并启用 Hook
-- [ ] **Step 4：数据模板与首次试运行**
+- [ ] **Step 3：脚本与门禁（部分完成）** — 出图、正文模板校验、处理包校验与 agent guard 已落地；Hook 未启用，`tests/` 为空
+- [ ] **Step 4：数据模板与首次试运行** — 《世界设计史 I》摄入包 processing 状态 `completed`：24 份来源、8693 行、682 块全阅读，4834 项候选审查闭合；语义验收 `accepted_with_findings`（46 遗漏 / 17 误述 / 1 图注错配 / 6 待修正候选）；115 项已写回（新增 104 卡、更新 3 卡、8 项 evidence 补注）。余下 4636 项 pending 待续；36 项 blocked、4 项 deferred 与 13 项 relation 候选因受保护契约/缺写入入口而挂起，待用户裁决。已启用半自动流水线（见 Batch H），并完成 work_ref 入口 / publication 类型打通（见 Batch I）
 
 ## 调试日志
 
@@ -73,7 +76,7 @@ My-Agent/
 - 建立目录骨架与 Git 仓库（`main`）。
 - 写入 `AGENTS.md` / `.agents/pipeline.md` / 三个 guards / `CLAUDE.md` / 客户端配置。
 - 通用化处理：13 类 KU 与 5 级层级保留为**默认起点**，领域注册表留空，待后续定制。
-- **未启用 Hook**：`scripts/agent_guard.py` 尚未创建，Step 3 再启用，避免误拦截。
+- **未启用 Hook**：当时 `scripts/agent_guard.py` 尚未创建；2026-12-05 已补齐脚本，但 Hook 仍未启用，避免误拦截。
 - 按系统原则，未执行 commit / push。
 
 ### 2026-12-01 · Step 2
@@ -168,12 +171,102 @@ My-Agent/
 - 新增 `scripts/validate_body_template.py`（V1–V5）与 `.github/workflows/quality.yml`。
 - V1–V5 全部 PASS；无实例。
 
+### 2026-12-05 · 摄入包门禁补齐
+
+- 落地 `scripts/validate_processing_package.py`：机械检查来源指纹、处理范围、行/块覆盖、候选闭合、双向引用、账本计数、输出哈希、摘要计数与图像哈希；不代替语义验收。
+- 落地 `scripts/agent_guard.py`：按 `.agents/settings.json` 分类命令，并对 apply/edit 请求检查语义验收、候选 `approved` 决策、类型契约、目标路径与证据绑定。
+- 安装 `PyYAML` 后，`validate_body_template.py` 与 `build_graph.py` 的依赖已满足；Hook 仍未启用，`tests/` 仍为空。
+- 《世界设计史 I》摄入包机械门禁 PASS（当时含 WARN：`semantic_acceptance` 为 null、包状态仍 `running`）；这两项随后已补齐。
+
+### 2026-12-05 · 语义验收与首批写回
+
+- 六组只读代理逐文件复读，语义验收状态 `accepted_with_findings`：46 项遗漏、17 项误述、1 项图注错配、6 个需修正候选；验收边界为「未重开彩图、未做外文 OCR 与外部史实核验」。报告见 `03-processing/2026-margolin-world-design-history-i/semantic-acceptance-findings.md`。
+- 批次 A/B/C 与重叠批写回：新增 22 张卡（17 term + 5 person），更新 3 张既有卡，13 项 relation 候选已 approved 但待写入口；40 项重复已解析、8 项 provenance 补充。
+- manifest 状态由 `running` 转 `completed`；`semantic_acceptance` 已记录（reviewer: `claude-code-my-agent-fc-6-readers`）。
+- 候选账本 4834 项：applied 33、pending 4723、blocked 32、deferred 3、duplicate_skipped 43。
+
+### 2026-12-05 · Batch D（第2章 term 写回，WorkBuddy 接替）
+
+- 逐条读 `02-sources/full2/full2.md` 验证 Q1，6 项 novel term 候选写回：`trm-0052`（叙利亚紫）、`trm-0053`（北闪米特字母）、`trm-0054`（婆罗米字母）、`trm-0055`（木制头靠）、`trm-0056`（印度河流域印模）、`trm-0057`（印章上的标记）。保持 source_backed_only，未作外部核验、未改受保护文件。
+- label 门禁发现 5 张卡标签非引文逐字子串，按来源逐字形式修正（未放宽门禁）；`trm-0056` 增补图注为第二条 provenance。
+- 门禁：body PASS（76 卡，4 既有 WARN）、processing PASS（ok=18）、guard 在正确门禁态 6/6 ALLOW、graph 76 节点。
+- 流程偏差：写回脚本先落卡后跑 guard（guard 是写前门禁）。已用内存重建正确门禁态调用 guard 自身 `check_apply`，6/6 ALLOW；后续批次须先 guard 后写回。详见 `06-runtime/automation/wdhi-2026-12-05/batch-D.md`。
+- 计数更新为：applied 39、pending 4717、blocked 32、deferred 3、duplicate_skipped 43。
+- 残留在途：blocked 32（civilization 字段未定义、term_kind 缺值、polity/architecture/procedure 必填不可满足）与 relation 13（库内无 relation writer / `relation-index.yml` / `relations` 字段），均需用户裁决后方可推进。
+- 已完成批次备份于 `06-runtime/automation/wdhi-2026-12-05/backup-{A,B,C}.tar.gz`。
+
+### 2026-12-05 · Batch E（第2章 person 写回，WorkBuddy 接替）
+
+- 严格执行「先 guard 后写回」：先备份、置 5 项 decision=approved（state 仍 pending）并重算 ledger 哈希，guard 逐项检查 5/5 ALLOW 后才落卡。
+- 逐条读 `02-sources/full2/full2.md` 验证 Q1，5 项 novel person 候选写回：`per-0012`（阿希雷姆）、`per-0013`（赫特弗瑞丝）、`per-0014`（胡夫）、`per-0015`（莎拉·艾兰）、`per-0016`（秦始皇）。保留来源限定（石棺两说并存、生卒不推定、书目署名线索等），source_backed_only，未作外部核验。
+- body template 门禁发现 3 张卡 summary 末尾「依据：行 N」格式不合规，按规则修正（正文含其他行号、末尾只留主行号），未放宽门禁。
+- 门禁：body PASS（81 卡，4 既有 WARN）、processing PASS（ok=18）、graph 81 节点；写前 guard 5/5 ALLOW。详见 `06-runtime/automation/wdhi-2026-12-05/batch-E.md`。
+- 计数更新为：applied 44、pending 4712、blocked 32、deferred 3、duplicate_skipped 43。
+- 备份：`06-runtime/automation/wdhi-2026-12-05/backup-E-pre-ch2-persons.tar.gz`。
+
+### 2026-12-05 · Batch F（第2章 place 写回，WorkBuddy 接替）
+
+- 严格执行「先 guard 后写回」：备份 → 6 项 decision=approved（state 仍 pending）→ 重算 ledger 哈希 → guard 逐项 6/6 ALLOW → 落卡。
+- 逐条读 `02-sources/full2/full2.md` 验证 Q1，6 项 novel place 候选写回：`plc-0005`（美索不达米亚）、`plc-0006`（新月沃地）、`plc-0007`（比布鲁斯）、`plc-0008`（哈拉帕）、`plc-0009`（半坡）、`plc-0010`（二里头文化遗址）。保留来源限定（区域≠政体、城市≠考古文化、早期汉字说受质疑等），source_backed_only，未作外部核验。
+- `plc-0010` label 采用源文逐字形式「二里头文化遗址」（候选原名「二里头遗址」在源文无逐字形式），未放宽 label grounding 门禁。
+- 门禁：body PASS（87 卡，4 既有 WARN）、processing PASS（ok=18）、graph 87 节点；写前 guard 6/6 ALLOW。详见 `06-runtime/automation/wdhi-2026-12-05/batch-F.md`。
+- 执行瑕疵：写回脚本首次运行第 6 张卡缺 `place_kind` 中断，补齐字段并改为幂等后重跑成功，最终经门禁验证无误。
+- 计数更新为：applied 50、pending 4706、blocked 32、deferred 3、duplicate_skipped 43。
+- 备份：`06-runtime/automation/wdhi-2026-12-05/backup-F-pre-ch2-places.tar.gz`。
+
+### 2026-12-05 · Batch G（第2章 term 写回，WorkBuddy 接替）
+
+- 严格执行「先 guard 后写回」：备份 → 4 项 decision=approved（state 仍 pending）→ 重算 ledger 哈希 → guard 逐项 4/4 ALLOW → 落卡。
+- 18 项 remaining novel term 中避开考古学文化类（blocked 的 term_kind 缺值区）与无源文逐字形式的描述性标签，选 4 项：trm-0058（奥贝德碗）、trm-0059（磨光薄壁黑陶）、trm-0060（饕餮）、trm-0061（古文（古代图形文字））。保留来源限定（饕餮称谓年代两说、Tell Abr 不作出版物解），source_backed_only。
+- 三项 label 改为源文逐字形式（磨光薄壁黑陶 / 饕餮 / 古文（古代图形文字）），未放宽 label grounding 门禁。
+- 门禁：body PASS（91 卡，4 既有 WARN）、processing PASS（ok=18）、graph 91 节点；写前 guard 4/4 ALLOW。详见 `06-runtime/automation/wdhi-2026-12-05/batch-G.md`。
+- 执行瑕疵：初稿 4 张 term 卡误加 `summary` 字段（term 契约规定 definition 是唯一叙述出口），被 field_boundary 门禁拦下；已将依据行号并入 definition、删去 summary，模板已修正。
+- 计数更新为：applied 54、pending 4702、blocked 32、deferred 3、duplicate_skipped 43。
+- 备份：`06-runtime/automation/wdhi-2026-12-05/backup-G-pre-ch2-terms.tar.gz`。
+
+### 2026-12-05 · Batch H（半自动流水线试点，WorkBuddy）
+
+- 用户决策「换成能跑完的机制」后启用新流水线：`pipeline/prepare_batch.py`（只读定位源文逐字引文）→ Agent 逐条语义裁决写 `decisions-H.jsonl` → `pipeline/apply_decisions.py`（校验引文 → 置 approved+pending → 重算哈希 → guard 逐项 ALLOW → 幂等落卡 → 同步账本/门禁/报告）。遵守系统红线：脚本不替代 Agent 语义裁决、不自动创建 KU。
+- 队列首批 12 项：7 项 applied（4 person：per-0017—0020；3 institution：ins-0001—0003），5 项因契约障碍未落卡。
+- **新暴露的契约堵点**：4 项 publication 必填 `work_ref`（→ wrk-）但库内无 work 卡，且 label 无源文逐字形式 → blocked；1 项 undetermined → deferred。队列后续约 965 publication / 76 architecture / 47 polity 存在同类必填障碍，规模化前须先处理。
+- 门禁：guard 7/7 ALLOW、body PASS（98 卡，0 FAIL）、processing PASS（ok=18）、graph 98 节点。
+- 脚本调试中多次失败（ROOT 层级、目录不存在、缺 import re、summary 正则、guard 前状态不一致、幂等断言），已从 backup-H 恢复后重构（抽出 `sync_counts()` 统一同步），最终一次跑通。详见 `06-runtime/automation/wdhi-2026-12-05/batch-H.md`。
+- 计数更新为：applied 61、pending 4690、blocked 36、deferred 4、duplicate_skipped 43。
+- 备份：`06-runtime/automation/wdhi-2026-12-05/backup-H-pre-pilot.tar.gz`。
+
+### 2026-12-05 · Batch I（work_ref 入口 / publication 类型打通，WorkBuddy）
+
+- 用户授权「处理 work_ref 入口和 publication 类型」。诊断结论：960 项 `unit_type=publication` 候选实为**书目条目**（书名/篇名/刊名），按契约 §6.8 FRBR 边界应属 `work`（著作本身）而非 `publication`（具体版本）；系统已有 `wrk-0001`《死亡之书》等先例。堵点是**类型错配**，K1/G1 的 `work_ref` 硬约束不放宽。
+- 契约改动（exact change-set 见 `contract-changeset-I.md`）：§6.10 `medium` 枚举加 `其他`（依据 `field-audit-v0.1.md` #29 的 P1 建议，本次授权即其要求的单独裁决）、K2 补 `其他` 使用边界、新增「work_ref 入口与书目条目的类型裁决」说明段；`body-template.md` 同步注释。K1/G1/单向边清单/叙述字段白名单不动。改前改后门禁一致（body 全 PASS、processing `RESULT: PASS`），零回归。
+- 流水线改造：`apply_decisions.py` guard 调用追加 `--unit-type`（守卫 `effective_type = unit_type or payload_type` 设计支持的 Agent 类型裁决通道）；新增 `pipeline/build_decisions.py` 机械生成 decisions，语义裁决仍由 Agent 逐条给，不违反 `automation-risk-policy.md`。
+- 试点 14 项 publication→work 重裁决（label 一律改源文逐字形式，`work_kind: 其他`）：`wrk-0007`—`wrk-0020`。guard **14/14 ALLOW**，body 0 FAIL（112 卡）、processing PASS、graph 112 节点；计数 applied 61→**75**、pending 4690→**4676**。
+- 通道打通后 publication 仍余 946 项（含 111 undetermined、259 项 label 无逐字形式待逐条改）；architecture 76 / polity 47 等必填字段无目标的类型仍属待裁决堵点。详见 `06-runtime/automation/wdhi-2026-12-05/batch-I.md`。
+- 备份：`backup-I-pre-contract-change.tar.gz`、`backup-I-pre-pilot.tar.gz`。全程未 commit。
+
+### 2026-12-05 · Batch J / K（打通后连续推进，WorkBuddy）
+
+- 按「连续自动跑、分批报告」机制连续跑两批，各 20 项 `publication`+`novel`，全部按 §6.8 重裁决为 `work`：`wrk-0021`—`wrk-0040`（J）、`wrk-0041`—`wrk-0060`（K）。
+- J 处理个人附记期刊、总论词典/专著/教材、第 2 章文献综述与参考文献；K 处理第 3/4 章文献综述与著作/论文书目。两批共 8 项去括号改标、2 项无逐字 label 改英文源文形式、1 项跨行书目、1 项跨文件行号串写经脚本断言拦下后修正。
+- 关键质量点：worksheet 的 stripped/exact 命中含长段落与普通词噪声，一律逐条人工核验真实书名行；原文错排（外文题名连写、两种著作中文题名连写）依原文并存不自行纠正；summary 保留来源限定、不写定论。
+- 两批均 guard 20/20 ALLOW、body 0 FAIL、processing `RESULT: PASS`、graph 132 → 152 节点。计数 applied 75 → 95 → **115**，pending 4676 → 4656 → **4636**。详见 `batch-J.md`、`batch-K.md`；备份 `backup-J-pre.tar.gz`、`backup-K-pre.tar.gz`。全程未 commit。
+- 剩余：publication 约 906 项（含 111 undetermined 需先复核 km_status、其余无逐字 label 须逐条改）；architecture 76 / polity 47 等必填字段无目标类型，以及 blocked 36 / relation 13，仍待裁决。
+
 ## 怎么开始用
 
-在 Step 1 阶段，这套系统还只是"规则骨架"，没有可执行的技能和脚本。可以先读：
+先读：
 
 1. `AGENTS.md` — 了解边界和优先级
 2. `.agents/pipeline.md` — 了解什么事件走哪条路由
 3. `.agents/guards/` — 了解什么不能自动做
+4. `README.md` 当前进度 — 区分已落地的机械门禁与尚未完成的语义裁决
 
-Step 2 结束后才会有真正可调用的技能。
+常用机械检查：
+
+```bash
+python scripts/validate_body_template.py
+python scripts/validate_processing_package.py 03-processing/<doc-id>
+python scripts/agent_guard.py classify --command "git status --porcelain"
+python scripts/agent_guard.py check --package 03-processing/<doc-id> --action inspect
+```
+
+机械门禁通过不等于语义验收通过；写回前仍需 Agent 在 `manifest.semantic_acceptance` 留下真实记录。

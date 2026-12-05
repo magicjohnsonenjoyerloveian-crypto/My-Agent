@@ -1,0 +1,30 @@
+unit_id: "ach-0025"
+label: "议会大厦"
+label_alt:
+  - value: "英国议会大厦"
+    script: "zh"
+    kind: "别名"
+  - value: "Houses of Parliament"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 57"
+  quote: "查尔斯·巴里爵士(Sir Charles Barry)与普金合作设计了哥特复兴风格的议会大厦（Housesof Parliament），这座建筑充分展示了普金如何将设计理念应用在建筑的内外装饰上。议会大厦始建于1837年，但直到1860年才完工，即普金辞世之后。当年普金所负责的部分很可能是建筑正面的哥特式装潢，以及上议院的室内装修部分从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画。内饰风格的统一要求大量工匠的协同合作，这显示了普金对于细节的重视，从中亦可看出他有能力将哥特式设计原则应用到钟表和伞架等现代产品的创作生产中。在普金之前，罗伯特·亚当以自身对古典建筑的理解设计出了协调统一的内饰风格，而普金也通过自己对哥特风格的深刻理解完成了内饰风格的统一。对于普金同时代和之后的艺术家们来说，他的重点在于强调装饰品和建筑结构的整体关系，强调对细节的关注以及在设计各方面所提出的真诚主张，这些比他所提倡的复兴哥特风格的观点影响更为深远。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「伦敦」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "行政"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1837"
+      to: "1860"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1837年始建、1860年完工"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及议会大厦，该处原文作：“Charles Barry)与普金合作设计了哥特复兴风格的议会大厦（Housesof Parliament），这座建筑充分展示了普金如何将设计理念应用在建筑的内外装饰上”。源文称巴里与普金合作设计，普金负责哥特式装潢与上议院室内。 依据：行 57"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,17 @@
+unit_id: "pol-0029"
+label: "莫卧儿王朝"
+label_alt:
+  - value: "Mughal"
+    script: "en"
+    kind: "外文名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 7"
+  quote: "印度也成为活跃的国际贸易帝国，然而莫卧儿王朝（Mughal，1526—1857年）的统治者让英国东印度公司掌控了国家的大部分权力，这导致印度后来沦为英国殖民地。英国还在北美洲建立了殖民地，并且一直统治到18世纪后期。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文载「莫卧儿王朝（Mughal，1526—1857年）的统治者」，未载具名"
+legitimation: "未载"
+summary: "源文述及莫卧儿王朝，该处原文作：“然而莫卧儿王朝（Mughal，1526—1857年）的统治者让英国东印度公司掌控了国家的大部分权力，这导致印度后来沦为英国殖民地”。原文以其1526—1857年的年代范围与东印度公司掌权说明其后期权力旁落。 依据：行 7"
+version: 1
+evidence_status: 二次

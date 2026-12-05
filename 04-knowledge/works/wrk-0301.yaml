@@ -1,0 +1,15 @@
+unit_id: "wrk-0301"
+label: "William Morris and the Art of the Book"
+label_alt:
+  - value: "威廉·莫里斯与书籍艺术"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 403"
+  quote: "William Morris and the Art of the Book: With Essays on William Morris as Book Collector by Paul Needham, as Calligrapher by Joseph Dunlap, and as Typographer by John Dreyfuss. New York: e Pierpont Morgan Library, and New York and Oxford: Oxford University Press, 1976."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《William Morris and the Art of the Book》，该处原文作：“”。 依据：行 403"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0388"
+label: "Art Nouveau"
+label_alt:
+  - value: "Art Nouveau（Duncan，1994）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 602"
+  quote: "Hiesinger, Kathryn Bloom, ed. Art Nouveau"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Hiesinger, Kathryn Bloom, ed 的《Art Nouveau》一条书目，出版项源文未完。 依据：行 602"
+version: 1
+evidence_status: 二次

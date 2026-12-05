@@ -1,0 +1,15 @@
+unit_id: "wrk-0224"
+label: "The South Kensington Museum: The Building of the House of Henry Cole"
+label_alt:
+  - value: "南肯辛顿博物馆：亨利·科尔之家的建造"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 316"
+  quote: "Purbrick, Louise, \"The South Kensington Museum: The Building of the House of Henry Cole,\" in Marcia Pointon, ed. Art Apart: Art Institutions and Ideology Across England and North America. Manchester and New York, Manchester University Press, 1994."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The South Kensington Museum: The Building of the House of Henry Cole》，该处原文作：“”。 依据：行 316"
+version: 1
+evidence_status: 二次

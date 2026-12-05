@@ -1,0 +1,15 @@
+unit_id: "wrk-0235"
+label: "TheCommonweal"
+label_alt:
+  - value: "公共福利（Commonweal）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 105"
+  quote: "作为政治活动家，莫里斯既是一个实用主义者也是一个理想主义者。他全身心地参与到特定政治议题中，此外还有开展社会主义运动所需要的讨论与组织工作。在莫里斯的著作中，其中很多出现在社会主义出版物上，如《公共福利》(TheCommonweal）中，他经常提出一个和平世界的乌托邦场景，在那里，每个人都生活在美好的环境里，有着令自己满意的工作。这些在他出版于1893年的乌托邦小说《乌有乡消息》(Newsfrom Nowhere)中最为全面地被描述了出来。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《TheCommonweal》，该处原文作：“如《公共福利》(TheCommonweal）中，他经常提出一个和平世界的乌托邦场景，在那里，每个人都生活在美好的环境里，有着令自己满意的工作”。 依据：行 105"
+version: 1
+evidence_status: 二次

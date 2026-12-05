@@ -1,0 +1,15 @@
+unit_id: "wrk-0378"
+label: "Volné Směry"
+label_alt:
+  - value: "自由方向（Volné Směry）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 437"
+  quote: "从1894年的晚些时候开始，布拉格的一个与出版公司和商店相联系的私人画廊“话题沙龙”(Topic Salon)，开始推销来自整个欧洲的各类风格趋势的现代艺术品。1896年的一次展览中包括了图卢兹-劳特累克和比利时象征主义艺术家费里西安·罗普斯(Felicien Rops, 1833—1898 年）的作品。与此同时，一个关于穆夏绘画、图画和海报的大型展览在1898年展出。“话题沙龙”展览的刺激使许多艺术家进入了商业平面艺术，一些人甚至就是为“话题沙龙”工作。同时，成立于1887年的一个组织“马内斯协会”（MánesSociety），开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》(Volné Směry)，组织反对传统取向和等级制艺术的艺术展，取而代之以一种被称作“现代的”（Moderna）新现代捷克风格。这场运动的一个结果是在一个类似于“维也纳工作室”的基础上于1908年成立的“艺术合作社”（Artēl Cooperative）。合作社成员生产家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Volné Směry》，该处原文作：“被称作《自由趋势》(Volné Směry)，组织反对传统取向和等级制艺术的艺术展，取而代之以一种被称作“现代的”（Moderna）新现代捷克风格”。 依据：行 437"
+version: 1
+evidence_status: 二次

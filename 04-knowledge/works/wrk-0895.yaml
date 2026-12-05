@@ -1,0 +1,15 @@
+unit_id: "wrk-0895"
+label: "堂·吉诃德"
+label_alt:
+  - value: "堂吉诃德石版海报（1836）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 65"
+  quote: "图11.03：托尼·约翰诺，《堂·吉诃德》，石版海报，1836年。版权信息：Bibliotheque nationale de France"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及堂·吉诃德，该处原文作：“图11.03：托尼·约翰诺，《堂·吉诃德》，石版海报，1836年”。 依据：行 65"
+version: 1
+evidence_status: 二次

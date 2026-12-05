@@ -1,0 +1,15 @@
+unit_id: "wrk-0686"
+label: "Photos of the Gods"
+label_alt:
+  - value: "Photos of the Gods: The Printed Image and Political Struggle in India（Christopher Pinney，2004）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 285"
+  quote: "Pinney, Christopher. \"Photos of the Gods\" : The Printed Image and Political Struggle in India. London: Reaktion Books, 2004."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Photos of the Gods》，该处原文作：“”。 依据：行 285"
+version: 1
+evidence_status: 二次

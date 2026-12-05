@@ -1,0 +1,15 @@
+unit_id: "wrk-0985"
+label: "跨西伯利亚和法国小珍妮的散文"
+label_alt:
+  - value: "《跨西伯利亚和法国小珍妮的散文》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 85"
+  quote: "图18.06：索尼娅·德拉奈-特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913年。版权信息：The Wolfsonian - Florida International University,Miami Beach, Florida, The Mitchell Wolfson, Jr. Collection,87.799.2.1, Photo: David Almeida"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及跨西伯利亚和法国小珍妮的散文，该处原文作：“图18.06：索尼娅·德拉奈-特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913年”。 依据：行 85"
+version: 1
+evidence_status: 二次

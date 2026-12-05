@@ -1,0 +1,15 @@
+unit_id: "wrk-0587"
+label: "The Inked-in Image: A Survey"
+label_alt:
+  - value: "The Inked-in Image（Vane Lindesay，1970）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 410"
+  quote: "Lindesay, Vane. The Inked-in Image: A Survey"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Lindesay, Vane 的《The Inked-in Image: A Survey》一条书目，出版项源文未完。 依据：行 410"
+version: 1
+evidence_status: 二次

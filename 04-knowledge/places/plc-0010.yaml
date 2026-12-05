@@ -1,0 +1,19 @@
+unit_id: "plc-0010"
+label: "二里头文化遗址"
+provenance:
+- citation: full2/full2.md
+  locator: "行 180"
+  quote: "如莎拉·艾兰所说，发掘工作揭示了一个带有围墙的中央宫殿在内的有序城市结构。道路也显露出车轮的痕迹。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 180"
+  quote: "早期漆器的样例，即一种发源于中国的器物，在二里头文化遗址也有所发现，虽然最早的漆碗可追溯至公元前5000至公元前4500年间的某一时间。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 182"
+  quote: "考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的。"
+  paraphrase: null
+place_kind: "城"
+summary: "原文记二里头文化遗址发掘出带围墙的中央宫殿、有序城市结构与车辙，并见早期漆器；二里头另发现青铜工坊，表明青铜器在当地浇铸。label 采用源文逐字形式「二里头文化遗址」。 依据：行 180"
+version: 1
+evidence_status: 二次

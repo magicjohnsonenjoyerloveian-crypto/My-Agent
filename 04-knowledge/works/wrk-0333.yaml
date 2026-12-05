@@ -1,0 +1,15 @@
+unit_id: "wrk-0333"
+label: "爱立信电话机，广告传单"
+label_alt:
+  - value: "爱立信电话设备广告传单（1893）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 289"
+  quote: "图11.15：爱立信电话机，广告传单，1893年。版权信息：Amoret Tanner/Alamy"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《爱立信电话机，广告传单》，该处原文作：“爱立信电话机，广告传单，1893年”。 依据：行 289"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0210"
+label: "The Poster in History"
+label_alt:
+  - value: "历史中的海报（The Poster in History）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 355"
+  quote: "Armed the Nazis)。对于该时段里具体国家的设计的研究有克里斯托弗·威尔克（ChristopherWilk）的《索耐特：家具150年》（Thonet:150Years of Furniture）和米歇尔·施瓦策尔的文章《作为艺术边界的设计原型：中欧应用艺术博物馆里对历史和产业的辩论，18601900》（TheDesign Prototype as Artistic Boundary: The Debateon History and Industry in Central EuropeanApplied Arts Museums, 1860—1900)，发表于《设计论丛》（Design Issues）第九卷第一期（1992年秋季刊），是一篇经过深思熟虑记述19世纪后期德国和奥地利设计哲学以及应用艺术博物馆的文章。约翰·海斯科特（John Heskett）的《德国设 计，1870—1918》(Design in Germany18701918）和舒拉米·沃尔科夫（ShulamitVolkov）的《德国公众反现代主义的兴起：城市里的工匠大师，1873—1896》(The Rise ofPopular Antimodernism in Germany: The UrbanMaster Artisans, 1873—1896)描述了经常被这段时期的历史遗漏了的对于工业化的抵抗。维多利欧·格里高蒂（vittorio gregotti）的《工业产品设计：意大利，1870—1918》和佩妮·斯帕克(PennySparke)的《意大利设计：1870年到当下》(ItalianDesign: 1870 to the Present)。对于研究希腊材料的收集，我严重依赖阿特密斯·雅格（ArtemisYagou）的《虚弱的创新：希腊设计史中的片段》(Fragile Innovation: Episodes in Greek DesignHistory）。平面设计被不同来源的资料所填满，包括马克斯·加雷（Max Gallo）的《历史上的海报》(The Poster in History)，菲利普·麦格斯（PhilipMeggs）的《平面设计史》，艾伦·威尔（AlainWeill)的《海报》（The Poster)。布拉德·柯林斯（Brad Collins）的文章《作为艺术的海报：朱尔斯·谢雷特以及19世纪后期法国为艺术平等的斗争》(The Poster as Art: JulesChéret and the Struggle for the Equality of the Artsin Late Nineteenth-Century France)发表于《设计论丛》第二卷第一期（1985年春刊）。该文大约是第一次在对法国海报中的“美好年代”在更广泛研究下对谢雷特职业的复杂性进行表述的文章。对于关于希腊的字体排印方面的材料，我在约翰·拜里（John D. Berry）编的《语言文化字体：统一码时代的国际字体设计》一书中发现了盖里·列奥尼达斯（Gerry Leonidas）非常有价值的短文《希腊字体设计入门》（APrimer on Greek Type Design)。玛利亚·托马斯(Maria Tomas)的艺术硕士论文《20世纪希腊广告史》(A History of Twentieth Century GreekAdvertising），是我获知的这个时期里的希腊报纸和报纸广告历史的主要材料来源。"
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《The Poster in History》，该处原文作：“包括马克斯·加雷（Max Gallo）的《历史上的海报》(The Poster in History)，菲利普·麦格斯（PhilipMeggs）的《平面设计史》，艾伦·威尔（AlainWeill)的《海报》（The Poster)”。 依据：行 355"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,19 @@
+unit_id: "evt-0037"
+label: "悉尼艺术家协会海报展"
+label_alt:
+  - value: "悉尼艺术家协会海报展（1897）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 242"
+  quote: "悉尼艺术家协会在1897年举办了展览，当时展出了一些海报，意在说明艺术可以走出专业画廊，进入商业领域。展出的海报中包含一些欧洲和美国的著名设计师的作品——朱尔斯·谢雷(Jules Chéret)、阿尔丰斯·穆夏(AlphonseMucha)、杜德利·哈代(Dudley Hardy），以及 J.C. 莱恩德克(J. C. Leyendecker)。尽管悉尼举办了海报展，但墨尔本却成为海报艺术中心，这在一定程度上是由于绰德尔有限公司的活动，这家公司制作平版印刷广告海报，同时也是由于一些艺术家在那里定居，并创立了艺术海报工作室。"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1897"
+  to: "1897"
+summary: "源文未给专名，本卡 label 取编者概括名「悉尼艺术家协会海报展」，该处原文作：“悉尼艺术家协会在1897年举办了展览，当时展出了一些海报，意在说明艺术可以走出专业画廊，进入商业领域”。 依据：行 242"
+version: 1
+evidence_status: 二次

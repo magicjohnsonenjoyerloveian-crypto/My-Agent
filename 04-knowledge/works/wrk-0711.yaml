@@ -1,0 +1,15 @@
+unit_id: "wrk-0711"
+label: "Inventingthe 20th Century: 100 Inventions that Shaped theWorld, From the Airplane to the Zipper"
+label_alt:
+  - value: "Inventing the 20th Century（Stephen Van Dulken）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 582"
+  quote: "埃德里安·富迪（Adrian Forty）强调一些特殊的论题，像《欲望：从韦奇伍德装饰陶瓷到IBM的设计和社会》(Objects of Desire: Design& Society from Wedgwood to IBM)中论述的职场效率和健康，还有史蒂芬·范·杜肯（StephenVan Dulken）对发明进行的论述《开辟20世纪：100件影响世界的发明，从飞机到拉链》(Inventingthe 20th Century: 100 Inventions that Shaped theWorld, From the Airplane to the Zipper)。茱莉亚·维罗纳斯(Giulia Veronesi)的《风格与设计， 1909—1929 年》(Style and Design, 19091929）讨论了这个时期的装饰艺术，但是并没有研究表明法国在装饰艺术领域有突出的贡献，关于这个领域贡献的例子，可从以下两个作品中看出：爱丽丝·马克里（Alice Mackrell）和帕莫·怀特(Palmer White )洪同编写了《保罗·普瓦雷X PaulPoiret）（女服设计师）的专著，还有查理斯·史奔赛（Charles Spencer)写的《吉尔特》（Erte)。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Inventingthe 20th Century: 100 Inventions that Shaped theWorld, From the Airplane to the Zipper》，该处原文作：“从飞机到拉链》(Inventingthe 20th Century: 100 Inventions that Shaped theWorld, From the Airplane to the Zipper)”。 依据：行 582"
+version: 1
+evidence_status: 二次

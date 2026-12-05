@@ -1,0 +1,15 @@
+unit_id: "wrk-0189"
+label: "Peter the Great"
+label_alt:
+  - value: "Peter the Great（Anderson，1978）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 674"
+  quote: "Anderson, M. S. Peter the Great. London: Thames and Hudson, 1978"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Peter the Great》，该处原文作：“”。 依据：行 674"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0706"
+label: "Increasing Human Efficiency in Business"
+label_alt:
+  - value: "Increasing Human Efficiency in Business（1911）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 477"
+  quote: "这场效率运动始于工厂但很快就转移到了办公室，再到家庭甚至是杂货业。1911年，就是泰勒出版他那本对行业造成了深远影响的书的那年，心理学家沃尔特·迪尔·斯科特(Walter DillScott）在他的书籍《提高企业的人类管理效率》(Increasing Human Efficiency in Business)的前几章分析了广告业的心理基础，之后其他类似的书籍也跟风，提倡研究办公室职员的工作，就像泰勒和他的同事研究工厂中的劳动一样。设计办公桌椅的公司设计了新的椅子，这些椅子带有小桌板，让那些打字员可以有选择性地站着或者坐着办公。埃德里安·富迪（AdrianForty）曾经把职员的职责从一个拥有相当多自主权的人（因为使用卷盖式的办公桌而获得了很多私密空间），变成更加暴露于监督者眼下的职工（使用一个更开放办公平台）。有些公司采用分区办公，减少员工办公期间交头接耳浪费时间。管理学专家提倡使用标准化和整齐排列的办公桌椅，这样可以像工厂一样营造一种心理作用，让员工产生一种机械办公的感觉。他们也提倡使用一种听写机器代替用符号系统进行快速听写的手头速记。这样一来，经理只要口述他要说的内容即可，他的秘书可以直接把口述内容转录到已经输入好的文档，而不用再花时间先用手写下口述内容再输入（图17.26）。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Increasing Human Efficiency in Business》，该处原文作：“心理学家沃尔特·迪尔·斯科特(Walter DillScott）在他的书籍《提高企业的人类管理效率》(Increasing Human Efficiency in Business)的前几章分析了广告业的心理基础，之后其他类似的书籍也跟风，…”。 依据：行 477"
+version: 1
+evidence_status: 二次

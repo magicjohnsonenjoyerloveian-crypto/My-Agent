@@ -1,0 +1,15 @@
+unit_id: "ins-0036"
+label: "坎布里奇印刷厂"
+label_alt:
+  - value: "坎布里奇印刷厂（史蒂芬·戴语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 159"
+  quote: "在1776年殖民地宣布脱离英国实行独立之前的一百年里，印刷业一直非常活跃。英国锁匠史蒂芬·戴(Stephen Day，约 1594—1698 年)在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂，于1640年印刷了殖民地的第一本书《海湾圣诗》（Bay Psalm Book，图 7.11)。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及坎布里奇印刷厂，该处原文作：“98 年)在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂，于1640年印刷了殖民地的第一本书《海湾圣诗》（Bay Psalm Book，图 7.11)”。 依据：行 159"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0483"
+label: "The Arts and Crafts Movement in America, 1876—1916"
+label_alt:
+  - value: "The Arts and Crafts Movement in America, 1876—1916（Robert Judson Clark编，1972）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 879"
+  quote: "Clark, Robert Judson, ed. The Arts and Crafts Movement in America, 1876—1916. Princeton NJ: Princeton University Press, 1972."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Clark, Robert Judson, ed 的《The Arts and Crafts Movement in America, 1876—1916》一条书目，出版项作“Princeton NJ: Princeton University Press, 1972.”。 依据：行 879"
+version: 1
+evidence_status: 二次

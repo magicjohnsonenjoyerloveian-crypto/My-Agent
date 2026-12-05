@@ -1,0 +1,15 @@
+unit_id: "wrk-0828"
+label: "西线无战事"
+label_alt:
+  - value: "《西线无战事》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 11"
+  quote: "德国士兵使用机枪击倒了前进中的法国和英国的对手，导致战争出现了新战略，双方都蹲在被铁丝网包围的战壕中向敌人发射没完没了的子弹和炮弹。十年战争结束后，德国作家埃里希·玛丽亚·雷马克(Erich Maria Remarque)在小说《西线无战事》(All Quiet on the Western Front)中回忆了第一次世界大战中堑壕战的经历。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《西线无战事》，该处原文作：“德国作家埃里希·玛丽亚·雷马克(Erich Maria Remarque)在小说《西线无战事》(All Quiet on the Western Front)中回忆了第一次世界大战中堑壕战的经历”。 依据：行 11"
+version: 1
+evidence_status: 二次

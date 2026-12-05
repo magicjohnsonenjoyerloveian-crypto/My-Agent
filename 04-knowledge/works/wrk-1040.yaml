@@ -1,0 +1,15 @@
+unit_id: "wrk-1040"
+label: "新西班牙风物通志"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 67"
+  quote: "伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍。方济会修士贝尔纳迪奥·德·萨哈贡（Bernardino de Sahagun， 1499—1590年) 花费了45年整理原生墨西哥文化，最终写成《新西班牙风物通志》(La Historia General de lasCosas de Nueva España)。这本书分为12 个章节，有明显为西班牙入侵辩护的倾向，记录了阿兹特克人的礼仪习俗、经济、文化以及自然风貌。全书用西班牙语和纳瓦特尔语（Nahautl）手写，包含了2,000余幅由当地艺术家绘制的原版版画(图 7.05)。"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 77"
+  quote: "图7.05：贝尔纳迪奥·德·萨哈贡修士，《新西班牙风物通志》，墨西哥。16世纪中期（临摹本)。版权信息：The Art Archive/Alamy"
+  paraphrase: null
+work_kind: "方志"
+summary: "源文述及新西班牙风物通志，该处原文作：“最终写成《新西班牙风物通志》(La Historia General de lasCosas de Nueva España)”。 另见行 77。 依据：行 67"
+version: 1
+evidence_status: 二次

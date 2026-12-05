@@ -1,0 +1,15 @@
+unit_id: "ins-0100"
+label: "圣乔治公会"
+label_alt:
+  - value: "圣乔治公会（Guild of St. George）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 113"
+  quote: "在最早的几期《福斯·克拉维基亚》中，拉斯金宣布了圣乔治公会（Guild of St. George)的成立。他在1871年成立该公会的目的是，通过建立一个以中世纪理想生活为基础的艺术家和技工社区，以对抗工业社会的弊病。然而，除了一个小村舍博物馆和就像阿尔伯特亲王对工人村落的早期想法那样的，显露出对于工人阶级的屈尊俯就的一点工人住所外，公会并没有什么成果。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及圣乔治公会，该处原文作：“在最早的几期《福斯·克拉维基亚》中，拉斯金宣布了圣乔治公会（Guild of St. George)的成立”。 依据：行 113"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0374"
+label: "Deutsche Kunst und Dekoration"
+label_alt:
+  - value: "德国艺术与装饰（Deutsche Kunst und Dekoration，1897）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 345"
+  quote: "在达姆施塔特的莱茵兰市（Rhineland），出版商亚历山大·科赫于1897年成立了“德国艺术与装饰”(Deutsche Kunst und Dekoration)，同一年，麦耶-格拉非开始在慕尼黑发行《装饰艺术》。科赫是第一批推广英国艺术与手工艺运动和格拉斯哥新艺术趋势的德国人之一。1901年，科赫的另一份杂志《室内设计杂志》(Zeitschriftfür Innendekoration)发起了“艺术爱好者之家”竞赛，查尔斯·雷尼·麦金托什和玛格丽特·麦克唐纳获胜。一位追加的奖章获得者是艺术与手工艺风格建筑师麦克·休·贝列-司各特(MackayHugh Baillie-Scott)，他四年前受黑森林和北莱茵大公恩斯特·路德维希(Grand Duke ErmstLudwig von Hessen und bei Rhine)委托，对他的达姆施塔特宫(Darmstadt Palace)进行重新装饰，并布置其中的一些房间。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Deutsche Kunst und Dekoration》，该处原文作：“出版商亚历山大·科赫于1897年成立了“德国艺术与装饰”(Deutsche Kunst und Dekoration)，同一年，麦耶-格拉非开始在慕尼黑发行《装饰艺术》”。 依据：行 345"
+version: 1
+evidence_status: 二次

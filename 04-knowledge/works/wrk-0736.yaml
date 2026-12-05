@@ -1,0 +1,15 @@
+unit_id: "wrk-0736"
+label: "Form in Civilization: Collected"
+label_alt:
+  - value: "Form in Civilization: Collected Papers on Art & Labour"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 690"
+  quote: "Lethaby, W. R. Form in Civilization: Collected"
+  paraphrase: null
+work_kind: "文集"
+summary: "参考文献列 Lethaby, W. R 的《Form in Civilization: Collected》一条书目，出版项源文未完。 依据：行 690"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0468"
+label: "The Chap Book"
+label_alt:
+  - value: "小伙子（The Chap Book）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 703"
+  quote: "斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。领导公司的两位年轻人赫伯特·斯通(HerbertStone)和英戈尔斯·金博尔（Ingalls Kimball）全心全意要把书做得很好，这无疑吸引了一系列有声望的美国和欧洲作家。欧洲的包括叶芝（Yeats）、梅特林克（Maeterlinck）以及易卜生(Ibsen)，而美国的包括埃德加·艾伦·坡(EdgarAllen Poe）和哲学家乔治·桑塔亚纳（GeorgeSantayana）。斯通和金博尔公司也出版了颇为成功的 90年代的“小杂志”（little magazine），名为《小伙子》（The Chap Book)，介绍了当时美国和欧洲所有的文学和艺术运动。作为插图，《小伙子》还刊登了画家约翰·斯隆（JohnSloan，1871—1951年)、威尔·布拉德利（WilBradley,1868—1962年)以及克劳德·费耶特·布拉格登(Claude Fayette Bragdon, 1866—1946 年)的素描和版画以及英国画家马克斯·比尔博姆(Claude Fayette Bragdon, 1872—1956年)的讽刺画。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Chap Book》，该处原文作：“名为《小伙子》（The Chap Book)，介绍了当时美国和欧洲所有的文学和艺术运动”。 依据：行 703"
+version: 1
+evidence_status: 二次

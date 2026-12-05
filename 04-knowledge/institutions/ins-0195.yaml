@@ -1,0 +1,15 @@
+unit_id: "ins-0195"
+label: "S.S.怀特牙科设备生产制造公司"
+label_alt:
+  - value: "S. S. White牙科制造公司"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 81"
+  quote: "牙科设备的领衔参展商是S.S.怀特牙科设备生产制造公司（S.S. White DentalManufacturing Company），厂址也在费城。怀特的公司号称世界最大牙科设备生产商。在百年博览会上，怀特公司展示了假牙、牙科器械、牙科手术椅以及被称为“口腔科电动机”的设备，该设备可以发动各种牙钻和抛光装置。帕尔默、怀特和其他医疗和牙科器械发明家们并不是我们今天所说的设计师。他们是发明家兼企业家，他们看到了某种需求，而后利用自身的实践经验满足这种需求。有些发明家止步于某一件装置的发明，但帕尔默和怀特却和这个时代许多美国企业家一样，建立了工厂和销售组织，以生产和分销他们的发明创造。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及S.S.怀特牙科设备生产制造公司，该处原文作：“牙科设备的领衔参展商是S.S.怀特牙科设备生产制造公司（S.S. White DentalManufacturing Company），厂址也在费城”。 依据：行 81"
+version: 1
+evidence_status: 二次

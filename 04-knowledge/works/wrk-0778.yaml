@@ -1,0 +1,15 @@
+unit_id: "wrk-0778"
+label: "诗歌和戏剧"
+label_alt:
+  - value: "《诗歌和戏剧》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 365"
+  quote: "如果说马里内蒂对俄国的先锋派画家和诗人几乎没有影响，那他在英国的影响则是相当大的。他第一次向伦敦的观众朗诵他的“未来主义宣言”是在1910年，两年后在该市的萨克维尔画廊（Sackville Gallery）举行了一个关于意大利未来主义画家的大型展览。一个重要的文学杂志《诗歌和戏剧》（Poetry and Drama）在 1913 年将整个焦点都集中于未来主义，包括其翻译的马里内蒂的宣言“语法的破坏—无线想象力一言论自由”(Destruction of Syntax——Wireless Imagination—Words-in Freedom)。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《诗歌和戏剧》，该处原文作：“一个重要的文学杂志《诗歌和戏剧》（Poetry and Drama）在 1913 年将整个焦点都集中于未来主义，包括其翻译的马里内蒂的宣言“语法的破坏—无线想象力一言论自由”(Destruction of Syntax——Wireless …”。 依据：行 365"
+version: 1
+evidence_status: 二次

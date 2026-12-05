@@ -1,0 +1,15 @@
+unit_id: "wrk-0382"
+label: "l'Arte DecorativaModerna"
+label_alt:
+  - value: "现代装饰艺术（L'Arte Decorativa Moderna）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 477"
+  quote: "意大利的新艺术风格有几个名字，尤其是“花风格”(Stile Floreale)和“自由风格”(StileLiberty），以经营19世纪晚期英格兰和国外的新英国装饰风格的伦敦商店而命名。在1881年米兰博览会之后，在发展一种能够指引市场所需产品的设计的现代风格方面，意大利几乎没有什么进步。在1900年巴黎国际博览会上的意大利的平庸展示之后，米兰诗人及艺术批评家恩瑞克·特瓦兹(Enrico Tovez，1869—1925年）开始热心于推广这一风格。他与一群志同道合的批评家成立了《新装饰艺术》(l'Arte DecorativaModerna），这是一份在意大利有着如同英格兰的《工作室》或德国的《青年》杂志一样地位的杂志。特瓦兹和他的同事们还于1902年在都灵组织了一次重要展览。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《l'Arte DecorativaModerna》，该处原文作：“他与一群志同道合的批评家成立了《新装饰艺术》(l'Arte DecorativaModerna），这是一份在意大利有着如同英格兰的《工作室》或德国的《青年》杂志一样地位的杂志”。 依据：行 477"
+version: 1
+evidence_status: 二次

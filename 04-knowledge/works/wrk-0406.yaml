@@ -1,0 +1,15 @@
+unit_id: "wrk-0406"
+label: "Glasgow Girls: Women in Art and Design, 1880—1920"
+label_alt:
+  - value: "Glasgow Girls: Women in Art and Design 1880—1920（Burkhauser编，1990）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 590"
+  quote: "Burkhauser, Jude, ed. Glasgow Girls: Women in Art and Design, 1880—1920. Edinburgh: Canongate, 1990."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Burkhauser, Jude, ed 的《Glasgow Girls: Women in Art and Design, 1880—1920》一条书目，出版项作“Edinburgh: Canongate, 1990.”。 依据：行 590"
+version: 1
+evidence_status: 二次

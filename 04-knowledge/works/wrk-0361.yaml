@@ -1,0 +1,15 @@
+unit_id: "wrk-0361"
+label: "Dominical"
+label_alt:
+  - value: "Dominical（Max Elskamp诗集，1892）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 83"
+  quote: "像在装饰艺术领域一样，亨利·凡·德·维尔德在这些年里主要是书籍和杂志方面的设计师。他的第一个委托大约是1892年为麦克斯·埃尔斯坎普(MaxElskamp)的诗集《主》(Dominical)所做的扉页设计。凡·德·维尔德画了一幅画面表现的是海岸上的退潮，潮水后面是大海的小画。画面以强有力的线进行造型，它至少被一位学者认为是第一幅抽象的书籍插图。凡·德·维尔德还在装饰品上面展示了他对抽象的偏好，他最初在1893年时为一个小文学杂志《今天和明天》(Van Nu en Straks)创作过这样的作品，该杂志意图将弗兰芒语文学（Flemish literature）从它的省级地位提升到国际认可上面。他强有力的首字母，在刻成用于印刷的木版之前是用刷子画出来的，这是对他“线是一种力量”的主张的完美说明。凡·德·维尔德大部分平面作品是书籍设计，但在1897年，他创作了包装和广告材料方面的作品，包括为一家德国公司Tropon做的一幅海报，该公司生产蛋白和其他浓缩的烹饪原料（图12.04）。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Dominical》，该处原文作：“他的第一个委托大约是1892年为麦克斯·埃尔斯坎普(MaxElskamp)的诗集《主》(Dominical)所做的扉页设计”。 依据：行 83"
+version: 1
+evidence_status: 二次

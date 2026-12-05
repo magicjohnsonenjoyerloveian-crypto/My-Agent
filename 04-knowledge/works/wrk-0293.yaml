@@ -1,0 +1,15 @@
+unit_id: "wrk-0293"
+label: "Studies in Art, Architecture and Design: Victorian and After"
+label_alt:
+  - value: "艺术、建筑和设计研究：维多利亚及以后"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 385"
+  quote: "Pevsner, Nikolaus. Studies in Art, Architecture and Design: Victorian and After. Princeton, NJ: Princeton University Press, 1968."
+  paraphrase: null
+work_kind: "文集"
+summary: "参考文献列 Pevsner, Nikolaus 的《Studies in Art, Architecture and Design: Victorian and After》一条书目，出版项作“Princeton, NJ: Princeton University Press, 1968.”。 依据：行 385"
+version: 1
+evidence_status: 二次

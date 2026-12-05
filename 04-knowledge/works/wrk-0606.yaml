@@ -1,0 +1,15 @@
+unit_id: "wrk-0606"
+label: "Maori Vision and the Imperialist Gaze,"
+label_alt:
+  - value: "Maori Vision and the Imperialist Gaze（Ngapine Allen，1998章节）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 454"
+  quote: "Allen, Ngapine, \"Maori Vision and the Imperialist Gaze,\" in Tim Barringer and Tom Flynn, eds. Colonialism and the Object: Empire, Material Culture and the Museum. London and New"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Allen, Ngapine 的《Maori Vision and the Imperialist Gaze,》一条书目，出版项作“in Tim Barringer and Tom Flynn, eds. Colonialism and the Object: Empire, Material Culture and the Museum. London and New”。 依据：行 454"
+version: 1
+evidence_status: 二次

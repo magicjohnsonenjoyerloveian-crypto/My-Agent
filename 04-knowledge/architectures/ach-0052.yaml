@@ -1,0 +1,30 @@
+unit_id: "ach-0052"
+label: "普科斯多夫疗养院"
+label_alt:
+  - value: "Purkersdorf Sanatorium"
+    script: "en"
+    kind: "外文"
+  - value: "普克斯多夫疗养院"
+    script: "zh"
+    kind: "异写"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 379"
+  quote: "从一开始，霍夫曼就将他的建筑实践与工作室融合起来，以他的建筑委托作为途径，在完整的艺术作品中使全部的职员参与其中。其中的第一个是普科斯多夫疗养院(PurkersdorfSanatorium)，一个在维也纳市郊的提供给遭受精神刺激或神经紧张的富有市民的疗养院。精神痛苦能够被社会认可得益于西格蒙·弗洛伊德（Sigmund Freud）理论的成功，他是一位维也纳医生，以与遭受精神痛苦的人对话为基础发展了他的精神分析理论。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「维也纳市郊」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "医疗"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及普科斯多夫疗养院，该处原文作：“其中的第一个是普科斯多夫疗养院(PurkersdorfSanatorium)，一个在维也纳市郊的提供给遭受精神刺激或神经紧张的富有市民的疗养院”。源文称其为霍夫曼第一个以建筑委托统合工作室全部职员的项目。 依据：行 379"
+version: 1
+evidence_status: 二次

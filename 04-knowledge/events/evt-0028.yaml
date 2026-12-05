@@ -1,0 +1,18 @@
+unit_id: "evt-0028"
+label: "德累斯顿国际博览会"
+label_alt:
+  - value: "1897年德累斯顿国际展览"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 326"
+  quote: "在装饰艺术中，三个城市很重要：德累斯顿、慕尼黑和达姆施塔特。德累斯顿是亨利·凡·维尔德的作品首次被介绍给德国公众的城市。在1897年的德累斯顿国际博览会(DresdenInternational Exhibition）上，希格菲尔德·宾和朱尔斯·麦耶-格拉非，当时他们都以巴黎为基地，展示了亨利·凡·维尔德为宾在巴黎的商店“新艺术之家”所独创的家具和他的其他一些新设计，这次展览开启了他在德国的事业。凡·德·维尔德在德累斯顿的存在对于维护作为一种未来设计倾向的一体化室内设计的重要性很有影响。"
+  paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: "1897"
+  to: "1897"
+summary: "源文述及德累斯顿国际博览会，该处原文作：“在1897年的德累斯顿国际博览会(DresdenInternational Exhibition）上，希格菲尔德·宾和朱尔斯·麦耶-格拉非，当时他们都以巴黎为基地，展示了亨利·凡·维尔德为宾在巴黎的商店“新艺术之家”所独创的家具和他的其他一些新设计，这次展览开启了他在德国的事业”。 依据：行 326"
+version: 1
+evidence_status: 二次

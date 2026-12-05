@@ -1,0 +1,16 @@
+unit_id: "wrk-0909"
+label: "宾商店开业海报"
+label_alt:
+  - value: "宾商店开业海报（Lemmen，1895）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 172"
+  quote: "1895年，宾委托比利时人乔治·雷曼(GeorgesLemmen）设计了一幅在他的“新艺术之家”商店开业时用的简单海报，随后又订购了有着更具表现性的弧线形字母和鞭形装饰的广告物品。意大利艺术家哀默努尔·奥拉茨（Emmanuel Orazi18601934年)给麦耶·格拉非的“现代之家”(LaMaison Moderne)创作了一幅海报，海报呈现的是一个在一些商店所出售的物品前面有侧面的神秘女人。在她衣服的装饰、物品的外观和程式化的字体上，新艺术特色很明显。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「宾商店开业海报」，该处原文作：“1895年，宾委托比利时人乔治·雷曼(GeorgesLemmen）设计了一幅在他的“新艺术之家”商店开业时用的简单海报，随后又订购了有着更具表现性的弧线形字母和鞭形装饰的广告物品。”。 依据：行 172"
+version: 1
+evidence_status: 二次

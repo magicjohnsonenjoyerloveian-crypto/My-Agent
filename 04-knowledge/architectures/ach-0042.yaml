@@ -1,0 +1,30 @@
+unit_id: "ach-0042"
+label: "贝郎榭公寓"
+label_alt:
+  - value: "贝朗热公寓"
+    script: "zh"
+    kind: "异写"
+  - value: "Castel Béranger"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 137"
+  quote: "贝郎榭公寓，是吉玛德于1895年至1898年间在巴黎设计的豪华公寓，是他想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例。砖石外观几乎没法创新，但吉玛德所增加的门和由弯曲的铁和铜线条所组成的阳台超越了宾在他工作室家具中对于鞭形线的更缓和融入。吉玛德对于作为一种设计构成部分的“生命活力”的更为肆意的使用，是在他为建筑庭院所创造的铸铁喷泉设计上。这个喷泉的抽象形式包含着看起来像是从它的边缘所溢出的水的元素。吉玛德为贝郎榭公寓和其他建筑设计的家具包括从低调的边椅和梨木扶手椅到更大型家具的各种样式。在这些较大家具上面，他从植物茎上所得来的弯曲木线条的运用有时超过了更结实形式的运用。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「巴黎」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1895"
+      to: "1898"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1895至1898年间设计"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及贝郎榭公寓，该处原文作：“贝郎榭公寓，是吉玛德于1895年至1898年间在巴黎设计的豪华公寓，是他想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例”。源文称吉玛德为其设计门、铁铜阳台与庭院铸铁喷泉。 依据：行 137"
+version: 1
+evidence_status: 二次

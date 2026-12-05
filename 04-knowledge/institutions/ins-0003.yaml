@@ -1,0 +1,18 @@
+unit_id: "ins-0003"
+label: "中国工业设计协会"
+label_alt:
+  - value: "中国工业美术协会"
+    script: "zh"
+    kind: "旧称"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md"
+  locator: "行 5"
+  quote: "1987年成立“中国工业美术协会”（后改为“中国工业设计协会”）前后，这种翻译介绍已经有一定影响"
+  paraphrase: null
+institution_kind: "其他"
+founded_at:
+  from: 1987
+  to: 1987
+summary: "序文称1987年成立时名中国工业美术协会，后改为中国工业设计协会；旧称作为同一机构名称线索，不另造机构。日期未外核。 依据：行 5"
+version: 1
+evidence_status: 二次

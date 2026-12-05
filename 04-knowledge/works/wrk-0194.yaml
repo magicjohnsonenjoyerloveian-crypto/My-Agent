@@ -1,0 +1,15 @@
+unit_id: "wrk-0194"
+label: "Contrasts"
+label_alt:
+  - value: "对比（Contrasts，1836）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 53"
+  quote: "1836年，普金出版了一本蚀刻版画合集《对照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。在一系列的图片展示中，他将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比（图9.02）。在普金1841年出版的《尖顶或基督教建筑的真正原理》（TheTruePrinciples of Pointed or Christian Architecture )中,他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张。他在书中提倡的几点原则也得到了其他维多利亚时代的设计评论家的支持，如约翰·拉斯金、查尔斯·伊斯特莱克(CharlesEastlake）和威廉·莫里斯。基本上，普金澄清了材料的本质，对于材料支撑的建筑细节和结构之间的关系也做出了中肯的说明。他相信，建筑室内设计和外观形态应该与建筑的目的相一致。这种理念除了被应用到教堂设计中，还被应用到了普通建筑和内饰设计上。事实上，普金认为，通过哥特式的建筑和物品才能充分体现设计的完整性，但是在《真正原理》一书中他并没有明确地提倡哥特式建筑的回归。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Contrasts》，该处原文作：“普金出版了一本蚀刻版画合集《对照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比”。 依据：行 53"
+version: 1
+evidence_status: 二次

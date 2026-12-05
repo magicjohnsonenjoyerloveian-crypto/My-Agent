@@ -1,0 +1,15 @@
+unit_id: "wrk-0400"
+label: "George Auriol"
+label_alt:
+  - value: "George Auriol（Armond Fields，1985）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 574"
+  quote: "Fields, Armond. George Auriol. Layton, Utah: Gibbs M. Smith, 1985. Catalogue Raisonné by"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Fields, Armond 的《George Auriol》一条书目，出版项作“Layton, Utah: Gibbs M. Smith, 1985. Catalogue Raisonné by”。 依据：行 574"
+version: 1
+evidence_status: 二次

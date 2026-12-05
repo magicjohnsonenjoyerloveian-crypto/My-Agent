@@ -1,0 +1,15 @@
+unit_id: "wrk-0574"
+label: "Design in Australia 1880 1970"
+label_alt:
+  - value: "Design in Australia 1880—1970（Michael Bogle，1998）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 382"
+  quote: "Bogle, Michael. Design in Australia 1880 1970. Sydney: Craftsman House, 1998."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Bogle, Michael 的《Design in Australia 1880 1970》一条书目，出版项作“Sydney: Craftsman House, 1998.”。 依据：行 382"
+version: 1
+evidence_status: 二次

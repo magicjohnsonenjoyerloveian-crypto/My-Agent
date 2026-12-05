@@ -1,0 +1,15 @@
+unit_id: "wrk-0592"
+label: "Australian Art"
+label_alt:
+  - value: "Australian Art（Andrew Sayers，2001）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 422"
+  quote: "Sayers, Andrew. Australian Art. Oxford History of Art. New York: Oxford University Press, 2001."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Sayers, Andrew 的《Australian Art》一条书目，出版项作“Oxford History of Art. New York: Oxford University Press, 2001.”。 依据：行 422"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0960"
+label: "欧宝海报"
+label_alt:
+  - value: "Opel海报（Erdt，1911）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 216"
+  quote: "图17.14：汉斯·鲁迪·尔特，欧宝海报，1911年。版权信息：© Buyenlarge/SuperStock"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及欧宝海报，该处原文作：“图17.14：汉斯·鲁迪·尔特，欧宝海报，1911年”。 依据：行 216"
+version: 1
+evidence_status: 二次

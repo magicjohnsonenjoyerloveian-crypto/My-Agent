@@ -1,0 +1,15 @@
+unit_id: "wrk-0421"
+label: "The Sacred Spring: e Arts in Vienna 1898—1918"
+label_alt:
+  - value: "The Sacred Spring: The Arts in Vienna 1898—1918（Nicolas Powell，1974）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 626"
+  quote: "Powell, Nicolas. The Sacred Spring: e Arts in Vienna 1898—1918. London: Studio Vista, 1974."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Powell, Nicolas 的《The Sacred Spring: e Arts in Vienna 1898—1918》一条书目，出版项作“London: Studio Vista, 1974.”。 依据：行 626"
+version: 1
+evidence_status: 二次

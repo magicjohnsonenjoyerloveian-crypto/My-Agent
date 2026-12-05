@@ -1,0 +1,23 @@
+unit_id: "ach-0008"
+label: "鲁昂大教堂"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 86"
+  quote: "哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。教堂建筑黄金时代，有时亦称为“教堂的十字军东征”(cathedral crusade)，最早始于 12 世纪，持续时间超过150年。这一时期建造的大教堂包括巴黎圣母院(Notre-Dame de Paris)、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「鲁昂」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文载教堂建筑黄金时代始于12世纪、持续150余年，未载单体起讫"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及鲁昂大教堂，该处原文作：“me de Paris)、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）”。源文将其列为 12 世纪起教堂建筑黄金时代所建大教堂之一。 依据：行 86"
+version: 1
+evidence_status: 二次

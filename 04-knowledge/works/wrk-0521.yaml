@@ -1,0 +1,15 @@
+unit_id: "wrk-0521"
+label: "Shaker Design"
+label_alt:
+  - value: "Shaker Design（June Sprigg，1986）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 975"
+  quote: "Sprigg, June. Shaker Design. New York: Whitney Museum; and New York and London: W.W. Norton, 1986."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Sprigg, June 的《Shaker Design》一条书目，出版项作“New York: Whitney Museum; and New York and London: W.W. Norton, 1986.”。 依据：行 975"
+version: 1
+evidence_status: 二次

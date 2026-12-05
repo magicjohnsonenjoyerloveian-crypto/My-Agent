@@ -1,0 +1,15 @@
+unit_id: "ins-0112"
+label: "奇西威克印刷厂"
+label_alt:
+  - value: "奇西克印刷所（Chiswick Press）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 245"
+  quote: "《木马》是英国19世纪后期自觉设计的第一本小杂志，马克穆多就像对行会生产的其他物品一样，对这份杂志投入了同样多的关注。马克穆多在设计和字体排印方面的顾问是艾莫瑞·沃克（Emery Walker,1851—1933 年），奇西威克印刷厂(Chiswick Press)的印刷和字体排印大师，他以对高质量印刷的注重而闻名。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及奇西威克印刷厂，该处原文作：“·沃克（Emery Walker,1851—1933 年），奇西威克印刷厂(Chiswick Press)的印刷和字体排印大师，他以对高质量印刷的注重而闻名”。 依据：行 245"
+version: 1
+evidence_status: 二次

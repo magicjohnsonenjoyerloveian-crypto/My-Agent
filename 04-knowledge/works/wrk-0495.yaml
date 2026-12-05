@@ -1,0 +1,15 @@
+unit_id: "wrk-0495"
+label: "200 Years of American Graphic Art"
+label_alt:
+  - value: "200 Years of American Graphic Art（Hornung、Johnson，1976）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 917"
+  quote: "Hornung, Clarence P. and Fridolf Johnson. 200 Years of American Graphic Art. New York: George Braziller, 1976."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Hornung, Clarence P. and Fridolf Johnson 的《200 Years of American Graphic Art》一条书目，出版项作“New York: George Braziller, 1976.”。依据：行 917"
+version: 1
+evidence_status: 二次

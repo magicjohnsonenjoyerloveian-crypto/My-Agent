@@ -1,0 +1,15 @@
+unit_id: "ins-0092"
+label: "耶拿"
+label_alt:
+  - value: "耶拿大学"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 112"
+  quote: "1847年，13岁的德雷瑟进入伦敦的老艺术学校，虽然当时的学校开始采取一系列改革措施，但是在1854年之前还都是附属机构。经过两年的学习，他获得一份奖学金并开始进行植物学图谱的绘制工作。虽然他不是接受过专业植物学教育的植物学家，但其学识仍然得到几家大学的认可，而且获得德国耶拿（Jena）大学颁发的荣誉博士学位。德雷瑟有时被称为是“艺术界的植物学家”（art-botanist），他在设计学校教授植物学图绘课程，为艺术学生出版了两本植物学图书，还为欧文·琼斯的《装饰法则》绘制了一份植物和花卉图谱。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及耶拿，该处原文作：“教育的植物学家，但其学识仍然得到几家大学的认可，而且获得德国耶拿（Jena）大学颁发的荣誉博士学位”。 依据：行 112"
+version: 1
+evidence_status: 二次

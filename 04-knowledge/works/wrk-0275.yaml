@@ -1,0 +1,15 @@
+unit_id: "wrk-0275"
+label: "Women Artists of the Arts & Crafts Movement: 1870—1914"
+label_alt:
+  - value: "工艺美术运动中的女性艺术家：1870—1914"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 347"
+  quote: "Callen, Anthea. Women Artists of the Arts & Crafts Movement: 1870—1914. New York: Pantheon Books, 1979."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Callen, Anthea 的《Women Artists of the Arts & Crafts Movement: 1870—1914》一条书目，出版项作“New York: Pantheon Books, 1979.”。 依据：行 347"
+version: 1
+evidence_status: 二次

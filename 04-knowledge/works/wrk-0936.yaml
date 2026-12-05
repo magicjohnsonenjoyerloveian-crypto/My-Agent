@@ -1,0 +1,16 @@
+unit_id: "wrk-0936"
+label: "克劳奇1898年年历封面"
+label_alt:
+  - value: "多伦多联盟年历封面（Robert Weir Crouch，1898）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 91"
+  quote: "有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。设计日历的艺术家都是多伦多美术学生联盟的成员。该联盟在1898年更名为多伦多美术联盟，主要负责描绘加拿大主题。许多艺术家成员都活跃于商业艺术领域，因为画家只靠艺术谋生的机会不多。一些成员对于沃尔特·克兰（Walter Crane)的《书籍装饰插图》(The Decorative Illustration of Books)之类的书籍驾轻就熟，他们也可能受到过一些期刊的影响，如《工作室》（The Studio)，还可能有威尔·布拉德利（Will Bradley）和刘易斯·里德（LouisRhead）等人的美国杂志的封面的影响。这种影响在 A.H. 霍华德(A.H. Howard, 1854—1916 年)设计的1896年年历的封面和封底上显而易见，其图案由风格化的叶饰组成。这在罗伯特·维尔·克劳奇(Robert Weir Crouch, 1865—1943 年)设计的1898年年历封面上也有所显现，它是各种来源的版式排布和装饰主题的混合体。这些日历设计得优雅大方，使得加拿大的出版商们开始关注本国的插画家，而不像以前那样只依赖英美画家。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「克劳奇1898年年历封面」，该处原文作：“这在罗伯特·维尔·克劳奇(Robert Weir Crouch, 1865—1943 年)设计的1898年年历封面上也有所显现，它是各种来源的版式排布和装饰主题的混合体。”。 依据：行 91"
+version: 1
+evidence_status: 二次

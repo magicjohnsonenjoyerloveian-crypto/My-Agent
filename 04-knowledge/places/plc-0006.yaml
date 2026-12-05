@@ -1,0 +1,15 @@
+unit_id: "plc-0006"
+label: "新月沃地"
+label_alt:
+  - value: "Fertile Crescent"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 76"
+  quote: "定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。"
+  paraphrase: null
+place_kind: "区域"
+summary: "原文以新月沃地指包括美索不达米亚的区域，腓尼基人定居于此并占领西部地区（今黎巴嫩及叙利亚、以色列部分地区）。此为区域概念，不是政体。 依据：行 76"
+version: 1
+evidence_status: 二次

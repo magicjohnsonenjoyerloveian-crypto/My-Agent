@@ -1,0 +1,15 @@
+unit_id: "wrk-0364"
+label: "埃蒙四子之史"
+label_alt:
+  - value: "四个艾蒙之子的故事（Histoire des Quatre Fils Aymon，1883）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 174"
+  quote: "为宾生产家具的乔治·德·弗赫（Georgesde Feure)也是一位海报设计师和书籍插图师。他在朱尔斯.谢雷特(Jules Chéret)的指导下学习设计海报，受到了尤金·格拉谢特(Eugène Grasset)和奥博利·比亚兹莱（AubreyBeardsley）作品的影响。格拉谢特（Grasset1841—1917年）是一位瑞士建筑师和艺术家，定居于巴黎，是19世纪90年代新艺术风格平面艺术的重要先驱。虽然他主要是以其海报、书籍插图和字体设计而知名，还是一个多产的壁纸、挂毯、家具、陶瓷和珠宝设计师。他对日本艺术和中世纪艺术有着广泛的了解，这两者在他的设计和他开创性的书籍《埃蒙四子之史》(Histoire de Quatre Fils Aymon)的插图中很明显，这是一部中世纪行吟故事集（彩图38)。格拉谢特将每一章的开篇看作是一个单元。他还把书纸页设想为一个完整的作品，将文本、插图和装饰性书边在其中进行整合。该书出版于1883年，有许多威廉·莫里斯后期在凯尔姆斯特印刷厂所设计的书的优点，为法国书籍设计建立起新的标准。"
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《埃蒙四子之史》，该处原文作：“这两者在他的设计和他开创性的书籍《埃蒙四子之史》(Histoire de Quatre Fils Aymon)的插图中很明显，这是一部中世纪行吟故事集（彩图38)”。 依据：行 174"
+version: 1
+evidence_status: 二次

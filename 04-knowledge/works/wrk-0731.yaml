@@ -1,0 +1,15 @@
+unit_id: "wrk-0731"
+label: "Ships of the Cunard Line"
+label_alt:
+  - value: "Ships of the Cunard Line（Frank E. Dodman）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 680"
+  quote: "Dodman, Frank. E. Ships of the Cunard Line. London: Adlard Coles Ltd., 1955"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Dodman, Frank. E 的《Ships of the Cunard Line》一条书目，出版项作“London: Adlard Coles Ltd., 1955”。 依据：行 680"
+version: 1
+evidence_status: 二次

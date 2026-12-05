@@ -1,0 +1,15 @@
+unit_id: "wrk-0331"
+label: "La Domenica del Corriere"
+label_alt:
+  - value: "星期日邮报（La Domenica del Corriere）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 234"
+  quote: "始于19世纪后期的第三份主要画报杂志是《星期天邮报》(La Domenica del Corriere)，米兰的《夜晚邮报》(Corriere della Sera)的周日副刊，创刊于1899年，发行了90年。该副刊以其戏剧性的封面插图而尤其为人注意，这些插图在40多年里主要是由画家阿奇·贝尔特拉姆(Achille Beltrame，1871—1945 年)绘制，他同阿雷多·特兹一样，也曾在“办公室图画记录”公司做一名海报艺术家（彩图37）。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《La Domenica del Corriere》，该处原文作：“始于19世纪后期的第三份主要画报杂志是《星期天邮报》(La Domenica del Corriere)，米兰的《夜晚邮报》(Corriere della Sera)的周日副刊，创刊于1899年，发行了90年”。 依据：行 234"
+version: 1
+evidence_status: 二次

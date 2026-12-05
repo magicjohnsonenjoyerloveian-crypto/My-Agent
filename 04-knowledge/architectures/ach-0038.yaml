@@ -1,0 +1,27 @@
+unit_id: "ach-0038"
+label: "布雷拉宫"
+label_alt:
+  - value: "Brera Palace"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 214"
+  quote: "对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。对于这种状况的补救。一群米兰制造商在1851年成立了“米兰艺术与手工艺激励协会”(Società d’ Incorragiamento per le Arti e Mestieridi Milano）。该协会最初的目的是提供在化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训，这推动了“高等技术研究院”(Advanced Technical Institute)的成立，它最终成为米兰理工大学（Politecnico di Milano）。米兰的早期创始活动包括在布雷拉宫（BreraPalace）的工业展览的举行，在这里给许多发明获得了奖章。1830年，这一展览成为关于机器样品方面的永久展览，供工匠和那些擅长于机械艺术的人参观。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「米兰」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "展示"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及布雷拉宫，该处原文作：“米兰的早期创始活动包括在布雷拉宫（BreraPalace）的工业展览的举行，在这里给许多发明获得了奖章”。源文称米兰的工业展览在此举行，1830 年起成为机器样品的永久展览。 依据：行 214"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,16 @@
+unit_id: "wrk-0963"
+label: "伦敦地铁圆环标识"
+label_alt:
+  - value: "伦敦交通圆环标识（Johnston语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 364"
+  quote: "计地铁标志，一个红色圆形与一条蓝色的线，白色的站名被印在其上。詹斯顿变红色圆形为圆圈.把原来不起眼的简要字体变为他自己设计的整齐间距的字体（彩图64）。即使在随后的几年里这个标志经过了一些微调，它仍是地铁系统最持久的标志。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「伦敦地铁圆环标识」，该处原文作：“计地铁标志，一个红色圆形与一条蓝色的线，白色的站名被印在其上。”。 依据：行 364"
+version: 1
+evidence_status: 二次

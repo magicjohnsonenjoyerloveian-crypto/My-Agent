@@ -1,0 +1,27 @@
+unit_id: "ach-0043"
+label: "地铁入口"
+label_alt:
+  - value: "巴黎地铁入口"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 139"
+  quote: "在1895年至1905年间，尽管大约有50个巴黎细木家具生产商采用新艺术风格生产家具，不过相对而言没有多少人知道并接受这种风格。使鞭形线在巴黎人中流行起来的是吉玛德为巴黎地铁公司（ParisMétro）设计的地铁入口，在1900年至1913年间，这些入口得以安装。他发展出一套用铸铁、瓷和玻璃制成的模块化预制构件系列，该系列被组合成超过140个不同的出口，安装在这座城市的不同地点。一些入口用铁和玻璃顶板覆盖，而其他的则只是看起来有着植物一样韧性的巨大铁制拱形茎（图12.09）。同样值得注意的是吉玛德为大都会（Métropolitan）标志所设计的黄色背景上的绿色曲线形字体，该字体体现了他以形象的方式对线条所做的流畅演绎。他对地铁站的设计形成了一整套建筑元素，但他没有将与这套元素相同的思路带入字体设计"
+  paraphrase: null
+site_ref: "unresolved: 源文载「巴黎」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "交通"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1900"
+      to: "1913"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1900至1913年间安装"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及地铁入口，该处原文作：“使鞭形线在巴黎人中流行起来的是吉玛德为巴黎地铁公司（ParisMétro）设计的地铁入口，在1900年至1913年间，这些入口得以安装”。源文称其为巴黎地铁公司设计的模块化铸铁、瓷与玻璃预制构件，组合成逾 140 个出口。 依据：行 139"
+version: 1
+evidence_status: 二次

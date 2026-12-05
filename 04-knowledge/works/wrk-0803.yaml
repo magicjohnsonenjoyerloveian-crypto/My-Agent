@@ -1,0 +1,15 @@
+unit_id: "wrk-0803"
+label: "Concepts of Modern Art: From Fauvism to Postmodernism, 2nd ed"
+label_alt:
+  - value: "Stangos, Concepts of Modern Art"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 471"
+  quote: "Stangos, Nikos, ed. Concepts of Modern Art: From Fauvism to Postmodernism, 2nd ed. London: Thames and Hudson, 1981 (c. 1974)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Stangos, Nikos, ed 的《Concepts of Modern Art: From Fauvism to Postmodernism, 2nd ed》一条书目，出版项作“London: Thames and Hudson, 1981 (c. 1974).”。 依据：行 471"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0413"
+label: "The Munich Secession: Art and Artists in Turn-of-the-Century Munich"
+label_alt:
+  - value: "The Munich Secession（Maria Makela，1990）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 608"
+  quote: "Makela, Maria. The Munich Secession: Art and Artists in Turn-of-the-Century Munich. Princeton, NJ: Princeton University Press, 1990."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Makela, Maria 的《The Munich Secession: Art and Artists in Turn-of-the-Century Munich》一条书目，出版项作“Princeton, NJ: Princeton University Press, 1990.”。 依据：行 608"
+version: 1
+evidence_status: 二次

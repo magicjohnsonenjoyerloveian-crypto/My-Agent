@@ -1,0 +1,1059 @@
+=== RC-8  100 项（cand-wdhi-1535 … cand-wdhi-1818） ===
+裁决口径：A 关联既有卡(applied_attach) / B 真重复(duplicate_skipped) / C 新卡(applied_new) / D 来源线索(applied_lead) / E 暂缓(deferred)
+
+------------------------------------------------------------------------------
+[1] cand-wdhi-1535  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 平家物语（耶稣会节选印本线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  summary : 来源称耶稣会印刷机构出版了《平家物语》的部分章节。
+  UNC     : 原作与节选印本区分；第一份日本文学作品的说法不作为创作或出版优先权事实，版本未明。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。原作与节选印本区分；第一份日本文学作品的说法不作为创作或出版优先权事实，版本未明。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[2] cand-wdhi-1536  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 汉日双语字典（日本耶稣会印本线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  summary : 来源提到耶稣会出版的汉日双语字典。
+  UNC     : 未给题名、编者及年份，暂不与已知词典强制匹配。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。未给题名、编者及年份，暂不与已知词典强制匹配。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[3] cand-wdhi-1538  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 罗德格斯日语词典（本段归属线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  summary : 来源将一部日语词典与罗德格斯联系起来。
+  UNC     : 未给题名、版本、年份，作者归属待核，不擅补正式书名。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。未给题名、版本、年份，作者归属待核，不擅补正式书名。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[4] cand-wdhi-1539  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 罗德格斯日语语法著作（未具名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  summary : 来源提到罗德格斯的日语语法著作及耶稣会出版背景。
+  UNC     : 本段无具体题名和版本，不能与词典合并为一本书。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。本段无具体题名和版本，不能与词典合并为一本书。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[5] cand-wdhi-1560  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 佛教先贤与庄园大师选讲（来源译名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L395-L402
+  summary : 来源将此书称为现存1377年金属活字印本，英文作Selected Teaching of Buddhist Sages and Soen Masters。
+  UNC     : 庄园大师疑为译误；未核题名映射，不静默替换为另一通行书名，现存最早须限定金属活字语境。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1532项候选相关人物、作品和印刷术语。庄园大师疑为译误；未核题名映射，不静默替换为另一通行书名，现存最早须限定金属活字语境。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[6] cand-wdhi-1615  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 新耶路撒冷（The New Jerusalem，来源题名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L13-L22
+  summary : 来源将布莱克关于磨坊与国土的诗句归于此题名。
+  UNC     : 具体诗篇与作品集归属未定，不能凭题名直接匹配版本。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1602项候选相关姓名、机械、著作和机构。具体诗篇与作品集归属未定，不能凭题名直接匹配版本。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[7] cand-wdhi-1742  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 科特罗1766年铸字产品目录
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L307-L314
+  summary : 314行称科特罗将大号字体列入1766年铸造产品目录出售。
+  UNC     : 没有正式题名与具体版本，不擅补标题。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1735项候选相关人物、作品、字体及样本。没有正式题名与具体版本，不擅补标题。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[8] cand-wdhi-1746  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 索罗古德1821年字体样本书
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L315-L330
+  summary : 来源称此样本书向公众展示粗黑体。
+  UNC     : 正式书名未给；首次面向公众说法需与1803归属区分，未确定初次使用日期。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1735项候选相关人物、作品、字体及样本。正式书名未给；首次面向公众说法需与1803归属区分，未确定初次使用日期。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[9] cand-wdhi-1748  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 费金斯1815年字体样本书
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L315-L330
+  summary : 330行称埃及体首次出现于其1815年样本书。
+  UNC     : 书名与版次未明，首次出现不等于该年独立发明。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1735项候选相关人物、作品、字体及样本。书名与版次未明，首次出现不等于该年独立发明。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[10] cand-wdhi-1762  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 1816年卡斯隆字体样本书
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L379-L386
+  summary : 380行称无衬线字体以英式埃及体名义出现在此样本中。
+  UNC     : 具体作者世次、题名与版本未定，区别1705的1734年样张。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1755项候选相关人物、海报、机构及字体。具体作者世次、题名与版本未定，区别1705的1734年样张。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[11] cand-wdhi-1854  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 维吉尔作品印本（皮埃尔·迪多语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L459-L468
+  summary : 467行列《牧歌》《农事诗集》《埃涅阿斯纪》并描述宽行距与留白。
+  UNC     : 年份、是否合刊及版次不明，不能并入1707巴斯克维尔1757年版。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1841项候选相关家族、人物、书名和印刷术语。年份、是否合刊及版次不明，不能并入1707巴斯克维尔1757年版。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/persons/per-0394.yaml  label=维吉尔  loc=['行 109', '行 285']
+  B 账本 applied 同名 1:
+       cand-wdhi-1706  label=维吉尔（Virgil）  unit=person  target=04-knowledge/persons/per-0394.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[12] cand-wdhi-1900  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 斯拉夫文字圣经（布拉格1517—1519年印刷线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L513-L520
+  summary : 来源以该时间范围介绍在布拉格印制的圣经。
+  UNC     : 具体语言、卷次、译者和版本未定，不能直接合并其他语言圣经或认定完整圣经首印。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1896项候选相关地点、出版物、字母和机构。具体语言、卷次、译者和版本未定，不能直接合并其他语言圣经或认定完整圣经首印。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0148.yaml  label=圣经  loc=['行 111']
+  B 账本 applied 同名 1:
+       cand-wdhi-1708  label=圣经（巴斯克维尔1763年对开本）  unit=publication  target=04-knowledge/works/wrk-0148.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[13] cand-wdhi-1901  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 使徒行传（Acts and Epistles of the Apostles，莫斯科1564年版线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L513-L520
+  summary : 来源以此题名介绍莫斯科1564年的斯拉夫文印本。
+  UNC     : 中文题名与英文涵盖范围不完全一致，不能直接等同单一新约篇章；版本与首印范围待核。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1896项候选相关地点、出版物、字母和机构。中文题名与英文涵盖范围不完全一致，不能直接等同单一新约篇章；版本与首印范围待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[14] cand-wdhi-2101  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 装饰设计的艺术（The Art of Decorative Design）
+  locator : 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md:L107-L120
+  summary : 本章记德雷瑟1862年著作，书目列1977重版。
+  UNC     : 正文The Art of Decoration与书目题名不同，暂按同书线索保留待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并检索本包2045项旧候选；已人工区分同名人物、作品、机构与版本。正文The Art of Decoration与书目题名不同，暂按同书线索保留待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[15] cand-wdhi-2233  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 威弗利小说（Waverley）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L41-L50
+  summary : 本章用司各特作品解释莫里斯童年兴趣。
+  UNC     : 不能认可原文将其概括成亚瑟王故事，暂不拆具体篇目。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。不能认可原文将其概括成亚瑟王故事，暂不拆具体篇目。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0142.yaml  label=威弗利  loc=['行 59']
+  B 账本 applied 同名 1:
+       cand-wdhi-1662  label=威弗利（来源英文Waverly）  unit=publication  target=04-knowledge/works/wrk-0142.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[16] cand-wdhi-2336  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 萨伏依（The Savoy）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L161-L172
+  summary : 本章比亚兹莱期刊活动线索。
+  UNC     : 172混排成法国小说的句法有疑，暂不接受小说分类。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。172混排成法国小说的句法有疑，暂不接受小说分类。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[17] cand-wdhi-2371  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 工艺与竞争性产业（Craftsmanship and Competitive Industry）
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L215-L218
+  summary : 本章阿什比1908年著作。
+  UNC     : 216—218用in而298用and，暂作同书线索待核版本。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。216—218用in而298用and，暂作同书线索待核版本。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0255.yaml  label=Workmanship  loc=['行 212']
+  B 账本 applied 同名 1:
+       cand-wdhi-2366  label=工艺（Workmanship，Heal小册子）  unit=publication  target=04-knowledge/works/wrk-0255.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[18] cand-wdhi-2530  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Lucy Faulkner and the ghastly grin
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L339-L423
+  summary : Ferry论文，副题Re-working the title page illustration to Gobelin Market，Journal of William Morris Studies，2008冬。
+  UNC     : 417续419，Gobelin可能题名误识，未查原文不改定。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。417续419，Gobelin可能题名误识，未查原文不改定。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[19] cand-wdhi-2533  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Anna Simons: Scribe, Lettering Artist, and Teacher
+  locator : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L339-L423
+  summary : Winter著，雷丁大学硕士论文，2006。
+  UNC     : 书目可检索学位论文按publication候选，是否未刊及馆藏形式待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2209项候选的标签与相关别名；形式字段词命中不当作实体命中。书目可检索学位论文按publication候选，是否未刊及馆藏形式待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[20] cand-wdhi-2584  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 插图年代（L'Année Illustré）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L53-L60
+  summary : 本章所列插图出版物。
+  UNC     : 拼写及刊物形式待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。拼写及刊物形式待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0314.yaml  label=L'Illustration  loc=['行 56']
+  B 账本 applied 同名 1:
+       cand-wdhi-2580  label=插图（L'Illustration）  unit=publication  target=04-knowledge/works/wrk-0314.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[21] cand-wdhi-2587  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 吉尔·布拉斯（Gil Blas，插图版）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L53-L60
+  summary : 本章讨论吉古插图及普及版小说的生产。
+  UNC     : 原文把Lazarillo de Tormes当作者疑误，作者身份未确认，不据此建人。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。原文把Lazarillo de Tormes当作者疑误，作者身份未确认，不据此建人。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[22] cand-wdhi-2610  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 插图海报（Les Affiches Illustrées，来源题名损坏）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L61-L71
+  summary : 本章Maindron于1886年出版的海报研究。
+  UNC     : 原文Les Afches Illustrès有缺字，校正仅为检索线索待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。原文Les Afches Illustrès有缺字，校正仅为检索线索待核。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0314.yaml  label=L'Illustration  loc=['行 56']
+       [2] 04-knowledge/works/wrk-0222.yaml  label=The Poster  loc=['行 355']
+  B 账本 applied 同名 2:
+       cand-wdhi-2198  label=海报（The Poster，Weill）  unit=publication  target=04-knowledge/works/wrk-0222.yaml
+       cand-wdhi-2580  label=插图（L'Illustration）  unit=publication  target=04-knowledge/works/wrk-0314.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[23] cand-wdhi-2765  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 阿布鲁佐画报（L'Illustrazione Arbuzzese）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L223-L234
+  summary : 本章Cascella出版线索。
+  UNC     : 原文称公司但题名形态疑刊物，暂按出版物候选待核；拼写保留。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。原文称公司但题名形态疑刊物，暂按出版物候选待核；拼写保留。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0315.yaml  label=Journal Illustré  loc=['行 56']
+  B 账本 applied 同名 1:
+       cand-wdhi-2581  label=画报（Journal Illustré）  unit=publication  target=04-knowledge/works/wrk-0315.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[24] cand-wdhi-2766  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 南意大利画报（L'Illustrazione Meridionale）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L223-L234
+  summary : 本章Cascella插图出版线索。
+  UNC     : 出版物与出版公司身份待核，不凭名称确证法人。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。出版物与出版公司身份待核，不凭名称确证法人。
+  A 全库卡命中 2（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0315.yaml  label=Journal Illustré  loc=['行 56']
+       [2] 04-knowledge/works/wrk-0328.yaml  label=L'Illustrazione Italiana  loc=['行 228']
+  B 账本 applied 同名 2:
+       cand-wdhi-2581  label=画报（Journal Illustré）  unit=publication  target=04-knowledge/works/wrk-0315.yaml
+       cand-wdhi-2756  label=意大利画报（L'Illustrazione Italiana）  unit=publication  target=04-knowledge/works/wrk-0328.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[25] cand-wdhi-2822  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 1851年博览会多卷展品目录（赠雅典学院）
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L302-L317
+  summary : 本章英国政府赠送的学习资料，图片被用作木刻范本。
+  UNC     : 与2173的1970复刻图录可能有关，具体版次未明。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。与2173的1970复刻图录可能有关，具体版次未明。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[26] cand-wdhi-2857  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 意大利工业产品设计：1860—1980
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L349-L355
+  summary : Il Disegno del Prodotto Industriale: Italia, 1860—1980，Gregotti著，Electa，1982。
+  UNC     : 综述1870—1918与书目不同，暂依完整书目作检索线索，不抹掉矛盾。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。综述1870—1918与书目不同，暂依完整书目作检索线索，不抹掉矛盾。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[27] cand-wdhi-2875  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 二十世纪希腊广告史
+  locator : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L349-L355
+  summary : A History of Twentieth Century Greek Advertising，书目署Maria A. Nicholas，Syracuse University广告设计硕士论文，2000。
+  UNC     : 与综述Maria Tomas身份待消歧；学位论文出版或未刊属性待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对本包2539项候选的相关姓名、译名、机构和书目；片段词相似不作为同实体匹配。与综述Maria Tomas身份待消歧；学位论文出版或未刊属性待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0458.yaml  label=世纪  loc=['行 514']
+  B 账本 applied 同名 1:
+       cand-wdhi-3441  label=世纪（The Century）  unit=publication  target=04-knowledge/works/wrk-0458.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[28] cand-wdhi-2942  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 印刷装饰（Ornements Typographiques，1894）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L177-L182
+  summary : 本章列举的格拉塞相关出版物。
+  UNC     : 具体作者责任与版次待核。 / 178接180；首个以设计师命名字体仅或许；182吉玛德字形不能转铸与152衍生大都会体需区分原设计和再设计。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。具体作者责任与版次待核。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[29] cand-wdhi-3015  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 现代建筑（Moderne Architektur）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L352-L365
+  summary : 本章援引瓦格纳建筑理论，标1895年。
+  UNC     : 版年待核，不擅自校改。 / 357起义占领描述不能自动当武装事件；363现代建筑1895出版年待核；时期、展览与组织成员关系分开。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。版年待核，不擅自校改。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[30] cand-wdhi-3037  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 装饰字体教学（Unterricht in ornamentaler Schrift，1905）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L404-L416
+  summary : 正文及书目列出的Larisch著作。
+  UNC     : 正文手稿措辞与书目出版信息不一致，按待核出版物保留。 / 407创刊1897与624书名1898—1903冲突；图12.26为人物及诗页两裁片，德文未完整释读；彩图44未见；手稿与出版物类别待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。正文手稿措辞与书目出版信息不一致，按待核出版物保留。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[31] cand-wdhi-3110  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Sources of Art Nouveau（Stephen Tschudi Madsen）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L535-L608
+  summary : 书目列1976年Da Capo版本，综述另述1956及1967。
+  UNC     : 不强制三日期合一，需外核版本史。 / 542/544承Duncan，574接576，602接604；5621976与综述1967再版可能不同版本，不能擅改；被引文献未阅读。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。不强制三日期合一，需外核版本史。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0388.yaml  label=Art Nouveau  loc=['行 602']
+  B 账本 applied 同名 1:
+       cand-wdhi-3101  label=Art Nouveau（Duncan，1994）  unit=publication  target=04-knowledge/works/wrk-0388.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[32] cand-wdhi-3136  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Fin-de-Siècle Vienna: Politics and Culture（Carl E. Schorske）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  summary : 书目列Vintage、1961等信息。
+  UNC     : 624行版年疑点保留，不据记忆改写。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；680与综述年份不同；网站未访问。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。624行版年疑点保留，不据记忆改写。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[33] cand-wdhi-3148  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : From Industry to Art: Shaping a Design Market through Luxury and Fine Crafts（2013）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  summary : 书目列Barcelona 1914—1914及Gustavo Gili。
+  UNC     : 重复时间范围明显可疑，保留待核；未见作者不猜补。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；680与综述年份不同；网站未访问。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。重复时间范围明显可疑，保留待核；未见作者不猜补。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[34] cand-wdhi-3150  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Artistic America, Tiffany Glass, and Art Nouveau（Bing，1980）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  summary : 本章列Samuel Bing署名、Robert Koch引言的出版物。
+  UNC     : Samuel与Siegfried身份待核；与1895报告保持版本关联线索，不直接合并。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；680与综述年份不同；网站未访问。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。Samuel与Siegfried身份待核；与1895报告保持版本关联线索，不直接合并。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0388.yaml  label=Art Nouveau  loc=['行 602']
+  B 账本 applied 同名 1:
+       cand-wdhi-3101  label=Art Nouveau（Duncan，1994）  unit=publication  target=04-knowledge/works/wrk-0388.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[35] cand-wdhi-3152  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Louis C. Tiffany: Rebel in Glass（Robert Koch）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  summary : 本章所列蒂法尼研究书目。
+  UNC     : 出版地、出版社和年份缺项不补全。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；680与综述年份不同；网站未访问。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。出版地、出版社和年份缺项不补全。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[36] cand-wdhi-3154  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Gödöllő Workshops: Transformations of a Morrisian Theme（Katalin Keserü）
+  locator : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  summary : 书目列Journal of Design History 1(1)，1988。
+  UNC     : 综述1998与书目1988冲突，保留两线索；期刊复用0082。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；680与综述年份不同；网站未访问。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，并核对本包2880项候选的姓名、译名、作品及书目。Fields等通用字段词、Christopher Stringer与Julian历法命中均非本章实体；正式库无明确同实体命中。综述1998与书目1988冲突，保留两线索；期刊复用0082。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[37] cand-wdhi-3246  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 路标（Way-Marks，约1790）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L20-L29
+  summary : 本章归于Meacham的著作线索。
+  UNC     : 题名、年代和出版形态待核，未读取原作。 / 巴比特1810首创环形锯及诸多发明优先权待核；29明确接受提高效率的机器，不可写成全面反工业；宗教教诲是来源内容。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。题名、年代和出版形态待核，未读取原作。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[38] cand-wdhi-3347  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 机器的工艺美术（The Art and Craft of the Machine，1901演讲文本）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L321-L329
+  summary : 本章记Wright于3月6日在Hull-House演讲，主张以机器实现材料与简约审美。
+  UNC     : 演讲文本出版版本未核；不把他对Morris的概括当Morris全部立场。 / 322莫里斯抵触机器是赖特论辩中的概括，与第10章选择性使用机器应并列；327接329；不要将合作设计全归赖特一人。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。演讲文本出版版本未核；不把他对Morris的概括当Morris全部立场。
+  A 全库卡命中 3（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0546.yaml  label=Arts and Crafts  loc=['行 170']
+       [2] 04-knowledge/works/wrk-0255.yaml  label=Workmanship  loc=['行 212']
+       [2] 04-knowledge/terms/trm-0511.yaml  label=美术  loc=['行 174']
+  B 账本 applied 同名 2:
+       cand-wdhi-2366  label=工艺（Workmanship，Heal小册子）  unit=publication  target=04-knowledge/works/wrk-0255.yaml
+       cand-wdhi-3674  label=工艺美术（Arts and Crafts，墨尔本1895—1898）  unit=publication  target=04-knowledge/works/wrk-0546.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[39] cand-wdhi-3440  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 斯克里布纳月刊（Scribner's Monthly）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L513-L516
+  summary : 本章记1870创办与后续Century关系。
+  UNC     : 改名、停刊或新刊关系待核。 / 514把Century字体描述为封面疑误，不据此建封面作品；Holland姓名首字母、杂志改名/停刊关系待核。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。改名、停刊或新刊关系待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[40] cand-wdhi-3470  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 圣坛之书（The Altar Book，1896）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L726-L737
+  summary : 本章记Goodhue设计、Updike接委托及特殊字形和植物装饰。
+  UNC     : 739乐山与741凯尔姆斯科特印刷归属冲突，待外核，不能确定印厂。 / 731接737跨圣坛之书图；Centaur设计年与1915出版年需区分；第一位与法国威尼斯建立联系属评价未核。 / 739接741；741称凯姆斯科特印刷与739乐山印刷委托关系冲突；古德休设计、阿普迪克印刷需分工；手工美不等于牺牲阅读。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。739乐山与741凯尔姆斯科特印刷归属冲突，待外核，不能确定印厂。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[41] cand-wdhi-3514  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : The Progress of Invention in the Nineteenth Century（Edward W. Byrn）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L852-L925
+  summary : 书目列1980再版及1900版权年。
+  UNC     : 综述Byron与书目Byrn姓名差异待核。 / 875承Chalmers，887接889、909接911；913副题与849分成两书需统一辨识；893The Negro Artisan与综述黑人艺术家译名不同。被引著作未读。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。综述Byron与书目Byrn姓名差异待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[42] cand-wdhi-3567  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : A History of American Furniture（N. I. Bienenstock，1970特刊）
+  locator : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L926-L1011
+  summary : 本章列Furniture World 148(1)专题。
+  UNC     : 特刊与普通单篇文章的出版形态待核。 / 931接933、991接993；939与941复合题名不要拆书，1007与851所拆两标题为同一论文；不将书目条目当独立已核证据。
+  旧km.notes: 已检索正式KU、quality、领域及运行索引87份文本，核对原有3237项候选的姓名、别名、企业和书目。正式库Cyrus the Great、Harvester Vase、Daniel Wilson等命中并非本章同实体，通用字段词亦不构成匹配；暂无明确正式目标。特刊与普通单篇文章的出版形态待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[43] cand-wdhi-3644  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 新公路向东（The New Highway to the East）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L94-L107
+  summary : 本章列跨加拿大山地草原河流的宣传文章。
+  UNC     : Van Horne原计划执笔不证明实际作者。 / 产品服务体系为综合阅读；Alabama船名待核，民族绘画运动为作者评价；1882任职、1888总裁、1899退休不同事件。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。Van Horne原计划执笔不证明实际作者。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[44] cand-wdhi-3702  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 悉尼公报与新南威尔士广告报（1803题名线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L207-L216
+  summary : 本章以两段中英文列早期政府报纸。
+  UNC     : 可能为Sydney Gazette and New South Wales Advertiser同一复合刊名，暂不拆两刊。 / 210悉尼公报与新南威尔士广告报可能一复合刊名；212接216版权后；London Forerunner疑普通前身描述而非刊名；图14.11卷一1856可见，不等于否定1855创刊。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。可能为Sydney Gazette and New South Wales Advertiser同一复合刊名，暂不拆两刊。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0551.yaml  label=公报  loc=['行 229']
+  B 账本 applied 同名 1:
+       cand-wdhi-3713  label=公报（The Bulletin，悉尼1880）  unit=publication  target=04-knowledge/works/wrk-0551.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[45] cand-wdhi-3709  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 澳大利亚杂志（Australian Journal，1865—1962线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L217-L220
+  summary : 本章记从文学科学艺术转向本土短篇小说。
+  UNC     : 220同译名却仅1899六期，可能另刊，不强合并。 / 218 Australian Journal长刊期与220仅1899六期同译名冲突；Ruby生年1885与1897作品待核，nee不得当中间名字。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。220同译名却仅1899六期，可能另刊，不强合并。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[46] cand-wdhi-3711  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 澳大利亚新闻画报（The Illustrated Australian News）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L221-L227
+  summary : 本章列描绘本地生活的图像刊物。
+  UNC     : 图14.12注1833、图中似1883，低清条件不擅改来源。 / 222接227；图14.12刊头The Illustrated Australian News，放大日期似1883，与225的1833冲突；低清扫描不以此擅改源文。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。图14.12注1833、图中似1883，低清条件不擅改来源。
+  A 全库卡命中 3（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0334.yaml  label=Ephemeris  loc=['行 325']
+       [2] 04-knowledge/works/wrk-0315.yaml  label=Journal Illustré  loc=['行 56']
+       [2] 04-knowledge/works/wrk-0160.yaml  label=新闻  loc=['行 517']
+  B 账本 applied 同名 3:
+       cand-wdhi-1903  label=新闻（Vedomosti，彼得时期报纸）  unit=publication  target=04-knowledge/works/wrk-0160.yaml
+       cand-wdhi-2581  label=画报（Journal Illustré）  unit=publication  target=04-knowledge/works/wrk-0315.yaml
+       cand-wdhi-2830  label=新闻（Ephemeris，维也纳1790）  unit=publication  target=04-knowledge/works/wrk-0334.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[47] cand-wdhi-3760  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 新西兰先驱报与奥克兰公报（1841题名线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L303-L308
+  summary : 本章分列The New Zealand Herald和Auckland Gazette。
+  UNC     : 疑为复合刊名，暂作一个待核候选；不能自动并入后期New Zealand Herald。 / 306接308；New Zealand Herald and Auckland Gazette疑一复合刊名，不能混同后期NZ Herald；毛利酋长从波兰带机及Te Karereo拼写待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。疑为复合刊名，暂作一个待核候选；不能自动并入后期New Zealand Herald。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0551.yaml  label=公报  loc=['行 229']
+  B 账本 applied 同名 1:
+       cand-wdhi-3713  label=公报（The Bulletin，悉尼1880）  unit=publication  target=04-knowledge/works/wrk-0551.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[48] cand-wdhi-3763  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Te Karereo Niu Tireni（1842来源拼写）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L303-L308
+  summary : 本章列政府毛利语报纸。
+  UNC     : 拼写与首份范围待核，不擅自校改。 / 306接308；New Zealand Herald and Auckland Gazette疑一复合刊名，不能混同后期NZ Herald；毛利酋长从波兰带机及Te Karereo拼写待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。拼写与首份范围待核，不擅自校改。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[49] cand-wdhi-3764  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Te Hokioi（来源军舰鸟报）
+  locator : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L303-L308
+  summary : 本章述毛利人视角的出版与印刷机引进。
+  UNC     : 1859及酋长从波兰带机叙述待核。 / 306接308；New Zealand Herald and Auckland Gazette疑一复合刊名，不能混同后期NZ Herald；毛利酋长从波兰带机及Te Karereo拼写待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3573项候选的姓名、别名、企业和书目。Cyrus、Harvester、Wilson、Christopher等命中经上下文辨识不是同实体；加拿大大西部铁路与英国1642不同。未见明确正式目标；既有候选引用仅表示待审关联，非正式KU。1859及酋长从波兰带机叙述待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[50] cand-wdhi-3864  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 走马灯（A Laterna Mágica，来源题名）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L111-L118
+  summary : 本章列1844巴西插图杂志，Porto-Alegre编辑，Carvalho绘画。
+  UNC     : Laterna拼写未外核，不修源文。 / 116接118；阿格斯蒂尼编辑满20年、孩提移居及Fleuiss拼写待核；读图可降低识字门槛非全民可无障碍理解。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。Laterna拼写未外核，不修源文。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[51] cand-wdhi-3892  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 日本维也纳博览会代表团报告（96卷线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L169-L174
+  summary : 本章称1873参展归国报告影响政府工业战略。
+  UNC     : 正式题名与卷数未核，不能据叙述补出版责任。 / 172神户美术学校疑工部美术学校，不能据译名定地点；bijutsu、kogei译义保持语境，96卷与展览次数未核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。正式题名与卷数未核，不能据叙述补出版责任。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/places/plc-0088.yaml  label=维也纳  loc=['行 479']
+  B 账本 applied 同名 1:
+       cand-wdhi-1863  label=维也纳  unit=place  target=04-knowledge/places/plc-0088.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[52] cand-wdhi-3973  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 埃及十年（La Décade Égyptienne，来源中译）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L326-L338
+  summary : 本章列远征时期法文文学刊物。
+  UNC     : Décade与十年译意待核，不按中译推断刊期。 / 329接331且内嵌图15.10图注，图在337；1801拿破仑与军队同离埃及说法待核；首份阿语报纸范围、学者人数与卷册版本未核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。Décade与十年译意待核，不按中译推断刊期。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[53] cand-wdhi-3993  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Doulat-e Elliyeh-e Iran（来源伊朗伟大运动）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L351-L362
+  summary : 本章列Sani-al-Molk出版周报及官员肖像石印。
+  UNC     : 中译疑义与标准题名待核，不能按运动名称建事件。 / 356积极作接362中段用，波斯正文混入文献综述，不能整段排为书目；恺加结束1924待核，国王译名、学校性质和报纸译题待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。中译疑义与标准题名待核，不能按运动名称建事件。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[54] cand-wdhi-4007  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : China in World History（S. A. M. Adshead，第3版）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L371-L412
+  summary : 本章书目列2000及1998版权年。
+  UNC     : 综述编辑称谓与书目单一作者形式不一致，待核。 / 394接396；书目条目未作为已全文阅读或独立证据，作者拼写异形待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。综述编辑称谓与书目单一作者形式不一致，待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[55] cand-wdhi-4015  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : An Economic and Social History of the Ottoman Empire, 1300—1914（Inalcik、Quataert）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L413-L468
+  summary : 本章列共同编辑研究。
+  UNC     : 所列出版1884早于研究终点1914，年份保留待核，不擅改为1994。 / 418接420、438接440、454接456；424的1884出版包含1914研究范围可疑；430/432作者承前，468链接残缺不声称已访问。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。所列出版1884早于研究终点1914，年份保留待核，不擅改为1994。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[56] cand-wdhi-4031  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Ridendo Castigat Mores: a Semana Illustrada de Henrique Fleiuss e a formação da imprensa ilustrada no Brasil（网络文章）
+  locator : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L413-L468
+  summary : 本章列Karen Fernanda Rodrigues de Souza，研究Rio de Janeiro 1860—1876，访问日2011-12-31。
+  UNC     : 链接残缺未访问，不把访问日期当发表年，无法核实全文与当前可用性。 / 418接420、438接440、454接456；424的1884出版包含1914研究范围可疑；430/432作者承前，468链接残缺不声称已访问。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有3830项候选的中文名、外文名、别名和书目。未见明确正式目标；同名词需区分对象，El Renacimiento不是文艺复兴时期，Trevithick祖孙、Mehmed II与本章1808—1839统治者不得强并。已有候选引用仅作待审关联。链接残缺未访问，不把访问日期当发表年，无法核实全文与当前可用性。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[57] cand-wdhi-4058  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Journal of Indian Art and Industry（1886来源线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L63-L71
+  summary : 本章列吉卜林创刊编辑与印度手工艺研究。
+  UNC     : 中译周刊、创刊年及责任归属待核，不据名称确定刊期。 / 1880加入梅奥、1903—1913任校长和1886期刊时间待核；Osborne接待厅与女王居所不是两个独立委托；石膏原文仅可能。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。中译周刊、创刊年及责任归属待核，不据名称确定刊期。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[58] cand-wdhi-4095  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 梵文语法（William Carey，1803来源线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L107-L116
+  summary : 本章列Karmakar设计梵文活字与Carey著作。
+  UNC     : 1803出版年代待核，与Wilkins著作分离。 / 1778语法主要英文而含孟加拉字，不能称全孟加拉文本；1803梵语语法日期待核，Carey两个译名同人；语言与文字不可混同。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。1803出版年代待核，与Wilkins著作分离。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[59] cand-wdhi-4148  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : 曼谷记录者（Bangkok Recorder，1844）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L219-L226
+  summary : 本章列双周刊与1845广告。
+  UNC     : 前述第一周报与本刊是否同刊阶段待核，频次译法保留不定。 / 1939改国名不等于新建国家；226非工业化西方疑非西方，首次印刷及周报与Bangkok Recorder先后关系待核。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。前述第一周报与本刊是否同刊阶段待核，频次译法保留不定。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[60] cand-wdhi-4172  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Colonial Spectacles（Marieke Bloembergen，来源残缺书目）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L290-L315
+  summary : 副题The Netherlands and the Dutch East Indies at the World Exhibitions，Beverley Jackson译。
+  UNC     : 1990—1931倒序且出版社与年份缺失，不补为其他年代；未读原书。 / 301的1990—1931倒序且Singapore University后缺出版社尾和年份；311合并两篇不同论文不得当一条；315只域名未访问。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。1990—1931倒序且出版社与年份缺失，不补为其他年代；未读原书。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[61] cand-wdhi-4175  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Souvenirs: The Material Culture of Tourism（2000）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L290-L315
+  summary : 本章列Michael Hitchcock和Ken Teague责任者、Ashgate出版。
+  UNC     : 书目未明示ed.，编辑身份保留待核，不自动当共同独著。 / 301的1990—1931倒序且Singapore University后缺出版社尾和年份；311合并两篇不同论文不得当一条；315只域名未访问。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。书目未明示ed.，编辑身份保留待核，不自动当共同独著。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[62] cand-wdhi-4178  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Typography in Bengal: Part I（Shubho Roy，网络文章）
+  locator : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L290-L315
+  summary : 本章列Rarh Design Magazine及域名blog.rarh.in，访问日2011-12-30。
+  UNC     : 未给完整页面链接，未访问；访问日不是发表日。 / 301的1990—1931倒序且Singapore University后缺出版社尾和年份；311合并两篇不同论文不得当一条；315只域名未访问。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，核对原有4031项候选的姓名、别名、机构、作品和书目。正式库birth等字段及Great、Africa、Christopher词项不构成本条同实体；没有明确正式目标。已人工区分Hunter、Bradley、Brunel父子和铁路车类型，重复书目改为补充证据。旧候选引用不代表正式KU。未给完整页面链接，未访问；访问日不是发表日。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[63] cand-wdhi-4246  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Handelsmarken und Fabrikzeichen（Deffke与Hinkelfuss）
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L242-L247
+  summary : 正文述商标研究，646书目列Charlottenburg、Wilhelmwerk及1917。
+  UNC     : 正文1916与书目1917不同，Farbirzeichen等OCR保留待核；不暗补优先权。 / 243书1916与646书目1917不同；245明确无证据证明向希特勒推荐符号，印度/希腊及1921待核；247 Doepler1919生年与学生代际矛盾，Kaloderma冰淇淋疑cream误译。 / 612接614、638接640；646与正文书年差异保留；618卷题非另造多套工业史，书目不等于已读文献。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。正文1916与书目1917不同，Farbirzeichen等OCR保留待核；不暗补优先权。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[64] cand-wdhi-4326  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : The Designer and the Museum（1917语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L496-L507
+  summary : 来源以大都会博物馆相关文字讨论藏品与设计制造之间的联系。
+  UNC     : 作者责任与出版形态需核，不能仅由博物馆活动推定作者。 / The Negro Artisan应区别工匠与纯艺术家；501教育全无改革和507欧洲现代设计首次断言待核，既有19世纪案例不可抹去。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。作者责任与出版形态需核，不能仅由博物馆活动推定作者。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[65] cand-wdhi-4331  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : The Psychology of Advertising（Scott）
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L508-L521
+  summary : 正文515列1910，书目748列Small, Maynard1908。
+  UNC     : 年代差异保留，可能版本差别但未证实。 / 515广告心理学1910与748的1908不同；519盐船图像描述可疑、种族符号不认可；521 Cough Drops不是药水，首家包装销售及易拉罐措辞过宽。 / 716接718、738接740；748与515日期冲突不擅改，752重印年与原出版1911区分；所有书目未独立核查。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。年代差异保留，可能版本差别但未证实。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[66] cand-wdhi-4376  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : W. R. Lethaby, 1867—1931: Architecture, Design and Education
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L573-L596
+  summary : Sylvia Backemeyer与Theresa Gronberg编，Lund Humphries，1984。
+  UNC     : 题名1867与Lethaby生年疑不合，保留来源待核；eds.不误作英语方言学会。 / 578接580，592末厄恩斯缺文可对762仅作书目线索；582把两作者各自波烈书混为合著，584编辑误作有限公司，588/594传记误作自传，590 Pulos主副题误拆。 / 662接664、690接692；676 Lethaby1867生年式题名待核，666与670为不同作者书，保留版本与译本。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。题名1867与Lethaby生年疑不合，保留来源待核；eds.不误作英语方言学会。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[67] cand-wdhi-4397  unit/publication  km=undetermined  unit=publication  decision=pending
+  label   : Visions of a Flying Machine: The Wright Brothers and the Process of Invention
+  locator : 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md:L573-L596
+  summary : 来源列Peter L. Jacob、Smithsonian Institution Press，1990。
+  UNC     : 作者拼写待原书核验，不据记忆静默改名。 / 578接580，592末厄恩斯缺文可对762仅作书目线索；582把两作者各自波烈书混为合著，584编辑误作有限公司，588/594传记误作自传，590 Pulos主副题误拆。 / 716接718、738接740；748与515日期冲突不擅改，752重印年与原出版1911区分；所有书目未独立核查。
+  旧km.notes: 已检索正式知识库（含quality目录如有）、领域及运行索引98份文本，并核对原有4179项候选的题名、姓名、别名、描述与书目。Architecture等通用类型词、Bernhard Pankok、Warrington Taylor、Documents Décoratifs等命中不构成本条同实体；没有明确正式库目标。对前章已存人物和书目优先新增本章证据，旧候选编号不是正式KU引用。作者拼写待原书核验，不据记忆静默改名。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[68] cand-wdhi-0370  unit/term  km=undetermined  unit=term  decision=pending
+  label   : Lou（三足大口陶器）
+  locator : 02-sources/full2/full2.md:L169-L176
+  summary : 原文用Lou称白黏土三足大口陶器，并推测仪式用途。
+  UNC     : 仅据所列来源；未载信息不补，书目未阅读全文，访问日期不是本次访问。 名称、署名或断言存疑，不直接写回。
+  旧km.notes: 已核正式KU、历史full2账本及迁移缺口、类型索引和本包候选；历史blocked不是正式卡。仅据所列来源；未载信息不补，书目未阅读全文，访问日期不是本次访问。 名称、署名或断言存疑，不直接写回。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[69] cand-wdhi-0576  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 橡木储物箱（原译床头柜）
+  locator : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L55-L62
+  summary : 原文讨论带锁、平盖或曲盖、用于储存或运输的橡木家具，图4.02为英国实例。
+  UNC     : 仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 译名、器名或人物身份未确证，不直接写回。
+  旧km.notes: 已检索正式KU及类型索引，核对本包552项候选，既有引文命中不等于已有同对象卡。仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 译名、器名或人物身份未确证，不直接写回。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[70] cand-wdhi-0580  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 抛石机
+  locator : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L63-L72
+  summary : 原文讨论中世纪工程师建造的围攻装置，图4.03标约15世纪。
+  UNC     : 仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 与此前攻城器物概念可能交叠，不能由译名推定机械类别。
+  旧km.notes: 已检索正式KU及类型索引，核对本包552项候选，既有引文命中不等于已有同对象卡。仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 与此前攻城器物概念可能交叠，不能由译名推定机械类别。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[71] cand-wdhi-0656  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 彩釉（原文材料配方术语）
+  locator : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L154-L167
+  summary : 原文讨论混合材料与陶瓷制作。
+  UNC     : 可能与fritware等术语混淆，保留来源译名待核。
+  旧km.notes: 已检索正式KU、quality及索引，并核对本包614项候选的相关姓名、术语和书目；未发现同对象正式卡。可能与fritware等术语混淆，保留来源译名待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[72] cand-wdhi-0705  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 中式帆船（原文junk）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L31-L40
+  summary : 原文描述方形船尾、平底船体和可转向的帆。
+  UNC     : 原译舢板可能混淆船型，不与小型舢板自动合并。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包696项候选相关标签和命中内容。原译舢板可能混淆船型，不与小型舢板自动合并。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[73] cand-wdhi-0707  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 胸带马具
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L31-L40
+  summary : 原文将防止马匹窒息的挽具与汉代及欧洲传播比较。
+  UNC     : 与候选0560马匹颈圈可能相关，但结构不同，暂不合并。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包696项候选相关标签和命中内容。与候选0560马匹颈圈可能相关，但结构不同，暂不合并。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[74] cand-wdhi-0719  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 建窑
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L51-L60
+  summary : 原文将其列入青瓷生产窑系。
+  UNC     : 此分类有待核实，不据此定稿工艺属性。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包696项候选相关标签和命中内容。此分类有待核实，不据此定稿工艺属性。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[75] cand-wdhi-0723  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 青白瓷（原文青白窑）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L51-L60
+  summary : 原文使用青白窑称谓并述白瓷中有色釉料。
+  UNC     : 窑名与瓷种混用，候选身份待核。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包696项候选相关标签和命中内容。窑名与瓷种混用，候选身份待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[76] cand-wdhi-0724  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 阶梯式叠置筒形窑具
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L51-L60
+  summary : 原文以定窑窑具说明单次烧制数量增加。
+  UNC     : 具体器名未定，不擅补支圈或匣钵名称。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包696项候选相关标签和命中内容。具体器名未定，不擅补支圈或匣钵名称。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[77] cand-wdhi-0784  unit/term  km=undetermined  unit=term  decision=pending
+  label   : Ko-Kitsune小狐狸刀
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L104-L118
+  summary : 图注明确提到的刀名。
+  UNC     : 传说、实物及命名对应未核，不把图像证明当实物鉴定。
+  旧km.notes: 已检索正式KU、quality及权威索引，并核对本包769项候选的相关姓名、文字和书目。传说、实物及命名对应未核，不把图像证明当实物鉴定。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[78] cand-wdhi-0809  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 大马士革钢（Damascus steel）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L119-L132
+  summary : 原文将印度优质钢、刀剑与贸易联系。
+  UNC     : 材料名称、生产地与大马士革作坊混用，不能据此定位印度境内同名城市。
+  旧km.notes: 已检索正式KU、quality及权威索引，并核对本包769项候选的相关姓名、文字和书目。材料名称、生产地与大马士革作坊混用，不能据此定位印度境内同名城市。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[79] cand-wdhi-0816  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 天城文（原文Devanagari）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L133-L144
+  summary : 原文介绍顶端水平线及文字形态。
+  UNC     : 原译梵文字母混淆语言与文字，标签对应尚待核。
+  旧km.notes: 已检索正式KU、quality及权威索引，并核对本包769项候选的相关姓名、文字和书目。原译梵文字母混淆语言与文字，标签对应尚待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[80] cand-wdhi-0836  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 柏柏尔古文字（来源称准文字柏柏尔语）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L145-L154
+  summary : 原文讨论刻画于石头的文字及不确定年代。
+  UNC     : 语言、文字与岩画混用，不将所有史前岩画视为文字。
+  旧km.notes: 已检索正式KU、quality与索引及本包相关候选；未将隔离的非洲地点卡作为匹配目标。语言、文字与岩画混用，不将所有史前岩画视为文字。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/terms/trm-0061.yaml  label=古文（古代图形文字）  loc=['行 208']
+  B 账本 applied 同名 1:
+       cand-wdhi-0387  label=古文（书体）  unit=term  target=04-knowledge/terms/trm-0061.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[81] cand-wdhi-0839  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 吉兹文字（原文Geez）
+  locator : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L145-L154
+  summary : 原文将吉兹与伊索闪米特铭文联系。
+  UNC     : 公元前9世纪断言及语言文字对应待核。
+  旧km.notes: 已检索正式KU、quality与索引及本包相关候选；未将隔离的非洲地点卡作为匹配目标。公元前9世纪断言及语言文字对应待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[82] cand-wdhi-0998  unit/term  km=undetermined  unit=term  decision=pending
+  label   : portière（原文挂链）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L121-L130
+  summary : 原文称放在门口或房屋入口的物件。
+  UNC     : 挂链译名可能不当，物件类别未定，不擅改为已确认术语。
+  旧km.notes: 已检索正式KU、quality和索引并核对本包967项候选的相关对象。挂链译名可能不当，物件类别未定，不擅改为已确认术语。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[83] cand-wdhi-1017  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 百褶裙式椅
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L153-L162
+  summary : 原文述适应宽箍裙的坐垫及低靠背设计。
+  UNC     : 中文器名可能失准，不补英文标准名。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包1011项候选相关姓名、机构、书目与术语。中文器名可能失准，不补英文标准名。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[84] cand-wdhi-1020  unit/term  km=undetermined  unit=term  decision=pending
+  label   : tallboy／highboy高脚抽屉柜
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L153-L162
+  summary : 原文以英美不同称呼描述加高储藏家具。
+  UNC     : 两词的实际形制和同义范围待核，不据本段强制合并正式术语。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包1011项候选相关姓名、机构、书目与术语。两词的实际形制和同义范围待核，不据本段强制合并正式术语。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/terms/trm-0205.yaml  label=抽屉柜  loc=['行 157']
+  B 账本 applied 同名 1:
+       cand-wdhi-1019  label=抽屉柜  unit=term  target=04-knowledge/terms/trm-0205.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[85] cand-wdhi-1042  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 红字处理（rubrication，原文红字印刷）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L183-L192
+  summary : 原文讨论文字和装饰的手工处理。
+  UNC     : 姓名缩写、手工印刷措辞疑混淆首字母及手写着色，不确定技术定义。
+  旧km.notes: 已检索正式KU、quality与索引，并核对本包1011项候选相关姓名、机构、书目与术语。姓名缩写、手工印刷措辞疑混淆首字母及手写着色，不确定技术定义。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[86] cand-wdhi-1247  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 图菲克（tufek）枪械称谓
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L507-L516
+  summary : 原文列火器类型。
+  UNC     : 具体型号和词义范围未定，不直接等同毛瑟枪。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1237项候选相关对象；同名君主按语境区分。具体型号和词义范围未定，不直接等同毛瑟枪。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[87] cand-wdhi-1252  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 地中海轻帆船（奥斯曼客运语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L517-L526
+  summary : 原文讨论桨数、载客、皇家装饰及1877图像。
+  UNC     : 正文以划桨为主，轻帆船译名待核，不与caravel等同。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1237项候选相关对象；同名君主按语境区分。正文以划桨为主，轻帆船译名待核，不与caravel等同。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[88] cand-wdhi-1257  unit/term  km=undetermined  unit=term  decision=pending
+  label   : gokeler船型
+  locator : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L517-L526
+  summary : 原文称借鉴西班牙设计。
+  UNC     : 拼写、船型类别和设计借鉴范围待核。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1237项候选相关对象；同名君主按语境区分。拼写、船型类别和设计借鉴范围待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[89] cand-wdhi-1342  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 非洲头枕（本章地区语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L29-L38
+  summary : 原文讨论护发及宗教政治功能。
+  UNC     : 与埃及木头靠0322可能相关，不能用最早11世纪覆盖古埃及证据。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1331项候选相关文化、政权、人物和器物。与埃及木头靠0322可能相关，不能用最早11世纪覆盖古埃及证据。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/_quarantine/plc-0001.yaml  label=非洲  loc=['行 29']
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[90] cand-wdhi-1354  unit/term  km=undetermined  unit=term  decision=pending
+  label   : Chicba（玉米酒，原文拼写）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L47-L52
+  summary : 原文讨论酿制、运输及祭祀使用。
+  UNC     : 拼写待核，不自行改为确定名称。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1331项候选相关文化、政权、人物和器物。拼写待核，不自行改为确定名称。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[91] cand-wdhi-1416  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 威廉－玛丽风格雕花桌（图7.09）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L145-L156
+  summary : 图注称英国约1674。
+  UNC     : 风格称谓与年份疑不协调，具体器物归属待核。
+  旧km.notes: 已检索正式KU、quality与索引，核对本包1405项候选相关人物和器物。风格称谓与年份疑不协调，具体器物归属待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[92] cand-wdhi-1521  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 古代日本的陶艺六都（来源称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L351-L358
+  summary : 来源将濑户与其他五个城市并称陶艺六都。
+  UNC     : 其余地点未列，不自行补齐，也不直接确定与六古窑术语完全等同。
+  旧km.notes: 已检索正式KU、quality、运行和领域索引，核对本包1495项候选的相关名称及主题。其余地点未列，不自行补齐，也不直接确定与六古窑术语完全等同。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[93] cand-wdhi-1624  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 潘尼达伦试验机车（本段所指）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L23-L28
+  summary : 正文记特里维西克1803年建造并于次年载铁和乘客运行的机车。
+  UNC     : 建造年、载荷、距离及首创地位未核；不能以图8.02煤溪谷机车验证该型号。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1602项候选相关姓名、机械、著作和机构。建造年、载荷、距离及首创地位未核；不能以图8.02煤溪谷机车验证该型号。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0260.yaml  label=潘  loc=['行 247']
+  B 账本 applied 同名 1:
+       cand-wdhi-2398  label=潘（Pan）  unit=publication  target=04-knowledge/works/wrk-0260.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[94] cand-wdhi-1686  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 米色陶器与王后御用陶器（Queen's Ware）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L83-L92
+  summary : 来源将威治伍德改良的米色陶器与夏洛特王后支持及Queen's Ware名称联系起来。
+  UNC     : 材料类别与商业称谓不必完全同义，本候选保留关联待字段裁决，不认定他首创全部米色陶器。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1671项候选相关人物、工艺、材料与产品；正式卡石材引文命中不视为同对象。材料类别与商业称谓不必完全同义，本候选保留关联待字段裁决，不认定他首创全部米色陶器。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[95] cand-wdhi-1703  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 英阿字体（English Arabic font，来源称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L101-L114
+  summary : 107行称卡斯隆1720年为宗教出版设计英阿字体。
+  UNC     : English可能涉及字号或铸字命名，不能直接解释为英阿混合文字；名称范围待核。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1700项候选相关字体、人物、印刷及书名。English可能涉及字号或铸字命名，不能直接解释为英阿混合文字；名称范围待核。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[96] cand-wdhi-1713  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 木口木刻（本段木刻雕版技术线索）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L101-L114
+  summary : 113接267及269，来源描述可与凸版文字同次印刷、用细刻线获得精细层次的木版技术。
+  UNC     : 木口木刻为对比威克语境的暂定识别，原文根部纹路译法待核；不把所有木刻都视为此技术。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1700项候选相关字体、人物、印刷及书名。木口木刻为对比威克语境的暂定识别，原文根部纹路译法待核；不把所有木刻都视为此技术。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[97] cand-wdhi-1751  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 黑体罗马字体（本段名称）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L315-L330
+  summary : 来源将其列为埃及体的收缩变形，称粗细对比更明显、衬线较浅。
+  UNC     : 英文标准名未提供，不强制对应现代字体家族。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1735项候选相关人物、作品、字体及样本。英文标准名未提供，不强制对应现代字体家族。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[98] cand-wdhi-1798  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 四缸蒸汽印刷机（1827年订单语境）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L399-L408
+  summary : 来源称泰晤士报向柯珀及合伙人订购四缸机，并列每小时双侧各四千份。
+  UNC     : 缸与滚筒译法、印数单位及双面能力待核，不补型号。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1788项候选相关人物、设备与印刷术语。缸与滚筒译法、印数单位及双面能力待核，不补型号。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0304.yaml  label=Arts and CraftsEssays  loc=['行 170']
+  B 账本 applied 同名 1:
+       cand-wdhi-2525  label=印刷（Printing，Morris与Walker）  unit=publication  target=04-knowledge/works/wrk-0304.yaml
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[99] cand-wdhi-1811  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 德累斯顿细瓷器（Dresden china，来源用语）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L417-L432
+  summary : 421行将其列为塞佛尔早期仿制对象，并与麦森生产相联系。
+  UNC     : 地名性商品称谓与具体工厂产品范围待核，不直接等同所有麦森瓷。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1806项候选相关人物、工厂、材料及古城。地名性商品称谓与具体工厂产品范围待核，不直接等同所有麦森瓷。
+  A 全库卡命中 0（强度3=精确 / 2=包含或别名）:
+  B 账本 applied 同名 0:
+  → 裁决: ____  理由: ____
+------------------------------------------------------------------------------
+[100] cand-wdhi-1818  unit/term  km=undetermined  unit=term  decision=pending
+  label   : 克里桑家具（图8.14，来源称洗脸台）
+  locator : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L417-L432
+  summary : 图注描述松木和橡木饰面洗脸台，约1745—1749年，列大都会博物馆馆藏号1982.60.56。
+  UNC     : 器型洗脸台及木材、饰面描述待核；功能家具按term，不以藏品图注独立确认工艺。
+  旧km.notes: 已检索正式KU、quality、运行及领域索引，核对本包1806项候选相关人物、工厂、材料及古城。器型洗脸台及木材、饰面描述待核；功能家具按term，不以藏品图注独立确认工艺。
+  A 全库卡命中 1（强度3=精确 / 2=包含或别名）:
+       [2] 04-knowledge/works/wrk-0032.yaml  label=家具  loc=['行 43', '行 45']
+  B 账本 applied 同名 1:
+       cand-wdhi-0163  label=家具（爱德华·卢西·史密斯）  unit=publication  target=04-knowledge/works/wrk-0032.yaml
+  → 裁决: ____  理由: ____

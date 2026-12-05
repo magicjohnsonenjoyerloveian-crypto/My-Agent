@@ -1,0 +1,15 @@
+unit_id: "plc-0099"
+label: "维也纳环城大道"
+label_alt:
+  - value: "维也纳环城大道（Ringstrasse语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 359"
+  quote: "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner,1841—1918）的学生和宠儿。在职业生涯的开始阶段，瓦格纳用历史性风格为维也纳环城大道设计了建筑，环城大道的建设始于1859年。环城大道一系列历史性风格的公共建筑和私人住宅已被证明显示了维也纳市民的新财富。与对建筑的折中主义的喜好一起，市民们欣赏浪漫主义历史绘画和艺术家汉斯·马卡特（Hans Makart，1840—1884年）的装饰性室内设计。"
+  paraphrase: null
+place_kind: "道路"
+summary: "源文述及维也纳环城大道，该处原文作：“在职业生涯的开始阶段，瓦格纳用历史性风格为维也纳环城大道设计了建筑，环城大道的建设始于1859年”。 依据：行 359"
+version: 1
+evidence_status: 二次

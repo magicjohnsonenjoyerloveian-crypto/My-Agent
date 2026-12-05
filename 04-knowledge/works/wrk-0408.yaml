@@ -1,0 +1,15 @@
+unit_id: "wrk-0408"
+label: "Charles Rennie Mackintosh and the Modern Movement"
+label_alt:
+  - value: "Charles Rennie Mackintosh and the Modern Movement（Howarth）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 594"
+  quote: "Howarth, Thomas. Charles Rennie Mackintosh and the Modern Movement. London: Routledge & Kegan Paul, 1977(c. 1952)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Howarth, Thomas 的《Charles Rennie Mackintosh and the Modern Movement》一条书目，出版项作“London: Routledge & Kegan Paul, 1977(c. 1952).”。 依据：行 594"
+version: 1
+evidence_status: 二次

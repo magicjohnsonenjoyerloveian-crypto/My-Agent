@@ -1,0 +1,19 @@
+unit_id: "plc-0009"
+label: "半坡"
+label_alt:
+  - value: "Banpo"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 174"
+  quote: "陶器制造是仰韶文化的一项核心活动，对西安东部半坡文化村落的发掘显示，这里曾存在一个致力于陶瓷制造的特殊地区。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 174"
+  quote: "有些碗边上的抽象符号曾经一度被认为有可能是早期汉字例证，但是这种说法引发了强烈的质疑，特别是近来部分学者认为这些符号是部落图腾，抑或是陶器工匠的身份标志。"
+  paraphrase: null
+place_kind: "村"
+summary: "西安东部的仰韶文化村落，发掘显示存在专门制陶区域；陶器饰人面、动物、鱼与几何图形，碗边抽象符号曾被疑为早期汉字但受到强烈质疑，另有图腾、工匠标志或纯装饰等解释。 依据：行 174"
+version: 1
+evidence_status: 二次

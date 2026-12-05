@@ -1,0 +1,15 @@
+unit_id: "wrk-0343"
+label: "Schneider et Cie et la Naissance de L'Ingenèrie: Des Pratiques Internes à l'Aventure Internationale, 1836—1949"
+label_alt:
+  - value: "施耐德公司与工程的诞生：1836—1949"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 381"
+  quote: "D'Angio, Agnès. Schneider et Cie et la Naissance de L'Ingenèrie: Des Pratiques Internes à l'Aventure Internationale, 1836—1949. Paris: CNRS Editions, 2000."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 D'Angio, Agnès 的《Schneider et Cie et la Naissance de L'Ingenèrie: Des Pratiques Internes à l'Aventure Internationale, 1836—1949》一条书目，出版项作“Paris: CNRS Editions, 2000.”。 依据：行 381"
+version: 1
+evidence_status: 二次

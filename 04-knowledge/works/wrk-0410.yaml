@@ -1,0 +1,15 @@
+unit_id: "wrk-0410"
+label: "The Turn of a Century, 1885—1910"
+label_alt:
+  - value: "The Turn of a Century 1885—1910: Art Nouveau and Jugendstil Books（Garvey等，1970）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 600"
+  quote: "Garvey, Eleanor et al. The Turn of a Century, 1885—1910. Art Nouveau-Jugendstil Books. Cambridge, MA: The Houghton Library, Harvard University, 1970."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Garvey, Eleanor et al 的《The Turn of a Century, 1885—1910》一条书目，出版项作“Art Nouveau-Jugendstil Books. Cambridge, MA: The Houghton Library, Harvard University, 1970.”。 依据：行 600"
+version: 1
+evidence_status: 二次

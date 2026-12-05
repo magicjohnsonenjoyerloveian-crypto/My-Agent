@@ -1,0 +1,15 @@
+unit_id: "wrk-0180"
+label: "The History and Development of Advertising"
+label_alt:
+  - value: "广告的发展和历史（The History and Development of Advertising）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 648"
+  quote: "Presbrey, Frank. The History and Development of Advertising. Garden City, NY: Doubleday, Doran & Co., 1929."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Presbrey, Frank 的《The History and Development of Advertising》一条书目，出版项作“Garden City, NY: Doubleday, Doran & Co., 1929.”。 依据：行 648"
+version: 1
+evidence_status: 二次

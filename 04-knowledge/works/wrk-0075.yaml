@@ -1,0 +1,15 @@
+unit_id: "wrk-0075"
+label: "The Book in Japan"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md"
+  locator: "行 227"
+  quote: "Kornicki, Peter Francis. The Book in Japan:"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md"
+  locator: "行 229"
+  quote: "A Cultural History from the Beginnings to the Nineteenth Century. Leiden: Brill, 1998."
+  paraphrase: null
+work_kind: "其他"
+summary: "本章「著作·日本」书目著录 Peter Francis Kornicki 的题名，跨行 227 与行 229 断行为 The Book in Japan: / A Cultural History from the Beginnings to the Nineteenth Century，Leiden: Brill, 1998。 依据：行 227"
+version: 1
+evidence_status: 二次

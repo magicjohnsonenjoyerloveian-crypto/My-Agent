@@ -1,0 +1,30 @@
+unit_id: "ach-0056"
+label: "维特拉斯科"
+label_alt:
+  - value: "Hvitträsk"
+    script: "en"
+    kind: "外文"
+  - value: "Hvitträsk住宅"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 473"
+  quote: "在他们1902年为自己在赫尔辛基城外修建的被称作“维特拉斯科”（Hvittrask）的复杂住所和工作室中，可以看到格塞利乌斯、林格伦和沙里宁受到了“艺术与手工艺运动”，尤其是韦伯“红屋”的影响。在组建一个工作社区的意图指导下，建筑师们设计了一系列连接在一起的建筑，这些建筑被用于居住和他们自己的建筑练习。就像莫里斯和他的朋友们一样，依赖于他们的朋友如卡伦-卡勒拉的天赋，他们也设计家具、地毯，以及有一种北欧风格的其他面貌的室内设计。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「赫尔辛基城外」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1902"
+      to: "1902"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1902年修建"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及维特拉斯科，该处原文作：“在他们1902年为自己在赫尔辛基城外修建的被称作“维特拉斯科”（Hvittrask）的复杂住所和工作室中，可以看到格塞利乌斯、林格伦和沙里宁受到了“艺术与手工艺运动”，尤其是韦伯“红屋”的影响”。源文称其为格塞利乌斯、林格伦与沙里宁自用的住所与工作室群。 依据：行 473"
+version: 1
+evidence_status: 二次

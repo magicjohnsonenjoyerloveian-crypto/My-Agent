@@ -1,0 +1,15 @@
+unit_id: "ins-0076"
+label: "卡萨·德·胡安·克伦伯格"
+label_alt:
+  - value: "卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 89"
+  quote: "除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义。围绕这个目的，他们通过印刷出版物传教，这就是新大陆早期出版物中格外强调宗教读本的原因。1538年，塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）成立了墨西哥地区也是新大陆的第一家印刷企业。他和之后改名为胡安·帕布洛（JuanPablos）的乔瓦尼·佩奥利（Giovanni Paoli）签订了合约起经营公司。帕布洛于1539年末抵墨，建立了名为卡萨·德·胡安·克伦伯格(Casa de JuanCromberger，详见第六章）的出版公司，并在次年发行了第一部书《成人手艺指南》（Manualde Adultos，图7.06）。克伦伯格于1540年去世，但是帕布洛在1545年前的所有早期出版物上仍沿用了之前的公司名字。该公司设立在墨西哥城，仅仅18年前，这里还是阿兹特克的首都特诺奇提特兰。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及卡萨·德·胡安·克伦伯格，该处原文作：“帕布洛于1539年末抵墨，建立了名为卡萨·德·胡安·克伦伯格(Casa de JuanCromberger，详见第六章）的出版公司，并在次年发行了第一部书《成人手艺指南》（Manualde Adultos，图7.06）”。 依据：行 89"
+version: 1
+evidence_status: 二次

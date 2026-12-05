@@ -1,0 +1,15 @@
+unit_id: "wrk-0457"
+label: "Frank Leslie's IllustratedNewspaper"
+label_alt:
+  - value: "弗兰克·莱斯利图报（Frank Leslie's Illustrated Newspaper）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 510"
+  quote: "版权信息: Library of Congress, LC-USZ6:2-121642.LC-USZ62-121642兰克·莱斯利图报》(Frank Leslie's IllustratedNewspaper)，创建者是英国人亨利·卡特(HenryCarter，1821—1880年），他在年轻时曾向《伦敦新闻画报》投寄画稿，他当时用了弗兰克·莱斯利（FrankLeslie）这个名字。后来，莱斯利移民美国，并创办了《弗兰克·莱斯利图报》(FrankLeslie's Illustrated Newspaper)。它首次亮相是在1855年年末，此后声誉一直高于其竞争对手《哈珀周刊》，直到内战爆发，此时，哈珀兄弟公司更为雄厚的财力使得《哈珀周刊》青出于蓝，在战争报道方面超过了《弗兰克·莱斯利图报》。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Frank Leslie's IllustratedNewspaper》，该处原文作：“兰克·莱斯利图报》(Frank Leslie's IllustratedNewspaper)，创建者是英国人亨利·卡特(HenryCarter，1821—1880年），他在年轻时曾向《伦敦新闻画报》投寄画稿，他当时用了弗兰克·莱斯利（Fra…”。 依据：行 510"
+version: 1
+evidence_status: 二次

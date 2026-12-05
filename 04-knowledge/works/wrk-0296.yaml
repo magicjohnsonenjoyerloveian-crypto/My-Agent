@@ -1,0 +1,15 @@
+unit_id: "wrk-0296"
+label: "Walter Crane"
+label_alt:
+  - value: "沃尔特·克兰（Spencer，1975）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 393"
+  quote: "Spencer, Isabel. Walter Crane. New York: Macmillan, 1975."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Walter Crane》，该处原文作：“”。 依据：行 393"
+version: 1
+evidence_status: 二次

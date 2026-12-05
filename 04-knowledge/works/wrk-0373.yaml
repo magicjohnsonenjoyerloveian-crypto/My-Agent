@@ -1,0 +1,15 @@
+unit_id: "wrk-0373"
+label: "DekorativeKunst"
+label_alt:
+  - value: "装饰艺术（Dekorative Kunst，1897）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 328"
+  quote: "同一年，麦耶-格拉非在慕尼黑开办了一份重要杂志—《装饰艺术》(DekorativeKunst），该杂志成为关于来自于德国及国外的新艺术方面文章的传播媒介。在这份杂志里，麦耶-格拉非发表了由宾所写的一篇含有三个主要部分的文章。宾在文章中认为一个对象的结构和它的制造可能性一定要在考虑外部装饰之前解决掉。该文的重要性在于，它为一种冷静的美学建立了基础。这种美学是对宾幻想的反驳，这种想法属于“为艺术而艺术”而不是“实用艺术”的类别。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《DekorativeKunst》，该处原文作：“麦耶-格拉非在慕尼黑开办了一份重要杂志—《装饰艺术》(DekorativeKunst），该杂志成为关于来自于德国及国外的新艺术方面文章的传播媒介”。 依据：行 328"
+version: 1
+evidence_status: 二次

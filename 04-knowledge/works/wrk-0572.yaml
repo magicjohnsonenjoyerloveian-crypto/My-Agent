@@ -1,0 +1,15 @@
+unit_id: "wrk-0572"
+label: "The Canadian Poster Book: 100 Years of the Poster in Canada"
+label_alt:
+  - value: "The Canadian Poster Book: 100 Years of the Poster in Canada（Robert Stacey，1979）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 376"
+  quote: "Stacey, Robert. The Canadian Poster Book: 100 Years of the Poster in Canada. Toronto, New York, London, Sydney: Methuen, 1979."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Stacey, Robert 的《The Canadian Poster Book: 100 Years of the Poster in Canada》一条书目，出版项作“Toronto, New York, London, Sydney: Methuen, 1979.”。 依据：行 376"
+version: 1
+evidence_status: 二次

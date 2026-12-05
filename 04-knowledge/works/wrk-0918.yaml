@@ -1,0 +1,16 @@
+unit_id: "wrk-0918"
+label: "咖啡博物馆椅子"
+label_alt:
+  - value: "博物馆咖啡馆室内（Café Museum，1899）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 403"
+  quote: "在为 1907年的美国酒吧（American Bar）和1910 年的古德曼与萨拉齐(Goldman & Salatsch)男士用品店所做的室内设计中，卢斯显示了他对英国处理木头和皮革做法的喜爱。在他1910年的“斯坦纳住宅”（Steiner House）中，他试图将质朴的信念应用于实践之中。对于家具，卢斯喜欢索耐特椅的线性形式。实际上，他于1899年为咖啡博物馆（CaféMuseum）设计的椅子直接借鉴了索耐特家具的曲木形式。最终，卢斯反对装饰的论辩为他在国外赢得了比在国内更多的拥护者。霍夫曼继续受到官方委托的支持，如1900年巴黎世界博览会、1911年的罗马博览会和1914年科隆的制造同盟博览会（WerkbundExhibition）里的奥地利展厅。到这个时候，他已陷入了后来挣扎着想要以适度的成功将自己解脱出来的不朽古典风格之中。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "其他"
+summary: "源文未给专名，本卡 label 取编者概括名「咖啡博物馆椅子」，该处原文作：“实际上，他于1899年为咖啡博物馆（CaféMuseum）设计的椅子直接借鉴了索耐特家具的曲木形式。”。 依据：行 403"
+version: 1
+evidence_status: 二次

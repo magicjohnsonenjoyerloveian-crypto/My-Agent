@@ -1,0 +1,14 @@
+unit_id: "per-0017"
+label: "维克多·马格林"
+label_alt:
+  - value: "Victor Margolin"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md"
+  locator: "行 31"
+  quote: "在中文版编辑之际，惊悉维克多·马格林教授不幸于2019年11月病逝，在此，谨以中文版的正式出版向一直给予我们信任和支持的马格林教授致敬。"
+  paraphrase: null
+summary: "《世界设计史》作者；主编序记其于2019年11月病逝，并以此致意。生卒与职业信息未外部核验，书序署年不作出版年。 依据：行 31"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0102"
+label: "柯林斯-洛克公司"
+label_alt:
+  - value: "Collins & Lock"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 117"
+  quote: "世纪行会的许多工作是以马克穆多的设计为基础。莫里斯试图有选择地使用机器，而马克穆多则不太关心是否由他本人亲自做。由此，世纪行会相当一部分设计工作由已成立的制造商生产，比如壁纸是杰弗里公司（Jeffrey andCo.），纺织品是辛普森-古德里公司（Simpson& Godlee)，家具是柯林斯-洛克公司（Collins&Lock）。然而，莫里斯所热爱的繁缛外表和丰富形式是典型的维多利亚风格，马克穆多则追求一种简洁的风格。像克里斯托弗·德莱赛(Christopher Dresser)一样，他更倾向于日本对空间的感觉，尽管他只是通过忠实地依据自然去再现那些图像，而不是像德莱赛那样分析其潜在的结构。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及柯林斯-洛克公司，该处原文作：“辛普森-古德里公司（Simpson& Godlee)，家具是柯林斯-洛克公司（Collins&Lock）”。 依据：行 117"
+version: 1
+evidence_status: 二次

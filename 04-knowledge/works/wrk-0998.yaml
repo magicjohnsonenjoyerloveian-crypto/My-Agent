@@ -1,0 +1,15 @@
+unit_id: "wrk-0998"
+label: "飞机和带有电梯的火车站"
+label_alt:
+  - value: "《飞机和带有电梯的火车站》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 288"
+  quote: "图18.11：安东尼奥·圣埃利亚，飞机和带有电梯的火车站，约 1914 年  "
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及飞机和带有电梯的火车站，该处原文作：“图18.11：安东尼奥·圣埃利亚，飞机和带有电梯的火车站，约 1914 年”。 依据：行 288"
+version: 1
+evidence_status: 二次

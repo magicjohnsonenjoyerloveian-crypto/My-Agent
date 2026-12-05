@@ -1,0 +1,15 @@
+unit_id: "wrk-0569"
+label: "A Global Corporation; A History of the International Development of Massey-Ferguson Limited"
+label_alt:
+  - value: "A Global Corporation（E. P. Neufeld，1969）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 370"
+  quote: "Neufeld, E. P. A Global Corporation; A History of the International Development of Massey-Ferguson Limited. Toronto: University of Toronto Press, 1969."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Neufeld, E. P 的《A Global Corporation; A History of the International Development of Massey-Ferguson Limited》一条书目，出版项作“Toronto: University of Toronto Press, 1969.”。依据：行 370"
+version: 1
+evidence_status: 二次

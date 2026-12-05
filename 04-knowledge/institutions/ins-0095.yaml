@@ -1,0 +1,15 @@
+unit_id: "ins-0095"
+label: "皇家学院"
+label_alt:
+  - value: "英国皇家艺术研究院（Royal Academy）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 233"
+  quote: "克·沃克（Frederick Walker，1840—1875 年)是一个例外，他认为海报可能发展成为一种新的艺术形式。然而沃克在这个领域的唯一贡献是为威尔基·柯林斯(Wilkie Collins)的《白衣女郎》(TheWoman in White)改编剧绘制的宣传画(图 9.09)。沃克的绘画表现了一位神秘女郎从一幢建筑中走进漆黑的夜晚，之后另有人制作了海报的木刻雕版。这是第一份由皇家学院（Royal Academy）艺术家创作的海报。画面呈现出典型的19世纪海报风格，即在叙事情景中突出戏剧化的场景。尽管读过柯林斯原著的观众可能熟悉这一幕场景，但是对于普通观众，这种神秘的气氛会吸引更多关注。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及皇家学院，该处原文作：“这是第一份由皇家学院（Royal Academy）艺术家创作的海报”。 依据：行 233"
+version: 1
+evidence_status: 二次

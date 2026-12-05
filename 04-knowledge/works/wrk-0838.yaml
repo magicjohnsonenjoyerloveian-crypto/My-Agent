@@ -1,0 +1,15 @@
+unit_id: "wrk-0838"
+label: "Armored Forces: History and Sourcebook"
+label_alt:
+  - value: "Citino, Armored Forces"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 101"
+  quote: "Citino, Robert M. Armored Forces: History and Sourcebook. Westport, CT, and London: Greenwood Press, 1994."
+  paraphrase: null
+work_kind: "史书"
+summary: "文献综述述及《Armored Forces: History and Sourcebook》，该处原文作：“”。 依据：行 101"
+version: 1
+evidence_status: 二次

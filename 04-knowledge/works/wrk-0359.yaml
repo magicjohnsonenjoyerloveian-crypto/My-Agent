@@ -1,0 +1,15 @@
+unit_id: "wrk-0359"
+label: "Entretiens sur l'Architecture"
+label_alt:
+  - value: "建筑谈话录（Entretiens sur l'Architecture）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 47"
+  quote: "Eastlake)忠诚于材料的断言。根据他们的观点，铁不能表现得像植物茎秆一样柔顺。但霍塔的思想来源不在英国的设计思想中。他对铁的恣意使用更多地与象征主义者对技巧的理念相关，而不是对室内设计准则的忠诚。对于霍塔的表现性室内设计而言的一个很好的先例是法国作家于斯曼（J. K. Huysman）的小说《逆天》（Arebours）。故事的主人公是一个自我隔绝在纯净的房子里，将他的生活用于培育感觉的男人。但与于斯曼的英雄德·泽森特(DesEsseintes)的颓废不同，霍塔保持了一种潜在的理性主义。塔赛尔公馆的鞭形线经常被直线或拱形框起来，他的室内设计没有像德·泽森特那样，将感性淹没。在底部，霍塔的设计意识显示了对法国建筑师和思想家魏欧勒·勒·杜克(Eugène Viollet-le-Duc，1814—1879年）的准则的致敬，他喜欢通过铁的可见性应用强调建筑的结构而不是将它隐藏起来。魏欧勒对出于装饰目的的铁支架的支持在被铁树叶缠绕的哥特式拱门上很明显。这种样式在他影响深远的1872年的书籍《建筑访谈》（Entretiens sur l'Architecture)中绘有插图。或许正是法国建筑师赫克托·吉玛德(HectorGuimard）在19世纪90年代时在巴黎对霍塔的鞭形线的吸收，最终使霍塔的个人做法成为一种国际化新艺术风格的典型形象。据说霍塔曾对吉玛德说，“我舍弃了花和叶，而选择了茎”。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Entretiens sur l'Architecture》，该处原文作：“这种样式在他影响深远的1872年的书籍《建筑访谈》（Entretiens sur l'Architecture)中绘有插图”。 依据：行 47"
+version: 1
+evidence_status: 二次

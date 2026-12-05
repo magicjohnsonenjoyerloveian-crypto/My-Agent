@@ -1,0 +1,15 @@
+unit_id: "wrk-0815"
+label: "Dada: Monograph of a Movement"
+label_alt:
+  - value: "Verkauf, Dada: Monograph of a Movement"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 499"
+  quote: "Verkauf, Willy, ed. Dada: Monograph of a Movement. London: Academy Editions and New York: St. Martin's Press, 1975."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Verkauf, Willy, ed 的《Dada: Monograph of a Movement》一条书目，出版项作“London: Academy Editions and New York: St. Martin's Press, 1975.”。 依据：行 499"
+version: 1
+evidence_status: 二次

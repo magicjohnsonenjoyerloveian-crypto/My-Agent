@@ -1,0 +1,15 @@
+unit_id: "wrk-0824"
+label: "The Russian Experiment in Art, 1863—1922"
+label_alt:
+  - value: "Gray, The Russian Experiment in Art"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 521"
+  quote: "Gray, Camilla. The Russian Experiment in Art, 1863—1922, rev. and enlarged ed. London and New York: Thames and Hudson, 1986(c. 1962)."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Russian Experiment in Art, 1863—1922》，该处原文作：“”。 依据：行 521"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0196"
+label: "Journal of Design and Manufactures"
+label_alt:
+  - value: "设计与制造杂志（Journal of Design and Manufactures）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 61"
+  quote: "普金的建筑和设计关注于精神领域，而亨利·科尔在设计改革中更加提倡完全世俗化的设计。在1848年，科尔受托针对设计学校撰写一份报告，他在报告中指出改革迫在眉睫。作为一种引发关于设计理念和设计质量新讨论的方式，他在1849年创办了一份设计杂志《设计与制造学报》(Journal of Design and Manufactures)。艺术家理查德·瑞德格瑞福作为杂志主编，在其有力领导下，杂志发行了三年，在此期间倡导了一种美学，目的是扭转当时英国大多数产品呈现出的历史折中主义以及视觉夸张混乱的状态。《设计与制造学报》实际上是一份艺术评论期刊，普金和约翰·拉斯金等作者为英国刚刚萌芽的设计评论传统做出了贡献。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Journal of Design and Manufactures》，该处原文作：“他在1849年创办了一份设计杂志《设计与制造学报》(Journal of Design and Manufactures)”。 依据：行 61"
+version: 1
+evidence_status: 二次

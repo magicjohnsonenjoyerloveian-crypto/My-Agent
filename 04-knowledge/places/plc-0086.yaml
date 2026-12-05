@@ -1,0 +1,15 @@
+unit_id: "plc-0086"
+label: "德比郡"
+label_alt:
+  - value: "德比郡（Derbyshire）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 75"
+  quote: "博尔顿的设计理念不拘一格，目前没有记载显示他与其他设计师一起合作过。他还是一个声名狼藉的样品簿、石膏模型和模具收藏者，这些东西都来自于其工厂工匠们的复制。他们将图纸交给模具师，后者通过制成的成品生产模具。博尔顿努力用装饰瓶、瓷罐、茶壶等产品扩张生产线来满足英国人的“古风品位”（antiquetaste）。特地为英国市场改良的法国洛可可风格体现在生产出的瓷罐或水壶上，其瓶身由德比郡"
+  paraphrase: null
+place_kind: "区域"
+summary: "源文述及德比郡，该处原文作：“特地为英国市场改良的法国洛可可风格体现在生产出的瓷罐或水壶上，其瓶身由德比郡”。 依据：行 75"
+version: 1
+evidence_status: 二次

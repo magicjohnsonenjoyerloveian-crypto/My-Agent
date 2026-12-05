@@ -1,0 +1,33 @@
+unit_id: "ach-0010"
+label: "大清真寺"
+label_alt:
+  - value: "凯鲁万大清真寺"
+    script: "zh"
+    kind: "别名"
+  - value: "奥卡巴清真寺"
+    script: "zh"
+    kind: "别名"
+  - value: "Mosque of Uqba"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md"
+  locator: "行 160"
+  quote: "10世纪北非的大部分人口都接受了该教。伊斯兰教也伴随着横穿撒哈拉沙漠的贸易路线传播到西非的部分地区。除了新的宗教、口头与书面语言之外，阿拉伯人还带来了其他的创新，尤其值得一提的是他们的日历。凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯。北非最大、给人印象最为深刻的遗迹之一是现在被称为奥卡巴（Uqba）的清真寺，建造工程中汇集了无数工匠和技术建造工人，相同规模的欧洲大教堂则出现在6个多世纪以后。"
+  paraphrase: null
+site_ref: "plc-0056"
+footprint_area: null
+storey_count: null
+function_primary: "祭祀"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "670"
+      to: "670"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作「建造于670年左右」"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及大清真寺，该处原文作：“凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯”。源文称其为阿拉伯建筑技术与设计的代表，位于如今的突尼斯，约 670 年建。 依据：行 160"
+version: 1
+evidence_status: 二次

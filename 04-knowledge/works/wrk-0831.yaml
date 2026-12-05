@@ -1,0 +1,15 @@
+unit_id: "wrk-0831"
+label: "美国创世纪：一个世纪的发明和技术热情，1870—1970"
+label_alt:
+  - value: "托马斯·休斯《美国创世纪》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md"
+  locator: "行 93"
+  quote: "有关第一次世界大战武器的资料来源众多。例如，有多家网站致力于关注第一次世界大战的飞机。彼得·巴蒂（Peter Batty）的著作《克虏伯的房子：武装纳粹的钢铁王朝》（The Houseof Krupp: The Steel Dynasty that Armed the Nazis)介绍了第一次世界大战的武器生产商克虏伯公司，而罗伯特·M.西蒙诺(Robert M. Citino)的《装甲部队：历史资料大全》（Armored Forces:History and Sourcebook)则是一部军事技术通史。托马斯·休斯（Thomas Hughes）的《美国创世纪：一个世纪的发明和技术热情，1870—1970》( American Genesis: A Century of Invention andTechnological Enthusiasm, 1870—1970)提供了美国工业和第一次世界大战的相关信息。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《美国创世纪：一个世纪的发明和技术热情，1870—1970》，该处原文作：“托马斯·休斯（Thomas Hughes）的《美国创世纪：一个世纪的发明和技术热情，1870—1970》( American Genesis: A Century of Invention andTechnological Enthusia…”。 依据：行 93"
+version: 1
+evidence_status: 二次

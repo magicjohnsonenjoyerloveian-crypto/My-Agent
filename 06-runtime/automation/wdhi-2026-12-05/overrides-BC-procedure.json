@@ -1,0 +1,30 @@
+{
+ "cand-wdhi-3852": ["full15.md", 38, "波萨达的锌版蚀刻方法", "源文只作「一种锌版蚀刻技巧」，无专名", "编者概括", null, [], {
+   "procedure_kind": "其他",
+   "steps": [
+     {"seq": 1, "action": "用一种耐酸蜡笔在锌版上飞快地画画", "evidence_ref": "unresolved: 源文行 38 载该步骤，库内无独立 evidence 卡"},
+     {"seq": 2, "action": "由酸腐蚀掉画面的其他部分", "evidence_ref": "unresolved: 源文行 38 载该步骤，库内无独立 evidence 卡"}
+   ]
+ }],
+ "cand-wdhi-4068": ["full16.md", 79, "柯夫塔加莉（koft gari）", "照录带括注写法，源文作「柯夫塔加莉（koft gari）工艺」", null, null, [], {
+   "procedure_kind": "其他",
+   "steps": [
+     {"seq": 1, "action": "在钢铁上镶金", "evidence_ref": "unresolved: 源文行 79 载该步骤，库内无独立 evidence 卡"}
+   ]
+ }],
+ "cand-wdhi-4293": ["full17.md", 378, "蒙台梭利教育环境的配置", "源文无专名；按源文推进叙述记 3 个配置环节，非单次事件", "编者概括", null, [380, 382], {
+   "procedure_kind": "其他",
+   "steps": [
+     {"seq": 1, "action": "抛弃了那些办公桌，替代办公桌的是小椅子和小桌子", "evidence_ref": "unresolved: 源文行 378 载该步骤，库内无独立 evidence 卡"},
+     {"seq": 2, "action": "这些东西采用了多彩的棒、立方体和片状物的形式", "evidence_ref": "unresolved: 源文行 380 载该步骤，库内无独立 evidence 卡"},
+     {"seq": 3, "action": "设计了储存资料的橱柜以及适合孩子们完成任务后自己清洁的水池", "evidence_ref": "unresolved: 源文行 382 载该步骤，库内无独立 evidence 卡"}
+   ]
+ }],
+ "cand-wdhi-4312": ["full17.md", 462, "动作研究", "图17.25 图注逐字；正文 L466 给步骤依据", null, null, [466], {
+   "procedure_kind": "其他",
+   "steps": [
+     {"seq": 1, "action": "把工人的动作用延时拍摄拍下来", "evidence_ref": "unresolved: 源文行 466 载该步骤，库内无独立 evidence 卡"},
+     {"seq": 2, "action": "分解动作看看哪些动作是无用的", "evidence_ref": "unresolved: 源文行 466 载该步骤，库内无独立 evidence 卡"}
+   ]
+ }]
+}

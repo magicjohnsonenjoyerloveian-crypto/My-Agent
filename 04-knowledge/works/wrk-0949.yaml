@@ -1,0 +1,15 @@
+unit_id: "wrk-0949"
+label: "博览会印度会场"
+label_alt:
+  - value: "博览会印度会场（Joseph Nash，1854图像）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 27"
+  quote: "图16.01：约瑟夫·纳什，博览会印度会场，1854年。"
+  paraphrase: null
+work_kind: "图"
+summary: "源文述及博览会印度会场，该处原文作：“图16.01：约瑟夫·纳什，博览会印度会场，1854年”。 依据：行 27"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,22 @@
+unit_id: "evt-0030"
+label: "世界哥伦比亚博览会"
+label_alt:
+  - value: "世界哥伦比亚博览会（芝加哥，1893）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 425"
+  quote: "图13.16：托马斯·爱迪生，光之塔，电器大楼，世界哥伦比亚博览会，1893年。版权信息：Library of Congress"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 420"
+  quote: "1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机，它为许多产品供能。17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始。博览会上丹尼尔·彭汉（DanielBurmham，1846—1912年）领军的学院风格的建筑并没有反映出这个新时代。哪怕是少许的光芒，而每晚都将夜空照得通亮的电灯那熠熠的光芒却明白地昭示了未来。为了完成这项伟业，西屋电气公司（Westinghouse Company）建立了世界上最大的发电厂，它的产能据称相当于芝加哥商业区用电量的两到三倍。"
+  paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: "1893"
+  to: "1893"
+summary: "源文述及世界哥伦比亚博览会，该处原文作：“世界哥伦比亚博览会，1893年”。 另见行 420。 依据：行 425"
+version: 1
+evidence_status: 二次

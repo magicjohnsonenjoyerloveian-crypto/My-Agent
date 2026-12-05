@@ -1,0 +1,15 @@
+unit_id: "wrk-0623"
+label: "面孔和面具"
+label_alt:
+  - value: "面孔和面具（Caras y Caretas）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 128"
+  quote: "图15.04：《面孔和面具》，封面，1905年。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《面孔和面具》，该处原文作：“《面孔和面具》，封面，1905年”。 依据：行 128"
+version: 1
+evidence_status: 二次

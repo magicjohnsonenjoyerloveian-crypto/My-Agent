@@ -1,0 +1,15 @@
+unit_id: "wrk-0554"
+label: "TheSouthern Cross"
+label_alt:
+  - value: "南十字星报／南十字星日报（The Southern Cross）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 306"
+  quote: "早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作。在1840年《怀唐伊条约》（Treaty of Waitangi)签订后，一些报纸开始面世了。最早的几家包括《新西兰先驱报》(The New Zealand Herald)和《奥克兰公报》（Auckland Gazette），它们首次出版于1841年。两年之后，《南十字星报》（TheSouthern Cross）开始在奥克兰发行。它对于商业利益的支持与竞争对手《新西兰人报》（New"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《TheSouthern Cross》，该处原文作：“《南十字星报》（TheSouthern Cross）开始在奥克兰发行”。 依据：行 306"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0414"
+label: "Kolo Moser: Graphic Artist and Designer"
+label_alt:
+  - value: "Kolo Moser: Graphic Artist and Designer（Baroni、D'Auria，1986）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 612"
+  quote: "Baroni, Daniele and Antonio D'Auria. Kolo Moser: Graphic Artist and Designer. New York: Rizzoli, 1986."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Baroni, Daniele and Antonio D'Auria 的《Kolo Moser: Graphic Artist and Designer》一条书目，出版项作“New York: Rizzoli, 1986.”。 依据：行 612"
+version: 1
+evidence_status: 二次

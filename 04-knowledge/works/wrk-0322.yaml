@@ -1,0 +1,15 @@
+unit_id: "wrk-0322"
+label: "Gazette des Beaux-Arts"
+label_alt:
+  - value: "美术报（Gazette des Beaux-Arts）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 71"
+  quote: "1880年，谢雷特的海报被小说家和批评家于思曼（J. K. Huysmans）注意到了，他发现这些海报要比他在沙龙上看到的学院派绘画好。谢雷特随后的声誉鹊起一方面是由于从美术革命者到使美术民主化的双重尝试，另一方面是因为推动了流行艺术的发展。1884年，批评家欧内斯特·马德隆（Ernest Maindron）在《美术报》(Gazette des Beaux-Arts)上发表了他在法国的第一篇关于海报的评论文章。两年后，他出版了一部关于现代海报的书《插图海报》（LesAfches Illustrès），这本书在19世纪 90年代激起了从法国到欧洲大陆其他国家，一直到美国的海报收藏风潮。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Gazette des Beaux-Arts》，该处原文作：“批评家欧内斯特·马德隆（Ernest Maindron）在《美术报》(Gazette des Beaux-Arts)上发表了他在法国的第一篇关于海报的评论文章”。 依据：行 71"
+version: 1
+evidence_status: 二次

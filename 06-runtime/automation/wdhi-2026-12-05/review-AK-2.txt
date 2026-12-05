@@ -1,0 +1,491 @@
+### AK-2 · 共 100 项（claim 100 / evidence 0）
+建议值仅为线索，最终以逐条审阅为准；未列入 overrides 的项视为审阅通过。
+
+[001] cand-wdhi-0599 | synthetic_claim | km=novel
+  S: 作者将维京船舶、庄园与修道院生产作为欧洲重建社会的不同路径。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 11缺文；维京只有征服无贸易、造船而非农业、2000艘等概括未核。
+
+[002] cand-wdhi-0600 | synthetic_claim | km=novel
+  S: 作者转引芒福德将可计量时间与劳动商品化相联系，并引皮雷纳讨论商人和城镇兴起。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 观点归属区分，不能用钟表解释全部资本主义起源。
+
+[003] cand-wdhi-0601 | synthetic_claim | km=novel
+  S: 作者把犁具、挽具、马蹄铁、马镫及甲胄与农业和骑战变化联系。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 中国起源、牵引力倍数、锁甲巴比伦起源及15世纪枪械取代等未核。
+
+[004] cand-wdhi-0602 | synthetic_claim | km=novel
+  S: 作者用军事标准化、农具创新及刺绣实践讨论工艺与社会。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 1540与Prince Maurice时序待核；无名农具设计者不补人名；手册不扩展操作内容。
+
+[005] cand-wdhi-0603 | factual_claim | km=novel
+  S: 作者认为行会提升工匠权利和身份，同时限制创新和晋升。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 1422年伦敦111职业群体等统计仅转引；并非所有行会都完全同制。
+
+[006] cand-wdhi-0604 | evaluative_claim | km=novel
+  S: 作者将纺织机械化与行会冲突相联系，并肯定传统质量控制。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 工业革命质量被抛弃为评价；纺轮/纺车译名及12世纪普及待核。
+
+[007] cand-wdhi-0605 | factual_claim | km=novel
+  S: 作者讨论家具的便携、储藏、建筑嵌入及阶层象征，并援引卢西·史密斯。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 床头柜疑指chest；62抛石机图注插入桌子句中，不能混入家具论述；圣徒仅图像题材。
+
+[008] cand-wdhi-0606 | synthetic_claim | km=novel
+  S: 作者引阿米蒂奇讨论工程师与匠人的关联，并引卢卡斯质疑水磨等同早期工业革命的说法。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 中世纪水磨不等于起源于中世纪；72电线可能金属线误译，17产品数未核。
+
+[009] cand-wdhi-0607 | synthetic_claim | km=novel
+  S: 作者引Gimpel讨论工业活动的森林、空气及水污染，并比较创新、消费与工业革命。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 世界第一个污染城市、第一法案及1450技术远超世界均为待核概括；与卢卡斯观点并存。
+
+[010] cand-wdhi-0608 | historiographic_claim | km=novel
+  S: 作者通过培根和维拉尔讨论超出当时可实现条件的机器设想，通过眼镜讨论光学及消费品。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 第一眼镜图像和培根师承/著作日期待核；预言不是实际发明证据。
+
+[011] cand-wdhi-0609 | synthetic_claim | km=novel
+  S: 作者把大教堂建造解释为分工协作和设计团队管理范例，联系普金、莫里斯与格罗皮乌斯。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 合作理想是作者及后世设计者解释，不能推定所有匠人使命感一致。
+
+[012] cand-wdhi-0610 | synthetic_claim | km=novel
+  S: 作者认为维拉尔用绘画跨越艺术、建筑和机械探索，并将其与后世设计思维比较。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 96→100跨图续文；永动机构想不是物理可行或建成证明。
+
+[013] cand-wdhi-0685 | evaluative_claim | km=novel
+  S: 作者描述抄写、插图、编辑及装订协作，并明确女性也参与写作、抄写、绘画和委托。
+  L: 手稿制作的分工与性别参与
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 未具名修女不补姓名；评价及年代沿来源保留。
+
+[014] cand-wdhi-0686 | synthetic_claim | km=novel
+  S: 作者将私人祈祷书、页面图文协调与后来的印刷和书籍设计联系，并讨论卡洛林书体规范。
+  L: 手稿与印刷、书体规范的连续性
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 影响关系仅为作者论述；不同制作阶段和字体不混同。
+
+[015] cand-wdhi-0687 | synthetic_claim | km=novel
+  S: 作者比较纹章、印章和店铺标识的社会辨识作用。
+  L: 身份符号向商业标识的转用
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 招牌示例不是已定位的具体机构。
+
+[016] cand-wdhi-0688 | interpretive_claim | km=novel
+  S: 作者把古兰经传播、纸张、书写比例、女性书法家及装饰工艺联系起来。
+  L: 宗教文本、书法训练与装饰
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 禁像概括限定于作者讨论的宗教语境，不能推广到所有伊斯兰艺术。
+
+[017] cand-wdhi-0689 | synthetic_claim | km=novel
+  S: 原文所列Bint Al-Ibari、Ibn al-Bawwab和Yaqut的师承链与人物年代不协调。
+  L: 书法师承的来源内部年代疑点
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 仅登记矛盾，不据此确定教师关系或自行更改年代。
+
+[018] cand-wdhi-0690 | synthetic_claim | km=novel
+  S: 作者讨论金工署名、家庭工艺传承、文字装饰、陶瓷材料及与中国和意大利的交流。
+  L: 金工与陶瓷的跨地区传播
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 最早署名等优先权未核；工艺名称与王朝关系有歧义。
+
+[019] cand-wdhi-0691 | synthetic_claim | km=novel
+  S: 作者引卢卡斯讨论水磨，并介绍巴努·穆萨装置的阀门、控制与喷泉功能。
+  L: 水磨叙述及机械自动控制
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 水磨首次使用的时间范围与前章叙述需区分；不抹去来源差异。
+
+[020] cand-wdhi-0692 | synthetic_claim | km=novel
+  S: 作者以al-Jazari的分类、图解、制作经验和自动装置讨论设计与制造的结合。
+  L: 机械说明与设计实践
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 首创论断及机械书写作年数未核；器物实物与图示区分。
+
+[021] cand-wdhi-0756 | synthetic_claim | km=novel
+  S: 作者比较亚洲、非洲及美洲的生产、贸易和生存技术，涉及萨巴特克、特奥蒂瓦坎、莫切及北极群体。
+  L: 本章跨地区比较的作者立场
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 先进落后、种姓阻碍和只有中国等概括均是来源观点，不视为已证事实；本章各地区后文继续召回。
+
+[022] cand-wdhi-0757 | factual_claim | km=novel
+  S: 作者明确称兵马俑不采用装配线，而由小队在监工管理下组合有限部件并手工修饰。
+  L: 兵马俑的模块与小队生产
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 不得用9行概论覆盖19行的具体限定；模块化不等于现代流水线。
+
+[023] cand-wdhi-0758 | factual_claim | km=novel
+  S: 作者以汉代漆器工种和监管、唐代白瓷及后来的青花出口说明生产发展。
+  L: 漆器分工与陶瓷贸易
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 朝代年代及青花首创断言待核。
+
+[024] cand-wdhi-0759 | factual_claim | km=novel
+  S: 作者描述中式帆船特点及胸带马具，并并列卢卡斯的水车传播说和更早中国应用说。
+  L: 船舶、挽具与水力的交流论述
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 水轮工业用途的年代存在张力，不自动裁定传播方向。
+
+[025] cand-wdhi-0760 | factual_claim | km=novel
+  S: 作者将商人合伙、股份经营、行会、城市增长和纸币使用联系起来。
+  L: 宋代市场、城市与纸币
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 现代公司概念的回顾性表述及人口、最早纸币断言未核。
+
+[026] cand-wdhi-0761 | synthetic_claim | km=novel
+  S: 作者比较窑系、装饰、皇家与民间使用，并讨论曲辕犁、秧马和提水工具。
+  L: 宋代陶瓷与农业工具分化
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 不同使用群体并非排他分类，建窑青瓷及青白窑说法待核。
+
+[027] cand-wdhi-0762 | synthetic_claim | km=novel
+  S: 作者将火药记录、武器制造、造船、港口与常设海军联系。
+  L: 军事制造与海上贸易
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 兵器泛称在此保留为论述，不补原文未给出的配方或型号。
+
+[028] cand-wdhi-0763 | factual_claim | km=novel
+  S: 作者介绍纸张制作和雕版印刷，并以868年金刚经说明图文复制。
+  L: 造纸与雕版的图文复制
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 71行中国的日续于77行历；首创最早仅为来源断言。
+
+[029] cand-wdhi-0764 | synthetic_claim | km=novel
+  S: 作者强调印刷未取代书法，叙述张旭、怀素和毕昇、王祯的不同实践。
+  L: 书法与活字印刷并存
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 古诗四帖归属、舞者启发、王祯年代均保留限定。
+
+[030] cand-wdhi-0819 | synthetic_claim | km=novel
+  S: 作者将廉颇蔺相如列传书法卷与北宋党争及黄庭坚贬谪联系。
+  L: 黄庭坚书法卷的政治解读
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 89行续于91行；这是来源解释，不能确认单一贬谪原因。
+
+[031] cand-wdhi-0820 | interpretive_claim | km=novel
+  S: 作者讨论工具、工匠迁移、佛教印刷和刀剑技术，同时保留武器作为财富象征的解释。
+  L: 日本对外交流与工艺传播
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 不能只留下实用技术传播，朝廷外缺少工艺创新等概括需保留作者归属。
+
+[032] cand-wdhi-0821 | factual_claim | km=novel
+  S: 作者叙述武士、贵族和源赖朝军事政府之间的关系。
+  L: 武士阶层与军事政府
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 直到1868的概括指后续历史，不等于镰仓幕府持续到该年。
+
+[033] cand-wdhi-0822 | factual_claim | km=novel
+  S: 作者将假名、性别化书写称谓、女性文学及汉字假名混用联系。
+  L: 文字、女性创作与混合书写
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 唐朝后完全切断联系的概括未核；文学原作与画卷不是同一物件。
+
+[034] cand-wdhi-0823 | factual_claim | km=novel
+  S: 作者讨论王羲之对小野道风的影响及三迹的书法发展。
+  L: 书法创新的跨地区参照
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 8世纪与人物年代存在内部张力；只保留待核来源观点。
+
+[035] cand-wdhi-0824 | synthetic_claim | km=novel
+  S: 作者以种姓、王朝、寺庙、棉织物、玻璃、金属和行会说明生产与交易。
+  L: 印度工艺、社会分层与贸易
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 发展缓慢和制度因果是来源观点；镀锡防食品被酸污染的措辞不作技术指导。
+
+[036] cand-wdhi-0825 | factual_claim | km=novel
+  S: 作者引拉马斯瓦米讨论五类工匠、寺庙及其他客户，并述商业化使共同体分化。
+  L: 寺庙订单与工匠共同体
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 并非所有订单都来自寺庙，不能遗漏富人、政府与日常生活生产。
+
+[037] cand-wdhi-0826 | synthetic_claim | km=novel
+  S: 作者把婆罗米、佉卢、笈多和Devanagari与传播、统治及书写形态联系。
+  L: 印度文字系统及政治权威
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 婆罗米源流比第2章更确定；文字与语言、阿育王与钱币纪年存在混淆，均待核。
+
+[038] cand-wdhi-0855 | factual_claim | km=novel
+  S: 作者讨论陶器、铁器、青铜及多种本土文字，并承认存留证据稀少和部分年代未定。
+  L: 非洲陶瓷金工及文字的保存边界
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 最早、第一批及大部分口述传统均保留作者归属，不把证据不足写成没有技术或文字。
+
+[039] cand-wdhi-0856 | factual_claim | km=novel
+  S: 作者讨论宗教扩张、骆驼运输、清真寺建造、纺织和铸币。
+  L: 北非宗教传播、工艺与贸易
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 宗教信仰变化不等于工艺完全替换；穆罕默德卒年1632及语言继替等错误疑点待核。
+
+[040] cand-wdhi-0857 | synthetic_claim | km=novel
+  S: 作者将加纳财富与黄金、税收、行政及城市规划联系，并列军事、干旱和贸易路线变化等衰落解释。
+  L: 西非城市、贸易与政治变化
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 可能部分原因的限定必须保留，贸易而非制造是作者的概括。
+
+[041] cand-wdhi-0858 | evaluative_claim | km=novel
+  S: 作者讨论南迁、冶铁、狩猎采集和部分群体未发展农业的情况。
+  L: 班图群体的多样生计与冶铁
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 不能把部分群体的描述推广到所有班图人；无省力机械兴趣是来源评价而非已证事实。
+
+[042] cand-wdhi-0907 | factual_claim | km=novel
+  S: 作者描述萨巴特克陶器及祖先崇拜，部分学者将人形器物解释为祖先而不是神。
+  L: 萨巴特克墓葬器物与祖先解释
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 保留部分学者限定；未破译和未确定年代为书中研究状态，非当前结论。
+
+[043] cand-wdhi-0908 | factual_claim | km=novel
+  S: 作者将城市人口、家庭需求、作坊分工和模具生产联系，并讨论交换奢侈品。
+  L: 特奥蒂瓦坎的作坊与模制陶器
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 人口、作坊和模具数量尚未核实；海豹雕像的译名也需复核。
+
+[044] cand-wdhi-0909 | synthetic_claim | km=novel
+  S: 作者比较壶嘴、肖像容器、细线绘画和玛雅宫廷图像，并述记录员可能来自统治阶层。
+  L: 莫希与玛雅的陶器叙事
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 不能从可能或往往推断每个制作者均为王室成员；图注纪年不强行统一。
+
+[045] cand-wdhi-0910 | synthetic_claim | km=novel
+  S: 作者比较林地定居与半游牧、北极迁移、住房、灯具、雪橇和狩猎工具。
+  L: 北美不同生计与北极技术
+  P: 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/fu… | U: 文明高低及发展缓慢为来源价值判断；201行续于207行，不能因参考文献标题而截断。
+
+[046] cand-wdhi-0955 | synthetic_claim | km=novel
+  S: 作者质疑与中世纪急剧决裂的叙述，将文艺复兴扩展至西中欧并与奥斯曼帝国比较。
+  L: 文艺复兴的连续性与比较范围
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 开篇无题图片未具名，不凭插图推断对象。
+
+[047] cand-wdhi-0956 | synthetic_claim | km=novel
+  S: 作者联系印刷传播、火药、航海、贸易与对外控制。
+  L: 印刷、军事技术与殖民扩张
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 印刷起源德国限定欧洲语境，不能覆盖前章中国印刷；殖民价值判断归作者。
+
+[048] cand-wdhi-0957 | factual_claim | km=novel
+  S: 作者借培根、佩斯和伽利略讨论机械艺术进步、观察实践以及模型放大时的结构问题。
+  L: 机械知识与模型比例
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 木梁说明不改写为任意机械均适用的无条件公式；想象装置与可行装置分开。
+
+[049] cand-wdhi-0958 | evaluative_claim | km=novel
+  S: 作者以佩蒂调查、工具制造、金融和消费阶层形成讨论生产组织。
+  L: 劳动分工与市场组织
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 先驱与原创性高低是来源评价；农民自制和工匠支援并存。
+
+[050] cand-wdhi-0959 | factual_claim | km=novel
+  S: 作者讨论观察、构思、制图、赞助人反馈和工坊生产之间的关系。
+  L: disegno与委托制造
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 43行缺句首，不补造其指代；预见性图样不等于当时已可制造。
+
+[051] cand-wdhi-0960 | factual_claim | km=novel
+  S: 作者通过铜灯台和雕塑讨论绘图、模型、铸造、打磨及组装的分工。
+  L: 韦罗基奥工坊的协作
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 文字可能由字体专家完成的可能限定保留；未完委托不能算生前完成。
+
+[052] cand-wdhi-0961 | factual_claim | km=novel
+  S: 作者区分顾问建议、细致机械图纸、概略未来装置及受技术和赞助限制的实现。
+  L: 达·芬奇工程构想与实现边界
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 73行缺句首；1472后五年与1481独立的时间线未核，不自行修补。
+
+[053] cand-wdhi-0962 | factual_claim | km=novel
+  S: 作者讨论印刷图样、卡索奈婚礼长箱及慕拉诺玻璃工艺。
+  L: 家具装饰与玻璃工艺传播
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 装饰案例并非每件箱子都适用，彩图缺失限制保留。
+
+[054] cand-wdhi-0963 | synthetic_claim | km=novel
+  S: 作者描述造船分阶段、标准件、物流和船体沿水道移动，并以福特作比较。
+  L: 威尼斯军械厂的生产组织
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 16000工人、每日一船及最大工业综合体为来源断言，不推及其他工坊。
+
+[055] cand-wdhi-1002 | factual_claim | km=novel
+  S: 作者讨论船舶设计、航海资助、贸易据点、征服和奴隶贩运。
+  L: 远洋船舶、贸易与殖民控制
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 所有航线完全控制等概括及首创归属未核，不能用进步叙事省略强制劳动。
+
+[056] cand-wdhi-1003 | synthetic_claim | km=novel
+  S: 作者讨论意大利与穆迪哈尔工艺影响、镶嵌和皮革。
+  L: 西班牙家具的文化交流
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 101行家具正文接105行，1893船图日期只属于图像说明。
+
+[057] cand-wdhi-1004 | synthetic_claim | km=novel
+  S: 作者把货仓、船员需求、风力机械和标准件组织联系到航运成本。
+  L: 荷兰货船与生产效率
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 最大创新及船队增长倍数未核；公司权力观点保留一些观点认为的限定。
+
+[058] cand-wdhi-1005 | synthetic_claim | km=novel
+  S: 作者比较海上强国衰落和法国英国的制造业策略，并讨论法国皇家招募。
+  L: 海上贸易与制造转型的解释
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 印度劳工及这个国家指代疑混淆，不据此定位采金地区。
+
+[059] cand-wdhi-1006 | synthetic_claim | km=novel
+  S: 作者将盐与胡椒容器、海陆寓意、古典知识和取悦王室联系。
+  L: 塞里尼盐罐的功能与叙事
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 图像寓意是来源解释，不推定实物制作过程已核实。
+
+[060] cand-wdhi-1007 | factual_claim | km=novel
+  S: 作者讨论科博特的标准、监察、行会和贸易政策，同时指出费用、创新和市场局限。
+  L: 法国制造监管的收益与代价
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 英法比较属作者因果解释，不省略政策代价。
+
+[061] cand-wdhi-1008 | factual_claim | km=novel
+  S: 作者将皇家赞助、勒·布朗的组织、家具配套和布勒镶饰联系。
+  L: 皇家工坊、室内整体与风格传播
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 王室消费与国家贸易政策分别处理；仿制风格与原作者作品区分。
+
+[062] cand-wdhi-1047 | factual_claim | km=novel
+  S: 作者讨论城市扩张、纺织出口、家庭生产、商业阶层和议会权力。
+  L: 英国产业、贸易与市场的解释
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 城市首次出现、所有成衣染色及经济自由程度等概括尚未核实。
+
+[063] cand-wdhi-1048 | synthetic_claim | km=novel
+  S: 作者把软垫、宽裙座椅、伸缩桌和抽屉柜联系到消费者需求，并比较英法市场。
+  L: 家具舒适、储藏与多样使用
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 外国工匠带来改善只是或许的解释，不改成确定单因果。
+
+[064] cand-wdhi-1049 | factual_claim | km=novel
+  S: 作者以简森说明工匠声誉、多专业团队和皇家委托。
+  L: 简森的个人声誉与团队制造
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 可能是首位的限定必须保留，英国的布勒不是同一人。
+
+[065] cand-wdhi-1050 | synthetic_claim | km=novel
+  S: 作者讨论图画、文字、雕版和行会，以及宗教、城市与商业需求。
+  L: 木刻印刷的分工与市场动力
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 工具不能重复使用的表述含混，应区分整版印刷复用与跨文本重排。
+
+[066] cand-wdhi-1051 | synthetic_claim | km=novel
+  S: 作者将古腾堡的工作拆为耐用字模、均匀压力和适用油墨，并讨论既有工艺借鉴。
+  L: 活字、压力与油墨的协同
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 不把系统整合写成所有组件均由其首创。
+
+[067] cand-wdhi-1052 | evaluative_claim | km=novel
+  S: 作者叙述借贷纠纷、福斯特舍弗合作、42行双栏及手工补充。
+  L: 古腾堡圣经的资金与版式
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 1455归属、页数、字数和历史反事实评价均保留来源归属，不据此定稿全部出版史。
+
+[068] cand-wdhi-1088 | synthetic_claim | km=novel
+  S: 作者讨论凹雕与乌银技艺、纸张供应及印刷传播。
+  L: 金属工艺与印刷媒介发展
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 独立起源及唯一发明者说法待核，不将手抄退出与奢侈手稿延续的张力抹去。
+
+[069] cand-wdhi-1089 | factual_claim | km=novel
+  S: 作者以纽伦堡纪事说明工种协作、雕版重复使用和样本指导排版。
+  L: 插图复用与页面预演
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 历史人物或城市的同版图像不是写实鉴定依据；杂志美术编辑比较属作者解释。
+
+[070] cand-wdhi-1090 | factual_claim | km=novel
+  S: 作者以路德论纲、肖像、宣传册及新约译本说明文字和图像传播。
+  L: 印刷与宗教改革的传播
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 一些学者认为的因果限定保留；209→275连读，不把图版OCR插入该句。
+
+[071] cand-wdhi-1091 | factual_claim | km=novel
+  S: 原文讨论儿子、助手、多种产品及生产速度。
+  L: 克拉纳赫的家庭工坊
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 产量和市场份额未核，不能从父子同名合成一人。
+
+[072] cand-wdhi-1092 | evaluative_claim | km=novel
+  S: 作者讨论多种制版技艺、商业纹章及几何构字体系。
+  L: 丢勒的图像与字体理论
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 作品日期与理论书日期分开，艺术家能力高低属于作者评价。
+
+[073] cand-wdhi-1093 | synthetic_claim | km=novel
+  S: 作者讨论出版商、人文学者及插图设计，比较标题页、边框和字母装饰。
+  L: 巴塞尔出版与霍尔拜因装饰
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 姓名首字母缩写可能是首字母装饰误译，不据此判为个人签名图案。
+
+[074] cand-wdhi-1130 | factual_claim | km=novel
+  S: 作者讨论宗教需求、德国印刷匠迁移、人文主义书体及佛罗伦萨对精美手稿的偏好。
+  L: 意大利印刷与手写传统
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 误认卡洛林字形为古典字母是作者所述历史认知，不作为真实源流定论。
+
+[075] cand-wdhi-1131 | evaluative_claim | km=novel
+  S: 作者称简森突破手抄范式，通过字体与留白提高印刷设计。
+  L: 简森字体及排版原则
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 最出众为部分学者评价；297→305续文不能被图版截断。
+
+[076] cand-wdhi-1132 | factual_claim | km=novel
+  S: 作者讨论古典读物、斜体口袋书、寻爱绮梦及徽章。
+  L: 阿尔丁出版与图文设计
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 307缺作品名不补；311→335格言续接保留。
+
+[077] cand-wdhi-1133 | evaluative_claim | km=novel
+  S: 作者比较留白、线条及图文密度，并与希腊家具美感类比。
+  L: 寻爱绮梦与纽伦堡纪事的比较
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 审美高低属于作者评价，不将类比写成直接设计影响。
+
+[078] cand-wdhi-1134 | factual_claim | km=novel
+  S: 作者讨论标题页、边框、科学图解及字体样表，并转引梅格斯的可能解释。
+  L: 拉特多特的标题页、图解和字样贡献
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 339称受霍尔拜因影响，与287相反；未确定方向，不自动建立影响关系。
+
+[079] cand-wdhi-1185 | factual_claim | km=novel
+  S: 作者讨论意大利影响、托里的语言符号和比例网格及加拉蒙蒂的金属字模。
+  L: 法国字体理论与书籍装饰
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 347→381和383→385续句保留；第一份理论文本及托里任命因果未核。
+
+[080] cand-wdhi-1186 | synthetic_claim | km=novel
+  S: 作者将委员会的数学规范与格朗让的实践修正相联系。
+  L: 皇家网格设计与雕刻调整
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 不能只记录严格网格而遗漏成品调整。
+
+[081] cand-wdhi-1187 | evaluative_claim | km=novel
+  S: 作者讨论翻译、字体选择、工艺商业结合及语言规范化。
+  L: 卡克斯顿的出版经营与语言
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 425→436中文续句接回；黑体阻碍创新属于作者评价。
+
+[082] cand-wdhi-1188 | evaluative_claim | km=novel
+  S: 作者比较普拉丁和艾尔塞维尔企业的学术、技术及可读性选择。
+  L: 低地国家的印刷质量与科学出版
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 法国高于低地等高低评价保留作者归属。
+
+[083] cand-wdhi-1189 | synthetic_claim | km=novel
+  S: 作者讨论跨国字模采购、凯斯字模流转及克罗姆博格的墨西哥经营。
+  L: 字模流通与殖民出版经营
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 不以流转叙述决定设计作者归属；殖民胜利措辞不作为中性价值判断。
+
+[084] cand-wdhi-1229 | synthetic_claim | km=novel
+  S: 作者讨论迁移、宗教出版，以及经文方形体与评论行书体的分工。
+  L: 希伯来印刷的迁移与字体分工
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 1475早于1492驱逐令，不将两事写成该移居的已证因果；女性读物不代表字体永远专属女性。
+
+[085] cand-wdhi-1230 | synthetic_claim | km=novel
+  S: 作者讨论分工、存货销售、字模采购及报刊与公共事务。
+  L: 印刷的商业组织与新闻媒介
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 出版数量、首份报纸及公众覆盖范围未核，读者能力与接触条件限制保留。
+
+[086] cand-wdhi-1231 | factual_claim | km=novel
+  S: 作者联系军事开支、制度借鉴、移民工匠和贸易复苏。
+  L: 奥斯曼征服与经济制度的作者解释
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 穆罕默德二世与后继君主的战事有混杂风险，工业不足导致衰落的单线解释未证实。
+
+[087] cand-wdhi-1232 | evaluative_claim | km=novel
+  S: 作者比较托普卡皮、凡尔赛、凯鲁万清真寺和泰姬陵的工匠与供应方式。
+  L: 大型建筑与制造组织的比较
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 跨世纪比较不能作为同一时期实物供应清单，最伟大成就评价归作者。
+
+[088] cand-wdhi-1233 | factual_claim | km=novel
+  S: 作者明确两类组织独立，并讨论非正式联系、晋升和工资。
+  L: 宫廷团体与行会的组织差异
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 最近研究指书中研究状态，不冒称当下最新结论。
+
+[089] cand-wdhi-1234 | synthetic_claim | km=novel
+  S: 作者将手稿装饰向陶瓷、挂毯、纺织品转用联系到saz和花卉图案。
+  L: 奥斯曼宫廷装饰的跨媒介传播
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 超越狭隘波斯文化等价值判断不作已证事实。
+
+[090] cand-wdhi-1267 | synthetic_claim | km=novel
+  S: 作者将工匠迁移、宫廷风格、建筑订货及工坊迁移联系到陶瓷兴衰。
+  L: 伊兹尼克生产与宫廷需求
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 工匠数量、强制迁移和衰退因果未核，不以单一需求解释全部历史。
+
+[091] cand-wdhi-1268 | synthetic_claim | km=novel
+  S: 作者讨论征服带来的资源和工匠、宝石镶嵌及不同阶层的火盆使用。
+  L: 金属资源与装饰器物
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 引进和首创判断保留作者归属，火盆用途不是操作安全指导。
+
+[092] cand-wdhi-1269 | synthetic_claim | km=novel
+  S: 作者联系刀剑、护甲、枪械、巨炮与军事成果。
+  L: 武器工艺与攻城叙述
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 毛瑟枪译名与年代疑不符；不把拒绝费用故事当帝国灭亡的已证单因。
+
+[093] cand-wdhi-1270 | synthetic_claim | km=novel
+  S: 作者比较客运、海军船型、借鉴他国设计和工程教育。
+  L: 奥斯曼船舶与军械厂组织
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 17世纪前没有帆船与邻段混合船型叙述存在张力；1877图不作早期实物证据。
+
+[094] cand-wdhi-1271 | factual_claim | km=novel
+  S: 作者讨论迪瓦尼难仿造、公文用途及图格拉的装饰演变。
+  L: 书法与官方权威
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 不将名字来源的很可能改成定论，不将所有公文使用情况泛化。
+
+[095] cand-wdhi-1323 | evaluative_claim | km=novel
+  S: 作者讨论rumi、saz、花卉和欧洲阴影，及史书插图的宫廷生活叙事。
+  L: 皇家画坊与书籍图像
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 多数画师不可考，不将整卷归给邻段画家；文化高低评价归作者。
+
+[096] cand-wdhi-1324 | factual_claim | km=novel
+  S: 作者讨论宗教出版限制、保存文档、科学传播及词典功能。
+  L: 穆特菲卡的印刷请愿与知识保存
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 印刷导致抄写员失业是所述反对者担忧，不改成已发生结果。
+
+[097] cand-wdhi-1325 | factual_claim | km=novel
+  S: 作者述出版题材、阿拉伯字形印制土耳其语及军队改革诉求。
+  L: 奥斯曼印刷与跨文化知识
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 出版社停业不意味着所有语言和社群的印刷同时消失。
+
+[098] cand-wdhi-1326 | synthetic_claim | km=novel
+  S: 作者讨论祈祷书、梅蒂奇出版社、书法家与雕刻师的合作及字模流转。
+  L: 欧洲阿拉伯字模设计
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 1591/1592冲突及第一本说法保留，医学书的历史地位不作现代医疗建议。
+
+[099] cand-wdhi-1327 | factual_claim | km=novel
+  S: 564→570行介绍工具制作、首版和后续新字模。
+  L: 扎克希尔的字模学习与改良
+  P: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼… | U: 从没见过印刷的表述未经证实；1704与梅蒂奇解散不久的因果时序待核。
+
+[100] cand-wdhi-1361 | synthetic_claim | km=novel
+  S: 作者将海上贸易、奴隶劳动和殖民扩张相联系，并比较各地政治经济路径。
+  L: 全球贸易与殖民的章节框架
+  P: 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7… | U: 17世纪英国霸主及中国无领土意愿等概括保留作者归属。
+

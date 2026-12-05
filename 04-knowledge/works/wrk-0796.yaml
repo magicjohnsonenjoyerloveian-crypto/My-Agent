@@ -1,0 +1,15 @@
+unit_id: "wrk-0796"
+label: "Révolution Typographique"
+label_alt:
+  - value: "Damase, Révolution Typographique"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 457"
+  quote: "Damase, Jacques. Révolution Typographique. Genève: Éditions Motte, 1966."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Damase, Jacques 的《Révolution Typographique》一条书目，出版项作“Genève: Éditions Motte, 1966.”。 依据：行 457"
+version: 1
+evidence_status: 二次

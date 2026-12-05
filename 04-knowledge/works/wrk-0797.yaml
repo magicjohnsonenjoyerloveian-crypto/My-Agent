@@ -1,0 +1,15 @@
+unit_id: "wrk-0797"
+label: "The Visible Word"
+label_alt:
+  - value: "Drucker, The Visible Word"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 459"
+  quote: "Drucker, Johanna. The Visible Word: Experimental Typography and Modern Art, 1909— 1923. Chicago and London: University of Chicago Press, 1994."
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Visible Word》，该处原文作：“”。 依据：行 459"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0363"
+label: "美国的艺术文化"
+label_alt:
+  - value: "美国的艺术文化（La Culture Artistique en Amérique，1895）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 115"
+  quote: "1894年，法国政府派遣宾去美国研究应用艺术，他的题为《美国的艺术文化》（LaCulture Artistique en Amerique)的报告在随后一年得以出版。宾称赞了美国人在工业艺术领域中的创新，要求法国忘记对过去的迷恋。他写道：“为什么不努力地去如同具有创造性的天赋一般，赋予早期艺术以生命，而不是继续再现更早期艺术的形式呢？”在美国，他发现了路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）的工作室，此后，他在欧洲推销蒂芙尼的灯具、花瓶以及其他装饰品。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《美国的艺术文化》，该处原文作：“他的题为《美国的艺术文化》（LaCulture Artistique en Amerique)的报告在随后一年得以出版”。 依据：行 115"
+version: 1
+evidence_status: 二次

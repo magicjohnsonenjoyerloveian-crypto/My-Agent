@@ -1,0 +1,15 @@
+unit_id: "wrk-0444"
+label: "Handicraft"
+label_alt:
+  - value: "手工艺（Handicraft，波士顿社团刊物）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 213"
+  quote: "19世纪90年代，工艺美术社团在波士顿、芝加哥和其他城市中建立起来。他们举办讲座，开设课程，组织展览，广泛宣扬工艺美术运动的价值观。波士顿社团还经营着一家门市，在得到一个评审委员会的认可后，其成员的作品可以在那里出售。在1902年至1904年之间，社团出版了一种名为《手工艺》(Handicraft)的小型期刊，它进一步展现了这场运动的思想。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Handicraft》，该处原文作：“社团出版了一种名为《手工艺》(Handicraft)的小型期刊，它进一步展现了这场运动的思想”。 依据：行 213"
+version: 1
+evidence_status: 二次

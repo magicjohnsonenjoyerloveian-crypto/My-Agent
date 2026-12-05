@@ -1,0 +1,15 @@
+unit_id: "ins-0079"
+label: "伦敦机械学院"
+label_alt:
+  - value: "伦敦机械学院（London Mechanics Institute）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 36"
+  quote: "希普利还成立了一个绘画学校，他认为学校对于生意和艺术都大有裨益。在学校里，他希望培育家具贸易方面的年轻人才，如他所说的“有创意的机械师，例如雕工、细木工、家居装饰工和橱柜制作工等”。1823年末，伦敦机械学院(London Mechanics Institute)成立，致力于向工人阶层推广机械艺术，由此培养出特里维西克和史蒂芬孙所展现的创新精神。到了1841年，英国成立了七百多家类似的机构。他们提供了关于科学原理和实用艺术的讲座及短期课程，并且设立图书馆、维护各种机械模型以激发新的研究。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及伦敦机械学院，该处原文作：“1823年末，伦敦机械学院(London Mechanics Institute)成立，致力于向工人阶层推广机械艺术，由此培养出特里维西克和史蒂芬孙所展现的创新精神”。 依据：行 36"
+version: 1
+evidence_status: 二次

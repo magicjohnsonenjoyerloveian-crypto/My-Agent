@@ -1,0 +1,15 @@
+unit_id: "wrk-0734"
+label: "Edward Johnston"
+label_alt:
+  - value: "Edward Johnston（Priscilla Johnston）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 686"
+  quote: "Johnston, Priscilla. Edward Johnston. London: Barrie & Jenkins, 1976(c. 1959)"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Johnston, Priscilla 的《Edward Johnston》一条书目，出版项作“London: Barrie & Jenkins, 1976(c. 1959)”。 依据：行 686"
+version: 1
+evidence_status: 二次

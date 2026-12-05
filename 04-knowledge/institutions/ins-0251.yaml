@@ -1,0 +1,15 @@
+unit_id: "ins-0251"
+label: "澳大利亚玻璃制品公司"
+label_alt:
+  - value: "澳大利亚玻璃公司（Australian Glass Company，1878）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 176"
+  quote: "澳大利亚首批玻璃制品是由约瑟夫·罗斯(Joseph Ross，约 1836—1909 年)于 1865 年生产的，他在悉尼的恒心玻璃制品厂制造玻璃瓶。附近的一个竞争对手是澳大利亚玻璃制品公司(Australian Glass Company),该公司建于1878年，生产玻璃杯、玻璃水瓶、玻璃灯罩以及玻璃糖罐。罗斯的工厂在1894年拆毁，后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公 司(Australian Glass Manufacturers CompanyLtd）。在澳洲，这家公司是第一个雇佣工业设计师的企业。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及澳大利亚玻璃制品公司，该处原文作：“附近的一个竞争对手是澳大利亚玻璃制品公司(Australian Glass Company),该公司建于1878年，生产玻璃杯、玻璃水瓶、玻璃灯罩以及玻璃糖罐”。 依据：行 176"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0584"
+label: "An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War"
+label_alt:
+  - value: "An Empire on Display（Peter Hoffenberg，2001）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 404"
+  quote: "Hoffenberg, Peter. An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War. Berkeley, Los Angeles, London:University of California Press, 2001."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Hoffenberg, Peter 的《An Empire on Display: English, Indian, and Australian Exhibitions from the Crystal Palace to the Great War》一条书目，出版项作“Berkeley, Los Angeles, London:University of California Press, 2001.”。 依据：行 404"
+version: 1
+evidence_status: 二次

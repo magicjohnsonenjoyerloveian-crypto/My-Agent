@@ -1,0 +1,15 @@
+unit_id: "wrk-0478"
+label: "The African-American Periodical Press, 1838—1909"
+label_alt:
+  - value: "The African-American Periodical Press, 1838—1909（Penelope L. Bullock，1981）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 863"
+  quote: "Bullock, Penelope L. The African-American Periodical Press, 1838—1909. Baton Rouge and London: Louisiana State University Press, 1981."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Bullock, Penelope L 的《The African-American Periodical Press, 1838—1909》一条书目，出版项作“Baton Rouge and London: Louisiana State University Press, 1981.”。 依据：行 863"
+version: 1
+evidence_status: 二次

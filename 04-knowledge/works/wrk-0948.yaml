@@ -1,0 +1,16 @@
+unit_id: "wrk-0948"
+label: "灶君招贴"
+label_alt:
+  - value: "灶君招贴（约1920，图15.08）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 284"
+  quote: "图15.08：灶君，招贴，1920年左右。版权信息：©GL Archive/Alamy"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「灶君招贴」，该处原文作：“图15.08：灶君，招贴，1920年左右。”。 依据：行 284"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0779"
+label: "爆炸"
+label_alt:
+  - value: "《爆炸》（Blast）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 374"
+  quote: "图18.18：珀西·温德姆·刘易斯，《爆炸》的页面，1915年。版权信息：Private Collection/© The Wyndham Lewis MemorialTrust/The Bridgeman Art Library"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《爆炸》，该处原文作：“《爆炸》的页面，1915年”。 依据：行 374"
+version: 1
+evidence_status: 二次

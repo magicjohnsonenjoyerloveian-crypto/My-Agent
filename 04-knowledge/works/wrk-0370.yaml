@@ -1,0 +1,15 @@
+unit_id: "wrk-0370"
+label: "艾克曼体范例"
+label_alt:
+  - value: "Eckmann-Schrift字样本（1901）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 293"
+  quote: "其他无衬线福图拉体(Futura)和卡贝体(Kabel)。艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe）中进一步传播着他关于字体设计的想法。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《艾克曼体范例》，该处原文作：“艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe）中进一步传播着他关于字体设计的想法”。 依据：行 293"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,19 @@
+unit_id: "plc-0076"
+label: "科罗曼德"
+label_alt:
+  - value: "科罗曼德海岸（Coromandel）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 287"
+  quote: "莫卧儿宫廷以皇家财富建立专业工坊推动工艺发展的模式不利于新设计的发明，也不利于发展流水线生产。16世纪之前，印度家具已闻名欧洲大陆，而在本国却没有传播开来。从欧洲移居的商人更倾向于西方风格，他们从家乡带回家具原型让印度工匠们仿制，这也就是印度研究制作西式家具的原因所在。在这种交汇下，一种新的印欧风格开始显现，而后又反过来影响了欧洲(图7.15)。最初，这种新样式来自葡萄牙和荷兰，直至18世纪，英国才对其产生影响。印度北部的莫卧儿风格印证了葡萄牙对其的影响，例如用嵌骨和象牙装饰乌木或黑木家具。桌子和写字台沿用了意大利文艺复兴风格，这也是葡萄牙的主流风格。荷兰的影响则在科罗曼德(Coromandel)"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md"
+  locator: "行 292"
+  quote: "海岸地区，主要体现在以嵌骨装饰的淡色家具上。"
+  paraphrase: null
+place_kind: "区域"
+summary: "源文述及科罗曼德，该处原文作：“荷兰的影响则在科罗曼德(Coromandel)”。 另见行 292。 依据：行 287"
+version: 1
+evidence_status: 二次

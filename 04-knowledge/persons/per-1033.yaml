@@ -1,0 +1,10 @@
+unit_id: "per-1033"
+label: "赫尔曼·霍尔瑞斯"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 470"
+  quote: "威拉德·邦迪制造公司的名字很快就改成国际时间记录公司(International Time RecordingCompany）。1911年，公司与美国磅秤公司和制表机公司(Computing Scale Company of America)(Tabulating Machine Company)合并，成立计算制表记录公司（Computing-Tabulating-RecordingCompany），1915年更名为计算平板记录公司( International Business Machines Company), 并在加拿大市场推出他们的产品。1924年，公司正式命名为IBM。公司的合并结合了时钟、商用磅秤和打孔卡制造。其中，打孔卡是由赫尔曼·霍尔瑞斯（Herman Hollerith，1860—1929年）在1881年设计的，它可以把人口普查的数据更高效地制成表。赫尔曼·霍尔瑞斯的突破在于设计的这个机器是用电去阅读、计数和分类打孔卡，因此，十年的工作量用一年即可完成。时间卡机在放入打孔卡后可以印上员工到达和离开的时间，因此也广泛用于跟踪员工出勤时间。"
+  paraphrase: null
+summary: "本章记打孔卡由赫尔曼·霍尔瑞斯1860—1929年于1881年设计，可把人口普查数据更高效地制成表，其突破在于用机器阅读、计数与分类打孔卡。 依据：行 470"
+version: 1
+evidence_status: 二次

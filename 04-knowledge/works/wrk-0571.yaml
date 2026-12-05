@@ -1,0 +1,15 @@
+unit_id: "wrk-0571"
+label: "A Concise History of Canadian Painting, 2nd ed"
+label_alt:
+  - value: "A Concise History of Canadian Painting（Dennis Reid，1988第2版）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 374"
+  quote: "Reid, Dennis. A Concise History of Canadian Painting, 2nd ed. Toronto: Oxford University Press, 1988."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Reid, Dennis 的《A Concise History of Canadian Painting, 2nd ed》一条书目，出版项作“Toronto: Oxford University Press, 1988.”。 依据：行 374"
+version: 1
+evidence_status: 二次

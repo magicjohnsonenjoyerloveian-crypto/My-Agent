@@ -1,0 +1,11 @@
+unit_id: trm-0052
+label: "叙利亚紫"
+provenance:
+- citation: full2/full2.md
+  locator: "行 76"
+  quote: "这种独有的染料从海螺中提取而来，被称之为叙利亚紫。"
+  paraphrase: null
+definition: "腓尼基人对一种从海螺中提取的紫色印染布匹染料的称呼。材料称该染料为腓尼基独有的出口品，被称之为叙利亚紫。"
+term_kind: "概念"
+version: 1
+evidence_status: 二次

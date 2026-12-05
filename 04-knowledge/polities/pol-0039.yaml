@@ -1,0 +1,17 @@
+unit_id: "pol-0039"
+label: "奥匈帝国"
+label_alt:
+  - value: "Austro-Hungarian Empire"
+    script: "en"
+    kind: "外文名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 130"
+  quote: "从1804年起，奥地利帝国成为受哈布斯堡(Hapsburg）家族统治的领土。在很多年里，奥地利引领着德国各州，但随着1866年“奥-普战争”(Austro-Prussian War）的失利，奥地利被排除在德意志联邦（German Confederation）之外，弗兰茨·约瑟夫皇帝（Emperor FranzJosef）希望巩固他在东方的广阔“多民族”帝国，包括匈牙利人、捷克人和罗马尼亚人及其他民族。1867年，匈牙利获得了与奥地利帝国相等的地位，此后，二者的联盟被称作双元帝国(Dual Monarchy)或奥匈帝国(Austro-HungarianEmpire）。帝国的其他民族群体包括捷克人、波西米亚人和摩拉维亚人。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文载「弗兰茨·约瑟夫皇帝」，库内无 per 卡"
+legitimation: "未载"
+summary: "源文述及奥匈帝国，该处原文作：“二者的联盟被称作双元帝国(Dual Monarchy)或奥匈帝国(Austro-HungarianEmpire）”。原文载1867年匈牙利获得与奥地利帝国相等的地位，此后二者联盟被称作双元帝国或奥匈帝国。 依据：行 130"
+version: 1
+evidence_status: 二次

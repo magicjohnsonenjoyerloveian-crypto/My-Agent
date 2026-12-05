@@ -1,0 +1,18 @@
+unit_id: "evt-0010"
+label: "伦敦国际博览会"
+label_alt:
+  - value: "1862年伦敦国际博览会"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 132"
+  quote: "暗含着日本美学的马克穆多作品第一次正式在英格兰露面是在1862年的“伦敦国际博览会”(London's International Exhibition)上。该展览由亨利·科尔策划，为1851年水晶宫展览的后续。展览的一个特色是日本庭院，里面展示的是英国首任驻日公使阿礼国爵士（Sir RutherfordAlcock）收藏的手工艺品。"
+  paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: "1862"
+  to: "1862"
+summary: "源文述及伦敦国际博览会，该处原文作：“本美学的马克穆多作品第一次正式在英格兰露面是在1862年的“伦敦国际博览会”(London's International Exhibition)上”。 依据：行 132"
+version: 1
+evidence_status: 二次

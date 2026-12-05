@@ -1,0 +1,15 @@
+unit_id: "wrk-0432"
+label: "Modernismo: The Catalan Renaissance of the Arts"
+label_alt:
+  - value: "Modernismo: The Catalan Renaissance of the Arts（Joseph Phillip Cervera，1976）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 658"
+  quote: "Cervera, Joseph Phillip. Modernismo: The Catalan Renaissance of the Arts. New York and London: Garland Publishing, 1976."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Cervera, Joseph Phillip 的《Modernismo: The Catalan Renaissance of the Arts》一条书目，出版项作“New York and London: Garland Publishing, 1976.”。 依据：行 658"
+version: 1
+evidence_status: 二次

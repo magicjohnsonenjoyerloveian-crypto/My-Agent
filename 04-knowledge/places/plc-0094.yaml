@@ -1,0 +1,15 @@
+unit_id: "plc-0094"
+label: "南肯辛顿"
+label_alt:
+  - value: "南肯辛顿（South Kensington）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 82"
+  quote: "展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划：购入南肯辛顿(SouthKensington)的一块土地、建造一座产品博物馆，将设计学校改建为应用艺术学院（College of AppliedArt）。然而新建学校的计划尚未实施，科尔就受到贸易委员会主席的委派接管艺术学校的行政工作，致力于组建一个新的实用艺术系，一年之后改称为科学与艺术系。在那里，科尔建成了产品博物馆，1857年改称为南肯辛顿博物馆（译者注：后改称“维多利亚和阿尔伯特博物馆”）。博物馆希望通过展示历史上各个时期的优秀产品设计来改善英国的“装饰艺术制造业”。"
+  paraphrase: null
+place_kind: "区域"
+summary: "源文述及南肯辛顿，该处原文作：“展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划：购入南肯辛顿(SouthKensington)的一块土地、建造一座产品博物馆，将设计学校改建为应用艺术学院（College of AppliedArt）”。 依据：行 82"
+version: 1
+evidence_status: 二次

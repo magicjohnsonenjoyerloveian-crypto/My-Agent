@@ -1,0 +1,15 @@
+unit_id: "wrk-0597"
+label: "The Arts and Crafts Movement"
+label_alt:
+  - value: "The Arts and Crafts Movement in New Zealand, 1870—1940（Ann Calhoun，2000）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 353"
+  quote: "Cumming, Elizabeth and Wendy Kaplan. The Arts and Crafts Movement. London: Ames and Hudson, 1991. Franklin, Colin with John Turner. The Private Presses, 2nd ed. Aldershot: Scolar Press, 1991."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Cumming, Elizabeth and Wendy Kaplan 的《The Arts and Crafts Movement》一条书目，出版项作“London: Ames and Hudson, 1991. Franklin, Colin with John Turner. The Private Presses, 2nd ed. Aldershot: Scolar Press, 1991.”。 依据：行 353"
+version: 1
+evidence_status: 二次

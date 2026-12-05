@@ -1,0 +1,15 @@
+unit_id: "wrk-0237"
+label: "福斯·克拉维基亚"
+label_alt:
+  - value: "福斯·克拉维基亚（Fors Clavigera）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 111"
+  quote: "莫里斯公司多方面的涉猎给英国年轻设计师树立了一个强有力的榜样，如阿瑟·赫吉特·马克穆多(Arthur Heygate Mackmurdo, 1851—1942年），他同样渴望将手工艺技术用于美的物品的生产。马克穆多和希文·伊米奇（Selwyn Image，1849—1930年）怀着将普通物品的生产提升至艺术领域的目的在1882年成立了“世纪行会”(Century Guild)。遵循着莫里斯对“次要艺术”(The Lesser Arts)的呼吁以消除美术与装饰艺术的分离，马克穆多提议：“在绘画和雕塑之外恢复建筑、装饰、玻璃彩绘、陶器、木刻和金属工艺的应有地位。”不过，拉斯金比莫里斯对马克穆多有着更大的影响，他热切地追随着拉斯金的月刊《福斯·克拉维基亚》〔ForsClavigera，译者注：Force, symbolised by the club(clava) of Hercules; Fortitude, symbolised by thekey (clavis) of Ulysses; and Fortune, symbolisedby the nail(clavus) of Lycurgus. 这两个单词是对上面的六个词汇进行截取、组合而成的，代表的是人类的天赋、选择适当时机和努力进取]的每一期。在该杂志中，拉斯金提出了他曾在《给未来者言》（Unto This Last）中首次明确提出的一些奇怪社会理论。在该杂志1871年开始发行的前一年，拉斯金已经被指定为牛津大学的斯莱德艺术客座教授(Slade Professor of Art atOxford），马克穆多进入牛津后主要是听他的讲座，并就读于他所在的绘画学院。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《福斯·克拉维基亚》，该处原文作：“他热切地追随着拉斯金的月刊《福斯·克拉维基亚》〔ForsClavigera，译者注：Force, symbolised by the club(clava) of Hercules; Fortitude, symbolised by the…”。 依据：行 111"
+version: 1
+evidence_status: 二次

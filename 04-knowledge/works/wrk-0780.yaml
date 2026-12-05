@@ -1,0 +1,15 @@
+unit_id: "wrk-0780"
+label: "伏尔泰酒馆"
+label_alt:
+  - value: "《伏尔泰酒馆》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 392"
+  quote: "相比意大利或俄罗斯的未来主义者，苏黎世达达派的图形表达没那么混乱。他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期。它的特点是一个强烈的红色封面和一个由汉斯·爱坡印在金箔上的小木刻。杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞尔·简科和特里斯坦·扎拉的“同时诗”（poèmesimultanée）。题为“海军上将寻找出租的房子”(L'Amiral cherche une maison à louer)，这首诗的排版是普通的，但其布局描绘了三位诗人的独立的声音，并回忆起了一个乐谱。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《伏尔泰酒馆》，该处原文作：“他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期”。 依据：行 392"
+version: 1
+evidence_status: 二次

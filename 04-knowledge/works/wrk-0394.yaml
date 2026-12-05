@@ -1,0 +1,15 @@
+unit_id: "wrk-0394"
+label: "The Anti-Rationalists: Art Nouveau, Architecture and Design"
+label_alt:
+  - value: "The Anti-Rationalists（Pevsner、Richards，1978）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 556"
+  quote: "Pevsner, Nikolaus and J. M. Richards. The Anti-Rationalists: Art Nouveau, Architecture and Design. New York: Harper & Row, 1978."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Pevsner, Nikolaus and J. M. Richards 的《The Anti-Rationalists: Art Nouveau, Architecture and Design》一条书目，出版项作“New York: Harper & Row, 1978.”。 依据：行 556"
+version: 1
+evidence_status: 二次

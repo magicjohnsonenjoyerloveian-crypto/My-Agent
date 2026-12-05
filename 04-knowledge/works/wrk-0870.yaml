@@ -1,0 +1,16 @@
+unit_id: "wrk-0870"
+label: "麦价与周工资时间序列图"
+label_alt:
+  - value: "麦价与周工资时间序列图（图8.13）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 395"
+  quote: "图 8.13：威廉·普莱费尔，数据统计图表，选自《关于我国农业困境的信》(A letter on our agricultural distresses)，1821年。版权信息: Beinecke Rare Book and Manuscript Library, Yale University"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「麦价与周工资时间序列图」，该处原文作：“图 8.13：威廉·普莱费尔，数据统计图表，选自《关于我国农业困境的信》(A letter on our agricultural distresses)，1821年。”。 依据：行 395"
+version: 1
+evidence_status: 二次

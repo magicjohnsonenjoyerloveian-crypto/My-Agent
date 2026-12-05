@@ -1,0 +1,15 @@
+unit_id: "ins-0077"
+label: "英国圣公会"
+label_alt:
+  - value: "英国圣公会（Anglican Church）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 739"
+  quote: "在罗杰斯到河畔印刷所之前，丹尼尔·伯克利·阿普迪克(Daniel Berkeley Updike, 18601941年）在那里工作。他在1893年离开，并创建了乐山印刷所，成为美国历史上首屈一指的印刷厂。受英国圣公会之托，他做了第一本出版物《圣坛之书》(The Altar Book)。该书由波士顿建筑师伯特伦·格罗夫纳·古德休(Bertram"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及英国圣公会，该处原文作：“受英国圣公会之托，他做了第一本出版物《圣坛之书》(The Altar Book)”。 依据：行 739"
+version: 1
+evidence_status: 二次

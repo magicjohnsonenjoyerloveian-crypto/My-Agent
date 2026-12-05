@@ -1,0 +1,15 @@
+unit_id: "ins-0192"
+label: "震颤派"
+label_alt:
+  - value: "震颤派（Shakers）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 23"
+  quote: "简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。震颤派是一个宗教群体，由一位名为安·李（AnnLee）的英国妇女创建，她在1774年带着一小群追随者来到纽约。李成长在英国工业城市之一的曼彻斯特。她无法接受快速工业化带来的恶劣生活环境。在美国，李组织了一些小规模的自给自足的宗教团体。至1840年，已有4,000至6,000名男子、妇女和孩子生活在遍及缅因州和肯塔基州的18个定居点了。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及震颤派，该处原文作：“简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）”。 依据：行 23"
+version: 1
+evidence_status: 二次

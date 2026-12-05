@@ -1,0 +1,15 @@
+unit_id: "wrk-0452"
+label: "消费者指南"
+label_alt:
+  - value: "消费者指南（Sears Roebuck，1898）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 451"
+  quote: "1828年，平版印刷在美国首度被用于商业。一开始，平版印刷品是黑白印刷，但在1837年图13.17：西尔斯·罗巴克公司，《消费者指南》，1898年。版权信息： Winterthur Library: Printed Book and Periodical Collection有了彩色印刷，即一种称作平版套色印刷术的工序。平版印刷术的发明者阿罗斯·塞尼菲尔德(Alois Senefelder)最初把它构想成用沉重的石板进行印刷，但是锌板的使用和理查德·霍(Richard Hoe)在 1846 年发明的轮转印刷机加速了印刷品的生产，使得彩色平版印刷品的规模化生产在经济上成为可能。在技术上，一幅彩色平版印刷品至少需要三块不同的石板或锌板，有的甚至超过十块，还有些时候要用三十或四十块，才能获得色彩渐变，以接近其所复制的绘画作品。"
+  paraphrase: null
+work_kind: "图"
+summary: "图13.17 图注作“西尔斯·罗巴克公司，《消费者指南》，1898年”，该目录是西尔斯邮购业务的产品目录，其木刻插图见行 447 的叙述。依据：行 451"
+version: 1
+evidence_status: 二次

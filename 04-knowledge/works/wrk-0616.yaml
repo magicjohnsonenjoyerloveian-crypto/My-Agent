@@ -1,0 +1,15 @@
+unit_id: "wrk-0616"
+label: "ElMonitorRepublicano"
+label_alt:
+  - value: "共和监督者（El Monitor Republicano）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 36"
+  quote: "在这本书里，甘布里多向客户展示了各种可用的字体和装饰。历史学家玛丽安·加罗尼(Marian Garone)所指出，他的书里包括了无数的装饰性首字母的例子以及大量的字母系统，尽管他给这本书的封面做的设计也说明他对18世纪简约的英伦风格是有所了解的。这体现在他对于装饰性边框有节制的使用上，体现在更多留白的运用上，也体现在免除了装饰元素字体的选用上。在这一时期，其他出版过高品质书籍和期刊的印刷商包括：维森特·加西亚·托里斯(Vicente García Torres，1811—1894年），激进刊物《共和监督者》（ElMonitorRepublicano)的创立者，以及何塞·马里亚诺·劳拉(José Mariano Lara，生卒年不详)，她编辑的东西展示了一种文本、首字母、装饰图案和插图之间的平衡，堪称典范。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《ElMonitorRepublicano》，该处原文作：“激进刊物《共和监督者》（ElMonitorRepublicano)的创立者，以及何塞·马里亚诺·劳拉(José Mariano Lara，生卒年不详)，她编辑的东西展示了一种文本、首字母、装饰图案和插图之间的平衡，堪称典范”。 依据：行 36"
+version: 1
+evidence_status: 二次

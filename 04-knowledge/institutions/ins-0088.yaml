@@ -1,0 +1,15 @@
+unit_id: "ins-0088"
+label: "设计学校"
+label_alt:
+  - value: "伦敦设计学校（1837）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md"
+  locator: "行 27"
+  quote: "直至世博会召开，伦敦以及其他地区的设计学校并没有明显提升英国工业的设计水平。英国公务员亨利·科尔（1808—1882年）曾就职于档案局，并在此开始他的行政生涯，因而对于改组计划方面很在行，他被委任重启开办设计学校的计划。科尔在设计史上所扮演的角色是改革者，他希望保持现有体系并做出进一步的改善。他完全接受英国皇室的任命，并严格按照相关要求执行管理权力。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及设计学校，该处原文作：“直至世博会召开，伦敦以及其他地区的设计学校并没有明显提升英国工业的设计水平”。 依据：行 27"
+version: 1
+evidence_status: 二次

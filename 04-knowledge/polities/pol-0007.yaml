@@ -1,0 +1,18 @@
+unit_id: "pol-0007"
+label: "阿尔图格王朝"
+label_alt:
+  - value: "Artuqid"
+    script: "en"
+    kind: "外文名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md"
+  locator: "行 188"
+  quote: "相较同类型的另一本较晚出的书《精巧机械装置知识》(Book of Knowledge of IngeniousMechanical Devices)于1206年出版，作者艾尔·加扎利（al-Jazari,1136—1206年）是一位多才多艺的工程师和发明家，服务于阿尔图格王朝的三名统治者，这些统治者在11世纪一12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区。"
+  paraphrase: null
+authority_bearer_refs:
+  - "unresolved: 源文载「阿尔图格王朝的三名统治者」，未载具名"
+legitimation: "未载"
+jurisdiction_note: "11—12世纪统治安纳托利亚东部、叙利亚北部和伊拉克北部地区。"
+summary: "源文述及阿尔图格王朝，该处原文作：“服务于阿尔图格王朝的三名统治者，这些统治者在11世纪一12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区”。原文以其三名统治者的庇护说明工程师艾尔·加扎利的服务对象。 依据：行 188"
+version: 1
+evidence_status: 二次

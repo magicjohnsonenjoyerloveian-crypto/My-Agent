@@ -1,0 +1,15 @@
+unit_id: "wrk-0354"
+label: "A Primer on Greek Type Design,"
+label_alt:
+  - value: "希腊字体设计入门（A Primer on Greek Type Design）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 413"
+  quote: "Leonidas, Gerry, “A Primer on Greek Type Design,\" in John D. Berry, ed. Language Culture Type: International Type Design in the Age of Unicode. Redhill: ATypI and New York: Graphis, 2002."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Leonidas, Gerry 的《A Primer on Greek Type Design,》一条书目，出版项作“in John D. Berry, ed. Language Culture Type: International Type Design in the Age of Unicode. Redhill: ATypI and New York: Graphis, 2002.”。 依据：行 413"
+version: 1
+evidence_status: 二次

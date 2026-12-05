@@ -1,0 +1,15 @@
+unit_id: "wrk-0183"
+label: "American Wood Types, 1828— 1900: Notes on the Decoration of Decorated and Large Types"
+label_alt:
+  - value: "美国木刻活字1828—1900（American Wood Types）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md"
+  locator: "行 684"
+  quote: "Kelly, Rob Roy. American Wood Types, 1828— 1900: Notes on the Decoration of Decorated and Large Types. New York: Da Capo, 1977."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Kelly, Rob Roy 的《American Wood Types, 1828— 1900: Notes on the Decoration of Decorated and Large Types》一条书目，出版项作“New York: Da Capo, 1977.”。 依据：行 684"
+version: 1
+evidence_status: 二次

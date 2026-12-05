@@ -1,0 +1,15 @@
+unit_id: "wrk-0433"
+label: "Istanbul 1900; Art Nouveau Architecture and Interiors"
+label_alt:
+  - value: "Istanbul 1900: Art Nouveau Architecture and Interiors（Barilli、Godoli，1996）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 664"
+  quote: "Barilli, Diana and Ezio Godoli. Istanbul 1900; Art Nouveau Architecture and Interiors. New York: Rizzoli, 1996."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Barilli, Diana and Ezio Godoli 的《Istanbul 1900; Art Nouveau Architecture and Interiors》一条书目，出版项作“New York: Rizzoli, 1996.”。 依据：行 664"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: "wrk-0458"
+label: "世纪"
+label_alt:
+  - value: "世纪（The Century）"
+    script: "zh"
+    kind: "别名"
+  - value: "TheCentury"
+    script: "en"
+    kind: "异写"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 514"
+  quote: "除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。1870年，J.C.霍兰德(J.C. Holland)和罗斯威尔·史密斯(RoswellSmith）创办了《斯克里布纳月刊》（Scribner'sMonthly），由查尔斯·斯克里布纳之子（CharlesScribner's Sons)图书公司出版。它的艺术总监是亚历山大·威尔逊·德雷克（AlexanderWilson Drake,1843—1916 年)，一位油画家和木版画家。创建十年后，杂志终止了出版，而史密斯和霍兰德又启动了新的出版物《世纪》（TheCentury）。该刊物于1881年首度发行，德雷克又一次充任了艺术总监的角色。《世纪》专门连载传记和小说，插图精美，由于刊载拿破仑传记受到追捧。它也刊载白人记者乔尔·钱德勒·哈里斯(Joel Chandler Harris)描写奴隶的方言小说，他化身为老黑人雷默斯大叔讲述故事。《斯克里布纳》(Scribner)和《世纪》由西奥多·娄·德·文尼(Theodore Low De Vinne, 1824—1914 年)在纽约的印刷厂印刷，此人是一位学者型印刷商，他因19世纪领衔批量发行杂志的严肃外观而受到赞誉。德·文尼不满《世纪》的单薄的旧式风格，他委托林·博伊德·本顿(Linn Boyd Benton1844—1932年）做了一个颜色更为厚重，也更为清晰可读的封面。这本被称为《世纪》的杂志在外观上做出极大改变，尽管从未进入过经典书籍封面的行列。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《世纪》，该处原文作：“而史密斯和霍兰德又启动了新的出版物《世纪》（TheCentury）”。依据：行 514"
+version: 1
+evidence_status: 二次

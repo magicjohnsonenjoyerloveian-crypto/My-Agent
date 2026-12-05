@@ -1,0 +1,15 @@
+unit_id: "wrk-0427"
+label: "Vienna 1890 1920"
+label_alt:
+  - value: "Vienna 1890—1920（Robert Waissenberger编，1984）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 642"
+  quote: "Waissenberger, Robert, ed. Vienna 1890 1920. New York: Tabard Press, 1984."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Waissenberger, Robert, ed 的《Vienna 1890 1920》一条书目，出版项作“New York: Tabard Press, 1984.”。 依据：行 642"
+version: 1
+evidence_status: 二次

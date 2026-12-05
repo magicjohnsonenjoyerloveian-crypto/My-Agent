@@ -1,0 +1,15 @@
+unit_id: "wrk-0244"
+label: "Hints on HouseholdTaste，1867年"
+label_alt:
+  - value: "家居品位指导（Hints on Household Taste）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 151"
+  quote: "虽然不能明确等同于艺术运动，查尔斯·伊斯特列克（Charles Eastlake，1836—1906年)所写的《家居品位指导》（Hints on HouseholdTaste，1867年）是19世纪70至80年代对布置中产阶级家庭最具影响力的参考手册。大量由伊斯特列克亲手绘制的插图提升了不同时期家具、地毯、壁纸和瓷砖的感染力。该书最重要的是拉斯金价值观中的对材料的诚实和设计的简洁性。在书中，伊斯特列克认为“在英国及欧洲大陆最普通的家庭用品其外观最有意味”。作为范例，他提供了一幅传统温莎椅的制图。其他关于家居品位的指导有很多，包括一些聚焦于具体房间的，如《贝克女士的卧室与化妆室》(Lady Baker'sThe Bedroom and the Boudoir, 1878) 和同一年的《罗非特夫人的餐厅》(Mrs. Loftie's The DiningRoom)。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《Hints on HouseholdTaste，1867年》，该处原文作：“年)所写的《家居品位指导》（Hints on HouseholdTaste，1867年）是19世纪70至80年代对布置中产阶级家庭最具影响力的参考手册”。 依据：行 151"
+version: 1
+evidence_status: 二次

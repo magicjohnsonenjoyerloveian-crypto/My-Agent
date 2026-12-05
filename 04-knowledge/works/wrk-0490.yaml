@@ -1,0 +1,15 @@
+unit_id: "wrk-0490"
+label: "Designing the Centennial: A History of the1876 International Exhibition in Philadelphia"
+label_alt:
+  - value: "Designing the Centennial（Bruno Giberti，2002）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 905"
+  quote: "Giberti, Bruno. Designing the Centennial: A History of the1876 International Exhibition in Philadelphia. Lexington: University Press of Kentucky, 2002."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Giberti, Bruno 的《Designing the Centennial: A History of the1876 International Exhibition in Philadelphia》一条书目，出版项作“Lexington: University Press of Kentucky, 2002.”。 依据：行 905"
+version: 1
+evidence_status: 二次

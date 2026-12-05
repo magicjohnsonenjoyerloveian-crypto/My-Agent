@@ -1,0 +1,15 @@
+unit_id: "ins-0270"
+label: "布拉奇印刷所"
+label_alt:
+  - value: "布拉奇印刷所（1820创立线索）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 333"
+  quote: "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所，这是他现代化计划的一部分。此前，他派了一个代表团到意大利学习印刷，由尼古拉斯·穆萨卡比（Nicolas Musabiki，生卒年不详）率领。穆氏回国以后，穆罕默德·阿里就任命他为印刷所的经理，而它的第一任总监是奥斯曼·诺罗·丁（Uthman Noral-Din，生卒年不详）。自1822年至1842年，布拉奇印刷所共以阿拉伯语出版了243种图书，其中许多都是有关军事的，但也有一些是关于诗歌、语法、科学以及医学的。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及布拉奇印刷所，该处原文作：“穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所，这是他现代化计划的一部分”。 依据：行 333"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0259"
+label: "殖民地工业委员会"
+label_alt:
+  - value: "新西兰殖民地工业委员会（1880语境）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 281"
+  quote: "该协会注重工业发展的尝试收效甚微，殖民地工业委员会所做的类似的努力也不甚成功。按照克里斯托弗·汤姆普森（ChristopherThompson）的解释，后者是由一个被地产利益所左右的政府所任命的，颇似一个皇家委员会，他们却要去探寻政府对新兴产业的资助是否具有正当性。委员会的结论是否定的，反之，它对于农业和矿业占主导地位的现状青睐有加。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及殖民地工业委员会，该处原文作：“该协会注重工业发展的尝试收效甚微，殖民地工业委员会所做的类似的努力也不甚成功”。 依据：行 281"
+version: 1
+evidence_status: 二次

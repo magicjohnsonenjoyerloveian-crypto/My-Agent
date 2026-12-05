@@ -1,0 +1,15 @@
+unit_id: "wrk-0693"
+label: "A South Kensington Gateway from Gwalior to Nowhere,"
+label_alt:
+  - value: "A South Kensington Gateway from Gwalior to Nowhere（Jeffrey L. Spear，2008）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 311"
+  quote: "Spear, Jeffrey L., \"A South Kensington Gateway from Gwalior to Nowhere,\" Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles,“The Jaipur Exhibition of 1883,\" Journal of the Royal Asiatic Society 14, no. 2（2004）."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Spear, Jeffrey L. 的《A South Kensington Gateway from Gwalior to Nowhere,》一条书目，出版项作“Studies in English Literature 1500—1900 48, no. 4 (Autumn 2008). Tillotson, Giles,“The Jaipur Exhibition of 1883,\" Journal of the Royal Asiatic Society 14, no. 2（2004）.”。 依据：行 311"
+version: 1
+evidence_status: 二次

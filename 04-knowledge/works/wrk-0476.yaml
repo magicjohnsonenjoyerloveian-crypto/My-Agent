@@ -1,0 +1,15 @@
+unit_id: "wrk-0476"
+label: "Art and Labor: Ruskin, Morris, and the Craftsman Ideal in America"
+label_alt:
+  - value: "Art and Labor（Eileen Boris，1986）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 859"
+  quote: "Boris, Eileen. Art and Labor: Ruskin, Morris, and the Craftsman Ideal in America. Philadelphia: Temple University Press, 1986."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Boris, Eileen 的《Art and Labor: Ruskin, Morris, and the Craftsman Ideal in America》一条书目，出版项作“Philadelphia: Temple University Press, 1986.”。 依据：行 859"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-0349"
+label: "A Concise History of Greece, 2nd"
+label_alt:
+  - value: "希腊简史（A Concise History of Greece）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 403"
+  quote: "Clogg, Richard. A Concise History of Greece, 2nd. ed. Cambridge: Cambridge University Press, 1992."
+  paraphrase: null
+work_kind: "史书"
+summary: "参考文献列 Clogg, Richard 的《A Concise History of Greece, 2nd》一条书目，出版项作“ed. Cambridge: Cambridge University Press, 1992.”。 依据：行 403"
+version: 1
+evidence_status: 二次

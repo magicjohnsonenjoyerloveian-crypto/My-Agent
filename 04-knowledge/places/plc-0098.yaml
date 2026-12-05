@@ -1,0 +1,15 @@
+unit_id: "plc-0098"
+label: "乐魁索"
+label_alt:
+  - value: "勒克勒佐（Le Creusot）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 38"
+  quote: "施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂，开始生产蒸汽机车和铁轨方面的产品。从1839年开始，他们造出了蒸汽船并向法国海军出售。在接下来的15年，施耐德的造船工程师设计了不同类型的船舶，包括拖船、游船以及巨大的蒸汽船和护卫舰。"
+  paraphrase: null
+place_kind: "镇"
+summary: "源文述及乐魁索，该处原文作：“施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂，开始生产蒸汽机车和铁轨方面的产品”。 依据：行 38"
+version: 1
+evidence_status: 二次

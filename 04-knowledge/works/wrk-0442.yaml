@@ -1,0 +1,15 @@
+unit_id: "wrk-0442"
+label: "The Two Paths"
+label_alt:
+  - value: "两条道路（The Two Paths，1859美国出版线索）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 211"
+  quote: "拉斯金的《两条道路》(The Two Paths)一书，同时也是他唯一写给装饰艺术的出版物，于1859年在美国出版，这一年到1892年之间，又再版了19次。奥斯卡·王尔德在1882年那次巡回演讲中，数次褒扬工艺美术运动的理想，而后来活跃于工艺美术运动的瓦尔特·克兰（WalterCrane)和查尔斯·罗伯特·阿什比（CharlesRobert Ashbee)对美国的造访又将这些思想带到了感兴趣的美国观众身边。有些美国人还专门到英国去亲自目睹工艺美术运动的产品。尽管威廉·莫里斯从未到过美国，他的著作却为美国人所熟知，就像他的凯姆斯科特印刷所出版的书籍为他们所熟知一样。莫里斯和他在这场英国运动中的居功厥伟的作用促使美国人接纳了工艺美术运动的理想。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Two Paths》，该处原文作：“拉斯金的《两条道路》(The Two Paths)一书，同时也是他唯一写给装饰艺术的出版物，于1859年在美国出版，这一年到1892年之间，又再版了19次”。 依据：行 211"
+version: 1
+evidence_status: 二次

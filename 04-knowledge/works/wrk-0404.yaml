@@ -1,0 +1,15 @@
+unit_id: "wrk-0404"
+label: "Art Nouveau in Finde-Siècle France: Politics, Psychology and Style"
+label_alt:
+  - value: "Art Nouveau in Fin-de-Siècle France（Debora L. Silverman，1989）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 584"
+  quote: "Silverman, Debora L. Art Nouveau in Finde-Siècle France: Politics, Psychology and Style. Berkeley, Los Angeles, and London: University of California Press, 1989"
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Silverman, Debora L 的《Art Nouveau in Finde-Siècle France: Politics, Psychology and Style》一条书目，出版项作“Berkeley, Los Angeles, and London: University of California Press, 1989”。 依据：行 584"
+version: 1
+evidence_status: 二次

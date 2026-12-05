@@ -1,0 +1,15 @@
+unit_id: "wrk-0396"
+label: "Art Nouveau: Art and Design at the Turn of the Century"
+label_alt:
+  - value: "Art Nouveau: Art and Design at the Turn of the Century（Selz、Constantine编）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 560"
+  quote: "Selz, Peter and Mildred Constantine, eds. Art Nouveau: Art and Design at the Turn of the Century. Exh. Cat. New York: Museum of Modern Art, 1972 (c. 1959)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Selz, Peter and Mildred Constantine, eds 的《Art Nouveau: Art and Design at the Turn of the Century》一条书目，出版项作“Exh. Cat. New York: Museum of Modern Art, 1972 (c. 1959).”。 依据：行 560"
+version: 1
+evidence_status: 二次

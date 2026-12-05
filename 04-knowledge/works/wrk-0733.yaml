@@ -1,0 +1,15 @@
+unit_id: "wrk-0733"
+label: "E. McKnight Kauffer:A Designer and His Public "
+label_alt:
+  - value: "E. McKnight Kauffer: A Designer and His Public"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 594"
+  quote: "在这个时期的伦敦地铁内，缔造了很多关于英国制图学重要的历史。这个论题涵盖于以下文献：上述已详细阐述了的弗兰克·匹克（FrankPick）自传，奥利弗·格林(Oliver Green)的《地铁艺术》(Underground Art)，普莉希拉·约翰斯顿(Priscilla Johnston)父亲的自传《爱德华·约翰斯顿》(Edward Johnston)和马克·霍沃思·布斯( Mark Haworth-Booth )的著作《E. 麦克奈特·考夫：设计师和他的受众》（E. McKnight Kauffer:A Designer and His Public )。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《E. McKnight Kauffer:A Designer and His Public 》，该处原文作：“设计师和他的受众》（E. McKnight Kauffer:A Designer and His Public )”。 依据：行 594"
+version: 1
+evidence_status: 二次

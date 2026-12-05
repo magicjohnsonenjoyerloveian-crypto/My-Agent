@@ -1,0 +1,15 @@
+unit_id: "wrk-0800"
+label: "Merz to Émigré and Beyond: Avant-Garde Magazine Design of the Twentieth Century"
+label_alt:
+  - value: "Heller, Merz to Émigré and Beyond"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 465"
+  quote: "Heller, Steven. Merz to Émigré and Beyond: Avant-Garde Magazine Design of the Twentieth Century. London and New York: Phaidon, 2003."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Heller, Steven 的《Merz to Émigré and Beyond: Avant-Garde Magazine Design of the Twentieth Century》一条书目，出版项作“London and New York: Phaidon, 2003.”。 依据：行 465"
+version: 1
+evidence_status: 二次

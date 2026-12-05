@@ -1,0 +1,15 @@
+unit_id: "ins-0074"
+label: "托普哈内"
+label_alt:
+  - value: "托普哈内铸造厂（Tophane）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
+  locator: "行 516"
+  quote: "1453年）铸造了这门大炮，他效忠于穆罕默德二世。奥班制造的这门炮和其他较小的大炮帮助穆罕默德攻破了君士但丁堡的城墙，并最终埋葬了拜占庭帝国。为了制造铜质大炮和石质炮弹，穆罕默德建造了很多加农炮铸造厂，其中最著名的是伊斯坦布尔的托普哈内(Tophane)铸造厂。它制造了各种尺寸的大炮，并于1562年制造了1,012支火枪。具有讽刺意味的是，奥班最初为康斯坦丁（Constantine）国王效力，而国王却因费用问题回绝了他。康斯坦丁国王万万没有想到这会葬送自己的帝国。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及托普哈内，该处原文作：“穆罕默德建造了很多加农炮铸造厂，其中最著名的是伊斯坦布尔的托普哈内(Tophane)铸造厂”。 依据：行 516"
+version: 1
+evidence_status: 二次

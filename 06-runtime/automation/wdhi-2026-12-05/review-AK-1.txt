@@ -1,0 +1,403 @@
+### AK-1 · 共 100 项（claim 100 / evidence 0）
+建议值仅为线索，最终以逐条审阅为准；未列入 overrides 的项视为审阅通过。
+
+[001] cand-wdhi-0056 | synthetic_claim | km=novel
+  S: 李砚祖认为20世纪80年代中国设计教育的思想争论中，工艺美术与现代设计既被对立，也被理解为生产方式变化中的延续。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 主编序作者的历史概括；不据“普遍性/少数”生成数量。
+
+[002] cand-wdhi-0057 | historiographic_claim | km=novel
+  S: 李砚祖区分源于西方的现代设计学科与各民族历史上存在的造物活动。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 观点归属为李砚祖；不是西方之外缺乏设计的断言。
+
+[003] cand-wdhi-0058 | factual_claim | km=novel
+  S: 李砚祖认为马格林力图淡化欧洲中心史观，按世界各地设计自身价值叙述，但内容并不全面。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 保留“不够全面”限定；避免改写为已经实现全球穷尽覆盖。
+
+[004] cand-wdhi-0059 | historiographic_claim | km=novel
+  S: 李砚祖概括马格林将器物和设计者置于社会生活条件中，讨论物品、系统与服务，并采用跨学科方法。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 序文的概括与转引；布罗代尔仅作为方法比较对象，不据此推断师承。
+
+[005] cand-wdhi-0060 | evaluative_claim | km=novel
+  S: 李砚祖赞赏设计史研究的理论自觉，并主张将设计理论、历史和批评结合于学科建设。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 赞赏与规范性主张单列，不写成对象事实；记忆与历史意义论述属于同一论证。
+
+[006] cand-wdhi-0061 | historiographic_claim | km=novel
+  S: 马格林提出从人类出现而非工业革命开始撰写全球设计史，以物质文化满足需求为叙述线索。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 作者自述的研究计划；“当时没有”全球叙述属于作者判断，未外核。
+
+[007] cand-wdhi-0062 | historiographic_claim | km=novel
+  S: 马格林以小写d与大写D的区分，将工业化以前的造物活动纳入设计史的连续叙述。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 两个概念的关系来自作者序，不提升为普遍分类标准。
+
+[008] cand-wdhi-0063 | factual_claim | km=novel
+  S: 马格林认为中国的印刷和早期大规模制作技术有独立于西方的发展，并以全球叙述整合欧洲美国之外的研究。
+  P: 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md… | U: 作者观点；“独立”不推断完全不存在跨文化交流，不补技术发明年代。
+
+[009] cand-wdhi-0064 | evaluative_claim | km=novel
+  S: 译者评价该书为第一部真正意义上的世界设计史，并感谢四项研究基金项目及多方协助。
+  P: 02-sources/2026-margolin-world-design-history-i/译后记/full.md:L5… | U: 最高级评价及支持关系仅据译后记；不是独立验证，项目不自动当成机构或event。
+
+[010] cand-wdhi-0065 | evaluative_claim | km=novel
+  S: 王树良在译后记说明中文版基本保留作者观点，并陈述翻译出版宗旨和阅读立场。
+  P: 02-sources/2026-margolin-world-design-history-i/译后记/full.md:L9… | U: 这是来源中的编辑立场，不是给Agent的指令；不据此改写或评价原书。
+
+[011] cand-wdhi-0100 | historiographic_claim | km=novel
+  S: 马格林自述其课程曾以西方设计为重，并通过编辑工作、跨国交流与非英语研究扩展视野。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 不把研究地名清单转为政体或地理卡；职历补充与既有马格林候选关联见notes。
+
+[012] cand-wdhi-0101 | historiographic_claim | km=novel
+  S: 马格林认为全球设计史应按各地设计自身价值叙述，排除欧美之外成就并不公平。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 与cand-wdhi-0058主编序概括同一立场；此处是作者直接自述，同一书不同段落不是独立来源。
+
+[013] cand-wdhi-0102 | historiographic_claim | km=novel
+  S: 马格林自述研究以长期教学书目、既有史著和期刊编辑合作为基础，并借助同事审稿与推荐资料。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 同行交流不是正式同行评议证明，不推导机构合作关系。
+
+[014] cand-wdhi-0103 | historiographic_claim | km=novel
+  S: 马格林自述以跨学科、跨地域及非英语文献弥补主流设计史教材的范围限制。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 相关书目是研究材料线索，不是本次已阅读或验证的独立来源。
+
+[015] cand-wdhi-0104 | synthetic_claim | km=novel
+  S: 马格林自述利用互联网、博客、展览与图像搜索，并承认国家覆盖受可获得材料限制，作品不是终极结论。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 搜索工具不能自动证明资料可靠；语言能力及遗漏声明保持作者自述。
+
+[016] cand-wdhi-0105 | synthetic_claim | km=novel
+  S: 马格林将科技进步、环境与社会挑战并置，主张重新思考资源与生活方式。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 气候灾害、人口指数增长和资源稀缺等仅按历史作者论证记录，不当作当前统计或因果定论。
+
+[017] cand-wdhi-0106 | historiographic_claim | km=novel
+  S: 马格林主张跨越设计实践分支建立共同研究框架，并通过设计史反思技术选择和未来行动。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 服务、交互、软件等为举例，未提供独立定义；多个“为什么”是研究问题，不能转为已证明因果。
+
+[018] cand-wdhi-0107 | historiographic_claim | km=novel
+  S: 马格林用史前工具与交流活动作为设计史起点，认为设计根植于人类文化与演化。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 能人分类、工具最早性及前语言交流假说均待核，不抹除推测语气。
+
+[019] cand-wdhi-0108 | synthetic_claim | km=novel
+  S: 马格林认为犁、建筑、陶器和家具等设计活动参与定居生活、分工与政治组织的形成。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 现有犁trm-0016为匹配对象；这是社会作用论述，不是新发明地点或唯一因果的证据。
+
+[020] cand-wdhi-0109 | synthetic_claim | km=novel
+  S: 马格林将文字与图像传播、印刷书籍商品化和贸易交换联系起来，并强调市场、金融和铁路在工业化中的作用。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 53与55跨行续文；不把手抄到印刷叙述泛化为全球同一路径。
+
+[021] cand-wdhi-0110 | synthetic_claim | km=novel
+  S: 马格林以科尔组织展览、期刊、设计教育和博物馆为例，论述专门设计文化的形成及跨国效仿。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 不是科尔独自创立全部设计文化的事实断言。
+
+[022] cand-wdhi-0111 | synthetic_claim | km=novel
+  S: 马格林把印刷、大众传播与工业商品宣传联系起来，并认为殖民原料和市场体系是大众消费社会形成的条件。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 殖民必要性为强因果论断，仅保留作者归属；活字传播路线和印刷效果未外核。
+
+[023] cand-wdhi-0112 | synthetic_claim | km=novel
+  S: 马格林在殖民地独立概述中称古巴至1902年仍属西班牙，并描述奥斯曼帝国解体后的国家与政体。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 古巴主权年代及奥斯曼继承政体叙述有疑点，保留原断言待证，不生成确证年表或独立事件。
+
+[024] cand-wdhi-0113 | synthetic_claim | km=novel
+  S: 马格林将工艺美术运动、新艺术运动理解为对工业文化及历史风格的不同回应。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: 莫里斯与新艺术运动的差异须保留，不合并为一个运动。
+
+[025] cand-wdhi-0114 | synthetic_claim | km=novel
+  S: 马格林认为19世纪末先锋派与新艺术运动共同挑战历史风格在设计中的支配地位。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: “成功挑战”属于作者解释，不写成量化效果。
+
+[026] cand-wdhi-0115 | synthetic_claim | km=novel
+  S: 马格林按大规模生产、传媒、进口和原料贸易，把一战末国家与殖民地区分为工业化、准工业化和殖民依赖三类。
+  P: 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L… | U: “落后”等词是来源的历史分类措辞，不设为本库固定层级或对象属性；二战后经济地位未改变是作者概括。
+
+[027] cand-wdhi-0177 | historiographic_claim | km=novel
+  S: 马格林认为设计史可以有目的地运用其他学科材料，并指出产品和平面设计的传统典范叙述主要面向西方。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L1-… | U: 所谓全球研究空白是作者评述，不作今日学科现状。
+
+[028] cand-wdhi-0178 | historiographic_claim | km=novel
+  S: 马格林以物品、系统、服务及其生产条件界定设计史范围，强调设计与工程的关联并拒绝准设计的分期。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L9-… | U: 物件工程纳入与公共基础设施限定并存；拒绝准设计不等于来源未提该术语。
+
+[029] cand-wdhi-0179 | historiographic_claim | km=novel
+  S: 马格林用跨学科描述方法统摄不同社会的设计活动，并将方法转向与20世纪60年代社会史等发展联系起来。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L15… | U: 15→17续文；种族、性别、媒体、地域研究为方法背景，不生成群体刻板属性。
+
+[030] cand-wdhi-0180 | historiographic_claim | km=novel
+  S: 马格林以具体用途和使用方式区分设计史与艺术史，同时承认艺术家从事设计及功能、语义和审美的交叠。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L21… | U: 艺术史侧重个人的表述是作者概括，不等于所有艺术无社会目的。
+
+[031] cand-wdhi-0181 | historiographic_claim | km=novel
+  S: 马格林把设计史学科组织的发展与历史教学需求及跨国组织传播联系起来。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L27… | U: 成立年份与政府要求仅据本书；英国设计史学会1976年说法待外核。
+
+[032] cand-wdhi-0182 | evaluative_claim | km=novel
+  S: 马格林认为早期设计史教材构成叙述框架但受教学对象限制，并把Kirkham与Weber编辑的著作视为突破。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L31… | U: 教材非学术书的二分为作者评价，不代替书目类型判定。
+
+[033] cand-wdhi-0183 | historiographic_claim | km=novel
+  S: 马格林认为设计史的地理和时间边界不断扩展，但教材市场和专业课程约束综合性叙述。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L33… | U: 会议每两年召开是来源时态，不当作当前安排。
+
+[034] cand-wdhi-0184 | evaluative_claim | km=novel
+  S: 马格林肯定梅格斯建立长时段视觉传播连续性，同时批评其偏重形式；他认为Jobling与Crowley补入社会背景但未获充分关注。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L39… | U: 流行程度、学术影响和未获关注均属作者评价，不作实证排序。
+
+[035] cand-wdhi-0185 | synthetic_claim | km=novel
+  S: 马格林认为博物馆收藏支持装饰艺术研究，但18世纪以后相关叙述常转向欧美现代主义而缺少世界综合视角。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L43… | U: 不是非西方缺乏信息；卢西·史密斯联系社会环境的努力须保留。
+
+[036] cand-wdhi-0186 | synthetic_claim | km=novel
+  S: 马格林强调不同社会的价值和环境影响技术选择，以因纽特生活及亚米希选择性用技为例反对单线进步模型。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L47… | U: 群体仅为作者比较例证，不能推广为所有成员恒定特质。
+
+[037] cand-wdhi-0187 | historiographic_claim | km=novel
+  S: 马格林认为工业化起点与殖民压制限制传统设计史范围，扩大地理范围需要纳入多地研究。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L47… | U: 55将爱沙尼亚列入非欧美国家的分类不严谨；不据此修改地理归属。
+
+[038] cand-wdhi-0188 | historiographic_claim | km=novel
+  S: 马格林以世界史写作和跨学科运动比较设计史全球化，并把《全球设计史》视为新的推进。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L57… | U: 个人史家缺乏学术支持是作者概括；未载书名不补名著。
+
+[039] cand-wdhi-0189 | historiographic_claim | km=novel
+  S: 马格林借鉴布罗代尔的跨学科方法，但更强调产品的构思、计划和形成，而非只看社会结果。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L61… | U: 61→63跨段续文；方法比较不证明师承关系。
+
+[040] cand-wdhi-0190 | historiographic_claim | km=novel
+  S: 马格林主张将和平与战争用途共同纳入设计史，并称赫斯克特首先将武器纳入设计史叙述。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L65… | U: 首创性未核；导弹、外太空属于全套书写作范围，不冒充第I卷已覆盖。
+
+[041] cand-wdhi-0191 | interpretive_claim | km=novel
+  S: 马格林以设计文化把设计实践置于社会组织、思想、教育和公共讨论之中。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L67… | U: 与尤利耶尔观点关联但不将两位作者完全同一化；设计文化概念不同于前批同名译著。
+
+[042] cand-wdhi-0192 | synthetic_claim | km=novel
+  S: 马格林将设计置于地理政治与多样经济制度中，并通过产品形态、制造、既有文化及社会条件解释渐进改良与转化。
+  P: 02-sources/2026-margolin-world-design-history-i/总论/full.md:L69… | U: 1917革命与苏联成立不应混成同一日期；行业社会主义可能译误；资本主义并非单一模式；现象学只述取向，不编造操作流程。
+
+[043] cand-wdhi-0249 | synthetic_claim | km=novel
+  S: 作者以满足生活需求的目的连续性，将早期工具制造与后来设计联系起来。
+  P: 02-sources/full1/full1.md:L7-L12 | U: 11行句末残缺；能人已候选0089，不再造第二个对象。
+
+[044] cand-wdhi-0250 | synthetic_claim | km=novel
+  S: 作者用工具制造和视觉再现讨论设计起源，并区分史前史与有可追溯语言痕迹的历史。
+  P: 02-sources/full1/full1.md:L13-L18 | U: 文化/文明与新石器起点表述有译文歧义；不补缺失定义。
+
+[045] cand-wdhi-0251 | synthetic_claim | km=novel
+  S: 作者讨论语言起源的不同假说，以及图片和声音符号向书写系统发展的可能关系。
+  P: 02-sources/full1/full1.md:L19-L26 | U: 口语起源未定；25开头缺文，三地文字出现年代只作来源断言，未校准。
+
+[046] cand-wdhi-0252 | synthetic_claim | km=novel
+  S: 作者叙述走出非洲与多地演化理论，并引用研究声称迁出智人没有与当地早期物种基因混合。
+  P: 02-sources/full1/full1.md:L27-L32 | U: 无混合断言待权威补证，不当现行结论；非洲卡已隔离，不能以同段复活。
+
+[047] cand-wdhi-0253 | synthetic_claim | km=novel
+  S: 作者反对把所有工具、语言、艺术和书写的发展解释为线性演变，强调地域条件、传播、贸易与权力。
+  P: 02-sources/full1/full1.md:L27-L32 | U: 不把进展快慢变成族群价值等级。
+
+[048] cand-wdhi-0254 | interpretive_claim | km=novel
+  S: 作者将工具理解为身体能力的延伸，并把需求、设想和制作经验作为解释发明的可能路径。
+  P: 02-sources/full1/full1.md:L33-L40 | U: 原文明确没有最终理论，推测语气保留。
+
+[049] cand-wdhi-0255 | synthetic_claim | km=novel
+  S: 科恩与米森被转引认为部分手斧的对称性和技巧可能有象征或择偶展示作用。
+  P: 02-sources/full1/full1.md:L41-L46 | U: 是有归属的假说，不是手斧统一用途。
+
+[050] cand-wdhi-0256 | synthetic_claim | km=novel
+  S: 作者把奥瑞纳装饰物联系到身体装饰、自我意识及他人面前的形象。
+  P: 02-sources/full1/full1.md:L55-L62 | U: 解释性推论，不以装饰物直接证明心智阶段。
+
+[051] cand-wdhi-0257 | synthetic_claim | km=novel
+  S: 作者以弓箭等组合工具说明材料与部件关系的设计复杂性。
+  P: 02-sources/full1/full1.md:L63-L64 | U: 最早弓日期及弯曲木条做弦的叙述疑点保留；不输出制作指导。
+
+[052] cand-wdhi-0258 | synthetic_claim | km=novel
+  S: 作者强调三时代及石器分期只是分类框架，各地转变并不同步。
+  P: 02-sources/full1/full1.md:L65-L68 | U: 来源所给概括日期不机械推广全球。
+
+[053] cand-wdhi-0259 | synthetic_claim | km=novel
+  S: 作者认为新石器时代工具与定居生活相联系，但耕作工具和部分定居现象早已存在。
+  P: 02-sources/full1/full1.md:L69-L78 | U: 保留旧石器晚期定居及早期镰刀的限定。
+
+[054] cand-wdhi-0260 | interpretive_claim | km=novel
+  S: 作者将陶罐作为容器及材料工艺的例子，并推测绳文几何纹饰表达装饰冲动。
+  P: 02-sources/full1/full1.md:L79-L84 | U: 用途先于技术及纹饰仅装饰的观点不是已证实意图。
+
+[055] cand-wdhi-0261 | contested_claim | km=novel
+  S: 作者讨论岩画的图像类型、年代争议和不同意义解释，倾向重视生活观察。
+  P: 02-sources/full1/full1.md:L85-L92 | U: 不能把狩猎魔法或宗教解释被否定写成所有研究共识；彩图1未完整覆盖。
+
+[056] cand-wdhi-0262 | historiographic_claim | km=novel
+  S: 作者认为岩画与文字有共同的群体表达特征，但明确没有理论能确定两者的必然过渡。
+  P: 02-sources/full1/full1.md:L93-L102 | U: 93→99正文续接；99前段与103为书目综述，不能排除整段正文。
+
+[057] cand-wdhi-0285 | factual_claim | km=novel
+  S: 作者认为早期定居文明发展不均，工艺材料、船舶、工程和城市规划构成本阶段主要成就。
+  P: 02-sources/full2/full2.md:L1-L10 | U: 章题前7000—900是叙述范围，不把全章所有对象限定在此区间。
+
+[058] cand-wdhi-0286 | factual_claim | km=novel
+  S: 作者以城市社会组织、阶级、法律、贸易和劳动分工说明文明概念，并讨论定居社会之前的工具活动。
+  P: 02-sources/full2/full2.md:L11-L14 | U: 11句末缺文；不能补全未载的工匠论述。
+
+[059] cand-wdhi-0287 | factual_claim | km=novel
+  S: 作者将奥贝德彩陶制作的分工视为后世类似分工的可能先例。
+  P: 02-sources/full2/full2.md:L15-L22 | U: 15→21跨图接续；彩绘与上釉可能混译，先例仅推测。
+
+[060] cand-wdhi-0288 | synthetic_claim | km=novel
+  S: 作者提出陶轮和犁起源的多种可能性，并联系动物驯化与工具复合结构。
+  P: 02-sources/full2/full2.md:L23-L26 | U: 奥贝德最早使用陶轮、发明犁都有限定；中国和欧洲东南部起源说并列。
+
+[061] cand-wdhi-0289 | synthetic_claim | km=novel
+  S: 作者把工匠与大型工程设计者的分化联系到城市、贸易、阶层和强制劳动。
+  P: 02-sources/full2/full2.md:L27-L30 | U: 作者叙述中最高阶层、奴隶与劳动角色不作为所有社会的普遍模型。
+
+[062] cand-wdhi-0290 | factual_claim | km=novel
+  S: 作者以快轮和斜口碗讨论生产效率、装饰减少、批量使用和弃置。
+  P: 02-sources/full2/full2.md:L31-L34 | U: 上紧发条/变速轮机制可疑，尚未外核；碗用途存在多种解释。
+
+[063] cand-wdhi-0291 | synthetic_claim | km=novel
+  S: 作者将楔形文字从图形到音韵化的发展联系到商业、行政、教育及宗教使用。
+  P: 02-sources/full2/full2.md:L35-L46 | U: 37→44跨图续文；最早性、字数减少和抄写员类比为来源概括。
+
+[064] cand-wdhi-0292 | synthetic_claim | km=novel
+  S: 作者认为印章以可辨认图像证明所有权和权威，并将其与徽章、旗帜和品牌标识比较。
+  P: 02-sources/full2/full2.md:L47-L54 | U: 历史比较不证明这些符号之间直接传承。
+
+[065] cand-wdhi-0293 | synthetic_claim | km=novel
+  S: 作者把硬币理解为抽象价值符号，并主张其形制与苏美尔印章相关。
+  P: 02-sources/full2/full2.md:L55-L58 | U: 强因果和苏美尔时期币制叙述有时间跨度风险；不以比较自动建立派生关系。
+
+[066] cand-wdhi-0294 | synthetic_claim | km=novel
+  S: 作者将轮车和战车的发展联系到城市建设运输、畜力及军事用途。
+  P: 02-sources/full2/full2.md:L59-L68 | U: 约前3500/前2000年及带辐条轮的族属归因待核；图注年代不当作发明年代。
+
+[067] cand-wdhi-0295 | factual_claim | km=novel
+  S: 作者以赫梯、亚述、波斯的战争和冶铁讨论材料加工、军事优势及市场经济组成。
+  P: 02-sources/full2/full2.md:L69-L74 | U: 首个用铁/首个战车成功等首创性未外核；战车数量与铁军事实效不提升为定论。
+
+[068] cand-wdhi-0296 | synthetic_claim | km=novel
+  S: 作者将腓尼基海上贸易、殖民与工艺及船舶设计联系起来。
+  P: 02-sources/full2/full2.md:L75-L82 | U: 前50年吹玻璃与前1550年起活跃的整体范围不能混成同代发明。
+
+[069] cand-wdhi-0297 | synthetic_claim | km=novel
+  S: 作者认为复杂船舶需要构想、沟通、分工生产、力学与组装协调，区别于小件器物制造。
+  P: 02-sources/full2/full2.md:L83-L90 | U: 船的桨排/每桨人数不得混为层数；图2.05为雅典浅浮雕，不是腓尼基船实物。
+
+[070] cand-wdhi-0298 | contested_claim | km=novel
+  S: 作者将腓尼基字母传播与地中海贸易联系，并对婆罗米源流保留争议。
+  P: 02-sources/full2/full2.md:L91-L98 | U: 90→95续句；93/97石棺年代差异需独立复核，未裁定哪一方正确。
+
+[071] cand-wdhi-0341 | synthetic_claim | km=novel
+  S: 作者比较埃及与苏美尔的农业、城市性质和社会组织，并将大型建造与工匠分工相联系。
+  P: 02-sources/full2/full2.md:L99-L106 | U: 奴隶劳动为所有宏伟建筑必要条件的说法仅为来源概括，未作考古事实确认。
+
+[072] cand-wdhi-0342 | evaluative_claim | km=novel
+  S: 作者把埃及文字、纸莎草卷轴与图文协作联系起来，并以《死亡之书》的多个委托抄本为例。
+  P: 02-sources/full2/full2.md:L107-L112 | U: 107行前394年与远晚于罗马统治的表述存在时序疑点；语言不实用的评价非客观属性。
+
+[073] cand-wdhi-0343 | synthetic_claim | km=novel
+  S: 作者以玻璃、家具及王后家具组讨论埃及工艺生产、财富差异与奢侈消费。
+  P: 02-sources/full2/full2.md:L113-L120 | U: 最早家具艺术化及皇家独占玻璃是来源概括；彩图2未完整覆盖。
+
+[074] cand-wdhi-0344 | factual_claim | km=novel
+  S: 作者以图坦卡蒙王座和折椅讨论身份象征、来世观念、可携带性及工匠协作。
+  P: 02-sources/full2/full2.md:L121-L130 | U: 123折椅/折叠床混述，最早折叠家具和首次利用空间未外核；不能将图中椅当床。
+
+[075] cand-wdhi-0345 | synthetic_claim | km=novel
+  S: 作者以若干地区文明的分期组织爱琴海史，并联系克里特与弥诺斯。
+  P: 02-sources/full2/full2.md:L131-L138 | U: 命名对应及传说人物身份待核，不当作确证王朝史。
+
+[076] cand-wdhi-0346 | synthetic_claim | km=novel
+  S: 作者讨论爱琴海石器、陶器、印章、金属器物与图像，并将生产变化和政治经济变化相联系。
+  P: 02-sources/full2/full2.md:L139-L146 | U: 140→142跨段续文；146未破译概述不可无区别用于线形文字A与B；狩猎图像变化只是解释。
+
+[077] cand-wdhi-0347 | evaluative_claim | km=novel
+  S: 作者以摩亨佐达罗规划和印模讨论印度河城市与工艺，列出宗教及商品辨识等用途解释。
+  P: 02-sources/full2/full2.md:L147-L158 | U: 最发达是作者评价；印度河地理和文明同期比较待核。
+
+[078] cand-wdhi-0348 | synthetic_claim | km=novel
+  S: 作者根据车船模型、工坊和陶器讨论生产与贸易，并认为环境可能参与文明衰落。
+  P: 02-sources/full2/full2.md:L159-L168 | U: 模型不证明发明权；原文明确衰落原因未有一致意见，不写环境决定论。
+
+[079] cand-wdhi-0416 | contested_claim | km=novel
+  S: 作者以陶器、工具与聚落讨论中国新石器文化，并并列解释半坡符号的文字、图腾、工匠标识或装饰可能性。
+  P: 02-sources/full2/full2.md:L169-L176 | U: 不能把有争议符号当成已确认最早汉字；Lou未识别，文化首创与年代仅来源。
+
+[080] cand-wdhi-0417 | synthetic_claim | km=novel
+  S: 作者转引艾兰对夏朝存在及商朝考古证据的看法，并讨论二里头与二里岗城市和工艺。
+  P: 02-sources/full2/full2.md:L177-L184 | U: 艾兰不是装饰性人名；不将二里头等同夏朝；182推测使用商先用工艺有时序疑点。
+
+[081] cand-wdhi-0418 | synthetic_claim | km=novel
+  S: 作者将商周工艺置于祖先祭祀、财富和权力背景，讨论鼎及陶器传统的延续与变化。
+  P: 02-sources/full2/full2.md:L185-L194 | U: 第一双筷子、最长朝代、战争三年等未外核；礼器功能和兽面称谓均有限定。
+
+[082] cand-wdhi-0419 | synthetic_claim | km=novel
+  S: 作者以周代青铜、漆器、冶铁及《考工记》讨论工艺分工、制度与思想。
+  P: 02-sources/full2/full2.md:L195-L204 | U: 簋的球体描述疑为器名混淆；早欧洲2000年、绝对军事优势需核，不改为定论。
+
+[083] cand-wdhi-0420 | synthetic_claim | km=novel
+  S: 作者从甲骨、金文和篆书讨论文字与历史记录、书写材料和书法。
+  P: 02-sources/full2/full2.md:L205-L216 | U: 216前2世纪秦始皇统一文字、竹筒及羽毛笔表述待核；楷书最后阶段不是普遍史学结论。
+
+[084] cand-wdhi-0421 | synthetic_claim | km=novel
+  S: 作者比较绳文陶器、奥尔梅克工艺和早期文字历法。
+  P: 02-sources/full2/full2.md:L217-L224 | U: 绳文前14000与第1章前12000不同；方方正正可能译误；奥尔梅克首创均为可能。
+
+[085] cand-wdhi-0422 | synthetic_claim | km=novel
+  S: 作者并列非洲农业与冶铁传播的不同解释，并讨论工匠社会地位的差异。
+  P: 02-sources/full2/full2.md:L225-L230 | U: 冶铁独立发明/外传未有一致意见，超自然能力是社会信念，不作为事实；不能概括整个非洲同一路径。
+
+[086] cand-wdhi-0423 | synthetic_claim | km=novel
+  S: 作者将欧洲和斯堪的纳维亚青铜工艺与矿产、进口、装饰交流及性别分配联系起来。
+  P: 02-sources/full2/full2.md:L231-L235 | U: 康沃尔陶罐发源地及资源绝对缺乏可疑；Umfield拼写待核；最大宝库未外核。
+
+[087] cand-wdhi-0538 | factual_claim | km=novel
+  S: 作者认为希腊匠人具有共同社会身份，却受脑力优于体力的价值观限制。
+  P: 02-sources/full3/full3.md:L1-L12 | U: 群体概括及柏拉图转引不等于所有个人态度；希腊最早理解发明的首创论待核。
+
+[088] cand-wdhi-0539 | evaluative_claim | km=novel
+  S: 作者以法律、行政和工程解释罗马扩张与市场，并比较希腊罗马对艺术和贸易的地位评价。
+  P: 02-sources/full3/full3.md:L13-L20 | U: 伯里克利时期进攻希腊及铁器年代可疑；18人名与地名混排，不把Argos造成人。
+
+[089] cand-wdhi-0540 | factual_claim | km=novel
+  S: 作者将公共图像、陶器画及商业标识视为公共交流和价值塑造媒介。
+  P: 02-sources/full3/full3.md:L21-L34 | U: 28→34续文，49为混入页码；A.D.不足识别自然人；神话题材不造历史人物。
+
+[090] cand-wdhi-0541 | synthetic_claim | km=novel
+  S: 作者通过克里斯莫斯椅讨论功能、结构、比例及美学从叙事装饰中分化。
+  P: 02-sources/full3/full3.md:L35-L46 | U: 40→46续文；家具与女性关联或奴隶携带为来源描述，不能推广所有使用者。
+
+[091] cand-wdhi-0542 | historiographic_claim | km=novel
+  S: 作者将希腊理论型发明家区分于凭经验改进工具者，强调原理与产品构思的分离。
+  P: 02-sources/full3/full3.md:L47-L50 | U: 第一气泵、最早蒸汽机等首创性待核；比喻早期设计研究者不是当时职业称号。
+
+[092] cand-wdhi-0543 | synthetic_claim | km=novel
+  S: 作者讨论奴工与省力发明的争论，并描述希腊罗马的军事机械及造船借鉴。
+  P: 02-sources/full3/full3.md:L51-L60 | U: 奴隶制度抑制技术是争论，不作单因果；仅历史概述不扩展武器操作。
+
+[093] cand-wdhi-0544 | synthetic_claim | km=novel
+  S: 作者描述希腊字母的采纳、字形与书写方向变化。
+  P: 02-sources/full3/full3.md:L61-L70 | U: 希腊率先使用拉丁字母译述可疑；图3.04前538年与查士丁尼身份不协调，未择定更正年。
+
+[094] cand-wdhi-0545 | evaluative_claim | km=novel
+  S: 作者以水磨、军工、金属模制讨论罗马生产与机械应用。
+  P: 02-sources/full3/full3.md:L71-L80 | U: 首认铁价值为评价；Phrygian误译弗吉尼亚及头盔年代待核；锡制开放式船只可能误译。
+
+[095] cand-wdhi-0546 | synthetic_claim | km=novel
+  S: 作者比较罗马与希腊家具陶器审美，并讨论玻璃吹制和波特兰花瓶。
+  P: 02-sources/full3/full3.md:L81-L90 | U: 84前1世纪与88的5—25年不同；预示洛可可为回顾性类比，不作直接影响。
+
+[096] cand-wdhi-0547 | synthetic_claim | km=novel
+  S: 作者将商业标识区分为直接指示与叙事策略，并讨论libelli的公示用途。
+  P: 02-sources/full3/full3.md:L91-L100 | U: 鞋匠用途仅可能，神话图像不能当神祇历史存在证据。
+
+[097] cand-wdhi-0548 | evaluative_claim | km=novel
+  S: 作者讨论皇家铭文的公共权威、书写刻制分工及罗马字母发展。
+  P: 02-sources/full3/full3.md:L101-L116 | U: 104→114跨图续文；字母数量、增加时间及字体用途待核；形式美不可超越为评价。
+
+[098] cand-wdhi-0549 | contested_claim | km=novel
+  S: 作者以金属器、装饰和流通描述哈尔斯塔特及拉坦诺文化，指出大锅产地存在争议。
+  P: 02-sources/full3/full3.md:L117-L124 | U: 图像都为希腊神灵的断言待核；考古文化不等同单一族群或政权。
+
+[099] cand-wdhi-0550 | synthetic_claim | km=novel
+  S: 作者将迁徙、战争与早期中世纪变化联系，并讨论拜占庭城市和机械传统。
+  P: 02-sources/full3/full3.md:L125-L138 | U: 族群不关注艺术科学为作者偏见性概括；菲隆前3世纪与拜占庭帝国时段不可混同；132缺文、更名337年待核。
+
+[100] cand-wdhi-0598 | synthetic_claim | km=novel
+  S: 作者从全球视角讨论中世纪欧洲与其他地区的贸易、技术及权力差异。
+  P: 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世… | U: 5公元前800与宗教及章节范围表述疑混，不自行改年。
+

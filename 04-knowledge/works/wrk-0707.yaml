@@ -1,0 +1,15 @@
+unit_id: "wrk-0707"
+label: "The Theory of Advertising"
+label_alt:
+  - value: "The Theory of Advertising（Scott）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 515"
+  quote: "19世纪后期，偶尔出现一些广告心理学的文章，但是沃尔特·迪尔·斯科特提出的基于广告创作的心理学理论改变了广告行业。1903年出版的《广告理论》(The Theory of Advertising)和它1910年的扩展版本《广告心理学》（ThePsychology of Advertising），由西北大学心理学教授斯科特（Scott，18691955年）编写，涉及广告的方方面面，书中说人们更喜欢对带有以下特征的语言做回应：简短、简单、带有强烈语言色彩的话语，以及能让他们产生情感共鸣的陈述。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The Theory of Advertising》，该处原文作：“年出版的《广告理论》(The Theory of Advertising)和它1910年的扩展版本《广告心理学》（ThePsychology of Advertising），由西北大学心理学教授斯科特（Scott，18691955年）编写，…”。 依据：行 515"
+version: 1
+evidence_status: 二次

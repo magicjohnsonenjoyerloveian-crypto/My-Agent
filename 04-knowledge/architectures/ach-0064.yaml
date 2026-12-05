@@ -1,0 +1,30 @@
+unit_id: "ach-0064"
+label: "弗兰特纳克饭店"
+label_alt:
+  - value: "弗龙特纳克酒店"
+    script: "zh"
+    kind: "异写"
+  - value: "Château Frontenac"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 99"
+  quote: "1884年，加拿大太平洋铁路公司将建造于苏格兰造船厂的三艘船投入使用，即亚伯达号、亚拉巴马号和阿萨巴斯卡号。它们在五大湖区使用，但是到了1887年，公司开始提供横渡太平洋的旅行；1891年，又提供环球旅行，用的是委托位于英国巴罗的海军建设和军备公司建造的几艘船。在加拿大国内，CPR在范·霍恩的领导下承接了两座大型饭店的建造—位于魁北克市的富于历史感的弗兰特纳克饭店以及西部的班芙温泉酒店。范·霍恩还建议政府建立一个国家公园系统，以鼓励旅行者游览加拿大风景优美的山区。"
+  paraphrase: null
+site_ref: "unresolved: 源文载「魁北克市」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载营建年代"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及弗兰特纳克饭店，该处原文作：“CPR在范·霍恩的领导下承接了两座大型饭店的建造—位于魁北克市的富于历史感的弗兰特纳克饭店以及西部的班芙温泉酒店”。源文称其为 CPR 在范·霍恩领导下建造的两座大型饭店之一。 依据：行 99"
+version: 1
+evidence_status: 二次

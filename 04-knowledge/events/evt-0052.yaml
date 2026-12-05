@@ -1,0 +1,24 @@
+unit_id: "evt-0052"
+label: "三宝垄殖民地博览会"
+label_alt:
+  - value: "三宝垄殖民地博览会（1914）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 215"
+  quote: "尽管东印度群岛的殖民地人民并没有被纳入现代化项目之中，荷兰当局仍认为教授他们美好的品德是非常有价值的事情，这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一。历史学家乔斯特·科特（Joost Coté）称该博览会为“殖民地主题公园”，博览会的展馆、景观设计以及展品都在庆贺荷兰对于印度群岛成功的占领。展览会的海报由艾伯特·彼特·哈恩(Albert Pieter HahnSr.，1877—1918 年)公爵设计。海报描绘了一个赤裸肩膀的当地女人，她处于装饰有蜡染印花的拱门下（图16.11）。对她的描绘既非采用漫画手法，亦非采用浪漫主义手法，而是把她描绘成一个永生的孩童，象征着荷属东印度群岛永恒的生命之灵气。正如此，她代表着当地传统和现代化的殖民项目毫不相关，并为荷兰对当地廉价劳动力和丰富自然资源的持续剥削开脱。"
+  paraphrase: null
+  label_basis: "编者概括"
+- citation: "02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md"
+  locator: "行 218"
+  quote: "图16.11：艾伯特·彼特·哈恩，殖民地博览会，三宝垄市，1914年。版权信息： The Wolfsonian – Florida International University, Miami Beach,Florida, The Mitchell Wolfson, Jr. Collection, TD1989.317.60, Photo: LyntonGardiner"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1914"
+  to: "1914"
+summary: "源文未给专名，本卡 label 取编者概括名「三宝垄殖民地博览会」，该处原文作：“尽管东印度群岛的殖民地人民并没有被纳入现代化项目之中，荷兰当局仍认为教授他们美好的品德是非常有价值的事情，这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一”。 另见行 218。 依据：行 215"
+version: 1
+evidence_status: 二次

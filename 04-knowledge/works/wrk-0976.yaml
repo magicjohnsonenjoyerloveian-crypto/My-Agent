@@ -1,0 +1,15 @@
+unit_id: "wrk-0976"
+label: "有藤椅的静物"
+label_alt:
+  - value: "《有藤椅的静物》"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 59"
+  quote: "毕加索以他1912年的作品《有藤椅的静物》(Still Life With Chair Caning)，进一步加强了立体主义画的物质性。他通过结合部分报纸、玻璃、柠檬片、椅子碎片，描绘了一个咖啡厅。他呈现椅子的方式是把一块真实的油布放在藤椅照片上，而这个藤椅是工业生产出来的。这种把一块物体粘贴到油画布上的形式叫作“拼贴画”(collage)。毕加索用一条麻绳环绕他的画，以确保这幅画会被当成物质化的物体。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及有藤椅的静物，该处原文作：“毕加索以他1912年的作品《有藤椅的静物》(Still Life With Chair Caning)，进一步加强了立体主义画的物质性”。 依据：行 59"
+version: 1
+evidence_status: 二次

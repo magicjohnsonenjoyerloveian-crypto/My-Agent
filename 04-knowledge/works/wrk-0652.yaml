@@ -1,0 +1,15 @@
+unit_id: "wrk-0652"
+label: "The Economic Development of China"
+label_alt:
+  - value: "The Economic Development of China（Victor D. Lippit，1987）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 410"
+  quote: "Lippit, Victor D. The Economic Development of China. Armonk and London: M. E. Sharpe, 1987."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Lippit, Victor D 的《The Economic Development of China》一条书目，出版项作“Armonk and London: M. E. Sharpe, 1987.”。 依据：行 410"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,19 @@
+unit_id: "evt-0034"
+label: "悉尼国际展览"
+label_alt:
+  - value: "悉尼国际展览（1879）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 192"
+  quote: "1879年，澳大利亚在悉尼举办了第一个国际性展览，第二年在墨尔本又举办了一届。它们都试图仿效那些欧洲自1851年之后举办的历次"
+  paraphrase: null
+  label_basis: "编者概括"
+event_kind: "其他"
+occurred_at:
+  from: "1879"
+  to: "1879"
+summary: "源文未给专名，本卡 label 取编者概括名「悉尼国际展览」，该处原文作：“1879年，澳大利亚在悉尼举办了第一个国际性展览，第二年在墨尔本又举办了一届”。 依据：行 192"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0141"
+label: "J.&L.罗伯麦"
+label_alt:
+  - value: "J. & L. Lobmeyr玻璃公司"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md"
+  locator: "行 165"
+  quote: "取了埃特尔伯格哲学的一家工业公司是J.&L.罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦(Josef Lobmeyr, 1792一1855年）于1823年成立的玻璃制造厂。最初，他和同样是设计师的儿子路德维格（Ludwig,18291917年）为帝国的王室工作，1835年为费迪南皇帝（Emperor Ferdinand）生产了一个巨大的餐桌；1848年得到了一份为法兰茨·约瑟夫（Emperor Franz Joseph）皇帝设计加冕典礼宴会服务的委托。罗伯麦的另一个儿子，也是叫约瑟夫（Josef，1828—1864年)，在1855年成为企业的负责人，开始将玻璃枝形吊灯出口给土耳其、埃及、印度和美国的富有客户。在他死后，路德维格成为负责人，继续为公司设计玻璃器。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及J.&L.罗伯麦，该处原文作：“取了埃特尔伯格哲学的一家工业公司是J.&L.罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦(Josef Lobmeyr, 1792一1855年）于1823年成立的玻璃制造厂”。 依据：行 165"
+version: 1
+evidence_status: 二次

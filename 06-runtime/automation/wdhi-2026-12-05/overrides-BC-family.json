@@ -1,0 +1,11 @@
+{
+ "cand-wdhi-0620": ["full4.md", 115, "林堡三兄弟", "源文作「来自荷兰林堡家（Limbourgs）的三兄弟」，无家族专名", "编者概括", null, [], {}],
+ "cand-wdhi-0662": ["full4.md", 171, "巴努·穆萨兄弟", "回源去「三」：源文作「9世纪的巴努·穆萨兄弟」", null, null, [173], {}],
+ "cand-wdhi-0925": ["full6.md", 33, "梅蒂奇家族", "L33 逐字", null, null, [], {}],
+ "cand-wdhi-1174": ["full6.md", 446, "艾尔塞维尔家族", "与 ins-0070 同 label、同源行、同实体 → 判重复，state_target=duplicate_skipped", null, null, [], {}],
+ "cand-wdhi-1201": ["full6.md", 454, "松奇诺印刷家族", "源文无家族专名，仅「松奇诺（Soncinos）」地名与「采用了松奇诺一名」", "编者概括", null, [], {}],
+ "cand-wdhi-1529": ["full7.md", 360, "德川家族", "L360 逐字", null, null, [], {}],
+ "cand-wdhi-1683": ["full8.md", 85, "威治伍德家族", "L85 逐字", null, null, [], {}],
+ "cand-wdhi-1846": ["full8.md", 460, "迪多家族", "L460 逐字", null, null, [462], {}],
+ "cand-wdhi-2676": ["full11.md", 130, "哈布斯堡(Hapsburg）家族", "照录带括注写法（OCR 半角( + 全角））", null, null, [], {}]
+}

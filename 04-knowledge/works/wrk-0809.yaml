@@ -1,0 +1,15 @@
+unit_id: "wrk-0809"
+label: "Flight Out of Time: A Dada Diary"
+label_alt:
+  - value: "Ball, Flight Out of Time"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 485"
+  quote: "Ball, Hugo. Flight Out of Time: A Dada Diary. Edited and with an introduction by John Elderfield. Berkeley, Los Angeles, and London: University of California Press, 1974."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Ball, Hugo 的《Flight Out of Time: A Dada Diary》一条书目，出版项作“Edited and with an introduction by John Elderfield. Berkeley, Los Angeles, and London: University of California Press, 1974.”。 依据：行 485"
+version: 1
+evidence_status: 二次

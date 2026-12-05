@@ -1,0 +1,15 @@
+unit_id: "wrk-0719"
+label: "German Graphic Design fromWilhelm to Weimar Modern"
+label_alt:
+  - value: "German Graphic Design from Wilhelm to Weimar Modern"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 592"
+  quote: "德国的图形设计在以下这些书籍里面有很全面的介绍：杰里米·安斯利（Jeremy Aynsley）的《德国图形设计，1890—1945年》（GraphicDesign in Germany, 1890—1945)，莱斯利·卡巴格（Leslie Cabarga）的《德国190C—1917年制图法》(German Graphics 1900—1917)，史蒂芬·海乐(Steven Heller)和路易斯·菲力（Louise Fili）的《德国图形设计，从威廉到魏玛现代》(German Graphic Design fromWilhelm to Weimar Modern). 以及艾伯特·黎曼（Albert Riemann）的《柏林的该莱曼学院》(Die Reimann-Schule in Berlin)。舍温·西蒙(Sherwin Simmons），《设计问题》（DesignIssues）2005年夏天第三集第三卷中的“厄恩斯"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《German Graphic Design fromWilhelm to Weimar Modern》，该处原文作：“从威廉到魏玛现代》(German Graphic Design fromWilhelm to Weimar Modern). 以及艾伯特·黎曼（Albert Riemann）的《柏林的该莱曼学院》(Die Reimann-Schule in…”。 依据：行 592"
+version: 1
+evidence_status: 二次

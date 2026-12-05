@@ -1,0 +1,16 @@
+unit_id: "wrk-0927"
+label: "罗马斗兽场中的博斯·特威德漫画"
+label_alt:
+  - value: "博斯·特威德与坦慕尼老虎漫画（1871）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 495"
+  quote: "图13.20：托马斯·纳斯特，罗马斗兽场中的博斯·特威德漫画，《哈珀周刊》，1871年。版权信息： Courtesy of Ohio State University Billy Ireland Cartoon Library and Museum"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「罗马斗兽场中的博斯·特威德漫画」，该处原文作：“图13.20：托马斯·纳斯特，罗马斗兽场中的博斯·特威德漫画，《哈珀周刊》，1871年”。 依据：行 495"
+version: 1
+evidence_status: 二次

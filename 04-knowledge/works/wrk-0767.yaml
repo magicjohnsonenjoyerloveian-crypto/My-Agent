@@ -1,0 +1,15 @@
+unit_id: "wrk-0767"
+label: "费加罗报"
+label_alt:
+  - value: "《费加罗报》（Le Figaro）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 146"
+  quote: "1909年2月，菲利波·托马索·马里内蒂(Filippo TommasoMarinetti, 1876—1944 年) 在法国《费加罗报》（Le Figaro)发表了未来主义运动（Futurist movement）宣言，他清楚这将比在他的家乡意大利尝试类似的事情获得更广泛的受众和更多的宣传度（图18.09）。巴黎是艺术世界的中心，马里内蒂希望将未来主义定位于法国传统先锋派运动中，并从文学中的象征主义扩展内涵到绘画中的立体主义。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《费加罗报》，该处原文作：“菲利波·托马索·马里内蒂(Filippo TommasoMarinetti, 1876—1944 年) 在法国《费加罗报》（Le Figaro)发表了未来主义运动（Futurist movement）宣言，他清楚这将比在他的家乡意大利尝试类…”。 依据：行 146"
+version: 1
+evidence_status: 二次

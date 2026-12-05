@@ -1,0 +1,15 @@
+unit_id: "ins-0178"
+label: "格拉斯哥艺术学院"
+label_alt:
+  - value: "格拉斯哥艺术学院（Glasgow School of Art）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
+  locator: "行 234"
+  quote: "文化也同样在格拉斯哥繁忙的工业气候之下繁荣起来，自19世纪80年代以来，该城市的主要文化机构之一是格拉斯哥艺术学院（GlasgowSchool of Art)。这所学校大约成立于1840 年，作为英国公立设计院校系统的一部分，处于伦敦的控制之下（见第九章公立设计院校联盟的建立）。它与其他一些英国学校的不同之处在于它对女性艺术家和设计师所给予的支持。在1885年任该校校长的弗朗西斯·纽伯瑞（FrancisNewbery，1853—1946年）的指导和主持下，该校从英国系统中分离出来，作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉。这种新艺术被称作“苏格兰-大陆”新艺术或者更通俗地，就像《工作室》杂志的编辑格里森·怀特(Gleeson"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及格拉斯哥艺术学院，该处原文作：“繁荣起来，自19世纪80年代以来，该城市的主要文化机构之一是格拉斯哥艺术学院（GlasgowSchool of Art)”。 依据：行 234"
+version: 1
+evidence_status: 二次

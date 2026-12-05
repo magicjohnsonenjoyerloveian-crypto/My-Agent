@@ -1,0 +1,15 @@
+unit_id: "wrk-0501"
+label: "The Glorious Enterprise: The Centennial Exhibition of 1876 and H.J"
+label_alt:
+  - value: "The Glorious Enterprise（John Maass，1973）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 929"
+  quote: "Maass, John. The Glorious Enterprise: The Centennial Exhibition of 1876 and H.J. Schwarzmann, Architect- in-Chief. Watkins Glen, NY: American Life Foundation, 1973."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Maass, John 的《The Glorious Enterprise: The Centennial Exhibition of 1876 and H.J》一条书目，出版项作“Schwarzmann, Architect- in-Chief. Watkins Glen, NY: American Life Foundation, 1973.”。 依据：行 929"
+version: 1
+evidence_status: 二次

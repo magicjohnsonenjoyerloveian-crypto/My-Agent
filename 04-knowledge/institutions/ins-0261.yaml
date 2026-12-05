@@ -1,0 +1,15 @@
+unit_id: "ins-0261"
+label: "密尔顿陶瓷厂"
+label_alt:
+  - value: "密尔顿陶瓷厂（Milton／Tokomairiro）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 285"
+  quote: "新西兰最大的陶瓷厂是奥塔哥的密尔顿陶瓷厂，建于1874年，时为托克马力罗蒸汽陶器工厂。尽管其产品的范围很广，涵盖每一种可能会在家里用到的容器，而且产品质量很有竞争力，但公司的产品还是没有能够获得足够的地方市场。在1915年密尔顿陶瓷厂关闭时，它已经超过12次易主，包括一次联合经营。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及密尔顿陶瓷厂，该处原文作：“新西兰最大的陶瓷厂是奥塔哥的密尔顿陶瓷厂，建于1874年，时为托克马力罗蒸汽陶器工厂”。 依据：行 285"
+version: 1
+evidence_status: 二次

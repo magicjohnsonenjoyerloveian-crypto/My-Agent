@@ -1,0 +1,15 @@
+unit_id: "wrk-0512"
+label: "1876: A Centennial Exhibition"
+label_alt:
+  - value: "1876: A Centennial Exhibition（Robert C. Post编，1976）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 955"
+  quote: "Post, Robert C., ed. 1876: A Centennial Exhibition. Washington DC: Smithsonian Institution, 1976."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Post, Robert C., ed 的《1876: A Centennial Exhibition》一条书目，出版项作“Washington DC: Smithsonian Institution, 1976.”。 依据：行 955"
+version: 1
+evidence_status: 二次

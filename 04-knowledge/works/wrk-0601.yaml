@@ -1,0 +1,15 @@
+unit_id: "wrk-0601"
+label: "The Pattern of New Zealand Culture"
+label_alt:
+  - value: "The Pattern of New Zealand Culture（A. L. McLeod，1968）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 442"
+  quote: "McLeod, A. L. The Pattern of New Zealand Culture. Ithaca, NY: Cornell University Press, 1968."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 McLeod, A. L 的《The Pattern of New Zealand Culture》一条书目，出版项作“Ithaca, NY: Cornell University Press, 1968.”。 依据：行 442"
+version: 1
+evidence_status: 二次

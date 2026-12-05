@@ -1,0 +1,15 @@
+unit_id: "ins-0109"
+label: "艾塞克斯府印刷厂"
+label_alt:
+  - value: "埃塞克斯府印刷所（Essex House Press）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 296"
+  quote: "查尔斯·罗伯特·阿什比在他成立手工艺行会和学校的两年后在伦敦创办了艾塞克斯府印刷厂(Essex House Press)。他购买的两台莫里斯曾经在凯尔姆斯哥特用过的阿尔宾印刷机(Albion presses)和对莫里斯团队关键成员的雇佣使他在开业之初更为轻松。阿什比在首字母字母表的设计中起到了积极作用，这套字母自始至终被用于艾森克斯的书籍中。尽管他设计过几种字体，并与卡斯龙体一起使用过，但是他基本没有参照传统或者历史去创造这些字体，这些字体也没有得到高度重视。"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及艾塞克斯府印刷厂，该处原文作：“·罗伯特·阿什比在他成立手工艺行会和学校的两年后在伦敦创办了艾塞克斯府印刷厂(Essex House Press)”。 依据：行 296"
+version: 1
+evidence_status: 二次

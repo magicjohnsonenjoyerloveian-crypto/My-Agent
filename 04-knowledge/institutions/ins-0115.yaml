@@ -1,0 +1,15 @@
+unit_id: "ins-0115"
+label: "丹弗印刷厂"
+label_alt:
+  - value: "多夫斯印刷所（Doves Press）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 273"
+  quote: "那些在产品质量上最能够与凯尔姆斯哥特印刷厂相比的印刷厂是艾什德尼印刷厂(AshendenePress)和丹弗印刷厂(Doves Press)。艾什德尼印刷厂由查尔斯·亨利·圣约翰·霍恩斯比(Charles Henry St. John Hornsby, 1867—1946年）创办，他1895年在这里印制了自己的第本小书。像莫里斯一样，霍恩斯对于能够提供激动人心可能性的字体处理的书籍更感兴趣而非出版新文学作品。霍恩斯倾向于古典—修"
+  paraphrase: null
+institution_kind: "其他"
+summary: "源文述及丹弗印刷厂，该处原文作：“比的印刷厂是艾什德尼印刷厂(AshendenePress)和丹弗印刷厂(Doves Press)”。 依据：行 273"
+version: 1
+evidence_status: 二次

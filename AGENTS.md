@@ -12,7 +12,7 @@
 - `AGENTS.md`：总纲、架构边界、执行优先级、规则分发表、关键入口。
 - `.agents/skills/**/SKILL.md`：技能触发、输入、执行、权限、状态、产物与下一跳。
 - `.agents/skills/**/references/*.md`：跨技能共享、篇幅较长或只在条件分支读取的契约。
-- `.codex/hooks.json`、`.claude/settings.json`、`CLAUDE.md`、`.claude/skills/`：客户端薄适配；只调用共享门禁或链接权威 Skill，不另存语义规则。
+- `CLAUDE.md`、`.claude/settings.json`、`.claude/skills/`：客户端薄适配；只调用共享门禁或链接权威 Skill，不另存语义规则。本文件同时是 Codex 的入口（Codex 读 `AGENTS.md`）；**`.codex/hooks.json` 尚未创建**，Codex 侧无自动门禁，硬门禁以手动执行 `scripts/agent_guard.py` 为准。
 - `01-domain/*.md`：类型体系、领域、命名与工作流覆盖规则。
 - `06-runtime/`：运行状态、治理记录与工作包。
 
@@ -35,7 +35,7 @@ Layer 3 - Structure Nodes 结构节点
 
 Layer 2a - Knowledge Units 知识元
   person / family / institution / place / polity / civilization / work / architecture / publication / archive / term / procedure / event
-  目录: 04-knowledge/units/
+  目录: 04-knowledge/<types.yaml 的 dir>/（terms/ persons/ places/ events/ works/ 等，按类型分目录，无统一 units/）
 
 Layer 2b - Assertion & Evidence 断言与证据
   claim / source / evidence
@@ -89,15 +89,15 @@ Layer 2b - Assertion & Evidence 断言与证据
 | 验证级联 | `.agents/skills/03-verification/verify/SKILL.md` |
 | 质量与冲突治理 | `.agents/skills/05-quality/` |
 | 知识成长 | `.agents/skills/06-growth/` |
-| 输出与查询 | `.agents/skills/07-output/` |
+| 输出与查询 | `.agents/skills/07-output/`；图谱脚本 `scripts/build_graph.py` → `05-outputs/graph/` |
 | 检查与升级 | `.agents/skills/08-inspection/`、`.agents/skills/00-coordination/` |
 | 自动化风险语义 | `.agents/guards/automation-risk-policy.md` |
 | 写回门禁 | `.agents/guards/apply-gates.md` |
 | 状态诚实 | `.agents/guards/state-honesty.md` |
-| 客户端硬门禁 | `scripts/agent_guard.py`；`.claude/settings.json` |
+| 客户端硬门禁 | `.claude/settings.json`（权限拦截，仅 Claude Code 生效）；`scripts/agent_guard.py` **尚未实现** |
 | 运行状态 | `06-runtime/README.md` |
 
-> Step 1 尚未创建 skills 与 scripts；对应路径是**规划入口**，Step 2 / Step 3 落地后生效。
+> skills 与 scripts 已落地：`.agents/skills/**/SKILL.md`、`scripts/`、`tests/`。上表路径均为现行入口，不是规划。
 
 ---
 
@@ -108,7 +108,7 @@ Layer 2b - Assertion & Evidence 断言与证据
 3. `01-domain/domain-registry.md`
 4. `01-domain/naming-conventions.md`
 5. `.agents/guards/`
-6. `scripts/agent_guard.py` 的确定性阻断结果
+6. `.claude/settings.json` 的权限拦截（仅 Claude Code 生效）；`scripts/agent_guard.py` 尚未实现，不得据本文件假定存在自动门禁
 7. 对应 skill 的 `SKILL.md`
 8. 对应 skill 的 `references/*.md`
 9. `README.md` 与其他导航文档
@@ -143,5 +143,5 @@ Layer 2b - Assertion & Evidence 断言与证据
 ## 七、版本
 
 - 当前版本：v0.1（2026-12-01）
-- 本次修订：从 COPYS v5.3.0 提取通用决策层，建立 My-Agent 骨架；移除信息图表史领域绑定；技能、脚本与测试在后续步骤落地。
+- 本次修订：从 COPYS v5.3.0 提取通用决策层，建立 My-Agent 骨架；移除信息图表史领域绑定。技能、脚本与测试已在后续步骤落地（`.agents/skills/`、`scripts/`、`tests/`）；知识元实体已按类型分目录写入 `04-knowledge/`，跨客户端入口统一为 `AGENTS.md`。
 - 升级记录：`06-runtime/governance/system-upgrade-log.md`

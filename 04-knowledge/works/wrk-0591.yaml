@@ -1,0 +1,15 @@
+unit_id: "wrk-0591"
+label: "Concise Dictionary of Australian Artists"
+label_alt:
+  - value: "Concise Dictionary of Australian Artists（Robb、Smith，1993）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 420"
+  quote: "Robb, Gwenda and Elaine Smith. Concise Dictionary of Australian Artists. Edited by Robert Smith. Melbourne: Melbourne University Press, 1993."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Robb, Gwenda and Elaine Smith 的《Concise Dictionary of Australian Artists》一条书目，出版项作“Edited by Robert Smith. Melbourne: Melbourne University Press, 1993.”。 依据：行 420"
+version: 1
+evidence_status: 二次

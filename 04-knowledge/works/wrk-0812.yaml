@@ -1,0 +1,15 @@
+unit_id: "wrk-0812"
+label: "Making Mischief: Dada Invades New York"
+label_alt:
+  - value: "Naumann with Venn, Making Mischief: Dada Invades New York"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 493"
+  quote: "Naumann, Francis M. with Beth Venn, eds. Making Mischief: Dada Invades New York. New York: Whitney Museum of Art, 1996."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Naumann, Francis M. with Beth Venn, eds 的《Making Mischief: Dada Invades New York》一条书目，出版项作“New York: Whitney Museum of Art, 1996.”。 依据：行 493"
+version: 1
+evidence_status: 二次

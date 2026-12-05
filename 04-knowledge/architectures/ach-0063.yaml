@@ -1,0 +1,31 @@
+unit_id: "ach-0063"
+label: "罗比住宅"
+label_alt:
+  - value: "Robie House"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 325"
+  quote: "图13.11：弗兰克·劳埃德·赖特，餐厅家具，罗比住宅，芝加哥，1908-1910年。版权信息：Library of Congress, HABS ILL,16-CHIG,33 - 7"
+  paraphrase: null
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 327"
+  quote: "赖特为其早先设计的许多房屋构思了家具样式。他将他的室内设计看作统一的空间，桌椅、灯具、壁柜和橱柜都要与彩色玻璃窗的设计交相辉映。这颇似当时一些欧洲建筑师的设计，如格拉斯哥的查尔斯·伦尼·麦金托什(CharlesRennie Mackintosh)和维也纳的约瑟夫·霍夫曼(Josef Hoffmann)。赖特很喜欢平正的家具，有些椅背和桌子支架上还用了板条。这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见，这幢房子建于1908年至1910年（图13.11）。为了设计罗比住宅的家具以及其他房屋的装修，赖特还与乔治·聂德肯(George Niedecken1878—1945年）合作，后者是位于密尔沃基的一家公司的合伙人，即聂德肯-沃尔布里奇公司(Niedecken-Walbridge Company)。该公司专门制作设计图和透视图，并负责监督装修的生产"
+  paraphrase: null
+site_ref: "unresolved: 源文载「芝加哥」，库内无 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "1908"
+      to: "1910"
+    change_kind: "始建"
+    sponsor_ref: null
+    note: "源文作1908至1910年建成"
+    evidence_ref: "unresolved: 源文未载"
+summary: "源文述及罗比住宅，该处原文作：“罗比住宅，芝加哥，1908-1910年”。源文称赖特为其设计餐厅套件家具。 依据：行 325"
+version: 1
+evidence_status: 二次

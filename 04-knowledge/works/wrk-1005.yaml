@@ -1,0 +1,15 @@
+unit_id: "wrk-1005"
+label: "拳头"
+label_alt:
+  - value: "《拳头》（The Fist）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md"
+  locator: "行 326"
+  quote: "对马里内蒂来说，未来主义尽可能多是文学和艺术的创作，并且他把这场运动视作一个活跃的艺术家连贯组织，尽管并非如此。为了给未来主义者建立视觉识别，马里内蒂设计了文具和明信片，用于通信和宣布事件。他的文具设计历经几个不同的版本，最终采用了一个基于薄邱尼抽象雕塑“拳头”（TheFist）的动态版本，他修改后的图形是一只正伸向前方的紧握的拳头。"
+  paraphrase: null
+work_kind: "其他"
+summary: "源文述及拳头，该处原文作：“他的文具设计历经几个不同的版本，最终采用了一个基于薄邱尼抽象雕塑“拳头”（TheFist）的动态版本，他修改后的图形是一只正伸向前方的紧握的拳头”。 依据：行 326"
+version: 1
+evidence_status: 二次

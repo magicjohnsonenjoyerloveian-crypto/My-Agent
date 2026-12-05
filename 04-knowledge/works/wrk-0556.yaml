@@ -1,0 +1,15 @@
+unit_id: "wrk-0556"
+label: "The New Zealand Graphic andLadies'Journal"
+label_alt:
+  - value: "新西兰图景与妇女杂志（The New Zealand Graphic and Ladies' Journal）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
+  locator: "行 310"
+  quote: "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》(The New Zealand Graphic andLadies'Journal），于1890年面世，一直持续到1908年（图14.17）。这份报纸主要是由印刷商排版的，排字也是他们做的。《新西兰图景》雇用了画家和摄影师。它的刊头包含了手写字体和精巧的设计，上面有一个画家的调色盘，以及诗歌、音乐和智慧之神米诺娃的侧面像。"
+  paraphrase: null
+work_kind: "其他"
+summary: "文献综述述及《The New Zealand Graphic andLadies'Journal》，该处原文作：“新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》(The New Zealand Graphic andLadies'Journal），于1890年面世，一直持续到1908年（图14.17）”。 依据：行 310"
+version: 1
+evidence_status: 二次

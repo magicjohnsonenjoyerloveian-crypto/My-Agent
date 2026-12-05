@@ -1,0 +1,19 @@
+unit_id: "per-0012"
+label: "阿希雷姆"
+label_alt:
+  - value: "Ahiram"
+    script: "en"
+    kind: "外文"
+provenance:
+- citation: full2/full2.md
+  locator: "行 97"
+  quote: "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 93"
+  quote: "图 2.06：比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。版权信息：The Art Archive/Alamy"
+  paraphrase: null
+summary: "比布鲁斯国王；其石棺刻有现存最早的腓尼基字母铭文。正文（行 97）记铭文可追溯至公元前11世纪，图注（行 93）记石棺为石灰岩制、刻腓尼基铭文且系年公元前10世纪。两处系年并存，不合并。 依据：行 97"
+version: 1
+evidence_status: 二次
+

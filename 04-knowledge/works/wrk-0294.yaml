@@ -1,0 +1,15 @@
+unit_id: "wrk-0294"
+label: "The Genius of John Ruskin: Selections from His Writings"
+label_alt:
+  - value: "拉斯金的才华：作品选"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
+  locator: "行 389"
+  quote: "Rosenberg, John D., ed. The Genius of John Ruskin: Selections from His Writings. Boston: Houghton Miffin, 1963."
+  paraphrase: null
+work_kind: "文集"
+summary: "参考文献列 Rosenberg, John D., ed 的《The Genius of John Ruskin: Selections from His Writings》一条书目，出版项作“Boston: Houghton Miffin, 1963.”。 依据：行 389"
+version: 1
+evidence_status: 二次

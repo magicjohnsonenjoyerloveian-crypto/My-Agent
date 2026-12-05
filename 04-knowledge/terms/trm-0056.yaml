@@ -1,0 +1,15 @@
+unit_id: trm-0056
+label: "印度河流域印模"
+provenance:
+- citation: full2/full2.md
+  locator: "行 154"
+  quote: "对于印度河流域的城市而言，首个独一无二的工艺品是小型印模，它通常用一种被称为块滑石的硬质岩石或更常见的皂石雕刻而成。"
+  paraphrase: null
+- citation: full2/full2.md
+  locator: "行 157"
+  quote: "图 2.08：印度河流域印模，摩亨佐达罗，印度河流域文明，公元前 2500—公元前 1700 年。"
+  paraphrase: null
+definition: "印度河流域城市特有的小型印模，通常以块滑石或更常见的皂石雕刻。图案多为动物，常见一头类似公牛的动物立于疑似祭坛前，也有人像及大象、犀牛、老虎等；功能未定，或为宗教护身符，或用于辨别商品。"
+term_kind: "器物名"
+version: 1
+evidence_status: 二次

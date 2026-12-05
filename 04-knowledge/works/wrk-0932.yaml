@@ -1,0 +1,16 @@
+unit_id: "wrk-0932"
+label: "李维·斯特劳斯公司商标"
+label_alt:
+  - value: "李维·斯特劳斯两马商标（1897图注）"
+    script: "zh"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md"
+  locator: "行 823"
+  quote: "图13.28：李维·斯特劳斯公司，商标，1897 年。"
+  paraphrase: null
+  label_basis: "编者概括"
+work_kind: "图"
+summary: "源文未给专名，本卡 label 取编者概括名「李维·斯特劳斯公司商标」，该处原文作：“图13.28：李维·斯特劳斯公司，商标，1897 年。”。 依据：行 823"
+version: 1
+evidence_status: 二次

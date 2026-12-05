@@ -1,0 +1,15 @@
+unit_id: "wrk-0670"
+label: "Early Modern Design in Hong Kong,"
+label_alt:
+  - value: "Early Modern Design in Hong Kong（Matthew Turner，1989）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md"
+  locator: "行 460"
+  quote: "Turner, Matthew, “Early Modern Design in Hong Kong,\" Design Issues 6, no. 1 ( Fall 1989)."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Turner, Matthew 的《Early Modern Design in Hong Kong,》一条书目，出版项作“Design Issues 6, no. 1 ( Fall 1989).”。 依据：行 460"
+version: 1
+evidence_status: 二次

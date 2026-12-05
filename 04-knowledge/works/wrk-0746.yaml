@@ -1,0 +1,15 @@
+unit_id: "wrk-0746"
+label: "American Type Design & Designers"
+label_alt:
+  - value: "American Type Design & Designers（David Consuegra）"
+    script: "en"
+    kind: "别名"
+provenance:
+- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
+  locator: "行 720"
+  quote: "Consuegra, David. American Type Design & Designers. New York: Allworth Press, 2004."
+  paraphrase: null
+work_kind: "其他"
+summary: "参考文献列 Consuegra, David 的《American Type Design & Designers》一条书目，出版项作“New York: Allworth Press, 2004.”。 依据：行 720"
+version: 1
+evidence_status: 二次
