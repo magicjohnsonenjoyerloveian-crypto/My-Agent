@@ -1,0 +1,100 @@
+0201 cand-wdhi-3285 person       沃尔特·史密斯（Walter Smith）                      km=undetermined       card=0 loc=3/s3=0 tgt= | 国家总监与州级职权范围有译文风险。 / 129国家艺术总监与州范围需核；1871绘画必修起始未核；保留后期儿童创造性教学对其体系的替代趋势。
+0202 cand-wdhi-3307 person       戴维·W. 肯德尔（David W. Kendall）                km=undetermined       card=0 loc=2/s3=0 tgt= | 创校主体待核；McKinley椅与总统身份区分。 / 173索姆斯1990入职与1856—1940生卒矛盾；肯德尔创校主体、Phoenix机构名及Berke/Berkey待核；廉价与品质评价
+0203 cand-wdhi-3354 person       H. R. 唐恩（H. R. Towne）                      km=undetermined       card=0 loc=1/s3=0 tgt= | 原文仅给姓名缩写，不补全名；杠杆锁名称待核。 / 作者以产品服务体系作后设解释，当时公司未称其设计；339耶鲁杠杆锁技术名和1868日期待核；南北经济份额未核。
+0204 cand-wdhi-3399 person       奥特马尔·默根塔勒（Ottmar Mergenthaler）             km=undetermined       card=0 loc=2/s3=0 tgt= | 1866发明与1854生年可疑，未自行改年份。 / 435报纸杂志以及后缺文；4391866发明与1854生年可疑；441Lanston英国人及1885专利待核；用途多与速度慢限定保留。
+0205 cand-wdhi-3400 person       托尔伯特·兰斯顿（Tolbert Lanston）                  km=undetermined       card=0 loc=2/s3=0 tgt= | 英国人国籍及1885专利年待核。 / 435报纸杂志以及后缺文；4391866发明与1854生年可疑；441Lanston英国人及1885专利待核；用途多与速度慢限定保留。
+0206 cand-wdhi-3477 person       爱德华·潘菲尔德（Edward Penfield）                  km=undetermined       card=0 loc=3/s3=2 tgt= | 1881任职与1866生年有疑点，未改成猜测年份。 / 765潘菲尔德1881就任与1866生年疑误，Grasset1845与前章1841不同；772印在锌板疑指制版；彩图48未见；女性作者
+0207 cand-wdhi-3601 person       R. M. 万泽（R. M. Wanzer）                     km=undetermined       card=0 loc=4/s3=0 tgt= | 1860迁居与1858开厂矛盾，译名万纳/万泽保留同人线索。 / 万泽1860移民与1858开厂先后矛盾；周产千台等未外核，CCM与Russell不是同一时期同一名称。
+0208 cand-wdhi-3658 person       A. P. 麦考密克（A. P. McCormick）                km=undetermined       card=0 loc=1/s3=1 tgt= | 与Cyrus McCormick1935不同人；卡尔古利日期地点待核。 / 138将蒸发冷却称冷冻肉可疑，1892卡尔古利日期待核；原住民来源原文仅称可能，不能确定化。
+0209 cand-wdhi-3661 person       弗雷德里克·约克·沃尔斯利（Frederick York Wolseley）     km=undetermined       card=0 loc=0/s3=0 tgt= | 1837—1889卒年与1893亲自迁业叙述矛盾，不自行校正。 / 145记卒年1889却叙1893迁业，时间矛盾；147接153跨图及版权，不把图14.09犁误配剪毛机。
+0210 cand-wdhi-3698 person       詹姆斯·W. R. 林顿（James W. R. Linton）           km=undetermined       card=0 loc=5/s3=4 tgt= | 父亲与本人学习经历的句法关系待核，不错误分配。 / 202末陶瓷设计和装饰的缺文；林顿父子指代、哈维生年及亨利流放地译名待核，教学理念与实际产业效果区分。
+0211 cand-wdhi-3700 person       刘易斯·贾维斯·哈维（Lewis Jarvis Harvey）            km=undetermined       card=0 loc=5/s3=4 tgt= | 1871生年待核，不依常识擅改。 / 202末陶瓷设计和装饰的缺文；林顿父子指代、哈维生年及亨利流放地译名待核，教学理念与实际产业效果区分。
+0212 cand-wdhi-3708 person       鲁比·林赛（Ruby Lindsay／Ruby Lind）              km=undetermined       card=0 loc=1/s3=1 tgt= | née不是中间名；1885生年与1897作品组合待核。 / 218 Australian Journal长刊期与220仅1899六期同译名冲突；Ruby生年1885与1897作品待核，nee
+0213 cand-wdhi-3737 person       威廉·戴维森（William Davidson，来源形式）              km=undetermined       card=0 loc=3/s3=2 tgt= | 加拿大身份、1826—1924生卒及姓名待核，不自行补全改名。 / Davidson身份生卒、1882货物全称牛肉及De Laval1890日期需核；机器出现与普及时间不能合并。
+0214 cand-wdhi-3844 person       何塞·马里亚诺·劳拉（José Mariano Lara）              km=undetermined       card=0 loc=4/s3=2 tgt= | 来源代词她不用于确认性别；姓名中译待核。 / 36这本书可能另指字体样本，勿强接1849专辑；Díaz de León y White可能合伙名称，Lara性别代词及Garone名字待核。
+0215 cand-wdhi-3863 person       恩里克·弗洛伊斯（Henrique Fleiuss，来源异拼）            km=undetermined       card=0 loc=7/s3=2 tgt= | 姓名标准拼写及亲属排行待核。 / 116接118；阿格斯蒂尼编辑满20年、孩提移居及Fleuiss拼写待核；读图可降低识字门槛非全民可无障碍理解。
+0216 cand-wdhi-3875 person       佩奥·科利瓦迪诺（Pio Collivadino）                  km=undetermined       card=0 loc=4/s3=1 tgt= | 1869生年与生在80年代句冲突，不据后句改生年。 / 124科利瓦迪诺1869出生却称生在80年代矛盾；132动风格缺句首，不擅补；1900全国赛与随后国际赛日期区分。
+0217 cand-wdhi-3898 person       纳富介次郎（Notomi Kaijiro）                      km=undetermined       card=0 loc=0/s3=0 tgt= | 书目Keijiro／Kaijiro与中文姓名异拼保留，不造两人。 / 1887与1898学校时间待核；Fujita论述保持研究者归属，机器教学不等于产业已普及。
+0218 cand-wdhi-3906 person       桥本桢彦（Hashimoto Sadahide，来源对应）              km=undetermined       card=0 loc=3/s3=2 tgt= | 中文姓名与Sadahide对应可疑，不擅改，约6英尺指部分画幅。 / 188接190；桥本桢彦与Sadahide中日姓名对应待核，800幅和6英尺为未核来源数据。
+0219 cand-wdhi-3908 person       歌川芳虎（Utagawa Yoshikazu，来源对应）               km=undetermined       card=0 loc=3/s3=0 tgt= | 中文芳虎与英文Yoshikazu不一致，待核，不自动合并标准人物。 / 194歌川芳虎与Utagawa Yoshikazu不对应疑点；男性身份仅或许；视觉内容不直接等于西方真实普遍生活。
+0220 cand-wdhi-3939 person       弗雷德里克·梅杰（Frederick Major）                  km=undetermined       card=0 loc=4/s3=0 tgt= | 后续点石斋创办归属待核。 / 262接269、269接271；汉语铸字第一台、石印立即取代木版断言过强；梅杰兄弟职责及吴友如卒年待核，图15.07可见题名是点石斋画报而非误当新书。
+0221 cand-wdhi-3940 person       欧内斯特·梅杰（Ernest Major）                      km=undetermined       card=0 loc=4/s3=0 tgt= | 不将兄弟角色互换，中文别名未给不补。 / 262接269、269接271；汉语铸字第一台、石印立即取代木版断言过强；梅杰兄弟职责及吴友如卒年待核，图15.07可见题名是点石斋画报而非误当新书
+0222 cand-wdhi-3945 person       吴友如                                        km=undetermined       card=0 loc=4/s3=0 tgt= | 卒年1893及1890转业以来源待核。 / 262接269、269接271；汉语铸字第一台、石印立即取代木版断言过强；梅杰兄弟职责及吴友如卒年待核，图15.07可见题名是点石斋画报而非误当新
+0223 cand-wdhi-3946 person       周幕桥（来源拼写）                                  km=undetermined       card=0 loc=4/s3=0 tgt= | 幕／慕对应待核，1868—1922未外核。 / 262接269、269接271；汉语铸字第一台、石印立即取代木版断言过强；梅杰兄弟职责及吴友如卒年待核，图15.07可见题名是点石斋画报而非误
+0224 cand-wdhi-3958 person       穆罕默德二世（来源1808—1839统治者）                     km=undetermined       card=3 loc=2/s3=2 tgt= | 年表疑对应马哈茂德二世，不与征服君士坦丁堡的穆罕默德二世自动合并。cand-wdhi-1216指1453征服者，不能仅凭中文同名合并。 / 300穆罕默德二世1808—1839疑马哈茂德二世
+0225 cand-wdhi-4034 person       约翰·福布斯·罗耶尔（John Forbes Royale，来源拼写）        km=undetermined       card=0 loc=1/s3=0 tgt= | Royle／Royale拼写待核；整个展览组织职责范围不扩大。 / 23接29版权后；图16.01是1854图像而展会1851；孟加拉国是现代名称，1859完全统治、实心大象与Royle拼写
+0226 cand-wdhi-4051 person       贾舍吉·吉吉拜（Jamshedji Jijibhai）                km=undetermined       card=0 loc=8/s3=2 tgt= | 1798生年待核，不与Jamshedji Tata同人。 / 1858东印度公司解散疑统治权转移与法人终止混同；Jijibhai1798生年待核，不能把所有学校课程概括为同一方向。
+0227 cand-wdhi-4054 person       约翰·洛克伍德·吉卜林（John Lockwood Kipling）         km=undetermined       card=0 loc=2/s3=0 tgt= | 与作家Rudyard为父子非同人；1880加入梅奥时间和首位质疑者范围待核。 / 1880加入梅奥、1903—1913任校长和1886期刊时间待核；Osborne接待厅与女王居所不是两个独立
+0228 cand-wdhi-4056 person       拜·朗姆·孙（Bhai Ram Singh）                     km=undetermined       card=0 loc=2/s3=0 tgt= | 名字中文及任期待核，印度匠人主体贡献不抹除。 / 1880加入梅奥、1903—1913任校长和1886期刊时间待核；Osborne接待厅与女王居所不是两个独立委托；石膏原文仅可能。
+0229 cand-wdhi-4066 person       沙哇依·玛德侯·辛格二世（Sawai Madho Singh II）         km=undetermined       card=0 loc=4/s3=1 tgt= | 1880—1922可能为任期，1860部门与1866建校归于本人有年代冲突，不补生卒或强定创建人。 / 79 Madho Singh II的1880—1922与1860建部门1866建校主体
+0230 cand-wdhi-4075 person       J. B. 基思（J. B. Keith）                      km=undetermined       card=0 loc=1/s3=0 tgt= | 馆名中译与职务范围待核，不补全名。 / 85接90版权后；Keith融合教义疑建筑风格译法，2000工匠未核；真人匠人与模型商人不同，报纸赞语为殖民视角。
+0231 cand-wdhi-4079 person       G. V. 乔什（G. V. Joshi）                      km=undetermined       card=0 loc=2/s3=1 tgt= | 身份、生卒与同姓活动家可能混淆，待核。 / 96三人均说明疑缺否定或忽视义；98国会山句语义混乱，100 Justice职称误入姓名、Mohandas译穆罕默德及Joshi身份待核。
+0232 cand-wdhi-4087 person       达达拜·那鲁吉（Dadabhai Naroji，来源拼写）              km=undetermined       card=0 loc=3/s3=1 tgt= | Naoroji异拼、第一位贫困研究者范围待核。 / 1886与1891不同事件；Naoroji拼写及首位贫困研究断言待核，工业化不是独立驱动为作者解释。
+0233 cand-wdhi-4092 person       马纳哈（Manahar）                               km=undetermined       card=0 loc=7/s3=3 tgt= | 转写未核，不补全姓名。 / 1778语法主要英文而含孟加拉字，不能称全孟加拉文本；1803梵语语法日期待核，Carey两个译名同人；语言与文字不可混同。
+0234 cand-wdhi-4099 person       克斯纳什·米斯特里（Kashinash Mistry）                km=undetermined       card=0 loc=3/s3=0 tgt= | 姓名拼写和雇佣主语待核，未补具体书名。 / 118接120；Punch疑误译木偶戏，不把期刊转为剧种；刻板漫画是历史对象非群体特征。
+0235 cand-wdhi-4127 person       保罗·杜梅（Paul Doumer）                         km=undetermined       card=0 loc=3/s3=1 tgt= | 1837生年待核，不据常识改原文。 / 201十年后入侵、1887柬老并入及Doumer1837生年待核；205首次非工业国世博保留可能性，彩图57未见。
+0236 cand-wdhi-4141 person       艾伯特·彼特·哈恩老（Albert Pieter Hahn Sr.）         km=undetermined       card=0 loc=2/s3=0 tgt= | Sr.为长幼后缀，来源公爵疑误译，不确认贵族身份。 / Hahn Sr.公爵疑后缀误译；永生孩童为作者图像解读，非人物真实身份；图中Semarang1914可见。
+0237 cand-wdhi-4153 person       朱拉隆功国王（Chulalongkom，来源拼写）                  km=undetermined       card=0 loc=4/s3=1 tgt= | Chulalong-Korn图字同名线索，图中1853、1868不当广告出版年份。 / 图16.12印Chulalong-Korn1853,1868可能生年/登基年，不能据此确定广告约186
+0238 cand-wdhi-4188 person       马里于斯·罗西永（Marius Rossillon／O'Galop）         km=undetermined       card=0 loc=1/s3=0 tgt= | 来源O'Galup拼写待核；Bibendum是角色而非画家的别名。 / 38接40；1895米其林夺冠待核；Bibendum是角色非画家别名，拉丁语释义及O Galup拼写待核；彩图58未见
+0239 cand-wdhi-4211 person       弗里茨·赫尔穆特·艾姆克（Fritz Helmuth Ehmcke）         km=undetermined       card=0 loc=1/s3=1 tgt= | 128的1878与232的1868生年冲突；不静默纠正。 / 校长译董事需核，凡德维尔德离德时间及1904/1908建校阶段区分；预科与包豪斯为比较非同校。 / 230杂志被称商业公司、学校
+0240 cand-wdhi-0093 institution  肯辛顿博物馆                                     km=undetermined       card=2 loc=2/s3=0 tgt= | 馆名可能为简称；需与后续章节名称对齐，不直接推定现名。
+0241 cand-wdhi-0648 institution  赫拉特书法与细密画学派                                km=undetermined       card=0 loc=8/s3=0 tgt= | 学派是否构成有组织机构未定，不强写组织性质。
+0242 cand-wdhi-0941 institution  蒙特斯卡拉里瓦朗布罗萨修道院                             km=undetermined       card=0 loc=6/s3=0 tgt= | 修会、修道院和地名组合含混，具体机构身份待核。
+0243 cand-wdhi-0945 institution  佛罗伦萨画师行会                                   km=undetermined       card=0 loc=3/s3=0 tgt= | 组织正式名称与对应行会未核。
+0244 cand-wdhi-0988 institution  圣安东尼制镜工厂                                   km=undetermined       card=0 loc=8/s3=2 tgt= | 正式名称、法人沿革及1688玻璃工艺叙述待核。
+0245 cand-wdhi-1041 institution  福斯特与舍弗印刷合伙业务                               km=undetermined       card=0 loc=2/s3=0 tgt= | 正式名称、创设日期和最早公司说法待核。
+0246 cand-wdhi-1064 institution  克伯格印刷出版企业                                  km=undetermined       card=0 loc=7/s3=0 tgt= | 24家出版社可能是设备或机构数量误译，规模不写定。
+0247 cand-wdhi-1074 institution  克拉纳赫维滕堡工坊                                  km=undetermined       card=0 loc=6/s3=0 tgt= | 工坊与后来管理的印刷社是否同一机构未定，不强合并。
+0248 cand-wdhi-1098 institution  苏比亚克本笃会修道院（原文Benedictine）                  km=undetermined       card=0 loc=8/s3=0 tgt= | 本笃会已为候选0555；此处具体修院名称未明，不自动等同整个修会。
+0249 cand-wdhi-1179 institution  卢瑟铸字厂（法兰克福）                                km=undetermined       card=0 loc=8/s3=2 tgt= | 具体机构正式名未核，不与马丁·路德人物混同。
+0250 cand-wdhi-1300 institution  黎巴嫩山阿拉伯语印刷所（原文1704）                        km=undetermined       card=0 loc=8/s3=2 tgt= | 具体机构、地点和日期待核；梅蒂奇解散不久的时间关系异常。
+0251 cand-wdhi-1472 institution  果阿印刷厂（来源称）                                 km=undetermined       card=0 loc=3/s3=0 tgt= | 与0968果阿地点不同；机构正式名称、首创地位和成立年仍待核。
+0252 cand-wdhi-1534 institution  日本耶稣会印刷机构（本段所指）                            km=undetermined       card=0 loc=7/s3=0 tgt= | 与1383耶稣会宗教团体区分；机构正式名称、迁址及存续时间未定。
+0253 cand-wdhi-1561 institution  朝鲜印刷处（Printing Office，来源称）                 km=undetermined       card=0 loc=2/s3=0 tgt= | 正式机构名及成立年代待核，不补王名或将不同机构合并。
+0254 cand-wdhi-1631 institution  史蒂芬孙与合伙人公司（Stephenson and Company，来源称）     km=undetermined       card=0 loc=8/s3=2 tgt= | 正式企业名称及创办人组合待核，不把乔治个人与法人等同。
+0255 cand-wdhi-1637 institution  希普利绘画学校（本段未具正式名）                           km=undetermined       card=0 loc=8/s3=2 tgt= | 正式校名及成立时间未明，不擅补机构名称。
+0256 cand-wdhi-1859 institution  国立盲童学校（布莱叶就读语境）                            km=undetermined       card=0 loc=2/s3=0 tgt= | 正式名称、地址和沿革未给，不补。
+0257 cand-wdhi-1873 institution  传道议会出版机构（博多尼学徒语境）                          km=undetermined       card=0 loc=3/s3=0 tgt= | 正式机构名称与宗教组织、出版社关系未明确，不擅补拉丁文名称。
+0258 cand-wdhi-1874 institution  帕尔玛公爵皇家出版社（来源名称）                           km=undetermined       card=0 loc=3/s3=0 tgt= | 私人印刷厂与皇家出版社措辞并存，机构正式名称、法律地位及退休时间未核。
+0259 cand-wdhi-1892 institution  利西岑兄弟茶壶工厂（描述名）                             km=undetermined       card=0 loc=4/s3=0 tgt= | 年份和正式机构名未核，不与图8.19泛京厂合并。
+0260 cand-wdhi-1894 institution  泛京工厂（Vankin，来源拼写）                          km=undetermined       card=0 loc=4/s3=0 tgt= | 译名和英文拼写待核，不据图注推定厂主姓名。
+0261 cand-wdhi-1916 institution  惠特尼轧棉机工厂（未具正式名）                            km=undetermined       card=0 loc=1/s3=0 tgt= | 机构正式名称、成立时间及合作人未给，不补；与其其他制造业务不自动合并。
+0262 cand-wdhi-1938 institution  麦克尔米克芝加哥工厂（1847年线索）                        km=undetermined       card=0 loc=7/s3=0 tgt= | 正式企业名和销量统计范围未核，不直接映射到后来的公司法人。
+0263 cand-wdhi-1947 institution  皮尔博物馆（本段微型机车订单语境）                          km=undetermined       card=0 loc=7/s3=2 tgt= | 正式机构名、地点与实际经营者未定，不补。
+0264 cand-wdhi-1949 institution  波士顿机车制造厂                                   km=undetermined       card=0 loc=7/s3=2 tgt= | 缺英文正式名，不能仅凭城市定位匹配具体法人。
+0265 cand-wdhi-1960 institution  American Institute of the City of New York km=undetermined       card=0 loc=8/s3=2 tgt= | 中文学院可能误导，不能匹配为现今纽约城市学院；成立年与机构性质待核。
+0266 cand-wdhi-2055 institution  明顿制造商（Minton）                              km=undetermined       card=0 loc=3/s3=0 tgt= | 先按制造机构保留，不能仅凭姓氏指定某个个人。
+0267 cand-wdhi-2086 institution  实用艺术部与科学艺术部                                km=undetermined       card=0 loc=1/s3=0 tgt= | 部门沿革待核；不能与拟议学院混同。
+0268 cand-wdhi-2148 institution  皮尔斯肥皂（Pears）                               km=undetermined       card=2 loc=8/s3=2 tgt= | 品牌与公司法律实体的对应待核。
+0269 cand-wdhi-2339 institution  英国建筑师协会（Institute of British Architects）   km=undetermined       card=0 loc=8/s3=5 tgt= | 原文中文伦敦建筑师协会与英文不完全对应，正式身份待核。
+0270 cand-wdhi-2363 institution  肯顿公司（Kenton／Kendon & Company）              km=undetermined       card=0 loc=7/s3=0 tgt= | 拼写、倒闭与转让表述差异保留。
+0271 cand-wdhi-2443 institution  皇家艺术学院（Royal College of Art，伦敦）            km=undetermined       card=0 loc=7/s3=2 tgt= | 与2147 Royal Academy分开；新成立和领导职衔等原文待核，历史沿革与2047可能有关。
+0272 cand-wdhi-2642 institution  德国应用艺术协会（Deutsche Kunstgewerbeverein，来源形式） km=undetermined       card=0 loc=8/s3=3 tgt= | 正式德文名及总会结构待核。
+0273 cand-wdhi-2665 institution  基尔造船厂（Kiel shipyard，本章所称）                  km=undetermined       card=0 loc=6/s3=2 tgt= | 具体企业正式名称未给，不补。
+0274 cand-wdhi-2729 institution  舒斯塔拉／Nesseldorfer／Tatra企业沿革线索              km=undetermined       card=0 loc=8/s3=0 tgt= | 法律实体沿革待核，暂不将后期全部车型归早期企业。
+0275 cand-wdhi-2734 institution  阿德勒公司（Adler）                               km=undetermined       card=0 loc=8/s3=0 tgt= | 与Tropfenwagen的具体关系未确认。
+0276 cand-wdhi-2737 institution  Pietarsa工厂（来源拼写）                           km=undetermined       card=0 loc=5/s3=3 tgt= | 正式厂名及拼写待核。
+0277 cand-wdhi-2742 institution  米兰艺术与手工艺促进协会                               km=undetermined       card=0 loc=7/s3=2 tgt= | 1851成立说与前述1830展览关系待核，不自动认定同一机构活动。
+0278 cand-wdhi-2746 institution  罗马工业博物馆（1874语境）                            km=undetermined       card=0 loc=7/s3=2 tgt= | 正式馆名和成立时间待核。
+0279 cand-wdhi-2751 institution  Porro光学工场／Officina Salmoiraghi             km=undetermined       card=0 loc=7/s3=2 tgt= | 原名拉·奥菲那·菲乐特柯尼卡及Ofcina拼写待核，法律沿革不确定。
+0280 cand-wdhi-2803 institution  美国贝尔电话公司（本章所称）                             km=undetermined       card=0 loc=4/s3=1 tgt= | 未给完整法人名，不自动等同后来的所有Bell企业。
+0281 cand-wdhi-3018 institution  维也纳家庭艺术（Wiener Kunst im Hause，1902）        km=undetermined       card=0 loc=3/s3=0 tgt= | 1902组织与1903维也纳工作室的影响方向存在时间疑点。 / 3671902小组与1903工作室启发方向疑倒置；不反机器但保护工匠，区别德国联合会；372接377，图12.24标题提前混入
+0282 cand-wdhi-3025 institution  雅各布与约瑟夫·科恩公司（Jacob & Josef Kohn）           km=undetermined       card=0 loc=3/s3=0 tgt= | 与Thonet企业分离；前章提及作潜在复用线索。 / 381续389跨版权及图；精神分析与疗养需求因果属作者解释非医疗结论；图12.24标题在372版权在381，不误配为穆萨椅。
+0283 cand-wdhi-3042 institution  若尔奈陶瓷厂（Zsolnay）                            km=undetermined       card=0 loc=2/s3=0 tgt= | 创办者Niklós/Miklós、1853及亲属关系疑有混淆，暂不确证。 / 428创办人/父女身份链需核；图12.27标咖啡和茶具，链接只见单件花形器物，无法据图确认整套或归属。
+0284 cand-wdhi-3260 institution  J. A. Fay & Co.                            km=undetermined       card=0 loc=2/s3=1 tgt= | 后文J.J. Fay缩写不一致，待核同一经营体。 / 63接65；65引号未闭合；世界最大、首个妇女馆待核；72Hans Reuleux/总警监身份疑误；拟人化修复能力不是自动智能事实。
+0285 cand-wdhi-3280 institution  费城女子设计学校（来源艺术与设计学院）                        km=undetermined       card=0 loc=3/s3=1 tgt= | 1844建校年待核；与伦敦女子学校区分。 / 113费城1844建校年待核；119接121；学校性别天性与阶级话语为历史引述而非本包认可。
+0286 cand-wdhi-3359 institution  贝尔电话公司（Bell Telephone Company，1877）        km=potential_duplicate card=0 loc=2/s3=0 tgt= | 对照cand-wdhi-2803美国贝尔电话公司；不同阶段经营体及后继企业不自动合并。 / 345电报码传信不等于传输原声，347过渡表述需谨慎；电话首创和专利未核；光电话、探测装置、呼吸设
+0287 cand-wdhi-3362 institution  爱迪生电灯公司（Edison Electric Light Company语境）   km=undetermined       card=0 loc=1/s3=0 tgt= | 实际公司名称与沿革待核，不与1892通用电气直接等同。 / 首家实验室、1093专利和电灯优先权未核；作者认为形式设计缺失不等于无设计；彩图46未见。
+0288 cand-wdhi-3370 institution  西屋电气公司（Westinghouse）                       km=undetermined       card=0 loc=2/s3=1 tgt= | 1884成立年份未核。 / 365接367；首任科研主任Steinmetz及西屋1884成立年未核；特斯拉多项发明不可据概论直接判优先权。
+0289 cand-wdhi-3474 institution  N. W. Ayer & Son广告公司                       km=undetermined       card=0 loc=1/s3=0 tgt= | Francis Wayland Ayer 1848生却1869与其儿子创办的亲属叙述待核。 / 751称1848生Ayer1869与儿子创办父子公司，亲属主语需核；彩图47未见；761黑人仆
+0290 cand-wdhi-3488 institution  弗兰克·霍姆斯插图学校                                km=undetermined       card=0 loc=0/s3=0 tgt= | 学校英文全名及创办者未充分给出，不补造。 / 792续799跨布拉德利字体图；图13.27是另一设计师作品，勿归高迪；W.A.Dwiggins首字母疑误。
+0291 cand-wdhi-3662 institution  沃尔斯利剪毛机公司                                  km=undetermined       card=0 loc=0/s3=0 tgt= | 1887创业、1889迁公司、1893生产转移应分别核实。 / 145记卒年1889却叙1893迁业，时间矛盾；147接153跨图及版权，不把图14.09犁误配剪毛机。
+0292 cand-wdhi-3720 institution  Troedel & Co.／Troedel and Cooper           km=undetermined       card=0 loc=5/s3=0 tgt= | 更名与新建企业关系待核，保留阶段。 / 埃及体等字体分类保留；彩图50未见，1897悉尼展览与墨尔本制作不是一地事件。
+0293 cand-wdhi-3835 institution  Fabrica Progresso a Vapor（里约家具生产商）         km=undetermined       card=0 loc=1/s3=0 tgt= | 名称断词与经营沿革待核。 / 19没有设计师不等于没有设计活动；保留原住民社群、工厂和中产市场差异。
+0294 cand-wdhi-3836 institution  Moreiro Carvalho e Cia（来源拼写）               km=undetermined       card=0 loc=1/s3=0 tgt= | 不据近似拼写改公司名。 / 19没有设计师不等于没有设计活动；保留原住民社群、工厂和中产市场差异。
+0295 cand-wdhi-3893 institution  神户美术学校（来源1876名称）                           km=undetermined       card=0 loc=2/s3=0 tgt= | 疑为工部美术学校译名混淆，暂不按神户定位，待核。 / 172神户美术学校疑工部美术学校，不能据译名定地点；bijutsu、kogei译义保持语境，96卷与展览次数未核。
+0296 cand-wdhi-3894 institution  帝国工程学院（日本，来源称）                             km=undetermined       card=0 loc=2/s3=0 tgt= | 官方名称及与工部美术学校隶属关系待核。 / 172神户美术学校疑工部美术学校，不能据译名定地点；bijutsu、kogei译义保持语境，96卷与展览次数未核。
+0297 cand-wdhi-3899 institution  金沢工业学校（1887线索）                             km=undetermined       card=0 loc=0/s3=0 tgt= | 正式名称待核，不按现代学校沿革补全。 / 1887与1898学校时间待核；Fujita论述保持研究者归属，机器教学不等于产业已普及。
+0298 cand-wdhi-3900 institution  香川县工艺学校（1898线索）                            km=undetermined       card=0 loc=0/s3=0 tgt= | 教学使用机器不等于企业普遍采用。 / 1887与1898学校时间待核；Fujita论述保持研究者归属，机器教学不等于产业已普及。
+0299 cand-wdhi-3923 institution  上海机械织造局（1890开工线索）                          km=undetermined       card=0 loc=1/s3=0 tgt= | 与后文上海棉纺厂是否同体待核，建设与开工分开。 / 230清1664起年可疑；上海机器织布局名称需核；238全盘拒技术概括须与后文官办实践并读。
+0300 cand-wdhi-3932 institution  招商局轮船股份有限公司（来源称）                           km=undetermined       card=0 loc=6/s3=2 tgt= | 不能把后期股份公司法律形态无条件前移。 / 244从武器生产转向更宽武器生产疑译误；首位领袖、第一艘国产蒸汽船未核；不能将贫困等同无消费需求。

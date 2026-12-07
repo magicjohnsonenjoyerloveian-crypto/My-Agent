@@ -1,0 +1,402 @@
+{
+  "cand-wdhi-0013": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「是设计师还是美工」为编者概括名/书目读法候选；缺完整书目，仅保留转引身份。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0003.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0042": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「设计问题：历史·理论·批评」为编者概括名/书目读法候选；11行《设计问题》简称与23行全题可能同书，先集中候选保留待核，不自动当作同名期刊。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0007.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0043": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「设计文化」为编者概括名/书目读法候选；作者未载，同名识别待补。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0007.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0084": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「设计论述」为编者概括名/书目读法候选；可能与前批《设计问题：历史·理论·批评》存在译本关系，未核完整书目，不直接另建正式卡。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/works/wrk-0021.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0086": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「设计史参考书目（ICOGRADA）」为编者概括名/书目读法候选；是否正式出版及准确题名尚不明确，类型只是待核候选。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/works/wrk-0021.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0437": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「理想国」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/terms/trm-0080.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0461": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「气体力学（希罗）」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0104.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0462": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「折光仪（希罗）」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0104.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0463": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「弹弩（希罗）」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0104.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0464": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「力学（希罗）」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0104.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0505": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「力学纲要（菲隆）」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/terms/trm-0105.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0506": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「气体力学（菲隆）」为编者概括名/书目读法候选；只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式类型待准入审查。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/terms/trm-0105.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0567": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「战争防御工事」为编者概括名/书目读法候选；仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 古代著述的版本载体未辨，publication为书目读法候选，正式类型待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0122.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0585": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「论艺术和自然界的秘密以及论魔法荒诞的信」为编者概括名/书目读法候选；仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 古代著述的版本载体未辨，publication为书目读法候选，正式类型待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/persons/per-0127.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0622": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「古腾堡圣经」为编者概括名/书目读法候选；版本和具体印本未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0134.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0631": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「古兰经（Koran）」为编者概括名/书目读法候选；经典文本与各个手抄本、印本须分开；610年不作为完整版本出版年。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0136.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0666": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「精巧装置之书（Book of Ingenious Devices）」为编者概括名/书目读法候选；古代文本版本及抄本身份未定，不把委托人与出版机构等同。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/families/fam-0002.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0672": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「精巧机械装置知识之书（Book of Knowledge of Ingenious Mechanical Devices）」为编者概括名/书目读法候选；1198始写、历时28年、1206完成互不相容，版本年代不写定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0147.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0729": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「武经总要」为编者概括名/书目读法候选；古代文本与具体刊本身份尚未确定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/terms/trm-0152.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0748": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「梦溪笔谈」为编者概括名/书目读法候选；出版与手稿措辞混用，版本及载体身份待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0153.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0792": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「源氏物语」为编者概括名/书目读法候选；文学文本、具体画卷和刊本身份有混用，版本未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0160.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0793": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「枕草子」为编者概括名/书目读法候选；不可据并列断言所有早期副本均为插图画卷；版本未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0160.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0906": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「History of Letterform Design in India」为编者概括名/书目读法候选；作者、正式发表时间和版本未知，暂存书目候选。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0068.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0917": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「伟大的复兴（The Great Instauration）」为编者概括名/书目读法候选；称短篇文章的体裁表述及具体版本未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/works/wrk-0079.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0950": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「十日谈（Decameron）」为编者概括名/书目读法候选；未给具体版本，不能当作本章所见图像的确定文本版本。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/terms/trm-0195.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1001": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「家具和物品的铜质与镶嵌细工新设计」为编者概括名/书目读法候选；原题拼写、刊本及出版时间未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0211.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1043": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「拉丁诗集（Latin Psalter）」为编者概括名/书目读法候选；Psalter译名、版次及刊年待核，不补为确定版本。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0220.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1044": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Rationale Divinorum Officiorum（原译日课室仪式）」为编者概括名/书目读法候选；题名翻译、作者和具体版本未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0220.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1046": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「论责任（De Officiis）」为编者概括名/书目读法候选；经典文本与此印本版本需区分；第一次经典印刷的断言未核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0220.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1080": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「度量的艺术，圆规和尺子」为编者概括名/书目读法候选；所列1515年及原文题名拼写待核，不自行改为其他年代。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0230.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1086": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「旧约全书（霍尔拜因插图语境）」为编者概括名/书目读法候选；题名可能泛指插图集或圣经文本，具体出版物未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0230.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1087": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「古兰经（欧普瑞纳斯拉丁版本线索）」为编者概括名/书目读法候选；与0631经典文本候选相关但版本不同；作者、刊年和归属未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0230.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1126": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「天文法（原文Calendrium）」为编者概括名/书目读法候选；题名译写及首次标题页优先权未核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/works/wrk-0091.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1196": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「摩西五经（Torah）」为编者概括名/书目读法候选；经典文本非某一确定印本，版本未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0274.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1197": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「拉什摩西五经评论（1475年印本线索）」为编者概括名/书目读法候选；具体题名和版次未知，区别于被评论的经典。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0274.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1205": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「犹太法典（Talmud，鲍姆博格九卷版线索）」为编者概括名/书目读法候选；经典与具体版次区分，卷数和版本未核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0274.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1211": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「通告报道或新闻报（Avisa Relation oder Zeitung）」为编者概括名/书目读法候选；最古老及可能日期待核，不选择确定首刊年。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0099.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1294": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「用药标准（Canon of Medicine，梅蒂奇印本线索）」为编者概括名/书目读法候选；中文题名与经典、具体印本版本待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0103.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1296": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「阿拉伯语字母表（Alphabetum Arabicum）」为编者概括名/书目读法候选；保留日期冲突；此前图像核对见1592，不改原文且不宣称已完成版本鉴定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0103.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1320": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Cultural, Intellectual and Social Foundations, 1600—1750」为编者概括名/书目读法候选；作者归属未定，不能选择一方写定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0105.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1376": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Manual de Adultos（原译成人手艺指南）」为编者概括名/书目读法候选；中文手艺指南可能误译，未确定体裁，不补教程内容。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/works/wrk-0115.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1386": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Tarifa General de Precios de Medicinas（原译药物的海关费率）」为编者概括名/书目读法候选；价格表与海关费率译名可能混淆，具体性质未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0116.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1430": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「阿尔冈昆语圣经（殖民地早期印本线索）」为编者概括名/书目读法候选；具体语言、译者及版次未给，不补已知书名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/works/wrk-0122.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1473": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「葡萄牙文与泰米尔语字典（来源记1679年）」为编者概括名/书目读法候选；缺题名、编者、版次，1679年与出版地均待核，不臆补书名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/places/plc-0078.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1474": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「泰米尔语新约全书（本段版本未明）」为编者概括名/书目读法候选；译者、版本和年份未定；不与其他语言新约直接合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/places/plc-0078.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1535": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「平家物语（耶稣会节选印本线索）」为编者概括名/书目读法候选；原作与节选印本区分；第一份日本文学作品的说法不作为创作或出版优先权事实，版本未明。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0128.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1536": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「汉日双语字典（日本耶稣会印本线索）」为编者概括名/书目读法候选；未给题名、编者及年份，暂不与已知词典强制匹配。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0128.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1538": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「罗德格斯日语词典（本段归属线索）」为编者概括名/书目读法候选；未给题名、版本、年份，作者归属待核，不擅补正式书名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0128.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1539": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「罗德格斯日语语法著作（未具名）」为编者概括名/书目读法候选；本段无具体题名和版本，不能与词典合并为一本书。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0128.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1560": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「佛教先贤与庄园大师选讲（来源译名）」为编者概括名/书目读法候选；庄园大师疑为译误；未核题名映射，不静默替换为另一通行书名，现存最早须限定金属活字语境。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0358.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1615": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「新耶路撒冷（The New Jerusalem，来源题名）」为编者概括名/书目读法候选；具体诗篇与作品集归属未定，不能凭题名直接匹配版本。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0141.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1742": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「科特罗1766年铸字产品目录」为编者概括名/书目读法候选；没有正式题名与具体版本，不擅补标题。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0401.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1746": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「索罗古德1821年字体样本书」为编者概括名/书目读法候选；正式书名未给；首次面向公众说法需与1803归属区分，未确定初次使用日期。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0404.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1748": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「费金斯1815年字体样本书」为编者概括名/书目读法候选；书名与版次未明，首次出现不等于该年独立发明。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0404.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1762": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「1816年卡斯隆字体样本书」为编者概括名/书目读法候选；具体作者世次、题名与版本未定，区别1705的1734年样张。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/terms/trm-0314.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1854": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「维吉尔作品印本（皮埃尔·迪多语境）」为编者概括名/书目读法候选；年份、是否合刊及版次不明，不能并入1707巴斯克维尔1757年版。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/families/fam-0007.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1900": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「斯拉夫文字圣经（布拉格1517—1519年印刷线索）」为编者概括名/书目读法候选；具体语言、卷次、译者和版本未定，不能直接合并其他语言圣经或认定完整圣经首印。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0160.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1901": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「使徒行传（Acts and Epistles of the Apostles，莫斯科1564年版线索）」为编者概括名/书目读法候选；中文题名与英文涵盖范围不完全一致，不能直接等同单一新约篇章；版本与首印范围待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0160.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2101": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「装饰设计的艺术（The Art of Decorative Design）」为编者概括名/书目读法候选；正文The Art of Decoration与书目题名不同，暂按同书线索保留待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0092.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2233": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「威弗利小说（Waverley）」为编者概括名/书目读法候选；不能认可原文将其概括成亚瑟王故事，暂不拆具体篇目。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0526.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2336": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「萨伏依（The Savoy）」为编者概括名/书目读法候选；172混排成法国小说的句法有疑，暂不接受小说分类。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0250.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2371": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「工艺与竞争性产业（Craftsmanship and Competitive Industry）」为编者概括名/书目读法候选；216—218用in而298用and，暂作同书线索待核版本。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/works/wrk-0256.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2530": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Lucy Faulkner and the ghastly grin」为编者概括名/书目读法候选；417续419，Gobelin可能题名误识，未查原文不改定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0274.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2533": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Anna Simons: Scribe, Lettering Artist, and Teacher」为编者概括名/书目读法候选；书目可检索学位论文按publication候选，是否未刊及馆藏形式待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0274.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2584": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「插图年代（L'Année Illustré）」为编者概括名/书目读法候选；拼写及刊物形式待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0311.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2587": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「吉尔·布拉斯（Gil Blas，插图版）」为编者概括名/书目读法候选；原文把Lazarillo de Tormes当作者疑误，作者身份未确认，不据此建人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0311.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2610": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「插图海报（Les Affiches Illustrées，来源题名损坏）」为编者概括名/书目读法候选；原文Les Afches Illustrès有缺字，校正仅为检索线索待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0322.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2765": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「阿布鲁佐画报（L'Illustrazione Arbuzzese）」为编者概括名/书目读法候选；原文称公司但题名形态疑刊物，暂按出版物候选待核；拼写保留。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0328.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2766": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「南意大利画报（L'Illustrazione Meridionale）」为编者概括名/书目读法候选；出版物与出版公司身份待核，不凭名称确证法人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0328.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2822": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「1851年博览会多卷展品目录（赠雅典学院）」为编者概括名/书目读法候选；与2173的1970复刻图录可能有关，具体版次未明。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0350.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2857": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「意大利工业产品设计：1860—1980」为编者概括名/书目读法候选；综述1870—1918与书目不同，暂依完整书目作检索线索，不抹掉矛盾。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0339.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2875": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「二十世纪希腊广告史」为编者概括名/书目读法候选；与综述Maria Tomas身份待消歧；学位论文出版或未刊属性待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0339.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2942": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「印刷装饰（Ornements Typographiques，1894）」为编者概括名/书目读法候选；具体作者责任与版次待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/works/wrk-0365.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3015": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「现代建筑（Moderne Architektur）」为编者概括名/书目读法候选；版年待核，不擅自校改。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0182.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3037": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「装饰字体教学（Unterricht in ornamentaler Schrift，1905）」为编者概括名/书目读法候选；正文手稿措辞与书目出版信息不一致，按待核出版物保留。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/works/wrk-0376.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3110": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Sources of Art Nouveau（Stephen Tschudi Madsen）」为编者概括名/书目读法候选；不强制三日期合一，需外核版本史。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0386.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3136": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Fin-de-Siècle Vienna: Politics and Culture（Carl E. Schorske）」为编者概括名/书目读法候选；624行版年疑点保留，不据记忆改写。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0414.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3148": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「From Industry to Art: Shaping a Design Market through Luxury and Fine Crafts（2013）」为编者概括名/书目读法候选；重复时间范围明显可疑，保留待核；未见作者不猜补。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0414.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3150": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Artistic America, Tiffany Glass, and Art Nouveau（Bing，1980）」为编者概括名/书目读法候选；Samuel与Siegfried身份待核；与1895报告保持版本关联线索，不直接合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0414.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3152": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Louis C. Tiffany: Rebel in Glass（Robert Koch）」为编者概括名/书目读法候选；出版地、出版社和年份缺项不补全。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0414.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3154": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Gödöllő Workshops: Transformations of a Morrisian Theme（Katalin Keserü）」为编者概括名/书目读法候选；综述1998与书目1988冲突，保留两线索；期刊复用0082。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0414.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3246": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「路标（Way-Marks，约1790）」为编者概括名/书目读法候选；题名、年代和出版形态待核，未读取原作。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0192.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3347": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「机器的工艺美术（The Art and Craft of the Machine，1901演讲文本）」为编者概括名/书目读法候选；演讲文本出版版本未核；不把他对Morris的概括当Morris全部立场。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/architectures/ach-0063.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3440": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「斯克里布纳月刊（Scribner's Monthly）」为编者概括名/书目读法候选；改名、停刊或新刊关系待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/works/wrk-0458.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3470": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「圣坛之书（The Altar Book，1896）」为编者概括名/书目读法候选；739乐山与741凯尔姆斯科特印刷归属冲突，待外核，不能确定印厂。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0226.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3514": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「The Progress of Invention in the Nineteenth Century（Edward W. Byrn）」为编者概括名/书目读法候选；综述Byron与书目Byrn姓名差异待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0474.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3567": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「A History of American Furniture（N. I. Bienenstock，1970特刊）」为编者概括名/书目读法候选；特刊与普通单篇文章的出版形态待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0500.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3644": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「新公路向东（The New Highway to the East）」为编者概括名/书目读法候选；Van Horne原计划执笔不证明实际作者。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0911.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3702": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「悉尼公报与新南威尔士广告报（1803题名线索）」为编者概括名/书目读法候选；可能为Sydney Gazette and New South Wales Advertiser同一复合刊名，暂不拆两刊。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/works/wrk-0548.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3709": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「澳大利亚杂志（Australian Journal，1865—1962线索）」为编者概括名/书目读法候选；220同译名却仅1899六期，可能另刊，不强合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-0925.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3711": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「澳大利亚新闻画报（The Illustrated Australian News）」为编者概括名/书目读法候选；图14.12注1833、图中似1883，低清条件不擅改来源。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3760": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「新西兰先驱报与奥克兰公报（1841题名线索）」为编者概括名/书目读法候选；疑为复合刊名，暂作一个待核候选；不能自动并入后期New Zealand Herald。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/works/wrk-0554.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3763": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Te Karereo Niu Tireni（1842来源拼写）」为编者概括名/书目读法候选；拼写与首份范围待核，不擅自校改。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/works/wrk-0554.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3764": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Te Hokioi（来源军舰鸟报）」为编者概括名/书目读法候选；1859及酋长从波兰带机叙述待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/works/wrk-0554.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3864": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「走马灯（A Laterna Mágica，来源题名）」为编者概括名/书目读法候选；Laterna拼写未外核，不修源文。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/works/wrk-0620.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3892": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「日本维也纳博览会代表团报告（96卷线索）」为编者概括名/书目读法候选；正式题名与卷数未核，不能据叙述补出版责任。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/events/evt-0042.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3973": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「埃及十年（La Décade Égyptienne，来源中译）」为编者概括名/书目读法候选；Décade与十年译意待核，不按中译推断刊期。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0634.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3993": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Doulat-e Elliyeh-e Iran（来源伊朗伟大运动）」为编者概括名/书目读法候选；中译疑义与标准题名待核，不能按运动名称建事件。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0970.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4007": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「China in World History（S. A. M. Adshead，第3版）」为编者概括名/书目读法候选；综述编辑称谓与书目单一作者形式不一致，待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0639.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4015": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「An Economic and Social History of the Ottoman Empire, 1300—1914（Inalcik、Quataert）」为编者概括名/书目读法候选；所列出版1884早于研究终点1914，年份保留待核，不擅改为1994。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/works/wrk-0654.yaml），后续可回源核译名再判。"
+  }
+}

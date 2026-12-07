@@ -18,3 +18,15 @@ term_kind: 器物名
 definition: 三排桨座战船是公元前6世纪末取代双排桨快艇的腓尼基战船，设三层桨手位，结合船帆与桨手两种推进方式，单层甲板采用错层设计以承载最多桨手；船体轻、易操纵，但补给空间小，多用于短途航行。
 version: 1
 evidence_status: 二次
+# BEGIN relations (managed by apply_relations.py; changeset RD)
+relations:
+- relation_type: successor_of
+  target: trm-0017
+  target_type: term
+  inverse_relation_type: predecessor_of
+  evidence_ref: 02-sources/full2/full2.md:L80
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4829; Agent 审查端点、方向与证据范围后写入
+# END relations (managed by apply_relations.py; changeset RD)

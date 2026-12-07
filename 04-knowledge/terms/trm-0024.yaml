@@ -14,3 +14,15 @@ term_kind: 概念
 definition: "世俗体是后来更受欢迎且更容易驾驭的书写形式，希腊人称为demotic，源自希腊语demos，含义为平民。"
 version: 1
 evidence_status: 二次
+# BEGIN relations (managed by apply_relations.py; changeset RD)
+relations:
+- relation_type: successor_of
+  target: trm-0023
+  target_type: term
+  inverse_relation_type: predecessor_of
+  evidence_ref: 02-sources/full2/full2.md:L109
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4833; Agent 审查端点、方向与证据范围后写入
+# END relations (managed by apply_relations.py; changeset RD)

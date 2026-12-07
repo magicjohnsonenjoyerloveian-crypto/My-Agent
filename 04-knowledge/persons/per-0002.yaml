@@ -11,3 +11,15 @@ death_at: {from: "1892", to: "1892"}
 summary: "苏格兰考古学家，以三时代系统为依据，1851 年发表专著向英语读者介绍“史前”一词。 依据：行 65"
 version: 1
 evidence_status: 二次
+# BEGIN relations (managed by apply_relations.py; changeset RD)
+relations:
+- relation_type: influenced_by
+  target: per-0001
+  target_type: person
+  inverse_relation_type: influenced
+  evidence_ref: 02-sources/full1/full1.md:L65
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4822; Agent 审查端点、方向与证据范围后写入
+# END relations (managed by apply_relations.py; changeset RD)

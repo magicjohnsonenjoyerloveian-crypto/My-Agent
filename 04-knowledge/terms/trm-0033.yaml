@@ -17,3 +17,14 @@ related_unit_refs:
   - per-0004
 version: 1
 evidence_status: 二次
+# BEGIN relations (managed by apply_relations.py; changeset RD)
+relations:
+- relation_type: associated_person
+  target: per-0004
+  target_type: person
+  evidence_ref: 02-sources/full2/full2.md:L58
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4825; Agent 审查端点、方向与证据范围后写入
+# END relations (managed by apply_relations.py; changeset RD)

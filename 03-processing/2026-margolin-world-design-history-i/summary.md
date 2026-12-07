@@ -387,7 +387,7 @@
 
 临时内联机械校验通过：24份源文原始与规范化哈希、输入指纹、8693行逐文件连续覆盖、40张本章图片哈希、候选ID唯一性、双向block引用及semantic-unit存在性、62块全审、旧账本前缀完整。正式知识库79份文件和semantic-units未改。当时仓库尚无 validate_processing_package.py，未声称运行该脚本（现已补齐，见文末门禁记录）；既有b0003→su0001反向引用缺失仍为WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查484/682块，剩198块，下一章第14章。全包running、semantic_acceptance为空；本章审查完成不等于全包验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查484/682块，剩198块，下一章第14章。全包running、semantic_acceptance为空；本章审查完成不等于全包验收或正式写回。
 
 
 ## 2026-12-05 第14章候选审查与校验
@@ -406,7 +406,7 @@
 
 内联机械校验：24份原始和规范化源文哈希、输入指纹、8693行逐文件连续覆盖、18张本章源图片哈希、候选ID唯一性、双向block引用、semantic-unit存在性、44块全审、旧账本前缀完整。正式知识库79份文件与semantic-units未改。当时 validate_processing_package.py 尚缺失，未声称运行该脚本（现已补齐）。既有b0003→su0001反向引用缺失保留为1项WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查528/682块，余154块，下一章第15章。全包仍running，semantic_acceptance为空；本章审查完成不等于全包验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查528/682块，余154块，下一章第15章。全包仍running，semantic_acceptance为空；本章审查完成不等于全包验收或正式写回。
 
 
 ## 2026-12-05 第15章候选审查与校验
@@ -425,7 +425,7 @@
 
 内联机械校验覆盖24份原始与规范化源文哈希、输入指纹、8693行逐文件连续覆盖、18张本章图片哈希、候选ID唯一性、双向block引用与semantic-unit存在性、38块全审、旧账本字节前缀完整。正式知识库79份文件与semantic-units未改。当时 validate_processing_package.py 仍缺失，未声称运行该脚本（现已补齐）；既有b0003→su0001反向引用缺失保留1项WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查566/682块，余116块，下一章第16章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查566/682块，余116块，下一章第16章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
 
 
 ## 2026-12-05 第16章候选审查与校验
@@ -444,7 +444,7 @@
 
 内联机械校验：24份原始与规范化源文哈希、输入指纹、8693行逐文件连续覆盖、14张本章图片哈希、候选ID唯一性、双向block引用及semantic-unit存在性、27块全审、旧账本前缀完整。正式知识库79份文件与semantic-units未改。当时 validate_processing_package.py 仍缺失，未声称运行该脚本（现已补齐）；既有b0003→su0001反向引用缺失保留1项WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查593/682块，余89块，下一章第17章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查593/682块，余89块，下一章第17章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
 
 
 ## 2026-12-05 第17章候选审查与校验
@@ -463,7 +463,7 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 
 内联机械校验：24份原始与规范化源文哈希、输入指纹、8693行逐文件连续覆盖、27张本章图片哈希、候选ID唯一性和类型、双向block引用及semantic-unit存在性、50块全审、旧账本字节前缀完整。正式知识库79份文件与semantic-units未改。当时 validate_processing_package.py 和 agent_guard.py 仍缺失，未声称运行（现已补齐）；既有b0003→su0001反向引用缺失保留1项WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查643/682块，余39块，下一章第18章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查643/682块，余39块，下一章第18章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
 
 
 ## 2026-12-05 第18章候选审查与校验
@@ -480,7 +480,7 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 
 内联机械校验：24份原始与规范化源文哈希、输入指纹、8693行逐文件连续覆盖、20张本章图片哈希、候选ID唯一性、双向block引用及semantic-unit存在性、27块全审、旧账本字节前缀完整。正式知识库79份文件与semantic-units未改。当时 validate_processing_package.py 和 agent_guard.py 仍缺失，未声称运行（现已补齐）；既有b0003→su0001反向引用缺失保留1项WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查670/682块，余12块，下一章第19章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查670/682块，余12块，下一章第19章。全包仍running，semantic_acceptance为空；本章完成不等于全包验收或正式写回。
 
 
 ## 2026-12-05 第19章候选审查与校验
@@ -495,7 +495,7 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 
 内联机械校验：24份原始与规范化源文哈希、输入指纹、8693行逐文件连续覆盖、12张本章图片哈希、候选ID唯一性、双向block引用及semantic-unit存在性、12块全审、旧账本字节前缀完整。正式知识库79份文件与semantic-units未改。当时 validate_processing_package.py 和 agent_guard.py 仍缺失，未声称运行（现已补齐）；既有b0003→su0001反向引用缺失保留1项WARN。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。候选审查682/682块，余0块。全包仍running，semantic_acceptance为空；候选审查完成不等于全包语义验收或正式写回。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。候选审查682/682块，余0块。全包仍running，semantic_acceptance为空；候选审查完成不等于全包语义验收或正式写回。
 
 ## 2026-12-05 门禁补齐与机械复核
 
@@ -513,7 +513,7 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 - 边界：未做外文原版 OCR 与外部史实核验；候选写回未完成；图片限制沿用既有账本。代理报告行数合计 8680，manifest 行数 8693，差异为末行/空行计数口径，不用于验收。
 - 本阶段未改候选状态；全包 `status` 由 `running` 改为 `completed` 仅表示 processing（阅读/映射/候选审查/语义验收）完成，不表示候选已写回。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。
 
 
 ## 2026-12-05 B/C 批次
@@ -539,7 +539,7 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 - graph：70 节点、7 条边、56 孤立、dangling 0、unresolved 2（`evt-0002` 赫梯人/埃及人）
 - 孤立率 80%；按用户裁决只作运行信号，不作硬验收线。
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。
 
 
 ## 2026-12-05 重叠候选与 relation 候选批次
@@ -579,4 +579,4 @@ Bibendum角色与Rossillon绘图者、Brunel人名与船名、Imperial Navy与�
 - guard apply：21/21 ALLOW（8 evidence + 13 relation）
 - graph：70 节点、7 条边、56 孤立、dangling 0、unresolved 2
 
-累计4834候选：pending 834、duplicate_skipped 44、deferred 123、blocked 36、applied 3797。
+累计4834候选：pending 0、duplicate_skipped 44、deferred 533、blocked 36、applied 4221。

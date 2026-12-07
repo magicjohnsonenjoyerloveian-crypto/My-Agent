@@ -1,0 +1,145 @@
+=== RD-U5  13 项（cand-wdhi-0813 … cand-wdhi-4138） ===
+裁决口径：A 关联既有卡(applied_attach) / B 真重复(duplicate_skipped) / E 暂缓(deferred)
+禁止 applied_new；不新建 KU、不改 3423 卡与 graph。
+
+------------------------------------------------------------------------------
+[1] cand-wdhi-0813  polity  km=undetermined  摩揭陀／Maura（原文王朝称谓）
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L133-L144
+  sum : 原文将其列为阿育王所属王朝。
+  UNC : 中文与拉丁名可能对应不同政治对象，暂不自动订正为孔雀王朝。
+  CARD: 0
+  LOC [2]: cand-wdhi-0810 -> 04-knowledge/persons/per-0168.yaml (person, label=维贾雅·拉马斯瓦米（Vijaya Ramaswamy）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0811 -> 04-knowledge/terms/trm-0174.yaml (term, label=维什瓦卡玛（Vishwakarma）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0812 -> 04-knowledge/persons/per-0169.yaml (person, label=阿育王（Ashoka）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0814 -> 04-knowledge/terms/trm-0175.yaml (term, label=佉卢文（Kharosthi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0815 -> 04-knowledge/terms/trm-0176.yaml (term, label=笈多文, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[2] cand-wdhi-0840  polity  km=undetermined  纳巴塔／梅罗伊王国（Napata/Meroitic Kingdom）
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L145-L154
+  sum : 原文将其与麦罗埃作为南方首都联系。
+  UNC : 两名称是阶段还是同一政权的范围未定，不强制拆并。
+  CARD: 0
+  LOC [2]: cand-wdhi-0832 -> 04-knowledge/terms/trm-0177.yaml (term, label=诺克文化（Nok）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0833 -> 04-knowledge/places/plc-0054.yaml (place, label=伊博乌科渥（Igbo-Ukwu）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0835 -> 04-knowledge/terms/trm-0178.yaml (term, label=脱蜡铸造, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0837 -> 04-knowledge/terms/trm-0179.yaml (term, label=提非纳文（Tifinagh）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0838 -> 04-knowledge/terms/trm-0180.yaml (term, label=麦罗埃文, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[3] cand-wdhi-0851  polity  km=undetermined  台克鲁尔（Takrur）
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L165-L172
+  sum : 原文称其为加纳竞争者及1230年占领首都者。
+  UNC : 占领日期及政权对应待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-0848 -> 04-knowledge/polities/pol-0024.yaml (polity, label=穆拉比特王朝（Almoravid）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0849 -> 04-knowledge/polities/pol-0025.yaml (polity, label=加纳帝国, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0852 -> 04-knowledge/polities/pol-0026.yaml (polity, label=马里帝国（Mali）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-0850 -> 04-knowledge/places/plc-0058.yaml (place, label=昆比撒勒城（Kumbi Saleh）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0854 -> 04-knowledge/places/plc-0059.yaml (place, label=夸祖鲁－纳塔尔（KwaZulu-Natal）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[4] cand-wdhi-0853  polity  km=undetermined  加涅姆王国（Kanem）
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L165-L172
+  sum : 原文讨论跨地区贸易、11世纪伊斯兰传播及14世纪衰败。
+  UNC : 公元前6世纪亚述瓦解后建国的叙述异常，不录为确定成立年代。
+  CARD: 0
+  LOC [3]: cand-wdhi-0848 -> 04-knowledge/polities/pol-0024.yaml (polity, label=穆拉比特王朝（Almoravid）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0849 -> 04-knowledge/polities/pol-0025.yaml (polity, label=加纳帝国, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0852 -> 04-knowledge/polities/pol-0026.yaml (polity, label=马里帝国（Mali）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-0850 -> 04-knowledge/places/plc-0058.yaml (place, label=昆比撒勒城（Kumbi Saleh）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0854 -> 04-knowledge/places/plc-0059.yaml (place, label=夸祖鲁－纳塔尔（KwaZulu-Natal）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[5] cand-wdhi-2904  polity  km=undetermined  刚果自由邦（Congo Free State）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L64-L77
+  sum : 正文以利奥波德国王的海外统治背景解释1897年展陈中的象牙、橡胶与木材。
+  UNC : 私人统治与比利时殖民地的法律阶段不可混写，年份仅作来源线索。 / 67接75跨图版权；1885领地与比利时殖民地法律地位需核；原始纯真等是被批判的殖民话语，引文中的禁止等不是用户指令。
+  CARD: 0
+  LOC [2]: cand-wdhi-2905 -> 04-knowledge/events/evt-0027.yaml (event, label=1897年布鲁塞尔刚果展览, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3163 -> 04-knowledge/persons/per-0774.yaml (person, label=艾米·F. 奥加塔（Amy F. Ogata）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[6] cand-wdhi-0818  architecture  km=undetermined  沙那阿育王石柱遗迹（图5.07）
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L133-L144
+  sum : 图注称位于瓦拉纳西附近，刻有婆罗米文。
+  UNC : 沙那地名、具体柱址及建筑边界未核，不补定位。
+  CARD: 0
+  LOC [2]: cand-wdhi-0810 -> 04-knowledge/persons/per-0168.yaml (person, label=维贾雅·拉马斯瓦米（Vijaya Ramaswamy）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0811 -> 04-knowledge/terms/trm-0174.yaml (term, label=维什瓦卡玛（Vishwakarma）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0812 -> 04-knowledge/persons/per-0169.yaml (person, label=阿育王（Ashoka）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0814 -> 04-knowledge/terms/trm-0175.yaml (term, label=佉卢文（Kharosthi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0815 -> 04-knowledge/terms/trm-0176.yaml (term, label=笈多文, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[7] cand-wdhi-0940  architecture  km=undetermined  领主宫小教堂
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L51-L64
+  sum : 原文作为铜质灯台委托的安装语境。
+  UNC : 具体教堂名称与建筑层级未定，不推定整座宫殿等于本对象。
+  CARD: 0
+  LOC [2]: cand-wdhi-0931 -> 04-knowledge/persons/per-0188.yaml (person, label=安德烈亚·韦罗基奥（Andrea del Verrocchio）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0932 -> 04-knowledge/persons/per-0189.yaml (person, label=乔瓦尼·托纳波尼（Giovanni Tornabuoni）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0935 -> 04-knowledge/persons/per-0190.yaml (person, label=尼科洛·佛特格里（Niccolò Forteguerri）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0936 -> 04-knowledge/works/wrk-0854.yaml (work, label=佛特格里纪念浮雕, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0937 -> 04-knowledge/persons/per-0191.yaml (person, label=巴托罗梅奥·克里昂（Bartolomeo Colleoni）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[8] cand-wdhi-2354  architecture  km=undetermined  达姆施塔特公爵府（Ducal Palace）
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L187-L202
+  sum : 本章1897年委托背景中的建筑，行会参与家具、灯具和金工。
+  UNC : 未指定具体宫殿名，不凭常识补全；不把所有建筑归行会。
+  CARD: 0
+  LOC [3]: cand-wdhi-2351 -> 04-knowledge/architectures/ach-0030.yaml (architecture, label=汤恩比馆（Toynbee Hall）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-2349 -> 04-knowledge/persons/per-0564.yaml (person, label=查尔斯·罗伯特·阿什比（Charles Robert Ashbee）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2350 -> 04-knowledge/persons/per-0565.yaml (person, label=乔治·弗雷德里克·博德利（G. F. Bodley）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2352 -> 04-knowledge/institutions/ins-0108.yaml (institution, label=手工艺行会与学校（Guild and School of Handicraft）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2353 -> 04-knowledge/persons/per-0566.yaml (person, label=M. H. 贝利·斯科特（M. H. Baillie Scott）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[9] cand-wdhi-4074  architecture  km=undetermined  瓜廖尔大门（1886伦敦展陈）
+  loc : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L84-L92
+  sum : 本章列石刻门由印度运输，成为展会宫殿展区入口。
+  UNC : 原件、复制与混合设计关系待核，不声称古迹原门搬迁。 / 85接90版权后；Keith融合教义疑建筑风格译法，2000工匠未核；真人匠人与模型商人不同，报纸赞语为殖民视角。
+  CARD: 0
+  LOC [2]: cand-wdhi-4073 -> 04-knowledge/events/evt-0050.yaml (event, label=殖民地与印度展览（伦敦，1886）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[10] cand-wdhi-4133  architecture  km=undetermined  米南加保公共住宅（来源类别）
+  loc : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L206-L213
+  sum : 本章将苏门答腊群体住宅作为设计实例。
+  UNC : 公共或集体住宅译义未定，不把类别当单栋有地址建筑。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅可能公共/集体住宅译
+  CARD: 0
+  LOC [3]: cand-wdhi-4134 -> 04-knowledge/architectures/ach-0068.yaml (architecture, label=婆罗浮屠寺庙, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-4132 -> 04-knowledge/terms/trm-0526.yaml (term, label=耕作制度（Cultivation System，荷属东印度）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-4135 -> 04-knowledge/terms/trm-0527.yaml (term, label=克里斯匕首（kris语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[11] cand-wdhi-2484  event  km=undetermined  洛杉矶工艺美术运动展览（2004）
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L329-L338
+  sum : 综述提及Kaplan在洛杉矶艺术博物馆策划的展览。
+  UNC : 具体展名、展期与场馆全称未由正文完整给出。
+  CARD: 0
+  LOC [2]: cand-wdhi-2461 -> 04-knowledge/persons/per-0608.yaml (person, label=伊莎贝尔·安斯科姆（Isabelle Anscombe）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2462 -> 04-knowledge/persons/per-0609.yaml (person, label=夏洛特·吉尔（Charlotte Gere）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2463 -> 04-knowledge/works/wrk-0272.yaml (publication, label=英国和美国的艺术与手工艺, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2464 -> 04-knowledge/persons/per-0610.yaml (person, label=伊丽莎白·阿斯林（Elizabeth Aslin）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2465 -> 04-knowledge/works/wrk-0273.yaml (publication, label=唯美主义运动：新艺术风格的序曲, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[12] cand-wdhi-3090  event  km=undetermined  1893年第二届奥斯曼国家展览计划
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L505-L508
+  sum : 本章叙述达龙科为拟议展览工作的背景。
+  UNC : 计划未举办，不以event候选声称已举行。 / Stile Floreale被当意大利人名，实际文内此前作为风格，不能建人卡；国家展明确未举行；低级运用译词不能等同质量差。
+  CARD: 0
+  LOC [2]: cand-wdhi-3089 -> 04-knowledge/persons/per-0768.yaml (person, label=雷蒙多·达龙科（Raimondo D'Aronco）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[13] cand-wdhi-4138  procedure  km=potential_duplicate  蜡染工艺（爪哇语境）
+  loc : 02-sources/2026-margolin-world-design-history-i/第16章亚非地区及前工业化国家/full16.md:L206-L213
+  sum : 本章列染布多次浸染及宫廷工艺背景。
+  UNC : 213句末缺失，保留不完整，未补防染材料和完整工序。前章2957已提蜡染，本条补本章工艺语境。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅可能公共/集体住宅译
+  CARD: 0
+  LOC [2]: cand-wdhi-4132 -> 04-knowledge/terms/trm-0526.yaml (term, label=耕作制度（Cultivation System，荷属东印度）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-4134 -> 04-knowledge/architectures/ach-0068.yaml (architecture, label=婆罗浮屠寺庙, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-4135 -> 04-knowledge/terms/trm-0527.yaml (term, label=克里斯匕首（kris语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____

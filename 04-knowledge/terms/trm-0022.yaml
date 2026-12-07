@@ -10,3 +10,15 @@ term_kind: 概念
 definition: "线形文字B是线形文字A后来的版本，于公元前1450年左右出现；在克里特岛克诺索斯附近发现其泥板，此后在希腊大陆也陆续发现。"
 version: 1
 evidence_status: 二次
+# BEGIN relations (managed by apply_relations.py; changeset RD)
+relations:
+- relation_type: derived_from
+  target: trm-0021
+  target_type: term
+  inverse_relation_type: source_of
+  evidence_ref: 02-sources/full2/full2.md:L146
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4832; Agent 审查端点、方向与证据范围后写入
+# END relations (managed by apply_relations.py; changeset RD)

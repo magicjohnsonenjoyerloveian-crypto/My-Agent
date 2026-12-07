@@ -1,0 +1,402 @@
+{
+  "cand-wdhi-3285": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「沃尔特·史密斯（Walter Smith）」为编者概括名/书目读法候选；国家总监与州级职权范围有译文风险。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0198.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3307": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「戴维·W. 肯德尔（David W. Kendall）」为编者概括名/书目读法候选；创校主体待核；McKinley椅与总统身份区分。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/places/plc-0100.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3354": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「H. R. 唐恩（H. R. Towne）」为编者概括名/书目读法候选；原文仅给姓名缩写，不补全名；杠杆锁名称待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/terms/trm-0470.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3399": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「奥特马尔·默根塔勒（Ottmar Mergenthaler）」为编者概括名/书目读法候选；1866发明与1854生年可疑，未自行改年份。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/terms/trm-0478.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3400": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「托尔伯特·兰斯顿（Tolbert Lanston）」为编者概括名/书目读法候选；英国人国籍及1885专利年待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/terms/trm-0478.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3477": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「爱德华·潘菲尔德（Edward Penfield）」为编者概括名/书目读法候选；1881任职与1866生年有疑点，未改成猜测年份。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0893.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3601": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「R. M. 万泽（R. M. Wanzer）」为编者概括名/书目读法候选；1860迁居与1858开厂矛盾，译名万纳/万泽保留同人线索。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0238.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3658": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「A. P. 麦考密克（A. P. McCormick）」为编者概括名/书目读法候选；与Cyrus McCormick1935不同人；卡尔古利日期地点待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-0916.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3661": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「弗雷德里克·约克·沃尔斯利（Frederick York Wolseley）」为编者概括名/书目读法候选；1837—1889卒年与1893亲自迁业叙述矛盾，不自行校正。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3698": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「詹姆斯·W. R. 林顿（James W. R. Linton）」为编者概括名/书目读法候选；父亲与本人学习经历的句法关系待核，不错误分配。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0921.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3700": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「刘易斯·贾维斯·哈维（Lewis Jarvis Harvey）」为编者概括名/书目读法候选；1871生年待核，不依常识擅改。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0921.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3708": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「鲁比·林赛（Ruby Lindsay／Ruby Lind）」为编者概括名/书目读法候选；née不是中间名；1885生年与1897作品组合待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-0925.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3737": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「威廉·戴维森（William Davidson，来源形式）」为编者概括名/书目读法候选；加拿大身份、1826—1924生卒及姓名待核，不自行补全改名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0932.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3844": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「何塞·马里亚诺·劳拉（José Mariano Lara）」为编者概括名/书目读法候选；来源代词她不用于确认性别；姓名中译待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0938.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3863": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「恩里克·弗洛伊斯（Henrique Fleiuss，来源异拼）」为编者概括名/书目读法候选；姓名标准拼写及亲属排行待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0945.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3875": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「佩奥·科利瓦迪诺（Pio Collivadino）」为编者概括名/书目读法候选；1869生年与生在80年代句冲突，不据后句改生年。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0947.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3898": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「纳富介次郎（Notomi Kaijiro）」为编者概括名/书目读法候选；书目Keijiro／Kaijiro与中文姓名异拼保留，不造两人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3906": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「桥本桢彦（Hashimoto Sadahide，来源对应）」为编者概括名/书目读法候选；中文姓名与Sadahide对应可疑，不擅改，约6英尺指部分画幅。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0953.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3908": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「歌川芳虎（Utagawa Yoshikazu，来源对应）」为编者概括名/书目读法候选；中文芳虎与英文Yoshikazu不一致，待核，不自动合并标准人物。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/works/wrk-0946.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3939": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「弗雷德里克·梅杰（Frederick Major）」为编者概括名/书目读法候选；后续点石斋创办归属待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/works/wrk-0629.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3940": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「欧内斯特·梅杰（Ernest Major）」为编者概括名/书目读法候选；不将兄弟角色互换，中文别名未给不补。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/works/wrk-0629.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3945": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「吴友如」为编者概括名/书目读法候选；卒年1893及1890转业以来源待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/works/wrk-0629.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3946": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「周幕桥（来源拼写）」为编者概括名/书目读法候选；幕／慕对应待核，1868—1922未外核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/works/wrk-0629.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3958": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「穆罕默德二世（来源1808—1839统治者）」为编者概括名/书目读法候选；年表疑对应马哈茂德二世，不与征服君士坦丁堡的穆罕默德二世自动合并。cand-wdhi-1216指1453征服者，不能仅凭中文同名合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0962.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4034": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「约翰·福布斯·罗耶尔（John Forbes Royale，来源拼写）」为编者概括名/书目读法候选；Royle／Royale拼写待核；整个展览组织职责范围不扩大。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/works/wrk-0949.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4051": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「贾舍吉·吉吉拜（Jamshedji Jijibhai）」为编者概括名/书目读法候选；1798生年待核，不与Jamshedji Tata同人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0974.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4054": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「约翰·洛克伍德·吉卜林（John Lockwood Kipling）」为编者概括名/书目读法候选；与作家Rudyard为父子非同人；1880加入梅奥时间和首位质疑者范围待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0277.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4056": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「拜·朗姆·孙（Bhai Ram Singh）」为编者概括名/书目读法候选；名字中文及任期待核，印度匠人主体贡献不抹除。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0277.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4066": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「沙哇依·玛德侯·辛格二世（Sawai Madho Singh II）」为编者概括名/书目读法候选；1880—1922可能为任期，1860部门与1866建校归于本人有年代冲突，不补生卒或强定创建人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0978.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4075": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「J. B. 基思（J. B. Keith）」为编者概括名/书目读法候选；馆名中译与职务范围待核，不补全名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/events/evt-0050.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4079": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「G. V. 乔什（G. V. Joshi）」为编者概括名/书目读法候选；身份、生卒与同姓活动家可能混淆，待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0979.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4087": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「达达拜·那鲁吉（Dadabhai Naroji，来源拼写）」为编者概括名/书目读法候选；Naoroji异拼、第一位贫困研究者范围待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0980.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4092": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「马纳哈（Manahar）」为编者概括名/书目读法候选；转写未核，不补全姓名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0981.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4099": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「克斯纳什·米斯特里（Kashinash Mistry）」为编者概括名/书目读法候选；姓名拼写和雇佣主语待核，未补具体书名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0282.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4127": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「保罗·杜梅（Paul Doumer）」为编者概括名/书目读法候选；1837生年待核，不据常识改原文。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0989.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4141": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「艾伯特·彼特·哈恩老（Albert Pieter Hahn Sr.）」为编者概括名/书目读法候选；Sr.为长幼后缀，来源公爵疑误译，不确认贵族身份。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/events/evt-0052.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4153": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「朱拉隆功国王（Chulalongkom，来源拼写）」为编者概括名/书目读法候选；Chulalong-Korn图字同名线索，图中1853、1868不当广告出版年份。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/persons/per-0992.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4188": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「马里于斯·罗西永（Marius Rossillon／O'Galop）」为编者概括名/书目读法候选；来源O'Galup拼写待核；Bibendum是角色而非画家的别名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0288.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4211": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「弗里茨·赫尔穆特·艾姆克（Fritz Helmuth Ehmcke）」为编者概括名/书目读法候选；128的1878与232的1868生年冲突；不静默纠正。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-1000.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0093": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「肯辛顿博物馆」为编者概括名/书目读法候选；馆名可能为简称；需与后续章节名称对齐，不直接推定现名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0049.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0648": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「赫拉特书法与细密画学派」为编者概括名/书目读法候选；学派是否构成有组织机构未定，不强写组织性质。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/terms/trm-0125.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0941": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「蒙特斯卡拉里瓦朗布罗萨修道院」为编者概括名/书目读法候选；修会、修道院和地名组合含混，具体机构身份待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/persons/per-0188.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0945": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「佛罗伦萨画师行会」为编者概括名/书目读法候选；组织正式名称与对应行会未核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0192.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0988": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「圣安东尼制镜工厂」为编者概括名/书目读法候选；正式名称、法人沿革及1688玻璃工艺叙述待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0029.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1041": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「福斯特与舍弗印刷合伙业务」为编者概括名/书目读法候选；正式名称、创设日期和最早公司说法待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0220.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1064": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「克伯格印刷出版企业」为编者概括名/书目读法候选；24家出版社可能是设备或机构数量误译，规模不写定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/terms/trm-0214.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1074": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「克拉纳赫维滕堡工坊」为编者概括名/书目读法候选；工坊与后来管理的印刷社是否同一机构未定，不强合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/persons/per-0227.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1098": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「苏比亚克本笃会修道院（原文Benedictine）」为编者概括名/书目读法候选；本笃会已为候选0555；此处具体修院名称未明，不自动等同整个修会。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/places/plc-0066.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1179": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「卢瑟铸字厂（法兰克福）」为编者概括名/书目读法候选；具体机构正式名未核，不与马丁·路德人物混同。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0070.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1300": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「黎巴嫩山阿拉伯语印刷所（原文1704）」为编者概括名/书目读法候选；具体机构、地点和日期待核；梅蒂奇解散不久的时间关系异常。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0033.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1472": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「果阿印刷厂（来源称）」为编者概括名/书目读法候选；与0968果阿地点不同；机构正式名称、首创地位和成立年仍待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/places/plc-0078.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1534": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「日本耶稣会印刷机构（本段所指）」为编者概括名/书目读法候选；与1383耶稣会宗教团体区分；机构正式名称、迁址及存续时间未定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/places/plc-0083.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1561": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「朝鲜印刷处（Printing Office，来源称）」为编者概括名/书目读法候选；正式机构名及成立年代待核，不补王名或将不同机构合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0358.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1631": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「史蒂芬孙与合伙人公司（Stephenson and Company，来源称）」为编者概括名/书目读法候选；正式企业名称及创办人组合待核，不把乔治个人与法人等同。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0078.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1637": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「希普利绘画学校（本段未具正式名）」为编者概括名/书目读法候选；正式校名及成立时间未明，不擅补机构名称。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0078.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1859": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「国立盲童学校（布莱叶就读语境）」为编者概括名/书目读法候选；正式名称、地址和沿革未给，不补。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/persons/per-0432.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1873": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「传道议会出版机构（博多尼学徒语境）」为编者概括名/书目读法候选；正式机构名称与宗教组织、出版社关系未明确，不擅补拉丁文名称。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0435.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1874": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「帕尔玛公爵皇家出版社（来源名称）」为编者概括名/书目读法候选；私人印刷厂与皇家出版社措辞并存，机构正式名称、法律地位及退休时间未核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0435.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1892": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「利西岑兄弟茶壶工厂（描述名）」为编者概括名/书目读法候选；年份和正式机构名未核，不与图8.19泛京厂合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/terms/trm-0344.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1894": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「泛京工厂（Vankin，来源拼写）」为编者概括名/书目读法候选；译名和英文拼写待核，不据图注推定厂主姓名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/terms/trm-0344.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1916": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「惠特尼轧棉机工厂（未具正式名）」为编者概括名/书目读法候选；机构正式名称、成立时间及合作人未给，不补；与其其他制造业务不自动合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-0442.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1938": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「麦克尔米克芝加哥工厂（1847年线索）」为编者概括名/书目读法候选；正式企业名和销量统计范围未核，不直接映射到后来的公司法人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0445.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1947": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「皮尔博物馆（本段微型机车订单语境）」为编者概括名/书目读法候选；正式机构名、地点与实际经营者未定，不补。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0045.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1949": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「波士顿机车制造厂」为编者概括名/书目读法候选；缺英文正式名，不能仅凭城市定位匹配具体法人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0045.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-1960": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「American Institute of the City of New York（来源译美国纽约城市学院）」为编者概括名/书目读法候选；中文学院可能误导，不能匹配为现今纽约城市学院；成立年与机构性质待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0087.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2055": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「明顿制造商（Minton）」为编者概括名/书目读法候选；先按制造机构保留，不能仅凭姓氏指定某个个人。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/persons/per-0482.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2086": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「实用艺术部与科学艺术部」为编者概括名/书目读法候选；部门沿革待核；不能与拟议学院混同。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/places/plc-0094.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2148": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「皮尔斯肥皂（Pears）」为编者概括名/书目读法候选；品牌与公司法律实体的对应待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0096.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2339": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「英国建筑师协会（Institute of British Architects）」为编者概括名/书目读法候选；原文中文伦敦建筑师协会与英文不完全对应，正式身份待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0061.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2363": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「肯顿公司（Kenton／Kendon & Company）」为编者概括名/书目读法候选；拼写、倒闭与转让表述差异保留。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/persons/per-0568.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2443": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「皇家艺术学院（Royal College of Art，伦敦）」为编者概括名/书目读法候选；与2147 Royal Academy分开；新成立和领导职衔等原文待核，历史沿革与2047可能有关。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0118.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2642": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「德国应用艺术协会（Deutsche Kunstgewerbeverein，来源形式）」为编者概括名/书目读法候选；正式德文名及总会结构待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0129.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2665": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「基尔造船厂（Kiel shipyard，本章所称）」为编者概括名/书目读法候选；具体企业正式名称未给，不补。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0132.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2729": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「舒斯塔拉／Nesseldorfer／Tatra企业沿革线索」为编者概括名/书目读法候选；法律实体沿革待核，暂不将后期全部车型归早期企业。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/terms/trm-0416.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2734": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「阿德勒公司（Adler）」为编者概括名/书目读法候选；与Tropfenwagen的具体关系未确认。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/terms/trm-0416.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2737": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Pietarsa工厂（来源拼写）」为编者概括名/书目读法候选；正式厂名及拼写待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0147.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2742": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「米兰艺术与手工艺促进协会」为编者概括名/书目读法候选；1851成立说与前述1830展览关系待核，不自动认定同一机构活动。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0150.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2746": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「罗马工业博物馆（1874语境）」为编者概括名/书目读法候选；正式馆名和成立时间待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0150.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2751": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Porro光学工场／Officina Salmoiraghi」为编者概括名/书目读法候选；原名拉·奥菲那·菲乐特柯尼卡及Ofcina拼写待核，法律沿革不确定。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 7 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0150.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2803": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「美国贝尔电话公司（本章所称）」为编者概括名/书目读法候选；未给完整法人名，不自动等同后来的所有Bell企业。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 4 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0167.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3018": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「维也纳家庭艺术（Wiener Kunst im Hause，1902）」为编者概括名/书目读法候选；1902组织与1903维也纳工作室的影响方向存在时间疑点。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/terms/trm-0444.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3025": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「雅各布与约瑟夫·科恩公司（Jacob & Josef Kohn）」为编者概括名/书目读法候选；与Thonet企业分离；前章提及作潜在复用线索。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/architectures/ach-0052.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3042": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「若尔奈陶瓷厂（Zsolnay）」为编者概括名/书目读法候选；创办者Niklós/Miklós、1853及亲属关系疑有混淆，暂不确证。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/terms/trm-0448.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3260": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「J. A. Fay & Co.」为编者概括名/书目读法候选；后文J.J. Fay缩写不一致，待核同一经营体。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0193.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3280": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「费城女子设计学校（来源艺术与设计学院）」为编者概括名/书目读法候选；1844建校年待核；与伦敦女子学校区分。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0197.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3359": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「贝尔电话公司（Bell Telephone Company，1877）」为编者概括名/书目读法候选；对照cand-wdhi-2803美国贝尔电话公司；不同阶段经营体及后继企业不自动合并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/terms/trm-0471.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3362": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「爱迪生电灯公司（Edison Electric Light Company语境）」为编者概括名/书目读法候选；实际公司名称与沿革待核，不与1892通用电气直接等同。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-0874.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3370": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「西屋电气公司（Westinghouse）」为编者概括名/书目读法候选；1884成立年份未核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0212.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3474": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「N. W. Ayer & Son广告公司」为编者概括名/书目读法候选；Francis Wayland Ayer 1848生却1869与其儿子创办的亲属叙述待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/works/wrk-0928.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3488": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「弗兰克·霍姆斯插图学校」为编者概括名/书目读法候选；学校英文全名及创办者未充分给出，不补造。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3662": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「沃尔斯利剪毛机公司」为编者概括名/书目读法候选；1887创业、1889迁公司、1893生产转移应分别核实。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3720": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Troedel & Co.／Troedel and Cooper」为编者概括名/书目读法候选；更名与新建企业关系待核，保留阶段。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/persons/per-0929.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3835": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Fabrica Progresso a Vapor（里约家具生产商）」为编者概括名/书目读法候选；名称断词与经营沿革待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/terms/trm-0506.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3836": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「Moreiro Carvalho e Cia（来源拼写）」为编者概括名/书目读法候选；不据近似拼写改公司名。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/terms/trm-0506.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3893": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「神户美术学校（来源1876名称）」为编者概括名/书目读法候选；疑为工部美术学校译名混淆，暂不按神户定位，待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/events/evt-0042.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3894": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「帝国工程学院（日本，来源称）」为编者概括名/书目读法候选；官方名称及与工部美术学校隶属关系待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/events/evt-0042.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3899": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「金沢工业学校（1887线索）」为编者概括名/书目读法候选；正式名称待核，不按现代学校沿革补全。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3900": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「香川县工艺学校（1898线索）」为编者概括名/书目读法候选；教学使用机器不等于企业普遍采用。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 全库重查重零命中，未发现可关联的既有卡。"
+  },
+  "cand-wdhi-3923": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「上海机械织造局（1890开工线索）」为编者概括名/书目读法候选；与后文上海棉纺厂是否同体待核，建设与开工分开。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/works/wrk-0627.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3932": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「招商局轮船股份有限公司（来源称）」为编者概括名/书目读法候选；不能把后期股份公司法律形态无条件前移。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/institutions/ins-0267.yaml），后续可回源核译名再判。"
+  }
+}

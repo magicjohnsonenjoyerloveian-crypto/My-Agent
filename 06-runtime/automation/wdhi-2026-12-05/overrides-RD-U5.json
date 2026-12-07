@@ -1,0 +1,54 @@
+{
+  "cand-wdhi-0813": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「摩揭陀／Maura（原文王朝称谓）」为编者概括名/书目读法候选；中文与拉丁名可能对应不同政治对象，暂不自动订正为孔雀王朝。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/persons/per-0168.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0840": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「纳巴塔／梅罗伊王国（Napata/Meroitic Kingdom）」为编者概括名/书目读法候选；两名称是阶段还是同一政权的范围未定，不强制拆并。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/terms/trm-0177.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0851": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「台克鲁尔（Takrur）」为编者概括名/书目读法候选；占领日期及政权对应待核。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/polities/pol-0024.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0853": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「加涅姆王国（Kanem）」为编者概括名/书目读法候选；公元前6世纪亚述瓦解后建国的叙述异常，不录为确定成立年代。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 5 项 applied 候选覆盖（如 04-knowledge/polities/pol-0024.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2904": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「刚果自由邦（Congo Free State）」为编者概括名/书目读法候选；私人统治与比利时殖民地的法律阶段不可混写，年份仅作来源线索。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 2 项 applied 候选覆盖（如 04-knowledge/events/evt-0027.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0818": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「沙那阿育王石柱遗迹（图5.07）」为编者概括名/书目读法候选；沙那地名、具体柱址及建筑边界未核，不补定位。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/persons/per-0168.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-0940": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「领主宫小教堂」为编者概括名/书目读法候选；具体教堂名称与建筑层级未定，不推定整座宫殿等于本对象。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 6 项 applied 候选覆盖（如 04-knowledge/persons/per-0188.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2354": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「达姆施塔特公爵府（Ducal Palace）」为编者概括名/书目读法候选；未指定具体宫殿名，不凭常识补全；不把所有建筑归行会。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/architectures/ach-0030.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4074": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「瓜廖尔大门（1886伦敦展陈）」为编者概括名/书目读法候选；原件、复制与混合设计关系待核，不声称古迹原门搬迁。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/events/evt-0050.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4133": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「米南加保公共住宅（来源类别）」为编者概括名/书目读法候选；公共或集体住宅译义未定，不把类别当单栋有地址建筑。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/architectures/ach-0068.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-2484": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「洛杉矶工艺美术运动展览（2004）」为编者概括名/书目读法候选；具体展名、展期与场馆全称未由正文完整给出。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 8 项 applied 候选覆盖（如 04-knowledge/persons/per-0608.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-3090": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「1893年第二届奥斯曼国家展览计划」为编者概括名/书目读法候选；计划未举办，不以event候选声称已举行。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 1 项 applied 候选覆盖（如 04-knowledge/persons/per-0768.yaml），后续可回源核译名再判。"
+  },
+  "cand-wdhi-4138": {
+    "decision": "deferred",
+    "note": "RD 复核(2026-12-06)：「蜡染工艺（爪哇语境）」为编者概括名/书目读法候选；213句末缺失，保留不完整，未补防染材料和完整工序。前章2957已提蜡染，本条补本章工艺语境。。按用户 2026-12-06 口径（只关联既有卡/判重复/疑点暂缓，不新建 KU、不改 3423 卡与 graph）判 deferred；旧 km.notes/UNC 保留。 同/近源行已有 3 项 applied 候选覆盖（如 04-knowledge/terms/trm-0526.yaml），后续可回源核译名再判。"
+  }
+}

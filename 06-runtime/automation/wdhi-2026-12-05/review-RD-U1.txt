@@ -1,0 +1,1128 @@
+=== RD-U1  100 项（cand-wdhi-0013 … cand-wdhi-4015） ===
+裁决口径：A 关联既有卡(applied_attach) / B 真重复(duplicate_skipped) / E 暂缓(deferred)
+禁止 applied_new；不新建 KU、不改 3423 卡与 graph。
+
+------------------------------------------------------------------------------
+[1] cand-wdhi-0013  publication  km=undetermined  是设计师还是美工
+  loc : 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md:L5-L6
+  sum : 序文以此题名转引王明旨对设计、产品形态及概念设计的论述。
+  UNC : 缺完整书目，仅保留转引身份。
+  CARD: 0
+  LOC [2]: cand-wdhi-0008 -> 04-knowledge/institutions/ins-0003.yaml (institution, label=中国工业设计协会, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0009 -> 04-knowledge/persons/per-0019.yaml (person, label=柳冠中, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0010 -> 04-knowledge/persons/per-0020.yaml (person, label=王明旨, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0014 -> 04-knowledge/institutions/ins-0004.yaml (institution, label=德国国立斯图加特造型艺术学院, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0015 -> 04-knowledge/institutions/ins-0005.yaml (institution, label=日本筑波大学艺术学院, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[2] cand-wdhi-0042  publication  km=undetermined  设计问题：历史·理论·批评
+  loc : 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md:L7-L12
+  sum : 序文称马格林编著，并转引其关于设计理论、历史、批评与研究学科的论述。
+  UNC : 11行《设计问题》简称与23行全题可能同书，先集中候选保留待核，不自动当作同名期刊。
+  CARD: 0
+  LOC [3]: cand-wdhi-0028 -> 04-knowledge/works/wrk-0007.yaml (publication, label=现代设计的先驱者——从威廉·莫里斯到格罗皮乌斯, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0031 -> 04-knowledge/works/wrk-0008.yaml (publication, label=现代设计史（大卫·瑞兹曼）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0032 -> 04-knowledge/works/wrk-0009.yaml (publication, label=世界现代设计史（王受之）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0033 -> 04-knowledge/works/wrk-0010.yaml (publication, label=世界设计史（王受之）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0034 -> 04-knowledge/works/wrk-0011.yaml (publication, label=世界现代平面设计史, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[3] cand-wdhi-0043  publication  km=undetermined  设计文化
+  loc : 02-sources/2026-margolin-world-design-history-i/主编序作者序/full.md:L7-L12
+  sum : 序文列为中国建筑工业出版社出版的设计理论译著。
+  UNC : 作者未载，同名识别待补。
+  CARD[3]: 04-knowledge/terms/trm-0068.yaml  label=设计文化
+  LOC [3]: cand-wdhi-0028 -> 04-knowledge/works/wrk-0007.yaml (publication, label=现代设计的先驱者——从威廉·莫里斯到格罗皮乌斯, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0031 -> 04-knowledge/works/wrk-0008.yaml (publication, label=现代设计史（大卫·瑞兹曼）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0032 -> 04-knowledge/works/wrk-0009.yaml (publication, label=世界现代设计史（王受之）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0033 -> 04-knowledge/works/wrk-0010.yaml (publication, label=世界设计史（王受之）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0034 -> 04-knowledge/works/wrk-0011.yaml (publication, label=世界现代平面设计史, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[4] cand-wdhi-0084  publication  km=potential_duplicate  设计论述
+  loc : 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L19-L20
+  sum : 原文称Design Discourse是马格林1989年编辑的《设计问题》文献合集。
+  UNC : 可能与前批《设计问题：历史·理论·批评》存在译本关系，未核完整书目，不直接另建正式卡。
+  CARD: 0
+  LOC [3]: cand-wdhi-0082 -> 04-knowledge/works/wrk-0021.yaml (publication, label=设计史学报, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0083 -> 04-knowledge/works/wrk-0022.yaml (publication, label=科技与文化, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-0085 -> 04-knowledge/institutions/ins-0017.yaml (institution, label=国际平面设计协会, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[5] cand-wdhi-0086  publication  km=undetermined  设计史参考书目（ICOGRADA）
+  loc : 02-sources/2026-margolin-world-design-history-i/个人附记/full.md:L19-L20
+  sum : 原文称作者为ICOGRADA编辑设计史参考书目，覆盖特定时期、地点和非英语文献。
+  UNC : 是否正式出版及准确题名尚不明确，类型只是待核候选。
+  CARD: 0
+  LOC [3]: cand-wdhi-0082 -> 04-knowledge/works/wrk-0021.yaml (publication, label=设计史学报, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0083 -> 04-knowledge/works/wrk-0022.yaml (publication, label=科技与文化, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-0085 -> 04-knowledge/institutions/ins-0017.yaml (institution, label=国际平面设计协会, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[6] cand-wdhi-0437  publication  km=undetermined  理想国
+  loc : 02-sources/full3/full3.md:L1-L12
+  sum : 原文作为柏拉图哲学著作引用；未给版本或原文篇章。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0435 -> 04-knowledge/terms/trm-0080.yaml (term, label=banausoi, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0436 -> 04-knowledge/persons/per-0094.yaml (person, label=柏拉图, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0438 -> 04-knowledge/persons/per-0095.yaml (person, label=波留克列特斯, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0439 -> 04-knowledge/works/wrk-0847.yaml (work, label=执矛人, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0440 -> 04-knowledge/architectures/ach-0005.yaml (architecture, label=帕特农神庙, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[7] cand-wdhi-0461  publication  km=undetermined  气体力学（希罗）
+  loc : 02-sources/full3/full3.md:L47-L50
+  sum : 原文列希罗Pneumatics，不与菲隆同题著作合并。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0457 -> 04-knowledge/persons/per-0104.yaml (person, label=拜占庭的菲隆, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0458 -> 04-knowledge/persons/per-0105.yaml (person, label=特西比乌斯, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0459 -> 04-knowledge/persons/per-0106.yaml (person, label=阿基米德, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0460 -> 04-knowledge/persons/per-0107.yaml (person, label=亚历山大的希罗, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0465 -> 04-knowledge/terms/trm-0085.yaml (term, label=汽转球, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[8] cand-wdhi-0462  publication  km=undetermined  折光仪（希罗）
+  loc : 02-sources/full3/full3.md:L47-L50
+  sum : 原文以Dioptra著录希罗论著。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0457 -> 04-knowledge/persons/per-0104.yaml (person, label=拜占庭的菲隆, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0458 -> 04-knowledge/persons/per-0105.yaml (person, label=特西比乌斯, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0459 -> 04-knowledge/persons/per-0106.yaml (person, label=阿基米德, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0460 -> 04-knowledge/persons/per-0107.yaml (person, label=亚历山大的希罗, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0465 -> 04-knowledge/terms/trm-0085.yaml (term, label=汽转球, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[9] cand-wdhi-0463  publication  km=undetermined  弹弩（希罗）
+  loc : 02-sources/full3/full3.md:L47-L50
+  sum : 原文以Belopoica著录希罗论著。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0457 -> 04-knowledge/persons/per-0104.yaml (person, label=拜占庭的菲隆, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0458 -> 04-knowledge/persons/per-0105.yaml (person, label=特西比乌斯, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0459 -> 04-knowledge/persons/per-0106.yaml (person, label=阿基米德, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0460 -> 04-knowledge/persons/per-0107.yaml (person, label=亚历山大的希罗, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0465 -> 04-knowledge/terms/trm-0085.yaml (term, label=汽转球, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[10] cand-wdhi-0464  publication  km=undetermined  力学（希罗）
+  loc : 02-sources/full3/full3.md:L47-L50
+  sum : 原文称Mechanics描述压榨装置。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0457 -> 04-knowledge/persons/per-0104.yaml (person, label=拜占庭的菲隆, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0458 -> 04-knowledge/persons/per-0105.yaml (person, label=特西比乌斯, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0459 -> 04-knowledge/persons/per-0106.yaml (person, label=阿基米德, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0460 -> 04-knowledge/persons/per-0107.yaml (person, label=亚历山大的希罗, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0465 -> 04-knowledge/terms/trm-0085.yaml (term, label=汽转球, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[11] cand-wdhi-0505  publication  km=undetermined  力学纲要（菲隆）
+  loc : 02-sources/full3/full3.md:L125-L138
+  sum : 原文称Mechanike Syntaxis将力学原理用于军民工程。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0499 -> 04-knowledge/terms/trm-0105.yaml (term, label=日耳曼铁器时代, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0500 -> 04-knowledge/places/plc-0038.yaml (place, label=拜占庭城／君士坦丁堡, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0502 -> 04-knowledge/persons/per-0110.yaml (person, label=康斯坦丁大帝, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0503 -> 04-knowledge/polities/pol-0003.yaml (polity, label=拜占庭帝国, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0504 -> 04-knowledge/polities/pol-0004.yaml (polity, label=萨珊王朝, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[12] cand-wdhi-0506  publication  km=undetermined  气体力学（菲隆）
+  loc : 02-sources/full3/full3.md:L125-L138
+  sum : 原文称Pneumatics记录水磨等装置，不与希罗同题书合并。
+  UNC : 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 古代文本的版本/载体未明，publication为书目读法候选，正式
+  CARD: 0
+  LOC [2]: cand-wdhi-0499 -> 04-knowledge/terms/trm-0105.yaml (term, label=日耳曼铁器时代, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0500 -> 04-knowledge/places/plc-0038.yaml (place, label=拜占庭城／君士坦丁堡, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0502 -> 04-knowledge/persons/per-0110.yaml (person, label=康斯坦丁大帝, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0503 -> 04-knowledge/polities/pol-0003.yaml (polity, label=拜占庭帝国, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0504 -> 04-knowledge/polities/pol-0004.yaml (polity, label=萨珊王朝, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[13] cand-wdhi-0567  publication  km=undetermined  战争防御工事
+  loc : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L29-L34
+  sum : 原文以Bellifortis称凯泽军事技术论著，涉及新旧装备及标准化。
+  UNC : 仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 古代著述的版本载体未辨，publication为书目读法候选，正式类
+  CARD: 0
+  LOC [2]: cand-wdhi-0566 -> 04-knowledge/persons/per-0122.yaml (person, label=康拉德·凯泽, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0569 -> 04-knowledge/persons/per-0123.yaml (person, label=阿拉贡的凯萨琳, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0570 -> 04-knowledge/persons/per-0124.yaml (person, label=亨利八世, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0571 -> 04-knowledge/terms/trm-0114.yaml (term, label=长柄大镰刀, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[14] cand-wdhi-0585  publication  km=undetermined  论艺术和自然界的秘密以及论魔法荒诞的信
+  loc : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L73-L82
+  sum : 原文称培根1250年发表该论著，涉及未来机器与自然知识。
+  UNC : 仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 古代著述的版本载体未辨，publication为书目读法候选，正式类
+  CARD: 0
+  LOC [2]: cand-wdhi-0581 -> 04-knowledge/persons/per-0127.yaml (person, label=Jean Gimpel（原译吉姆·佩尔）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0582 -> 04-knowledge/events/evt-0007.yaml (event, label=1388年英国反污染立法, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0583 -> 04-knowledge/persons/per-0128.yaml (person, label=维拉尔·德·奥内库尔, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0584 -> 04-knowledge/persons/per-0129.yaml (person, label=罗吉尔·培根, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0586 -> 04-knowledge/persons/per-0130.yaml (person, label=罗伯特·格罗斯泰斯特, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[15] cand-wdhi-0622  publication  km=undetermined  古腾堡圣经
+  loc : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L111-L116
+  sum : 原文以其说明早期印刷对手稿传统的延续。
+  UNC : 版本和具体印本未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-0619 -> 04-knowledge/persons/per-0134.yaml (person, label=贝里公爵（Duc du Berry）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0620 -> 04-knowledge/families/fam-0001.yaml (family, label=林堡三兄弟（Limbourg brothers）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0621 -> 04-knowledge/works/wrk-1036.yaml (archive, label=贝里公爵的豪华祈祷书（Les Très Riches Heures）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0623 -> 04-knowledge/institutions/ins-0027.yaml (institution, label=凯尔姆斯科特印刷所（Kelmscott Press）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[16] cand-wdhi-0631  publication  km=undetermined  古兰经（Koran）
+  loc : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L131-L140
+  sum : 原文讨论其书写、传播和书法传统。
+  UNC : 经典文本与各个手抄本、印本须分开；610年不作为完整版本出版年。
+  CARD: 0
+  LOC [2]: cand-wdhi-0630 -> 04-knowledge/persons/per-0136.yaml (person, label=穆罕默德（Muhammad）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0634 -> 04-knowledge/persons/per-0137.yaml (person, label=阿卜杜勒·马利克（Abd-al-Malik）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[17] cand-wdhi-0666  publication  km=undetermined  精巧装置之书（Book of Ingenious Devices）
+  loc : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L168-L178
+  sum : 原文称三兄弟在850年完成相关机械著作。
+  UNC : 古代文本版本及抄本身份未定，不把委托人与出版机构等同。
+  CARD: 0
+  LOC [2]: cand-wdhi-0662 -> 04-knowledge/families/fam-0002.yaml (family, label=巴努·穆萨三兄弟（Banu Musa）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0663 -> 04-knowledge/persons/per-0142.yaml (person, label=Jafar Muhammad ibn Musa ibn Shakir, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0664 -> 04-knowledge/persons/per-0144.yaml (person, label=Ahmad ibn Musa ibn Shakir, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0665 -> 04-knowledge/persons/per-0145.yaml (person, label=al-Hasan ibn Musa ibn Shakir, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0667 -> 04-knowledge/persons/per-0146.yaml (person, label=唐纳德·劳特利奇·希尔（Donald Routledge Hill）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[18] cand-wdhi-0672  publication  km=undetermined  精巧机械装置知识之书（Book of Knowledge of Ingenious Mechanical Devices）
+  loc : 02-sources/2026-margolin-world-design-history-i/第4章 中世纪欧洲和伊斯兰世界/full4.md:L179-L194
+  sum : 原文讨论机械图文说明与六类装置。
+  UNC : 1198始写、历时28年、1206完成互不相容，版本年代不写定。
+  CARD: 0
+  LOC [2]: cand-wdhi-0671 -> 04-knowledge/persons/per-0147.yaml (person, label=al-Jazari（原译艾尔·加扎利）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0673 -> 04-knowledge/polities/pol-0007.yaml (polity, label=阿尔图格王朝（Artuqid）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[19] cand-wdhi-0729  publication  km=undetermined  武经总要
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L61-L66
+  sum : 原文称1044年出版，内容包括多种军事装备及插图。
+  UNC : 古代文本与具体刊本身份尚未确定。
+  CARD: 0
+  LOC [2]: cand-wdhi-0728 -> 04-knowledge/terms/trm-0152.yaml (term, label=火药, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0730 -> 04-knowledge/terms/trm-0153.yaml (term, label=活塞泵喷火器, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0731 -> 04-knowledge/terms/trm-0154.yaml (term, label=火长矛, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0732 -> 04-knowledge/terms/trm-0155.yaml (term, label=火箭（古代火器）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0733 -> 04-knowledge/terms/trm-0156.yaml (term, label=火攻船, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[20] cand-wdhi-0748  publication  km=undetermined  梦溪笔谈
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L79-L88
+  sum : 原文称其中记载毕昇的活字印刷。
+  UNC : 出版与手稿措辞混用，版本及载体身份待核。
+  CARD: 0
+  LOC [2]: cand-wdhi-0743 -> 04-knowledge/persons/per-0153.yaml (person, label=张旭, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0744 -> 04-knowledge/persons/per-0154.yaml (person, label=怀素, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0745 -> 04-knowledge/terms/trm-0160.yaml (term, label=草书, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0747 -> 04-knowledge/persons/per-0155.yaml (person, label=沈括, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0749 -> 04-knowledge/persons/per-0156.yaml (person, label=毕昇, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[21] cand-wdhi-0792  publication  km=undetermined  源氏物语
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L104-L118
+  sum : 原文讨论手工副本、插图画卷与17世纪雕版流通。
+  UNC : 文学文本、具体画卷和刊本身份有混用，版本未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-0778 -> 04-knowledge/persons/per-0160.yaml (person, label=源赖朝（Minamoto Yoritomo）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0779 -> 04-knowledge/polities/pol-0013.yaml (polity, label=镰仓幕府, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0780 -> 04-knowledge/places/plc-0051.yaml (place, label=镰仓, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0781 -> 04-knowledge/persons/per-0161.yaml (person, label=尾形月耕, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0782 -> 04-knowledge/works/wrk-0853.yaml (work, label=宗近与神灵锻造小狐狸刀（图5.06版画）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[22] cand-wdhi-0793  publication  km=undetermined  枕草子
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L104-L118
+  sum : 原文与源氏物语并列说明女性文学与复制方式。
+  UNC : 不可据并列断言所有早期副本均为插图画卷；版本未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-0778 -> 04-knowledge/persons/per-0160.yaml (person, label=源赖朝（Minamoto Yoritomo）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0779 -> 04-knowledge/polities/pol-0013.yaml (polity, label=镰仓幕府, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0780 -> 04-knowledge/places/plc-0051.yaml (place, label=镰仓, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0781 -> 04-knowledge/persons/per-0161.yaml (person, label=尾形月耕, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0782 -> 04-knowledge/works/wrk-0853.yaml (work, label=宗近与神灵锻造小狐狸刀（图5.06版画）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[23] cand-wdhi-0906  publication  km=undetermined  History of Letterform Design in India
+  loc : 02-sources/2026-margolin-world-design-history-i/第5章亚洲、非洲和美洲/full5.md:L208-L266
+  sum : 266行提供网页题名与访问日期。
+  UNC : 作者、正式发表时间和版本未知，暂存书目候选。
+  CARD: 0
+  LOC [3]: cand-wdhi-0884 -> 04-knowledge/works/wrk-0068.yaml (publication, label=Technology in Medieval India c. 650—1750, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0886 -> 04-knowledge/works/wrk-0069.yaml (publication, label=Urban Crafts and Craftsmen in Medieval India: Thirteenth-Eighteenth Centuries, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0888 -> 04-knowledge/works/wrk-0070.yaml (publication, label=The Royal Arts of Africa: The Majesty of Form, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0891 -> 04-knowledge/works/wrk-0071.yaml (publication, label=The Visual Arts of Africa: Gender, Power, and Life Cycle Rituals, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0893 -> 04-knowledge/works/wrk-0072.yaml (publication, label=The Art of Mesoamerica from Olmec to Aztec, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[24] cand-wdhi-0917  publication  km=undetermined  伟大的复兴（The Great Instauration）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L19-L28
+  sum : 原文称1620年培根著作，并引机械艺术与科学实践比较。
+  UNC : 称短篇文章的体裁表述及具体版本未定。
+  CARD: 0
+  LOC [3]: cand-wdhi-0920 -> 04-knowledge/works/wrk-0079.yaml (publication, label=阿戈斯蒂诺·拉梅利上校的多样人工机械, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-0922 -> 04-knowledge/works/wrk-0080.yaml (publication, label=机械博览（Theater of Machines）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-0916 -> 04-knowledge/persons/per-0179.yaml (person, label=弗朗西斯·培根（Francis Bacon）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0918 -> 04-knowledge/persons/per-0180.yaml (person, label=伽利略·伽利莱（Galileo Galilei）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0919 -> 04-knowledge/persons/per-0181.yaml (person, label=阿戈斯蒂诺·拉梅利（Agostino Ramelli）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[25] cand-wdhi-0950  publication  km=undetermined  十日谈（Decameron）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L75-L84
+  sum : 原文作为卡索奈长箱装饰的故事来源提及。
+  UNC : 未给具体版本，不能当作本章所见图像的确定文本版本。
+  CARD: 0
+  LOC [2]: cand-wdhi-0948 -> 04-knowledge/terms/trm-0195.yaml (term, label=卡索奈长箱（cassone）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0949 -> 04-knowledge/persons/per-0194.yaml (person, label=薄伽丘（Boccaccio）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0951 -> 04-knowledge/places/plc-0063.yaml (place, label=慕拉诺（Murano）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0952 -> 04-knowledge/institutions/ins-0066.yaml (institution, label=威尼斯军械厂（Arsenal）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-0953 -> 04-knowledge/persons/per-0195.yaml (person, label=亨利·福特（Henry Ford）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[26] cand-wdhi-1001  publication  km=undetermined  家具和物品的铜质与镶嵌细工新设计
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L131-L136
+  sum : 原文列Nouveaux Deisseins de Meubles et Ouvrages de Bronze et de Marqueterie图录。
+  UNC : 原题拼写、刊本及出版时间未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-0999 -> 04-knowledge/persons/per-0211.yaml (person, label=安德烈·查尔斯·布勒（André-Charles Boulle）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1000 -> 04-knowledge/terms/trm-0201.yaml (term, label=布勒风格（boulle／buhl）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[27] cand-wdhi-1043  publication  km=undetermined  拉丁诗集（Latin Psalter）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L183-L192
+  sum : 原文列福斯特和舍弗的印刷著作。
+  UNC : Psalter译名、版次及刊年待核，不补为确定版本。
+  CARD: 0
+  LOC [2]: cand-wdhi-1040 -> 04-knowledge/persons/per-0220.yaml (person, label=约翰·福斯特（Johann Fust）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1045 -> 04-knowledge/persons/per-0221.yaml (person, label=西塞罗（Cicero）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[28] cand-wdhi-1044  publication  km=undetermined  Rationale Divinorum Officiorum（原译日课室仪式）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L183-L192
+  sum : 原文列小字体节省空间的印本。
+  UNC : 题名翻译、作者和具体版本未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-1040 -> 04-knowledge/persons/per-0220.yaml (person, label=约翰·福斯特（Johann Fust）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1045 -> 04-knowledge/persons/per-0221.yaml (person, label=西塞罗（Cicero）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[29] cand-wdhi-1046  publication  km=undetermined  论责任（De Officiis）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L183-L192
+  sum : 原文列福斯特与舍弗的古典著作印本。
+  UNC : 经典文本与此印本版本需区分；第一次经典印刷的断言未核。
+  CARD: 0
+  LOC [2]: cand-wdhi-1040 -> 04-knowledge/persons/per-0220.yaml (person, label=约翰·福斯特（Johann Fust）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1045 -> 04-knowledge/persons/per-0221.yaml (person, label=西塞罗（Cicero）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[30] cand-wdhi-1080  publication  km=undetermined  度量的艺术，圆规和尺子
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L275-L288
+  sum : 原文列丢勒著作及罗马字母、Textura构字。
+  UNC : 所列1515年及原文题名拼写待核，不自行改为其他年代。
+  CARD: 0
+  LOC [2]: cand-wdhi-1078 -> 04-knowledge/persons/per-0230.yaml (person, label=小汉斯·霍尔拜因（Hans Holbein the Younger）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1079 -> 04-knowledge/works/wrk-0857.yaml (work, label=纽伦堡市盾形纹章（丢勒，图6.06）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1081 -> 04-knowledge/persons/per-0231.yaml (person, label=约翰·弗罗本（Johann Froben）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1082 -> 04-knowledge/persons/per-0232.yaml (person, label=伊拉兹马斯（Erasmus）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1083 -> 04-knowledge/persons/per-0233.yaml (person, label=约翰·欧普瑞纳斯（Johann Oporinus）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[31] cand-wdhi-1086  publication  km=undetermined  旧约全书（霍尔拜因插图语境）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L275-L288
+  sum : 原文提及其中作品。
+  UNC : 题名可能泛指插图集或圣经文本，具体出版物未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-1078 -> 04-knowledge/persons/per-0230.yaml (person, label=小汉斯·霍尔拜因（Hans Holbein the Younger）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1079 -> 04-knowledge/works/wrk-0857.yaml (work, label=纽伦堡市盾形纹章（丢勒，图6.06）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1081 -> 04-knowledge/persons/per-0231.yaml (person, label=约翰·弗罗本（Johann Froben）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1082 -> 04-knowledge/persons/per-0232.yaml (person, label=伊拉兹马斯（Erasmus）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1083 -> 04-knowledge/persons/per-0233.yaml (person, label=约翰·欧普瑞纳斯（Johann Oporinus）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[32] cand-wdhi-1087  publication  km=undetermined  古兰经（欧普瑞纳斯拉丁版本线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L275-L288
+  sum : 285行以早期威尼斯阿拉伯版与后来的拉丁版相联系。
+  UNC : 与0631经典文本候选相关但版本不同；作者、刊年和归属未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-1078 -> 04-knowledge/persons/per-0230.yaml (person, label=小汉斯·霍尔拜因（Hans Holbein the Younger）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1079 -> 04-knowledge/works/wrk-0857.yaml (work, label=纽伦堡市盾形纹章（丢勒，图6.06）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1081 -> 04-knowledge/persons/per-0231.yaml (person, label=约翰·弗罗本（Johann Froben）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1082 -> 04-knowledge/persons/per-0232.yaml (person, label=伊拉兹马斯（Erasmus）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1083 -> 04-knowledge/persons/per-0233.yaml (person, label=约翰·欧普瑞纳斯（Johann Oporinus）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[33] cand-wdhi-1126  publication  km=undetermined  天文法（原文Calendrium）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L335-L340
+  sum : 原文称拉特多特1476年设计并加入标题页。
+  UNC : 题名译写及首次标题页优先权未核。
+  CARD: 0
+  LOC [3]: cand-wdhi-1129 -> 04-knowledge/works/wrk-0091.yaml (publication, label=拉特多特字体样表（1486）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1125 -> 04-knowledge/persons/per-0249.yaml (person, label=约翰内斯·雷格蒙塔努斯（原文Johanne Regionmontanus）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1127 -> 04-knowledge/persons/per-0250.yaml (person, label=欧几里得, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[34] cand-wdhi-1196  publication  km=undetermined  摩西五经（Torah）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L449-L456
+  sum : 原文讨论经文与评论的不同字体。
+  UNC : 经典文本非某一确定印本，版本未定。
+  CARD: 0
+  LOC [2]: cand-wdhi-1194 -> 04-knowledge/persons/per-0274.yaml (person, label=亚伯拉罕·嘉顿（Abraham Garton）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1195 -> 04-knowledge/persons/per-0275.yaml (person, label=拉什（Rashi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1198 -> 04-knowledge/persons/per-0276.yaml (person, label=米书兰·库西（Meshullam Cusi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1199 -> 04-knowledge/persons/per-0277.yaml (person, label=约瑟夫·冈森豪斯（Joseph Gunzenhauser）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1200 -> 04-knowledge/persons/per-0278.yaml (person, label=阿兹利尔（Azriel，冈森豪斯之子）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[35] cand-wdhi-1197  publication  km=undetermined  拉什摩西五经评论（1475年印本线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L449-L456
+  sum : 原文称嘉顿印刷并标日期。
+  UNC : 具体题名和版次未知，区别于被评论的经典。
+  CARD: 0
+  LOC [2]: cand-wdhi-1194 -> 04-knowledge/persons/per-0274.yaml (person, label=亚伯拉罕·嘉顿（Abraham Garton）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1195 -> 04-knowledge/persons/per-0275.yaml (person, label=拉什（Rashi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1198 -> 04-knowledge/persons/per-0276.yaml (person, label=米书兰·库西（Meshullam Cusi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1199 -> 04-knowledge/persons/per-0277.yaml (person, label=约瑟夫·冈森豪斯（Joseph Gunzenhauser）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1200 -> 04-knowledge/persons/per-0278.yaml (person, label=阿兹利尔（Azriel，冈森豪斯之子）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[36] cand-wdhi-1205  publication  km=undetermined  犹太法典（Talmud，鲍姆博格九卷版线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L449-L456
+  sum : 原文述希伯来语及阿拉姆语九卷出版。
+  UNC : 经典与具体版次区分，卷数和版本未核。
+  CARD: 0
+  LOC [2]: cand-wdhi-1194 -> 04-knowledge/persons/per-0274.yaml (person, label=亚伯拉罕·嘉顿（Abraham Garton）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1195 -> 04-knowledge/persons/per-0275.yaml (person, label=拉什（Rashi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1198 -> 04-knowledge/persons/per-0276.yaml (person, label=米书兰·库西（Meshullam Cusi）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1199 -> 04-knowledge/persons/per-0277.yaml (person, label=约瑟夫·冈森豪斯（Joseph Gunzenhauser）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1200 -> 04-knowledge/persons/per-0278.yaml (person, label=阿兹利尔（Azriel，冈森豪斯之子）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[37] cand-wdhi-1211  publication  km=undetermined  通告报道或新闻报（Avisa Relation oder Zeitung）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L457-L470
+  sum : 原文述沃尔芬比特尔发行，可能1604年。
+  UNC : 最古老及可能日期待核，不选择确定首刊年。
+  CARD: 0
+  LOC [3]: cand-wdhi-1213 -> 04-knowledge/works/wrk-0099.yaml (publication, label=新闻周报（The Weekly News）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1214 -> 04-knowledge/works/wrk-0100.yaml (publication, label=伦敦宪报（London Gazette）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1207 -> 04-knowledge/persons/per-0280.yaml (person, label=约翰·菲尔（John Fell）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1208 -> 04-knowledge/persons/per-0281.yaml (person, label=德克·沃斯肯斯（Dirk Voskens）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1209 -> 04-knowledge/terms/trm-0222.yaml (term, label=菲尔字体（Fell types）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[38] cand-wdhi-1294  publication  km=undetermined  用药标准（Canon of Medicine，梅蒂奇印本线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L553-L564
+  sum : 原文讨论三种字号及历史医学参考地位。
+  UNC : 中文题名与经典、具体印本版本待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-1288 -> 04-knowledge/works/wrk-0103.yaml (publication, label=Kitab salat al-sawai（1514年祈祷书）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1289 -> 04-knowledge/persons/per-0301.yaml (person, label=格雷戈里奥·德·格里高利（Gregorio de Gregori）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1290 -> 04-knowledge/persons/per-0302.yaml (person, label=尤利乌斯二世, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1291 -> 04-knowledge/institutions/ins-0033.yaml (institution, label=梅蒂奇出版社（罗马阿拉伯印刷）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1292 -> 04-knowledge/persons/per-0303.yaml (person, label=吉奥梵·巴蒂斯塔·雷蒙迪（Giovan Battista Raimondi）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[39] cand-wdhi-1296  publication  km=undetermined  阿拉伯语字母表（Alphabetum Arabicum）
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L553-L564
+  sum : 正文555列1592，图注561列1591。
+  UNC : 保留日期冲突；此前图像核对见1592，不改原文且不宣称已完成版本鉴定。
+  CARD: 0
+  LOC [3]: cand-wdhi-1288 -> 04-knowledge/works/wrk-0103.yaml (publication, label=Kitab salat al-sawai（1514年祈祷书）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1289 -> 04-knowledge/persons/per-0301.yaml (person, label=格雷戈里奥·德·格里高利（Gregorio de Gregori）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1290 -> 04-knowledge/persons/per-0302.yaml (person, label=尤利乌斯二世, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1291 -> 04-knowledge/institutions/ins-0033.yaml (institution, label=梅蒂奇出版社（罗马阿拉伯印刷）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1292 -> 04-knowledge/persons/per-0303.yaml (person, label=吉奥梵·巴蒂斯塔·雷蒙迪（Giovan Battista Raimondi）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[40] cand-wdhi-1320  publication  km=undetermined  Cultural, Intellectual and Social Foundations, 1600—1750
+  loc : 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md:L565-L572
+  sum : 综述归克兰兹伯格，608行与Hall名下并列。
+  UNC : 作者归属未定，不能选择一方写定。
+  CARD: 0
+  LOC [3]: cand-wdhi-1302 -> 04-knowledge/works/wrk-0105.yaml (publication, label=Italian Art 1250—1550: The Relation of Renaissance Art to Life and Society, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1304 -> 04-knowledge/works/wrk-0106.yaml (publication, label=Art, Theory, and Culture in Sixteenth-Century Italy: From Techne to Metatechne, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1305 -> 04-knowledge/works/wrk-0107.yaml (publication, label=Leonardo da Vinci: Engineer and Architect, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1307 -> 04-knowledge/works/wrk-0108.yaml (publication, label=本韦努托·塞里尼自传（1932英译本线索）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1310 -> 04-knowledge/works/wrk-0109.yaml (publication, label=文字印刷简史（A Short History of the Printed Word）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[41] cand-wdhi-1376  publication  km=undetermined  Manual de Adultos（原译成人手艺指南）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L87-L92
+  sum : 原文称1540年出版，传教语境下的读物。
+  UNC : 中文手艺指南可能误译，未确定体裁，不补教程内容。
+  CARD: 0
+  LOC [3]: cand-wdhi-1379 -> 04-knowledge/works/wrk-0115.yaml (publication, label=西墨双语词典（Vocabulario en Lengua Castellana y Mexicano）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1375 -> 04-knowledge/institutions/ins-0076.yaml (institution, label=卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1377 -> 04-knowledge/persons/per-0322.yaml (person, label=安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1378 -> 04-knowledge/persons/per-0323.yaml (person, label=阿隆索·德·莫利纳（Alonso de Molina）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1380 -> 04-knowledge/persons/per-0324.yaml (person, label=佩德罗·欧恰特（Pedro Ocharte）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[42] cand-wdhi-1386  publication  km=undetermined  Tarifa General de Precios de Medicinas（原译药物的海关费率）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L93-L100
+  sum : 原文列1723哈布雷出版物。
+  UNC : 价格表与海关费率译名可能混淆，具体性质未定。
+  CARD: 0
+  LOC [3]: cand-wdhi-1387 -> 04-knowledge/works/wrk-0116.yaml (publication, label=哈瓦那公报（Gazeta de la Habana）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1388 -> 04-knowledge/works/wrk-0117.yaml (publication, label=哈瓦那期刊报（Papel Periodico de la Habana）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1389 -> 04-knowledge/works/wrk-0118.yaml (publication, label=每月公报（Gaceta Mensual）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1390 -> 04-knowledge/works/wrk-0119.yaml (publication, label=利马公报（Gazeta de Lima）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1391 -> 04-knowledge/works/wrk-0120.yaml (publication, label=圣达菲公报（Gazeta de Santa Fe）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[43] cand-wdhi-1430  publication  km=undetermined  阿尔冈昆语圣经（殖民地早期印本线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L179-L188
+  sum : 181行述传教用途与原住民语言。
+  UNC : 具体语言、译者及版次未给，不补已知书名。
+  CARD: 0
+  LOC [3]: cand-wdhi-1429 -> 04-knowledge/works/wrk-0122.yaml (publication, label=独立宣言（约翰·当列普印本线索）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1432 -> 04-knowledge/works/wrk-0123.yaml (publication, label=国内外公共事件报（原文Publik Occurrences Both Foreign and Domestik）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-1434 -> 04-knowledge/works/wrk-0124.yaml (publication, label=波士顿新闻通报（Boston News-Letter）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1428 -> 04-knowledge/terms/trm-0257.yaml (term, label=卡斯隆体, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1431 -> 04-knowledge/persons/per-0332.yaml (person, label=本杰明·哈里斯（Benjamin Harris）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[44] cand-wdhi-1473  publication  km=undetermined  葡萄牙文与泰米尔语字典（来源记1679年）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L295-L302
+  sum : 来源称字典混用葡萄牙文活字和泰米尔字母雕版。
+  UNC : 缺题名、编者、版次，1679年与出版地均待核，不臆补书名。
+  CARD: 0
+  LOC [2]: cand-wdhi-1469 -> 04-knowledge/places/plc-0078.yaml (place, label=苏拉特（Surat）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1470 -> 04-knowledge/terms/trm-0262.yaml (term, label=白棉布（calico）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1471 -> 04-knowledge/places/plc-0079.yaml (place, label=卡利卡特, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[45] cand-wdhi-1474  publication  km=undetermined  泰米尔语新约全书（本段版本未明）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L295-L302
+  sum : 来源提及一位未具名德国学者翻译的泰米尔语新约及其宗教印刷语境。
+  UNC : 译者、版本和年份未定；不与其他语言新约直接合并。
+  CARD: 0
+  LOC [2]: cand-wdhi-1469 -> 04-knowledge/places/plc-0078.yaml (place, label=苏拉特（Surat）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1470 -> 04-knowledge/terms/trm-0262.yaml (term, label=白棉布（calico）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1471 -> 04-knowledge/places/plc-0079.yaml (place, label=卡利卡特, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[46] cand-wdhi-1535  publication  km=undetermined  平家物语（耶稣会节选印本线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  sum : 来源称耶稣会印刷机构出版了《平家物语》的部分章节。
+  UNC : 原作与节选印本区分；第一份日本文学作品的说法不作为创作或出版优先权事实，版本未明。
+  CARD: 0
+  LOC [3]: cand-wdhi-1545 -> 04-knowledge/works/wrk-0128.yaml (publication, label=伊势物语（图7.19所示1608年印本）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1533 -> 04-knowledge/places/plc-0083.yaml (place, label=长崎（Nagasaki）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1537 -> 04-knowledge/persons/per-0350.yaml (person, label=诺昂·罗德格斯（João Rodrigues）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1540 -> 04-knowledge/persons/per-0351.yaml (person, label=后阳成天皇（Go-Yozei）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1541 -> 04-knowledge/terms/trm-0278.yaml (term, label=皇家版本（日本早期印刷语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[47] cand-wdhi-1536  publication  km=undetermined  汉日双语字典（日本耶稣会印本线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  sum : 来源提到耶稣会出版的汉日双语字典。
+  UNC : 未给题名、编者及年份，暂不与已知词典强制匹配。
+  CARD: 0
+  LOC [3]: cand-wdhi-1545 -> 04-knowledge/works/wrk-0128.yaml (publication, label=伊势物语（图7.19所示1608年印本）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1533 -> 04-knowledge/places/plc-0083.yaml (place, label=长崎（Nagasaki）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1537 -> 04-knowledge/persons/per-0350.yaml (person, label=诺昂·罗德格斯（João Rodrigues）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1540 -> 04-knowledge/persons/per-0351.yaml (person, label=后阳成天皇（Go-Yozei）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1541 -> 04-knowledge/terms/trm-0278.yaml (term, label=皇家版本（日本早期印刷语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[48] cand-wdhi-1538  publication  km=undetermined  罗德格斯日语词典（本段归属线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  sum : 来源将一部日语词典与罗德格斯联系起来。
+  UNC : 未给题名、版本、年份，作者归属待核，不擅补正式书名。
+  CARD: 0
+  LOC [3]: cand-wdhi-1545 -> 04-knowledge/works/wrk-0128.yaml (publication, label=伊势物语（图7.19所示1608年印本）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1533 -> 04-knowledge/places/plc-0083.yaml (place, label=长崎（Nagasaki）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1537 -> 04-knowledge/persons/per-0350.yaml (person, label=诺昂·罗德格斯（João Rodrigues）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1540 -> 04-knowledge/persons/per-0351.yaml (person, label=后阳成天皇（Go-Yozei）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1541 -> 04-knowledge/terms/trm-0278.yaml (term, label=皇家版本（日本早期印刷语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[49] cand-wdhi-1539  publication  km=undetermined  罗德格斯日语语法著作（未具名）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L367-L376
+  sum : 来源提到罗德格斯的日语语法著作及耶稣会出版背景。
+  UNC : 本段无具体题名和版本，不能与词典合并为一本书。
+  CARD: 0
+  LOC [3]: cand-wdhi-1545 -> 04-knowledge/works/wrk-0128.yaml (publication, label=伊势物语（图7.19所示1608年印本）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1533 -> 04-knowledge/places/plc-0083.yaml (place, label=长崎（Nagasaki）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1537 -> 04-knowledge/persons/per-0350.yaml (person, label=诺昂·罗德格斯（João Rodrigues）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1540 -> 04-knowledge/persons/per-0351.yaml (person, label=后阳成天皇（Go-Yozei）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1541 -> 04-knowledge/terms/trm-0278.yaml (term, label=皇家版本（日本早期印刷语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[50] cand-wdhi-1560  publication  km=undetermined  佛教先贤与庄园大师选讲（来源译名）
+  loc : 02-sources/2026-margolin-world-design-history-i/第7章文化的交汇/full7.md:L395-L402
+  sum : 来源将此书称为现存1377年金属活字印本，英文作Selected Teaching of Buddhist Sages and Soen Masters。
+  UNC : 庄园大师疑为译误；未核题名映射，不静默替换为另一通行书名，现存最早须限定金属活字语境。
+  CARD: 0
+  LOC [2]: cand-wdhi-1562 -> 04-knowledge/persons/per-0358.yaml (person, label=世宗大王（Sejong the Great）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1563 -> 04-knowledge/terms/trm-0281.yaml (term, label=朝鲜语字母（Hangul）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[51] cand-wdhi-1615  publication  km=undetermined  新耶路撒冷（The New Jerusalem，来源题名）
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L13-L22
+  sum : 来源将布莱克关于磨坊与国土的诗句归于此题名。
+  UNC : 具体诗篇与作品集归属未定，不能凭题名直接匹配版本。
+  CARD: 0
+  LOC [3]: cand-wdhi-1617 -> 04-knowledge/works/wrk-0141.yaml (publication, label=国富论（The Wealth of Nations）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1609 -> 04-knowledge/persons/per-0369.yaml (person, label=托马斯·纽克曼（Thomas Newcomen）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1610 -> 04-knowledge/persons/per-0370.yaml (person, label=马修·博尔顿（Mathew Boulton）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1611 -> 04-knowledge/persons/per-0371.yaml (person, label=詹姆斯·哈格里夫斯（James Hargreave）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1612 -> 04-knowledge/persons/per-0372.yaml (person, label=理查德·阿克莱特（Richard Arkwright）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[52] cand-wdhi-1742  publication  km=undetermined  科特罗1766年铸字产品目录
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L307-L314
+  sum : 314行称科特罗将大号字体列入1766年铸造产品目录出售。
+  UNC : 没有正式题名与具体版本，不擅补标题。
+  CARD: 0
+  LOC [2]: cand-wdhi-1736 -> 04-knowledge/persons/per-0401.yaml (person, label=威廉·荷加斯（William Hogarth）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1737 -> 04-knowledge/works/wrk-0867.yaml (work, label=浪子回头（A Rake's Progress，来源译名）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1738 -> 04-knowledge/terms/trm-0309.yaml (term, label=商店广告单, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1739 -> 04-knowledge/terms/trm-0310.yaml (term, label=展示字体, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1740 -> 04-knowledge/persons/per-0402.yaml (person, label=约瑟夫·杰克逊（Joseph Jackson）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[53] cand-wdhi-1746  publication  km=undetermined  索罗古德1821年字体样本书
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L315-L330
+  sum : 来源称此样本书向公众展示粗黑体。
+  UNC : 正式书名未给；首次面向公众说法需与1803归属区分，未确定初次使用日期。
+  CARD: 0
+  LOC [2]: cand-wdhi-1745 -> 04-knowledge/persons/per-0404.yaml (person, label=威廉·索罗古德（William Thorowgood）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1747 -> 04-knowledge/persons/per-0405.yaml (person, label=文森特·费金斯（Vincent Figgins）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1749 -> 04-knowledge/terms/trm-0312.yaml (term, label=埃及体（Egyptian）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1750 -> 04-knowledge/terms/trm-0313.yaml (term, label=爱奥尼亚字体（本段埃及体变形）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1752 -> 04-knowledge/persons/per-0406.yaml (person, label=拿破仑·波拿巴（Napoleon Bonaparte）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[54] cand-wdhi-1748  publication  km=undetermined  费金斯1815年字体样本书
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L315-L330
+  sum : 330行称埃及体首次出现于其1815年样本书。
+  UNC : 书名与版次未明，首次出现不等于该年独立发明。
+  CARD: 0
+  LOC [2]: cand-wdhi-1745 -> 04-knowledge/persons/per-0404.yaml (person, label=威廉·索罗古德（William Thorowgood）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1747 -> 04-knowledge/persons/per-0405.yaml (person, label=文森特·费金斯（Vincent Figgins）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1749 -> 04-knowledge/terms/trm-0312.yaml (term, label=埃及体（Egyptian）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1750 -> 04-knowledge/terms/trm-0313.yaml (term, label=爱奥尼亚字体（本段埃及体变形）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1752 -> 04-knowledge/persons/per-0406.yaml (person, label=拿破仑·波拿巴（Napoleon Bonaparte）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[55] cand-wdhi-1762  publication  km=undetermined  1816年卡斯隆字体样本书
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L379-L386
+  sum : 380行称无衬线字体以英式埃及体名义出现在此样本中。
+  UNC : 具体作者世次、题名与版本未定，区别1705的1734年样张。
+  CARD: 0
+  LOC [2]: cand-wdhi-1760 -> 04-knowledge/terms/trm-0314.yaml (term, label=无衬线字体, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1763 -> 04-knowledge/institutions/ins-0082.yaml (institution, label=波士顿字体和铅版铸造厂（来源名称）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1764 -> 04-knowledge/terms/trm-0315.yaml (term, label=空心字, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1765 -> 04-knowledge/terms/trm-0316.yaml (term, label=阴影字体, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1766 -> 04-knowledge/terms/trm-0317.yaml (term, label=透视立体字, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[56] cand-wdhi-1854  publication  km=undetermined  维吉尔作品印本（皮埃尔·迪多语境）
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L459-L468
+  sum : 467行列《牧歌》《农事诗集》《埃涅阿斯纪》并描述宽行距与留白。
+  UNC : 年份、是否合刊及版次不明，不能并入1707巴斯克维尔1757年版。
+  CARD: 0
+  LOC [2]: cand-wdhi-1846 -> 04-knowledge/families/fam-0007.yaml (family, label=迪多家族, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1847 -> 04-knowledge/persons/per-0429.yaml (person, label=弗朗西斯·迪多（François Didot）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1848 -> 04-knowledge/persons/per-0430.yaml (person, label=弗朗西斯·安布鲁瓦兹·迪多（François-Ambroise）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1850 -> 04-knowledge/persons/per-0431.yaml (person, label=费明·迪多（来源称费明）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1851 -> 04-knowledge/institutions/ins-0040.yaml (institution, label=迪多铸字厂, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[57] cand-wdhi-1900  publication  km=undetermined  斯拉夫文字圣经（布拉格1517—1519年印刷线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L513-L520
+  sum : 来源以该时间范围介绍在布拉格印制的圣经。
+  UNC : 具体语言、卷次、译者和版本未定，不能直接合并其他语言圣经或认定完整圣经首印。
+  CARD: 0
+  LOC [3]: cand-wdhi-1903 -> 04-knowledge/works/wrk-0160.yaml (publication, label=新闻（Vedomosti，彼得时期报纸）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1897 -> 04-knowledge/places/plc-0090.yaml (place, label=克拉科夫（Cracow）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1898 -> 04-knowledge/places/plc-0091.yaml (place, label=布拉格（Prague）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1899 -> 04-knowledge/places/plc-0092.yaml (place, label=莫斯科（Moscow）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1902 -> 04-knowledge/terms/trm-0346.yaml (term, label=国民字母表（彼得时期民用字形改革语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[58] cand-wdhi-1901  publication  km=undetermined  使徒行传（Acts and Epistles of the Apostles，莫斯科1564年版线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md:L513-L520
+  sum : 来源以此题名介绍莫斯科1564年的斯拉夫文印本。
+  UNC : 中文题名与英文涵盖范围不完全一致，不能直接等同单一新约篇章；版本与首印范围待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-1903 -> 04-knowledge/works/wrk-0160.yaml (publication, label=新闻（Vedomosti，彼得时期报纸）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-1897 -> 04-knowledge/places/plc-0090.yaml (place, label=克拉科夫（Cracow）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1898 -> 04-knowledge/places/plc-0091.yaml (place, label=布拉格（Prague）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1899 -> 04-knowledge/places/plc-0092.yaml (place, label=莫斯科（Moscow）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-1902 -> 04-knowledge/terms/trm-0346.yaml (term, label=国民字母表（彼得时期民用字形改革语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[59] cand-wdhi-2101  publication  km=undetermined  装饰设计的艺术（The Art of Decorative Design）
+  loc : 02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md:L107-L120
+  sum : 本章记德雷瑟1862年著作，书目列1977重版。
+  UNC : 正文The Art of Decoration与书目题名不同，暂按同书线索保留待核。
+  CARD: 0
+  LOC [2]: cand-wdhi-2100 -> 04-knowledge/institutions/ins-0092.yaml (institution, label=耶拿大学, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2102 -> 04-knowledge/terms/trm-0362.yaml (term, label=德雷瑟茶具（约1880）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[60] cand-wdhi-2233  publication  km=undetermined  威弗利小说（Waverley）
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L41-L50
+  sum : 本章用司各特作品解释莫里斯童年兴趣。
+  UNC : 不能认可原文将其概括成亚瑟王故事，暂不拆具体篇目。
+  CARD: 0
+  LOC [2]: cand-wdhi-2234 -> 04-knowledge/persons/per-0526.yaml (person, label=丁尼生（Tennyson）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2236 -> 04-knowledge/persons/per-0527.yaml (person, label=乔治·埃德蒙·斯特里特（G. E. Street）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2237 -> 04-knowledge/persons/per-0528.yaml (person, label=菲利普·韦伯（Philip Webb）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2239 -> 04-knowledge/architectures/ach-0027.yaml (architecture, label=红屋（Red House，贝克斯利希斯）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2240 -> 04-knowledge/institutions/ins-0098.yaml (institution, label=莫里斯商行（Morris, Marshall, Faulkner & Co.／Morris & Co.）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[61] cand-wdhi-2336  publication  km=undetermined  萨伏依（The Savoy）
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L161-L172
+  sum : 本章比亚兹莱期刊活动线索。
+  UNC : 172混排成法国小说的句法有疑，暂不接受小说分类。
+  CARD: 0
+  LOC [3]: cand-wdhi-2327 -> 04-knowledge/works/wrk-0250.yaml (publication, label=雷丁监狱之歌（The Ballad of Reading Gaol）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2329 -> 04-knowledge/works/wrk-0251.yaml (publication, label=亚瑟王之死（比亚兹莱插图版）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2330 -> 04-knowledge/works/wrk-0252.yaml (publication, label=莎乐美（Salome，1894插图版）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2333 -> 04-knowledge/works/wrk-0253.yaml (publication, label=夺发记（The Rape of the Lock，比亚兹莱插图版）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2335 -> 04-knowledge/works/wrk-0254.yaml (publication, label=黄书（The Yellow Book）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[62] cand-wdhi-2371  publication  km=undetermined  工艺与竞争性产业（Craftsmanship and Competitive Industry）
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L215-L218
+  sum : 本章阿什比1908年著作。
+  UNC : 216—218用in而298用and，暂作同书线索待核版本。
+  CARD: 0
+  LOC [3]: cand-wdhi-2372 -> 04-knowledge/works/wrk-0256.yaml (publication, label=我们应该停止教艺术吗（Should We Stop Teaching Art?，1911）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-2370 -> 04-knowledge/institutions/ins-0109.yaml (institution, label=埃塞克斯府印刷所（Essex House Press）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[63] cand-wdhi-2530  publication  km=undetermined  Lucy Faulkner and the ghastly grin
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L339-L423
+  sum : Ferry论文，副题Re-working the title page illustration to Gobelin Market，Journal of William Morris Studies，2008冬。
+  UNC : 417续419，Gobelin可能题名误识，未查原文不改定。
+  CARD: 0
+  LOC [3]: cand-wdhi-2466 -> 04-knowledge/works/wrk-0274.yaml (publication, label=拉斯金（Ruskin，Quentin Bell）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2470 -> 04-knowledge/works/wrk-0276.yaml (publication, label=奥布里·比亚兹莱（Calloway，1998）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2479 -> 04-knowledge/works/wrk-0280.yaml (publication, label=十九世纪设计：从普金到麦金托什, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2480 -> 04-knowledge/works/wrk-0281.yaml (publication, label=艺术、家具与艺术性温室, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2482 -> 04-knowledge/works/wrk-0282.yaml (publication, label=基督教社会主义复兴：1877—1914, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[64] cand-wdhi-2533  publication  km=undetermined  Anna Simons: Scribe, Lettering Artist, and Teacher
+  loc : 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md:L339-L423
+  sum : Winter著，雷丁大学硕士论文，2006。
+  UNC : 书目可检索学位论文按publication候选，是否未刊及馆藏形式待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-2466 -> 04-knowledge/works/wrk-0274.yaml (publication, label=拉斯金（Ruskin，Quentin Bell）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2470 -> 04-knowledge/works/wrk-0276.yaml (publication, label=奥布里·比亚兹莱（Calloway，1998）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2479 -> 04-knowledge/works/wrk-0280.yaml (publication, label=十九世纪设计：从普金到麦金托什, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2480 -> 04-knowledge/works/wrk-0281.yaml (publication, label=艺术、家具与艺术性温室, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2482 -> 04-knowledge/works/wrk-0282.yaml (publication, label=基督教社会主义复兴：1877—1914, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[65] cand-wdhi-2584  publication  km=undetermined  插图年代（L'Année Illustré）
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L53-L60
+  sum : 本章所列插图出版物。
+  UNC : 拼写及刊物形式待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-2577 -> 04-knowledge/works/wrk-0311.yaml (publication, label=如画杂志（Magasin Pittoresque）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2578 -> 04-knowledge/works/wrk-0312.yaml (publication, label=环球杂志（Le Magazin Universel）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2579 -> 04-knowledge/works/wrk-0313.yaml (publication, label=家庭博物馆（Musée des Familles）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2580 -> 04-knowledge/works/wrk-0314.yaml (publication, label=插图（L'Illustration）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2581 -> 04-knowledge/works/wrk-0315.yaml (publication, label=画报（Journal Illustré）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[66] cand-wdhi-2587  publication  km=undetermined  吉尔·布拉斯（Gil Blas，插图版）
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L53-L60
+  sum : 本章讨论吉古插图及普及版小说的生产。
+  UNC : 原文把Lazarillo de Tormes当作者疑误，作者身份未确认，不据此建人。
+  CARD: 0
+  LOC [3]: cand-wdhi-2577 -> 04-knowledge/works/wrk-0311.yaml (publication, label=如画杂志（Magasin Pittoresque）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2578 -> 04-knowledge/works/wrk-0312.yaml (publication, label=环球杂志（Le Magazin Universel）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2579 -> 04-knowledge/works/wrk-0313.yaml (publication, label=家庭博物馆（Musée des Familles）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2580 -> 04-knowledge/works/wrk-0314.yaml (publication, label=插图（L'Illustration）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2581 -> 04-knowledge/works/wrk-0315.yaml (publication, label=画报（Journal Illustré）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[67] cand-wdhi-2610  publication  km=undetermined  插图海报（Les Affiches Illustrées，来源题名损坏）
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L61-L71
+  sum : 本章Maindron于1886年出版的海报研究。
+  UNC : 原文Les Afches Illustrès有缺字，校正仅为检索线索待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-2609 -> 04-knowledge/works/wrk-0322.yaml (publication, label=美术报（Gazette des Beaux-Arts）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-2603 -> 04-knowledge/institutions/ins-0126.yaml (institution, label=柴克斯印刷公司（Imprimerie Chaix）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2604 -> 04-knowledge/persons/per-0654.yaml (person, label=乔治·默尼耶（Georges Meunier）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2605 -> 04-knowledge/persons/per-0655.yaml (person, label=亨利·布朗热／亨利·格雷（Henri Boulanger／Henri Gray）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2606 -> 04-knowledge/persons/per-0656.yaml (person, label=勒内·佩昂（René Péan）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[68] cand-wdhi-2765  publication  km=undetermined  阿布鲁佐画报（L'Illustrazione Arbuzzese）
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L223-L234
+  sum : 本章Cascella出版线索。
+  UNC : 原文称公司但题名形态疑刊物，暂按出版物候选待核；拼写保留。
+  CARD: 0
+  LOC [3]: cand-wdhi-2756 -> 04-knowledge/works/wrk-0328.yaml (publication, label=意大利画报（L'Illustrazione Italiana）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2760 -> 04-knowledge/works/wrk-0329.yaml (publication, label=论坛画报（La Tribuna Illustrata）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2761 -> 04-knowledge/works/wrk-0330.yaml (publication, label=论坛报（La Tribuna）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2767 -> 04-knowledge/works/wrk-0331.yaml (publication, label=星期日邮报（La Domenica del Corriere）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2768 -> 04-knowledge/works/wrk-0332.yaml (publication, label=晚邮报（Corriere della Sera）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[69] cand-wdhi-2766  publication  km=undetermined  南意大利画报（L'Illustrazione Meridionale）
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L223-L234
+  sum : 本章Cascella插图出版线索。
+  UNC : 出版物与出版公司身份待核，不凭名称确证法人。
+  CARD: 0
+  LOC [3]: cand-wdhi-2756 -> 04-knowledge/works/wrk-0328.yaml (publication, label=意大利画报（L'Illustrazione Italiana）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2760 -> 04-knowledge/works/wrk-0329.yaml (publication, label=论坛画报（La Tribuna Illustrata）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2761 -> 04-knowledge/works/wrk-0330.yaml (publication, label=论坛报（La Tribuna）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2767 -> 04-knowledge/works/wrk-0331.yaml (publication, label=星期日邮报（La Domenica del Corriere）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2768 -> 04-knowledge/works/wrk-0332.yaml (publication, label=晚邮报（Corriere della Sera）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[70] cand-wdhi-2822  publication  km=undetermined  1851年博览会多卷展品目录（赠雅典学院）
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L302-L317
+  sum : 本章英国政府赠送的学习资料，图片被用作木刻范本。
+  UNC : 与2173的1970复刻图录可能有关，具体版次未明。
+  CARD: 0
+  LOC [3]: cand-wdhi-2864 -> 04-knowledge/works/wrk-0350.yaml (publication, label=脆弱的创新：希腊设计史片段, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-2815 -> 04-knowledge/persons/per-0718.yaml (person, label=阿尔忒弥斯·雅古（Artemis Yagou）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2816 -> 04-knowledge/institutions/ins-0169.yaml (institution, label=雅典艺术学院（1837语境）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2817 -> 04-knowledge/persons/per-0719.yaml (person, label=安格尔（本章法国画家称谓）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-2819 -> 04-knowledge/events/evt-0025.yaml (event, label=1851年水晶宫博览会希腊展出, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[71] cand-wdhi-2857  publication  km=undetermined  意大利工业产品设计：1860—1980
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L349-L355
+  sum : Il Disegno del Prodotto Industriale: Italia, 1860—1980，Gregotti著，Electa，1982。
+  UNC : 综述1870—1918与书目不同，暂依完整书目作检索线索，不抹掉矛盾。
+  CARD: 0
+  LOC [3]: cand-wdhi-2841 -> 04-knowledge/works/wrk-0339.yaml (publication, label=工业社会的兴起：第二部分, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2846 -> 04-knowledge/works/wrk-0342.yaml (publication, label=西欧铁路与经济发展：1830—1914, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2848 -> 04-knowledge/works/wrk-0343.yaml (publication, label=施耐德公司与工程的诞生：1836—1949, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2850 -> 04-knowledge/works/wrk-0344.yaml (publication, label=克虏伯之家：武装纳粹的钢铁王朝, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2851 -> 04-knowledge/works/wrk-0345.yaml (publication, label=德国设计：1870—1918, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[72] cand-wdhi-2875  publication  km=undetermined  二十世纪希腊广告史
+  loc : 02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md:L349-L355
+  sum : A History of Twentieth Century Greek Advertising，书目署Maria A. Nicholas，Syracuse University广告设计硕士论文，2000。
+  UNC : 与综述Maria Tomas身份待消歧；学位论文出版或未刊属性待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-2841 -> 04-knowledge/works/wrk-0339.yaml (publication, label=工业社会的兴起：第二部分, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2846 -> 04-knowledge/works/wrk-0342.yaml (publication, label=西欧铁路与经济发展：1830—1914, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2848 -> 04-knowledge/works/wrk-0343.yaml (publication, label=施耐德公司与工程的诞生：1836—1949, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2850 -> 04-knowledge/works/wrk-0344.yaml (publication, label=克虏伯之家：武装纳粹的钢铁王朝, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-2851 -> 04-knowledge/works/wrk-0345.yaml (publication, label=德国设计：1870—1918, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[73] cand-wdhi-2942  publication  km=undetermined  印刷装饰（Ornements Typographiques，1894）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L177-L182
+  sum : 本章列举的格拉塞相关出版物。
+  UNC : 具体作者责任与版次待核。 / 178接180；首个以设计师命名字体仅或许；182吉玛德字形不能转铸与152衍生大都会体需区分原设计和再设计。
+  CARD: 0
+  LOC [3]: cand-wdhi-2941 -> 04-knowledge/works/wrk-0365.yaml (publication, label=植物及其装饰应用（La Plante et ses Applications Ornementales，1897）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-2940 -> 04-knowledge/terms/trm-0435.yaml (term, label=Grasset字体（1898）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3185 -> 04-knowledge/persons/per-0794.yaml (person, label=乔治·佩尼奥（Georges Peignot）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[74] cand-wdhi-3015  publication  km=undetermined  现代建筑（Moderne Architektur）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L352-L365
+  sum : 本章援引瓦格纳建筑理论，标1895年。
+  UNC : 版年待核，不擅自校改。 / 357起义占领描述不能自动当武装事件；363现代建筑1895出版年待核；时期、展览与组织成员关系分开。
+  CARD: 0
+  LOC [2]: cand-wdhi-3011 -> 04-knowledge/institutions/ins-0182.yaml (institution, label=维也纳分离派（Vienna Secession）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3012 -> 04-knowledge/persons/per-0757.yaml (person, label=古斯塔夫·克里姆特（Gustav Klimt）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3013 -> 04-knowledge/persons/per-0758.yaml (person, label=奥托·瓦格纳（Otto Wagner）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3014 -> 04-knowledge/architectures/ach-0051.yaml (architecture, label=维也纳分离派展览馆（1898）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3016 -> 04-knowledge/works/wrk-0916.yaml (work, label=苏格兰房间（1900维也纳展出）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[75] cand-wdhi-3037  publication  km=undetermined  装饰字体教学（Unterricht in ornamentaler Schrift，1905）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L404-L416
+  sum : 正文及书目列出的Larisch著作。
+  UNC : 正文手稿措辞与书目出版信息不一致，按待核出版物保留。 / 407创刊1897与624书名1898—1903冲突；图12.26为人物及诗页两裁片，德文未完整释读；彩图44未见；手稿与出版物类别待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-3036 -> 04-knowledge/works/wrk-0376.yaml (publication, label=艺术字体范例（Beispiele künstlerischer Schrift，1900第一卷）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[76] cand-wdhi-3110  publication  km=undetermined  Sources of Art Nouveau（Stephen Tschudi Madsen）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L535-L608
+  sum : 书目列1976年Da Capo版本，综述另述1956及1967。
+  UNC : 不强制三日期合一，需外核版本史。 / 542/544承Duncan，574接576，602接604；5621976与综述1967再版可能不同版本，不能擅改；被引文献未阅读。
+  CARD: 0
+  LOC [3]: cand-wdhi-3099 -> 04-knowledge/works/wrk-0386.yaml (publication, label=Art Nouveau and Art Deco Lighting（Duncan，1978）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3100 -> 04-knowledge/works/wrk-0387.yaml (publication, label=Art Nouveau Furniture（Duncan，1982）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3101 -> 04-knowledge/works/wrk-0388.yaml (publication, label=Art Nouveau（Duncan，1994）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3102 -> 04-knowledge/works/wrk-0389.yaml (publication, label=Symbolism（Robert Goldwater，1979）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3103 -> 04-knowledge/works/wrk-0390.yaml (publication, label=Art Nouveau 1890—1914（Greenhalgh编，2000）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[77] cand-wdhi-3136  publication  km=undetermined  Fin-de-Siècle Vienna: Politics and Culture（Carl E. Schorske）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  sum : 书目列Vintage、1961等信息。
+  UNC : 624行版年疑点保留，不据记忆改写。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；68
+  CARD: 0
+  LOC [3]: cand-wdhi-3128 -> 04-knowledge/works/wrk-0414.yaml (publication, label=Kolo Moser: Graphic Artist and Designer（Baroni、D'Auria，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3129 -> 04-knowledge/works/wrk-0415.yaml (publication, label=A Golden Age: Art and Society in Hungary 1896—1914（1990）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3130 -> 04-knowledge/works/wrk-0416.yaml (publication, label=Josef Hoffman（Giuliano Gresleri，1985）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3131 -> 04-knowledge/works/wrk-0417.yaml (publication, label=Viennese Design and the Wiener Werkstätte（Jane Kallir，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3132 -> 04-knowledge/works/wrk-0418.yaml (publication, label=Ornamental Posters of the Vienna Secession（1974）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[78] cand-wdhi-3148  publication  km=undetermined  From Industry to Art: Shaping a Design Market through Luxury and Fine Crafts（2013）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  sum : 书目列Barcelona 1914—1914及Gustavo Gili。
+  UNC : 重复时间范围明显可疑，保留待核；未见作者不猜补。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；68
+  CARD: 0
+  LOC [3]: cand-wdhi-3128 -> 04-knowledge/works/wrk-0414.yaml (publication, label=Kolo Moser: Graphic Artist and Designer（Baroni、D'Auria，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3129 -> 04-knowledge/works/wrk-0415.yaml (publication, label=A Golden Age: Art and Society in Hungary 1896—1914（1990）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3130 -> 04-knowledge/works/wrk-0416.yaml (publication, label=Josef Hoffman（Giuliano Gresleri，1985）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3131 -> 04-knowledge/works/wrk-0417.yaml (publication, label=Viennese Design and the Wiener Werkstätte（Jane Kallir，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3132 -> 04-knowledge/works/wrk-0418.yaml (publication, label=Ornamental Posters of the Vienna Secession（1974）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[79] cand-wdhi-3150  publication  km=undetermined  Artistic America, Tiffany Glass, and Art Nouveau（Bing，1980）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  sum : 本章列Samuel Bing署名、Robert Koch引言的出版物。
+  UNC : Samuel与Siegfried身份待核；与1895报告保持版本关联线索，不直接合并。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；68
+  CARD: 0
+  LOC [3]: cand-wdhi-3128 -> 04-knowledge/works/wrk-0414.yaml (publication, label=Kolo Moser: Graphic Artist and Designer（Baroni、D'Auria，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3129 -> 04-knowledge/works/wrk-0415.yaml (publication, label=A Golden Age: Art and Society in Hungary 1896—1914（1990）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3130 -> 04-knowledge/works/wrk-0416.yaml (publication, label=Josef Hoffman（Giuliano Gresleri，1985）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3131 -> 04-knowledge/works/wrk-0417.yaml (publication, label=Viennese Design and the Wiener Werkstätte（Jane Kallir，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3132 -> 04-knowledge/works/wrk-0418.yaml (publication, label=Ornamental Posters of the Vienna Secession（1974）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[80] cand-wdhi-3152  publication  km=undetermined  Louis C. Tiffany: Rebel in Glass（Robert Koch）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  sum : 本章所列蒂法尼研究书目。
+  UNC : 出版地、出版社和年份缺项不补全。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；68
+  CARD: 0
+  LOC [3]: cand-wdhi-3128 -> 04-knowledge/works/wrk-0414.yaml (publication, label=Kolo Moser: Graphic Artist and Designer（Baroni、D'Auria，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3129 -> 04-knowledge/works/wrk-0415.yaml (publication, label=A Golden Age: Art and Society in Hungary 1896—1914（1990）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3130 -> 04-knowledge/works/wrk-0416.yaml (publication, label=Josef Hoffman（Giuliano Gresleri，1985）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3131 -> 04-knowledge/works/wrk-0417.yaml (publication, label=Viennese Design and the Wiener Werkstätte（Jane Kallir，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3132 -> 04-knowledge/works/wrk-0418.yaml (publication, label=Ornamental Posters of the Vienna Secession（1974）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[81] cand-wdhi-3154  publication  km=undetermined  Gödöllő Workshops: Transformations of a Morrisian Theme（Katalin Keserü）
+  loc : 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md:L609-L688
+  sum : 书目列Journal of Design History 1(1)，1988。
+  UNC : 综述1998与书目1988冲突，保留两线索；期刊复用0082。 / 654一行两书且缺意大利标题；6601914—1914范围疑误，672书目缺出版项；664是一书复合标题，670三位作者不可当独立书名；68
+  CARD: 0
+  LOC [3]: cand-wdhi-3128 -> 04-knowledge/works/wrk-0414.yaml (publication, label=Kolo Moser: Graphic Artist and Designer（Baroni、D'Auria，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3129 -> 04-knowledge/works/wrk-0415.yaml (publication, label=A Golden Age: Art and Society in Hungary 1896—1914（1990）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3130 -> 04-knowledge/works/wrk-0416.yaml (publication, label=Josef Hoffman（Giuliano Gresleri，1985）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3131 -> 04-knowledge/works/wrk-0417.yaml (publication, label=Viennese Design and the Wiener Werkstätte（Jane Kallir，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3132 -> 04-knowledge/works/wrk-0418.yaml (publication, label=Ornamental Posters of the Vienna Secession（1974）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[82] cand-wdhi-3246  publication  km=undetermined  路标（Way-Marks，约1790）
+  loc : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L20-L29
+  sum : 本章归于Meacham的著作线索。
+  UNC : 题名、年代和出版形态待核，未读取原作。 / 巴比特1810首创环形锯及诸多发明优先权待核；29明确接受提高效率的机器，不可写成全面反工业；宗教教诲是来源内容。
+  CARD: 0
+  LOC [2]: cand-wdhi-3242 -> 04-knowledge/institutions/ins-0192.yaml (institution, label=震颤派（Shakers）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3243 -> 04-knowledge/persons/per-0845.yaml (person, label=安·李（Ann Lee）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3245 -> 04-knowledge/persons/per-0846.yaml (person, label=约瑟夫·米查姆（Joseph Meacham）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[83] cand-wdhi-3347  publication  km=undetermined  机器的工艺美术（The Art and Craft of the Machine，1901演讲文本）
+  loc : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L321-L329
+  sum : 本章记Wright于3月6日在Hull-House演讲，主张以机器实现材料与简约审美。
+  UNC : 演讲文本出版版本未核；不把他对Morris的概括当Morris全部立场。 / 322莫里斯抵触机器是赖特论辩中的概括，与第10章选择性使用机器应并列；327接329；不要将合作设计全归赖特一人。
+  CARD: 0
+  LOC [2]: cand-wdhi-3348 -> 04-knowledge/architectures/ach-0063.yaml (architecture, label=罗比住宅（Robie House，1908—1910）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3349 -> 04-knowledge/terms/trm-0469.yaml (term, label=罗比住宅餐厅家具, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3350 -> 04-knowledge/persons/per-0872.yaml (person, label=乔治·尼德肯（George Niedecken）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3351 -> 04-knowledge/institutions/ins-0210.yaml (institution, label=Niedecken-Walbridge公司, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[84] cand-wdhi-3440  publication  km=undetermined  斯克里布纳月刊（Scribner's Monthly）
+  loc : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L513-L516
+  sum : 本章记1870创办与后续Century关系。
+  UNC : 改名、停刊或新刊关系待核。 / 514把Century字体描述为封面疑误，不据此建封面作品；Holland姓名首字母、杂志改名/停刊关系待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-3441 -> 04-knowledge/works/wrk-0458.yaml (publication, label=世纪（The Century）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3442 -> 04-knowledge/works/wrk-0459.yaml (publication, label=世纪词典与百科全书（Century Dictionary and Cyclopedia，1889—1891）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-3438 -> 04-knowledge/persons/per-0890.yaml (person, label=西奥多·洛·德·文尼（Theodore Low De Vinne）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3439 -> 04-knowledge/persons/per-0891.yaml (person, label=林·博伊德·本顿（Linn Boyd Benton）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[85] cand-wdhi-3470  publication  km=undetermined  圣坛之书（The Altar Book，1896）
+  loc : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L726-L737
+  sum : 本章记Goodhue设计、Updike接委托及特殊字形和植物装饰。
+  UNC : 739乐山与741凯尔姆斯科特印刷归属冲突，待外核，不能确定印厂。 / 731接737跨圣坛之书图；Centaur设计年与1915出版年需区分；第一位与法国威尼斯建立联系属评价未核。 / 739接741；741称凯姆斯科特印刷与739乐山印刷委托关系冲突；古德休设计、阿普迪克印刷需分工；手工美不等于
+  CARD: 0
+  LOC [2]: cand-wdhi-3465 -> 04-knowledge/institutions/ins-0226.yaml (institution, label=河畔印刷所（Riverside Press）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3466 -> 04-knowledge/terms/trm-0481.yaml (term, label=蒙台涅字体（Montaigne，1901）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3467 -> 04-knowledge/terms/trm-0482.yaml (term, label=Centaur字体, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[86] cand-wdhi-3514  publication  km=undetermined  The Progress of Invention in the Nineteenth Century（Edward W. Byrn）
+  loc : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L852-L925
+  sum : 书目列1980再版及1900版权年。
+  UNC : 综述Byron与书目Byrn姓名差异待核。 / 875承Chalmers，887接889、909接911；913副题与849分成两书需统一辨识；893The Negro Artisan与综
+  CARD: 0
+  LOC [3]: cand-wdhi-3508 -> 04-knowledge/works/wrk-0474.yaml (publication, label=American Advertising Posters of the Nineteenth Century（Mary Black，1976）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3509 -> 04-knowledge/works/wrk-0475.yaml (publication, label=The Printed Book in America（Joseph Blumenthal）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3510 -> 04-knowledge/works/wrk-0476.yaml (publication, label=Art and Labor（Eileen Boris，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3511 -> 04-knowledge/works/wrk-0477.yaml (publication, label=The Unfinished Nation（Alan Brinkley，1997第2版）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3512 -> 04-knowledge/works/wrk-0478.yaml (publication, label=The African-American Periodical Press, 1838—1909（Penelope L. Bullock，1981）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[87] cand-wdhi-3567  publication  km=undetermined  A History of American Furniture（N. I. Bienenstock，1970特刊）
+  loc : 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md:L926-L1011
+  sum : 本章列Furniture World 148(1)专题。
+  UNC : 特刊与普通单篇文章的出版形态待核。 / 931接933、991接993；939与941复合题名不要拆书，1007与851所拆两标题为同一论文；不将书目条目当独立已核证据。
+  CARD: 0
+  LOC [3]: cand-wdhi-3537 -> 04-knowledge/works/wrk-0500.yaml (publication, label=Furniture: A Concise History（Edward Lucie-Smith，1979）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3538 -> 04-knowledge/works/wrk-0501.yaml (publication, label=The Glorious Enterprise（John Maass，1973）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3539 -> 04-knowledge/works/wrk-0502.yaml (publication, label=The History and Philosophy of Art Education（Stuart Macdonald，1970）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3540 -> 04-knowledge/works/wrk-0503.yaml (publication, label=Arts and Crafts Furniture Design: The Grand Rapids Contribution, 1895—1915（Don Marek，1987）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3541 -> 04-knowledge/works/wrk-0504.yaml (publication, label=American Poster Renaissance（Victor Margolin，1975）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[88] cand-wdhi-3644  publication  km=undetermined  新公路向东（The New Highway to the East）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L94-L107
+  sum : 本章列跨加拿大山地草原河流的宣传文章。
+  UNC : Van Horne原计划执笔不证明实际作者。 / 产品服务体系为综合阅读；Alabama船名待核，民族绘画运动为作者评价；1882任职、1888总裁、1899退休不同事件。
+  CARD: 0
+  LOC [2]: cand-wdhi-3641 -> 04-knowledge/persons/per-0911.yaml (person, label=威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3642 -> 04-knowledge/architectures/ach-0064.yaml (architecture, label=弗龙特纳克酒店（Château Frontenac语境）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3643 -> 04-knowledge/architectures/ach-0065.yaml (architecture, label=班芙温泉酒店（Banff Springs）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3645 -> 04-knowledge/institutions/ins-0247.yaml (institution, label=William Notman & Son, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[89] cand-wdhi-3702  publication  km=undetermined  悉尼公报与新南威尔士广告报（1803题名线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L207-L216
+  sum : 本章以两段中英文列早期政府报纸。
+  UNC : 可能为Sydney Gazette and New South Wales Advertiser同一复合刊名，暂不拆两刊。 / 210悉尼公报与新南威尔士广告报可能一复合刊名；212接216版权后；London Forerunner疑普通前身描述而非刊名；图14.11
+  CARD: 0
+  LOC [3]: cand-wdhi-3703 -> 04-knowledge/works/wrk-0548.yaml (publication, label=澳大利亚人报（Australian，1824）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3704 -> 04-knowledge/works/wrk-0549.yaml (publication, label=悉尼先驱报（Sydney Herald）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3705 -> 04-knowledge/works/wrk-0550.yaml (publication, label=墨尔本潘趣（Melbourne Punch）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[90] cand-wdhi-3709  publication  km=undetermined  澳大利亚杂志（Australian Journal，1865—1962线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L217-L220
+  sum : 本章记从文学科学艺术转向本土短篇小说。
+  UNC : 220同译名却仅1899六期，可能另刊，不强合并。 / 218 Australian Journal长刊期与220仅1899六期同译名冲突；Ruby生年1885与1897作品待核，nee不得当中间
+  CARD: 0
+  LOC [2]: cand-wdhi-3707 -> 04-knowledge/persons/per-0925.yaml (person, label=乔治·兰伯特（George Lambert）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[91] cand-wdhi-3711  publication  km=undetermined  澳大利亚新闻画报（The Illustrated Australian News）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L221-L227
+  sum : 本章列描绘本地生活的图像刊物。
+  UNC : 图14.12注1833、图中似1883，低清条件不擅改来源。 / 222接227；图14.12刊头The Illustrated Australian News，放大日期似1883，与225的1833冲突；
+  CARD: 0
+  LOC : 0
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[92] cand-wdhi-3760  publication  km=undetermined  新西兰先驱报与奥克兰公报（1841题名线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L303-L308
+  sum : 本章分列The New Zealand Herald和Auckland Gazette。
+  UNC : 疑为复合刊名，暂作一个待核候选；不能自动并入后期New Zealand Herald。 / 306接308；New Zealand Herald and Auckland Gazette疑一复合刊名，不能混同后期NZ Herald；
+  CARD: 0
+  LOC [3]: cand-wdhi-3761 -> 04-knowledge/works/wrk-0554.yaml (publication, label=南十字星报／南十字星日报（The Southern Cross）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3762 -> 04-knowledge/works/wrk-0555.yaml (publication, label=新西兰人报（New Zealander，1845）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[93] cand-wdhi-3763  publication  km=undetermined  Te Karereo Niu Tireni（1842来源拼写）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L303-L308
+  sum : 本章列政府毛利语报纸。
+  UNC : 拼写与首份范围待核，不擅自校改。 / 306接308；New Zealand Herald and Auckland Gazette疑一复合刊名，不能混同后期NZ Herald；
+  CARD: 0
+  LOC [3]: cand-wdhi-3761 -> 04-knowledge/works/wrk-0554.yaml (publication, label=南十字星报／南十字星日报（The Southern Cross）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3762 -> 04-knowledge/works/wrk-0555.yaml (publication, label=新西兰人报（New Zealander，1845）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[94] cand-wdhi-3764  publication  km=undetermined  Te Hokioi（来源军舰鸟报）
+  loc : 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md:L303-L308
+  sum : 本章述毛利人视角的出版与印刷机引进。
+  UNC : 1859及酋长从波兰带机叙述待核。 / 306接308；New Zealand Herald and Auckland Gazette疑一复合刊名，不能混同后期NZ Herald；
+  CARD: 0
+  LOC [3]: cand-wdhi-3761 -> 04-knowledge/works/wrk-0554.yaml (publication, label=南十字星报／南十字星日报（The Southern Cross）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3762 -> 04-knowledge/works/wrk-0555.yaml (publication, label=新西兰人报（New Zealander，1845）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[95] cand-wdhi-3864  publication  km=undetermined  走马灯（A Laterna Mágica，来源题名）
+  loc : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L111-L118
+  sum : 本章列1844巴西插图杂志，Porto-Alegre编辑，Carvalho绘画。
+  UNC : Laterna拼写未外核，不修源文。 / 116接118；阿格斯蒂尼编辑满20年、孩提移居及Fleuiss拼写待核；读图可降低识字门槛非全民可无障碍理解。
+  CARD: 0
+  LOC [3]: cand-wdhi-3865 -> 04-knowledge/works/wrk-0620.yaml (publication, label=巴西画刊（Ilustração Brasileira，1876—1878）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3866 -> 04-knowledge/works/wrk-0621.yaml (publication, label=新图画周刊（Nova Semana Ilustrada，1881）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3868 -> 04-knowledge/works/wrk-0622.yaml (publication, label=图画评论（Revista Ilustrada，1876）, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-3867 -> 04-knowledge/persons/per-0945.yaml (person, label=安吉洛·阿格斯蒂尼（Angelo Agostini）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3869 -> 04-knowledge/works/wrk-0943.yaml (work, label=As Aventuras de Nhô Quim, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[96] cand-wdhi-3892  publication  km=undetermined  日本维也纳博览会代表团报告（96卷线索）
+  loc : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L169-L174
+  sum : 本章称1873参展归国报告影响政府工业战略。
+  UNC : 正式题名与卷数未核，不能据叙述补出版责任。 / 172神户美术学校疑工部美术学校，不能据译名定地点；bijutsu、kogei译义保持语境，96卷与展览次数未核。
+  CARD: 0
+  LOC [2]: cand-wdhi-3895 -> 04-knowledge/events/evt-0042.yaml (event, label=日本国家博览会（1877）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3896 -> 04-knowledge/terms/trm-0511.yaml (term, label=美术与工艺（bijutsu／kogei，明治语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[97] cand-wdhi-3973  publication  km=undetermined  埃及十年（La Décade Égyptienne，来源中译）
+  loc : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L326-L338
+  sum : 本章列远征时期法文文学刊物。
+  UNC : Décade与十年译意待核，不按中译推断刊期。 / 329接331且内嵌图15.10图注，图在337；1801拿破仑与军队同离埃及说法待核；首份阿语报纸范围、学者人数与卷册版本未核。
+  CARD: 0
+  LOC [3]: cand-wdhi-3972 -> 04-knowledge/works/wrk-0634.yaml (publication, label=描述埃及（Description de l'Égypte）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3974 -> 04-knowledge/works/wrk-0635.yaml (publication, label=埃及邮报（Courrier de l'Égypte）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3977 -> 04-knowledge/works/wrk-0636.yaml (publication, label=政府公报（al-Waqai al-Misriyyah，1828）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3980 -> 04-knowledge/works/wrk-0637.yaml (publication, label=Abou Naddara: Organe de la Jeunesse d'Egypte, same_loc=True/True/True)
+  LOC [2]: cand-wdhi-3971 -> 04-knowledge/institutions/ins-0269.yaml (institution, label=埃及学院（拿破仑远征语境）, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[98] cand-wdhi-3993  publication  km=undetermined  Doulat-e Elliyeh-e Iran（来源伊朗伟大运动）
+  loc : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L351-L362
+  sum : 本章列Sani-al-Molk出版周报及官员肖像石印。
+  UNC : 中译疑义与标准题名待核，不能按运动名称建事件。 / 356积极作接362中段用，波斯正文混入文献综述，不能整段排为书目；恺加结束1924待核，国王译名、学校性质和报纸译题待核。
+  CARD: 0
+  LOC [2]: cand-wdhi-3988 -> 04-knowledge/persons/per-0970.yaml (person, label=阿米尔·卡比尔（Amir Kabir）, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3991 -> 04-knowledge/persons/per-0971.yaml (person, label=Sani-al-Molk, same_loc=True/False/True)
+  LOC [2]: cand-wdhi-3992 -> 04-knowledge/persons/per-0972.yaml (person, label=Mirza Mehdi Khan／Mosaver-al-Molk, same_loc=True/False/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[99] cand-wdhi-4007  publication  km=undetermined  China in World History（S. A. M. Adshead，第3版）
+  loc : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L371-L412
+  sum : 本章书目列2000及1998版权年。
+  UNC : 综述编辑称谓与书目单一作者形式不一致，待核。 / 394接396；书目条目未作为已全文阅读或独立证据，作者拼写异形待核。
+  CARD: 0
+  LOC [3]: cand-wdhi-3996 -> 04-knowledge/works/wrk-0639.yaml (publication, label=Goods, Power, History: Latin America's Material Culture（Arnold Bauer，2001）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3997 -> 04-knowledge/works/wrk-0640.yaml (publication, label=Posada's Popular Mexican Prints: 273 Cuts（1972）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3998 -> 04-knowledge/works/wrk-0641.yaml (publication, label=The Cambridge History of Latin America，Vols. 3—5（1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-3999 -> 04-knowledge/works/wrk-0642.yaml (publication, label=Uma Introdução à História do Design（Rafael Cardoso Denis，1999）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-4000 -> 04-knowledge/works/wrk-0643.yaml (publication, label=Posada: El Genio de la Estampa（2010）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____
+------------------------------------------------------------------------------
+[100] cand-wdhi-4015  publication  km=undetermined  An Economic and Social History of the Ottoman Empire, 1300—1914（Inalcik、Quataert）
+  loc : 02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md:L413-L468
+  sum : 本章列共同编辑研究。
+  UNC : 所列出版1884早于研究终点1914，年份保留待核，不擅改为1994。 / 418接420、438接440、454接456；424的1884出版包含1914研究范围可疑；430/432作者承前，468链接残缺不声称已
+  CARD: 0
+  LOC [3]: cand-wdhi-4012 -> 04-knowledge/works/wrk-0654.yaml (publication, label=The Remaking of Istanbul: Portrait of an Ottoman City in the Nineteenth Century（Zeynep Çelik，1986）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-4013 -> 04-knowledge/works/wrk-0655.yaml (publication, label=Displaying the Orient: Architecture of Islam at Nineteenth-Century World's Fairs（Zeynep Çelik，1992）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-4014 -> 04-knowledge/works/wrk-0656.yaml (publication, label=A History of the Modern Middle East（William L. Cleveland，2000第2版）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-4016 -> 04-knowledge/works/wrk-0657.yaml (publication, label=Tulips, Arabesques & Turbans: Decorative Arts from the Ottoman Empire（Yanni Petsopoulos编，1982）, same_loc=True/True/True)
+  LOC [3]: cand-wdhi-4017 -> 04-knowledge/works/wrk-0658.yaml (publication, label=Ottoman Manufacturing in the Age of the Industrial Revolution（Donald Quataert，1993）, same_loc=True/True/True)
+  → 裁决: ____  关联/重复/暂缓  理由: ____

@@ -15,3 +15,31 @@ term_kind: 器物名
 definition: "硬币是标准重量的价值象征，可用于交换货物和服务；其外形继承自苏美尔印章，最早的硬币之一铸造于公元前560—公元前546年吕底亚国王克利萨斯统治时期。"
 version: 1
 evidence_status: 二次
+# BEGIN relations (managed by apply_relations.py; changeset RD)
+relations:
+- relation_type: associated_person
+  target: per-0004
+  target_type: person
+  evidence_ref: 02-sources/full2/full2.md:L58
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4824; Agent 审查端点、方向与证据范围后写入
+- relation_type: associated_person
+  target: per-0006
+  target_type: person
+  evidence_ref: 02-sources/full2/full2.md:L58
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4826; Agent 审查端点、方向与证据范围后写入
+- relation_type: exemplified_by
+  target: trm-0033
+  target_type: term
+  inverse_relation_type: instantiates
+  evidence_ref: 02-sources/full2/full2.md:L58
+  confidence: medium
+  relation_source: explicit
+  review_status: evidence_backed_relation
+  note: candidate_id=cand-wdhi-4831; Agent 审查端点、方向与证据范围后写入
+# END relations (managed by apply_relations.py; changeset RD)

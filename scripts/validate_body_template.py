@@ -53,6 +53,14 @@ PROVENANCE_KEYS = {
     "label_basis",  # changeset AJ：源文无专名时标注 label 为编者概括
 }
 LABEL_ALT_KEYS = {"value", "script", "kind"}
+# changeset RD：通用正式关系容器（权威输入 KU frontmatter.relations）
+# 字段契约见 .agents/skills/01-intake/ingest/references/relation-types.md 二、字段
+RELATION_TOP = {"relations"}
+RELATION_KEYS = {
+    "relation_type", "inverse_relation_type", "target", "target_type",
+    "note", "evidence_ref", "claim_id", "confidence",
+    "relation_source", "review_status",
+}
 NON_FIELDS = {
     "ref", "refs", "string", "text", "map", "int", "number", "date",
     "enum", "array", "bool", "null", "from", "to", "unresolved",
@@ -408,9 +416,16 @@ def ref_issues(doc: dict, text: str, rel: str, unit_ids: set[str]) -> tuple[list
     failures: list[str] = []
     warnings: list[str] = []
 
-    def walk(obj) -> None:
+    def walk(obj, in_relations: bool = False) -> None:
         if isinstance(obj, dict):
             for key, value in obj.items():
+                # changeset RD：relations[] 内的 evidence_ref/claim_id 是
+                # source-or-claim reference（源文定位或 claim 登记号），不是 KU unit_id；
+                # 只校验非空，不参与 unit_ids 解析。其余字段边界照常校验。
+                if key == "relations" and isinstance(value, list):
+                    for item in value:
+                        walk(item, True)
+                    continue
                 if key.endswith("_ref") or key.endswith("_refs"):
                     values = value if isinstance(value, list) else [value]
                     for target in values:
@@ -423,14 +438,21 @@ def ref_issues(doc: dict, text: str, rel: str, unit_ids: set[str]) -> tuple[list
                                     "work_ref unresolved forbidden (G1 work_ref exception)"
                                 )
                             continue
+                        if in_relations and key in {"evidence_ref", "evidence_refs"}:
+                            if not target.strip():
+                                failures.append(
+                                    f"ref {rel}:{line_of(text, key) or '<key absent>'}: "
+                                    "relations evidence_ref is empty"
+                                )
+                            continue
                         if target not in unit_ids:
                             failures.append(
                                 f"ref {rel}:{line_of(text, key) or '<key absent>'}: {key} -> {target} not found"
                             )
-                walk(value)
+                walk(value, in_relations)
         elif isinstance(obj, list):
             for item in obj:
-                walk(item)
+                walk(item, in_relations)
 
     walk(doc)
     return failures, warnings
@@ -476,7 +498,7 @@ def card_field_issues(doc: dict, contract: str, type_name: str, rel: str) -> lis
     if heading is None:
         return issues
     containers = contract_container_fields(contract, heading)
-    top_allowed = ENVELOPE | TRACKING | contract_top_fields(contract, heading) | set(containers)
+    top_allowed = ENVELOPE | TRACKING | RELATION_TOP | contract_top_fields(contract, heading) | set(containers)
     extra_top = sorted(set(doc) - top_allowed)
     if extra_top:
         issues.append(f"field-boundary {rel}: extra top-level field(s) {extra_top}")
@@ -509,6 +531,16 @@ def card_field_issues(doc: dict, contract: str, type_name: str, rel: str) -> lis
             if extra:
                 issues.append(
                     f"field-boundary {rel}: extra field(s) {extra} in provenance[{index}]"
+                )
+
+    # changeset RD：正式关系条目字段边界（只校验字段名，语义/方向/inverse 由 Agent 与
+    # relation-governance.md 裁决，脚本不选择关系语义）
+    for index, item in enumerate(doc.get("relations") or []):
+        if isinstance(item, dict):
+            extra = sorted(set(item) - RELATION_KEYS)
+            if extra:
+                issues.append(
+                    f"field-boundary {rel}: extra field(s) {extra} in relations[{index}]"
                 )
     return issues
 

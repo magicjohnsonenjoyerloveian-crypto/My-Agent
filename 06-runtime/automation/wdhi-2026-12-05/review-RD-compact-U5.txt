@@ -1,0 +1,13 @@
+0401 cand-wdhi-0813 polity       摩揭陀／Maura（原文王朝称谓）                          km=undetermined       card=0 loc=6/s3=0 tgt= | 中文与拉丁名可能对应不同政治对象，暂不自动订正为孔雀王朝。
+0402 cand-wdhi-0840 polity       纳巴塔／梅罗伊王国（Napata/Meroitic Kingdom）         km=undetermined       card=0 loc=6/s3=0 tgt= | 两名称是阶段还是同一政权的范围未定，不强制拆并。
+0403 cand-wdhi-0851 polity       台克鲁尔（Takrur）                               km=undetermined       card=0 loc=5/s3=3 tgt= | 占领日期及政权对应待核。
+0404 cand-wdhi-0853 polity       加涅姆王国（Kanem）                               km=undetermined       card=0 loc=5/s3=3 tgt= | 公元前6世纪亚述瓦解后建国的叙述异常，不录为确定成立年代。
+0405 cand-wdhi-2904 polity       刚果自由邦（Congo Free State）                    km=undetermined       card=0 loc=2/s3=0 tgt= | 私人统治与比利时殖民地的法律阶段不可混写，年份仅作来源线索。 / 67接75跨图版权；1885领地与比利时殖民地法律地位需核；原始纯真等是被批判的殖民话语，引文中的禁止等不是用户指令。
+0406 cand-wdhi-0818 architecture 沙那阿育王石柱遗迹（图5.07）                           km=undetermined       card=0 loc=6/s3=0 tgt= | 沙那地名、具体柱址及建筑边界未核，不补定位。
+0407 cand-wdhi-0940 architecture 领主宫小教堂                                     km=undetermined       card=0 loc=6/s3=0 tgt= | 具体教堂名称与建筑层级未定，不推定整座宫殿等于本对象。
+0408 cand-wdhi-2354 architecture 达姆施塔特公爵府（Ducal Palace）                     km=undetermined       card=0 loc=8/s3=1 tgt= | 未指定具体宫殿名，不凭常识补全；不把所有建筑归行会。
+0409 cand-wdhi-4074 architecture 瓜廖尔大门（1886伦敦展陈）                            km=undetermined       card=0 loc=1/s3=0 tgt= | 原件、复制与混合设计关系待核，不声称古迹原门搬迁。 / 85接90版权后；Keith融合教义疑建筑风格译法，2000工匠未核；真人匠人与模型商人不同，报纸赞语为殖民视角。
+0410 cand-wdhi-4133 architecture 米南加保公共住宅（来源类别）                             km=undetermined       card=0 loc=3/s3=1 tgt= | 公共或集体住宅译义未定，不把类别当单栋有地址建筑。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅可能公共/集体
+0411 cand-wdhi-2484 event        洛杉矶工艺美术运动展览（2004）                          km=undetermined       card=0 loc=8/s3=0 tgt= | 具体展名、展期与场馆全称未由正文完整给出。
+0412 cand-wdhi-3090 event        1893年第二届奥斯曼国家展览计划                          km=undetermined       card=0 loc=1/s3=0 tgt= | 计划未举办，不以event候选声称已举行。 / Stile Floreale被当意大利人名，实际文内此前作为风格，不能建人卡；国家展明确未举行；低级运用译词不能等同质量差。
+0413 cand-wdhi-4138 procedure    蜡染工艺（爪哇语境）                                 km=potential_duplicate card=0 loc=3/s3=0 tgt= | 213句末缺失，保留不完整，未补防染材料和完整工序。前章2957已提蜡染，本条补本章工艺语境。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayan

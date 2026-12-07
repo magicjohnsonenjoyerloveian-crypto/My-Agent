@@ -25,6 +25,23 @@
 - `type` 已删除，不得出现。
 - `sources` 已由 `provenance` 取代。
 
+## 一之二、通用正式关系字段 `relations`（changeset RD，2026-12-06）
+
+`relations` 是**可选通用顶层字段**，不属 13 类的信封层、追踪层或类型层，
+因此不进入任何 `### 6.x` 类型段，也不改变类型必填字段。它是正式关系断言的
+**权威输入**；`04-knowledge/quality/relation-index.yml` 只是由它生成的可重建 R2 投影，
+不得反过来充当关系事实源。
+
+- 字段结构与最低要求以 `.agents/skills/01-intake/ingest/references/relation-types.md`
+  「二、字段」为准；受控 `relation_type` 与 inverse 映射唯一事实源是 `relation-types.yml`。
+- 允许键：`relation_type` / `inverse_relation_type` / `target` / `target_type` /
+  `note` / `evidence_ref` / `claim_id` / `confidence` / `relation_source` / `review_status`。
+- 语义、方向、强度、inverse 与端点由 Agent 裁决；脚本只校验受控值、端点存在与字段边界，
+  不得从 `related`、共现、共享标签或 Cluster 自动生成正式关系。
+- 写入流程与禁止项见 `.agents/skills/05-quality/lint/references/relation-governance.md`
+  「类型化写回」：approved exact apply plan → dry-run diff → 受控执行器 → index rebuild。
+  `validate_body_template.py` 已把 `relations` 列入顶层白名单并校验条目字段边界。
+
 ## 二、信封层
 
 ### 2.1 unit_id

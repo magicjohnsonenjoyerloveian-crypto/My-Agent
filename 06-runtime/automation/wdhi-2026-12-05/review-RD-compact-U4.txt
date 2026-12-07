@@ -1,0 +1,100 @@
+0301 cand-wdhi-3936 institution  农工商部（1906更名线索）                             km=undetermined       card=0 loc=3/s3=0 tgt= | 贸易局可能为商部译词，机构层级沿革待核。 / 康有为研究会及1903贸易局名称待核；首届世博会称谓不能直接套现行分类；1911翌年孙任总统与就职具体日期需核。
+0302 cand-wdhi-3943 institution  点石斋（上海出版经营体）                               km=undetermined       card=0 loc=4/s3=0 tgt= | 企业与同名画报分开，创办者归属未核。 / 262接269、269接271；汉语铸字第一台、石印立即取代木版断言过强；梅杰兄弟职责及吴友如卒年待核，图15.07可见题名是点石斋画报而非误当新书
+0303 cand-wdhi-3956 institution  中华厂商联合会（1934线索）                            km=undetermined       card=0 loc=4/s3=0 tgt= | 正式名称和成立年待核，不与1906政府展混为主办方。 / 292接294；1842殖民范围与后来香港边界区别，清廷若不阻碍的反事实为作者解释；关氏生年和第一五色石印待核。
+0304 cand-wdhi-3964 institution  东方织毯公司（伊兹密尔，1897线索）                        km=undetermined       card=0 loc=0/s3=0 tgt= | 成立年与标准外文名待核，未据名称匹配现代企业。 / 手织不等于全流程手工；去技术化及低工资保留作者分析；东方织毯公司1897年份待核。
+0305 cand-wdhi-3989 institution  Dar-al Fonoun（波斯学校）                        km=undetermined       card=0 loc=3/s3=0 tgt= | 现代大学类型与第一范围待核。 / 356积极作接362中段用，波斯正文混入文献综述，不能整段排为书目；恺加结束1924待核，国王译名、学校性质和报纸译题待核。
+0306 cand-wdhi-3990 institution  Majma'-e Dar-al-Sanayeh工艺技术学校              km=undetermined       card=0 loc=3/s3=0 tgt= | 卡比尔创建归属待核，学校与工坊功能不强断。 / 356积极作接362中段用，波斯正文混入文献综述，不能整段排为书目；恺加结束1924待核，国王译名、学校性质和报纸译题待核。
+0307 cand-wdhi-4061 institution  孟买印度工业制造博物馆（1857线索）                        km=undetermined       card=0 loc=3/s3=0 tgt= | 官方名称及与后继博物馆沿革待核，不补现代名称。 / 浪漫保护服务殖民利益为作者分析；75能源磨坊及丝织品疑译，77莫里斯蔑视工业需与第10章机器立场限定并读。
+0308 cand-wdhi-4064 institution  帝国磨坊（Empress Mills语境，Nagpur）               km=undetermined       card=0 loc=3/s3=0 tgt= | 英文对应和丝织／棉织、能源磨坊译法待核，不强定产品。 / 浪漫保护服务殖民利益为作者分析；75能源磨坊及丝织品疑译，77莫里斯蔑视工业需与第10章机器立场限定并读。
+0309 cand-wdhi-4067 institution  斋浦尔艺术学校（1866线索）                            km=undetermined       card=0 loc=4/s3=1 tgt= | 创建统治者归属未决，不能以地方主动性抹去阶层限制。 / 79 Madho Singh II的1880—1922与1860建部门1866建校主体冲突，可能混统治者或任期；koft gari是工
+0310 cand-wdhi-4080 institution  德希提拉（Deshi Tirjat，1881来源名称）                km=undetermined       card=0 loc=2/s3=0 tgt= | 外文转写与组织正式名称未明，不强配已有机构。 / 96三人均说明疑缺否定或忽视义；98国会山句语义混乱，100 Justice职称误入姓名、Mohandas译穆罕默德及Joshi身份待核。
+0311 cand-wdhi-4085 institution  印度工业协会（1891会议后线索）                          km=undetermined       card=0 loc=3/s3=1 tgt= | 正式外文名未给不补，1905重要性下降不等于解散。 / 1886与1891不同事件；Naoroji拼写及首位贫困研究断言待核，工业化不是独立驱动为作者解释。
+0312 cand-wdhi-4101 institution  加尔各答艺术学校（插画教学语境）                           km=undetermined       card=0 loc=3/s3=1 tgt= | 与1839Corbyn机构是否同体待核，不凭同地名称合并。 / 118接120；Punch疑误译木偶戏，不把期刊转为剧种；刻板漫画是历史对象非群体特征。
+0313 cand-wdhi-4147 institution  美国公理会差会（ABCFM，来源译名）                        km=undetermined       card=0 loc=3/s3=0 tgt= | 具体差会名称与宗派关系待核，未补标准全名。 / 1939改国名不等于新建国家；226非工业化西方疑非西方，首次印刷及周报与Bangkok Recorder先后关系待核。
+0314 cand-wdhi-4203 institution  纽约车辆设计教育机构（Andrew E. Johnson语境）            km=undetermined       card=0 loc=1/s3=0 tgt= | 学校正式名称、函授或晚课模式待核；Durant1861—1974卒年可疑，非Stuart Durant2174。 / 99 Durant卒1974可疑，学校函授/晚课译法待核；国家先进出纳公
+0315 cand-wdhi-4707 institution  维克斯父子公司                                    km=existing_target    card=0 loc=8/s3=1 tgt=cand-wdhi-2661 | 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；21法国弃施耐德改用Mark V等断言待核。仅保留历
+0316 cand-wdhi-4711 institution  克虏伯公司                                      km=existing_target    card=3 loc=8/s3=1 tgt=cand-wdhi-2657 | 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；21法国弃施耐德改用Mark V等断言待核。仅保留历
+0317 cand-wdhi-0370 term         Lou（三足大口陶器）                                km=undetermined       card=0 loc=5/s3=3 tgt= | 仅据所列来源；未载信息不补，书目未阅读全文，访问日期不是本次访问。 名称、署名或断言存疑，不直接写回。
+0318 cand-wdhi-0456 term         X型折叠椅（希腊）                                  km=potential_duplicate card=0 loc=2/s3=1 tgt= | 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 与已有埃及折椅trm-0018可能为同一器类的地域例证；不直接新建卡。
+0319 cand-wdhi-0576 term         橡木储物箱（原译床头柜）                               km=undetermined       card=0 loc=2/s3=0 tgt= | 仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 译名、器名或人物身份未确证，不直接写回。
+0320 cand-wdhi-0580 term         抛石机                                        km=undetermined       card=0 loc=0/s3=0 tgt= | 仅依据本段，未载身份、年代及关系不补；首创、机制及评价须保留来源边界。 与此前攻城器物概念可能交叠，不能由译名推定机械类别。
+0321 cand-wdhi-0656 term         彩釉（原文材料配方术语）                               km=undetermined       card=0 loc=8/s3=4 tgt= | 可能与fritware等术语混淆，保留来源译名待核。
+0322 cand-wdhi-0705 term         中式帆船（原文junk）                               km=undetermined       card=0 loc=7/s3=0 tgt= | 原译舢板可能混淆船型，不与小型舢板自动合并。
+0323 cand-wdhi-0707 term         胸带马具                                       km=undetermined       card=0 loc=7/s3=0 tgt= | 与候选0560马匹颈圈可能相关，但结构不同，暂不合并。
+0324 cand-wdhi-0719 term         建窑                                         km=undetermined       card=0 loc=8/s3=8 tgt= | 此分类有待核实，不据此定稿工艺属性。
+0325 cand-wdhi-0723 term         青白瓷（原文青白窑）                                 km=undetermined       card=0 loc=8/s3=8 tgt= | 窑名与瓷种混用，候选身份待核。
+0326 cand-wdhi-0724 term         阶梯式叠置筒形窑具                                  km=undetermined       card=0 loc=8/s3=8 tgt= | 具体器名未定，不擅补支圈或匣钵名称。
+0327 cand-wdhi-0784 term         Ko-Kitsune小狐狸刀                             km=undetermined       card=0 loc=8/s3=6 tgt= | 传说、实物及命名对应未核，不把图像证明当实物鉴定。
+0328 cand-wdhi-0809 term         大马士革钢（Damascus steel）                      km=undetermined       card=0 loc=8/s3=2 tgt= | 材料名称、生产地与大马士革作坊混用，不能据此定位印度境内同名城市。
+0329 cand-wdhi-0816 term         天城文（原文Devanagari）                          km=undetermined       card=0 loc=6/s3=3 tgt= | 原译梵文字母混淆语言与文字，标签对应尚待核。
+0330 cand-wdhi-0836 term         柏柏尔古文字（来源称准文字柏柏尔语）                         km=undetermined       card=0 loc=6/s3=4 tgt= | 语言、文字与岩画混用，不将所有史前岩画视为文字。
+0331 cand-wdhi-0839 term         吉兹文字（原文Geez）                               km=undetermined       card=0 loc=6/s3=4 tgt= | 公元前9世纪断言及语言文字对应待核。
+0332 cand-wdhi-0998 term         portière（原文挂链）                             km=undetermined       card=0 loc=8/s3=0 tgt= | 挂链译名可能不当，物件类别未定，不擅改为已确认术语。
+0333 cand-wdhi-1017 term         百褶裙式椅                                      km=undetermined       card=0 loc=8/s3=4 tgt= | 中文器名可能失准，不补英文标准名。
+0334 cand-wdhi-1020 term         tallboy／highboy高脚抽屉柜                       km=undetermined       card=0 loc=8/s3=4 tgt= | 两词的实际形制和同义范围待核，不据本段强制合并正式术语。
+0335 cand-wdhi-1042 term         红字处理（rubrication，原文红字印刷）                   km=undetermined       card=0 loc=2/s3=0 tgt= | 姓名缩写、手工印刷措辞疑混淆首字母及手写着色，不确定技术定义。
+0336 cand-wdhi-1247 term         图菲克（tufek）枪械称谓                             km=undetermined       card=0 loc=4/s3=2 tgt= | 具体型号和词义范围未定，不直接等同毛瑟枪。
+0337 cand-wdhi-1252 term         地中海轻帆船（奥斯曼客运语境）                            km=undetermined       card=0 loc=6/s3=0 tgt= | 正文以划桨为主，轻帆船译名待核，不与caravel等同。
+0338 cand-wdhi-1257 term         gokeler船型                                  km=undetermined       card=0 loc=6/s3=0 tgt= | 拼写、船型类别和设计借鉴范围待核。
+0339 cand-wdhi-1342 term         非洲头枕（本章地区语境）                               km=undetermined       card=0 loc=2/s3=2 tgt= | 与埃及木头靠0322可能相关，不能用最早11世纪覆盖古埃及证据。
+0340 cand-wdhi-1354 term         Chicba（玉米酒，原文拼写）                           km=undetermined       card=0 loc=5/s3=3 tgt= | 拼写待核，不自行改为确定名称。
+0341 cand-wdhi-1416 term         威廉－玛丽风格雕花桌（图7.09）                          km=undetermined       card=0 loc=3/s3=3 tgt= | 风格称谓与年份疑不协调，具体器物归属待核。
+0342 cand-wdhi-1521 term         古代日本的陶艺六都（来源称）                             km=undetermined       card=0 loc=5/s3=2 tgt= | 其余地点未列，不自行补齐，也不直接确定与六古窑术语完全等同。
+0343 cand-wdhi-1624 term         潘尼达伦试验机车（本段所指）                             km=undetermined       card=0 loc=4/s3=2 tgt= | 建造年、载荷、距离及首创地位未核；不能以图8.02煤溪谷机车验证该型号。
+0344 cand-wdhi-1686 term         米色陶器与王后御用陶器（Queen's Ware）                  km=undetermined       card=0 loc=8/s3=3 tgt= | 材料类别与商业称谓不必完全同义，本候选保留关联待字段裁决，不认定他首创全部米色陶器。
+0345 cand-wdhi-1703 term         英阿字体（English Arabic font，来源称）              km=undetermined       card=0 loc=8/s3=2 tgt= | English可能涉及字号或铸字命名，不能直接解释为英阿混合文字；名称范围待核。
+0346 cand-wdhi-1713 term         木口木刻（本段木刻雕版技术线索）                           km=undetermined       card=0 loc=8/s3=2 tgt= | 木口木刻为对比威克语境的暂定识别，原文根部纹路译法待核；不把所有木刻都视为此技术。
+0347 cand-wdhi-1751 term         黑体罗马字体（本段名称）                               km=undetermined       card=0 loc=5/s3=2 tgt= | 英文标准名未提供，不强制对应现代字体家族。
+0348 cand-wdhi-1798 term         四缸蒸汽印刷机（1827年订单语境）                         km=undetermined       card=0 loc=7/s3=5 tgt= | 缸与滚筒译法、印数单位及双面能力待核，不补型号。
+0349 cand-wdhi-1811 term         德累斯顿细瓷器（Dresden china，来源用语）                km=undetermined       card=0 loc=8/s3=0 tgt= | 地名性商品称谓与具体工厂产品范围待核，不直接等同所有麦森瓷。
+0350 cand-wdhi-1818 term         克里桑家具（图8.14，来源称洗脸台）                        km=undetermined       card=0 loc=8/s3=0 tgt= | 器型洗脸台及木材、饰面描述待核；功能家具按term，不以藏品图注独立确认工艺。
+0351 cand-wdhi-1825 term         装饰设计工（来源英文ormemanistes）                    km=undetermined       card=0 loc=8/s3=4 tgt= | 英文拼写和中文装潢工的范围待核，不能等同当代室内设计职业。
+0352 cand-wdhi-1920 term         柯尔特左轮手枪（图8.21）                             km=undetermined       card=0 loc=1/s3=0 tgt= | 后装题头与1840图注关系待核，不能据图证明具体机构、型号或后文自动转轮说法。
+0353 cand-wdhi-1952 term         双轨延长型客车（来源称）                               km=undetermined       card=0 loc=7/s3=2 tgt= | 双轨译法可能涉及走行结构，不能按字面确定技术规格，未据来源补机构细节。
+0354 cand-wdhi-2060 term         雷德格雷夫的洗礼杯与天使浮雕杯                            km=undetermined       card=0 loc=3/s3=0 tgt= | 两种器物暂作组合候选，写回前须分辨；不混淆设计与制造日期。
+0355 cand-wdhi-2075 term         科尼利厄斯煤气吊灯（1851展品）                          km=undetermined       card=0 loc=6/s3=3 tgt= | Cornelius制造者身份未定，不擅自建人物。
+0356 cand-wdhi-2654 term         西门子有轨电车（1881／1882语境）                       km=undetermined       card=0 loc=4/s3=1 tgt= | 项目与图示实物日期分开，不直接判同一台。
+0357 cand-wdhi-2733 term         Tropfenwagen汽车（原文药滴车）                      km=undetermined       card=0 loc=8/s3=4 tgt= | 中文疑误及制造企业归属待核，不静默确认Adler设计关系。
+0358 cand-wdhi-2783 term         瑞典桦木纺锤背椅／Ibex出口款                           km=undetermined       card=0 loc=5/s3=1 tgt= | birchwood为桦木不是人名；Ibex为20世纪中叶名称，不倒推1863。
+0359 cand-wdhi-2812 term         伟大理想（Megáli Idéa）                          km=undetermined       card=0 loc=5/s3=1 tgt= | 299合并所有领域等译文不可靠，不认可领土主张或补写边界。
+0360 cand-wdhi-2828 term         迪多希腊字体（1805年来源归属）                          km=undetermined       card=0 loc=8/s3=3 tgt= | 作者及日期待核；图11.16仅损坏OCR无图，不声称已看字形。
+0361 cand-wdhi-2986 term         Akzidenz-Grotesk字体                         km=undetermined       card=0 loc=2/s3=1 tgt= | 年代待核，不据此确证首发。 / 273接287、287接293；275/277两张字体裁片与附近OCR样词不完全对应，已放大但小字仍不可靠，图12.16归属不能仅凭位置确认；1906Akzi
+0362 cand-wdhi-2988 term         Böcklin字体                                  km=undetermined       card=0 loc=0/s3=0 tgt= | 作者、铸字商及日期待核；Arnold Böcklin是命名关联，不能据此当字体作者。 / 295接306外文字样之后；图12.17可见Arnold Böcklin题名；发布年1908、设计者
+0363 cand-wdhi-2993 term         Stefan George字体（1907）                      km=undetermined       card=0 loc=2/s3=1 tgt= | 四点字等译文待核，不能据此确认技术规格。 / 308续314跨图注；图12.18无独立链接，附近样张关系未定；伯恩斯-施密特误将Schrift当姓名风险；316四点尺寸疑误。
+0364 cand-wdhi-3617 term         Cartier字体（1967线索）                          km=undetermined       card=0 loc=8/s3=0 tgt= | 首次范围可能限拉丁字形，不能抹去1841克里字块；不接受无范围优先权。 / 钢版雕刻早期日期、Cartier首次加拿大字体范围待核；沃津曼大学疑Working Men College译名；克
+0365 cand-wdhi-3657 term         库尔加迪保冷食柜（Coolgardie safe）                  km=undetermined       card=0 loc=1/s3=0 tgt= | 蒸发保冷不能据译文当深度冷冻；原住民皮柜来源仅可能。 / 138将蒸发冷却称冷冻肉可疑，1892卡尔古利日期待核；原住民来源原文仅称可能，不能确定化。
+0366 cand-wdhi-3663 term         沃尔斯利机械剪毛机                                  km=undetermined       card=0 loc=0/s3=0 tgt= | 助手贡献未具名，不把全部发明独归个人。 / 145记卒年1889却叙1893迁业，时间矛盾；147接153跨图及版权，不把图14.09犁误配剪毛机。
+0367 cand-wdhi-3731 term         waka hourua（来源瓦卡奥拉）                        km=undetermined       card=0 loc=1/s3=1 tgt= | 独木桨舟描述与远洋船型关系待核，图片不足以确证具体构造。 / 约1300到达保持来源限定；waka hourua与独木桨舟措辞、武器五英尺究竟长度还是触及范围待核；图14.15不足核实远洋船
+0368 cand-wdhi-3740 term         德·拉瓦尔离心奶油分离机                               km=undetermined       card=0 loc=3/s3=1 tgt= | 1890年代发明与一战后推广时间口径待核，不能把发明和普及同年。 / Davidson身份生卒、1882货物全称牛肉及De Laval1890日期需核；机器出现与普及时间不能合并。
+0369 cand-wdhi-3882 term         古巴雪茄雪松木盒包装                                 km=undetermined       card=0 loc=2/s3=1 tgt= | 1830 H. Upmann金融公司时间及首用待核，材料和品牌区分。 / 1830 H.Upmann包装起源待核；Ben Hur为历史人物说法可疑；彩图53未见，11色不是所有商标的固定标准
+0370 cand-wdhi-4040 term         印度双层三等客车（1860／1863线索）                      km=undetermined       card=0 loc=4/s3=1 tgt= | 正文1863与图内1860并存待核；三等指乘客或车厢等级，不是公民身份；与加拿大3592观景车不同。 / 35的1863与47/50的1860不同；三等公民疑三等乘客，铁路公司复合名称勿拆三
+0371 cand-wdhi-4136 term         甘美兰乐器组合（gamelan）                           km=undetermined       card=0 loc=3/s3=2 tgt= | 甘美兰与佳美兰两译同类；黄铜、青铜材质需核，不把乐队当单一乐器。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁路公路并读；扬戏疑wayang，甘美兰两译名同类，公共住宅
+0372 cand-wdhi-4137 term         wayang皮影（来源扬戏）                             km=potential_duplicate card=0 loc=3/s3=2 tgt= | 原词对应待核，不泛化所有wayang类型为皮影。前章2957已在证据中提及wayang，本条为待核类型候选，不覆盖旧证据。 / 213末每一次的浸润缺文；没有任何现代化的绝对说法须与211铁
+0373 cand-wdhi-4349 term         模仿东亚笔意的拉丁展示字体（chop suey type语境）            km=undetermined       card=0 loc=5/s3=2 tgt= | 名为Chinese的拉丁展示体不是汉字字库；部落字体译法及族群刻板化须限定，图无链接，样张OCR不足验证字形。 / 553接566；图17.30中文字体是模仿汉字笔意的拉丁展示体不是汉字字库
+0374 cand-wdhi-4708 term         马克沁机枪                                      km=existing_target    card=3 loc=8/s3=8 tgt=cand-wdhi-4116 | 15飞机机枪首用年代待核；17长马克斯与远程巴黎炮可能混淆；19早期坦克旋转炮塔概括不可靠，Mark A与Whippet不宜拆成独立型号；21法国弃施耐德改用Mark V等断言待核。仅保留历
+0375 cand-wdhi-0471 work         查士丁尼门楣铭文（图3.04）                            km=undetermined       card=0 loc=2/s3=0 tgt= | 只记录本章身份或书目；未载生卒、版本、作者和关系不补，书目未阅读全文。 人物或对象身份不能仅据译文确证，待核。
+0376 cand-wdhi-0746 work         古诗四帖                                       km=undetermined       card=0 loc=8/s3=0 tgt= | 必须保留归属不确定性，不建确定创作者关系。
+0377 cand-wdhi-1075 work         克拉纳赫路德肖像木刻（原文1551）                         km=undetermined       card=0 loc=6/s3=0 tgt= | 1551日期、具体版本及留白解释待核，不和1521印刷品等同。
+0378 cand-wdhi-2630 work         吉略特消毒牛奶海报（斯坦伦）                             km=undetermined       card=0 loc=5/s3=1 tgt= | 正文1894、图注1895不同，保留日期待核。
+0379 cand-wdhi-2632 work         彻龙动物诊所海报（1905）                             km=undetermined       card=0 loc=5/s3=1 tgt= | 与作者卒年冲突另存，不静默改年。
+0380 cand-wdhi-3033 work         美国酒吧室内（American Bar，1907线索）                km=undetermined       card=0 loc=5/s3=1 tgt= | 设计与开业年代待核。 / 寓言非真实顾客案例；Café Museum译咖啡博物馆需保留专名避免归成博物馆；作品年和霍夫曼后期评价未外核。
+0381 cand-wdhi-3502 work         主人的声音（His Master's Voice）                  km=undetermined       card=0 loc=4/s3=2 tgt= | 图注1889待核；原画、购买和商标使用时间分开，Nipper是狗不是人物卡。 / 815续827跨图；李维斯图只保留两马裁片可见专利1873，与1897图注是不同日期不强判冲突；830主人的
+0382 cand-wdhi-3856 work         Calaveras del montón第1号图像（约1910）           km=undetermined       card=0 loc=0/s3=0 tgt= | 图注1号不是可靠完整题名；西语OCR残损，Madero相关文字不直接转成死亡史实。 / 44—88西语OCR大量损坏，图片仅主图和小骷髅裁片，未可靠释读全诗；42接94跨图，彩图52未见。
+0383 cand-wdhi-4110 work         沙坤塔拉的诞生（Birth of Shakuntala，来源题名）          km=undetermined       card=0 loc=2/s3=0 tgt= | 标准题名与人物身份未核，不以本章题名校正原作。 / 141接150跨两图；图16.07/08对照可见添加产品和牛，画作题名及实际改编者未外核；广告不是营养疗效证据。
+0384 cand-wdhi-4111 work         梅林牌婴儿食品海报（Ravi Varma绘画改编）                  km=undetermined       card=0 loc=2/s3=0 tgt= | 授权、绘画和改编署名需进一步确认；不作营养或疗效证据。 / 141接150跨两图；图16.07/08对照可见添加产品和牛，画作题名及实际改编者未外核；广告不是营养疗效证据。
+0385 cand-wdhi-4155 work         朱拉隆功王室主题巧克力广告（Chocolat Poulain）            km=undetermined       card=0 loc=4/s3=0 tgt= | 约1868图注与图中人物年份关系未核，保留日期不确定；尊重文化为作者相对评价。 / 图16.12印Chulalong-Korn1853,1868可能生年/登基年，不能据此确定广告约1868；
+0386 cand-wdhi-4189 work         米其林轮胎人（Bibendum）                           km=undetermined       card=0 loc=1/s3=0 tgt= | 与作者Rossillon分开；彩图58未见，不声称已核图中文字与首发细节。 / 38接40；1895米其林夺冠待核；Bibendum是角色非画家别名，拉丁语释义及O Galup拼写待核；彩图
+0387 cand-wdhi-1277 archive      苏莱曼大帝传记史书末卷（1558）                          km=undetermined       card=0 loc=2/s3=0 tgt= | 手稿题名、作者和画师未定，不因邻段而归给Nakkas Osman。
+0388 cand-wdhi-1281 archive      印刷的效用（The Utility of Printing，请愿文本）        km=undetermined       card=0 loc=8/s3=0 tgt= | 先按请愿文本记录，是否另行出版及版本待核。
+0389 cand-wdhi-1866 archive      丹豪瑟家具设计图稿群（来源所称）                           km=undetermined       card=0 loc=4/s3=0 tgt= | 为描述性集合候选，非已核档案馆藏名称；收藏地点、数量及每张归属待核。
+0390 cand-wdhi-3572 archive      Hull-House and the Chicago Arts and Crafts km=undetermined       card=0 loc=8/s3=0 tgt= | 未确认正式出版，暂按学位论文档案候选；Hull-House不译作船体房屋。 / 931接933、991接993；939与941复合题名不要拆书，1007与851所拆两标题为同一论文；不将书目
+0391 cand-wdhi-3829 archive      The Discipline Without a Name（Simon Jackso km=undetermined       card=0 loc=8/s3=0 tgt= | 未确认正式出版，暂按archive候选，未读取论文。 / 454接456；464/466虽在论文标题下，实为展览资料线索，按载体后续判型；未将列出的文献当作已阅读全文。
+0392 cand-wdhi-3830 archive      Confronting Design（Christopher Thompson，20 km=undetermined       card=0 loc=8/s3=0 tgt= | 与Hamish Thompson海报书及前章Thomson职业史不同，未读取论文。 / 454接456；464/466虽在论文标题下，实为展览资料线索，按载体后续判型；未将列出的文献当作已阅
+0393 cand-wdhi-4030 archive      Cinco Decadas de Litografia Comercial no R km=undetermined       card=0 loc=8/s3=0 tgt= | 正式出版情况未确认，暂按archive候选；未读论文。 / 418接420、438接440、454接456；424的1884出版包含1914研究范围可疑；430/432作者承前，468链接残
+0394 cand-wdhi-0273 place        Tell Abr                                   km=undetermined       card=0 loc=1/s3=0 tgt= | 仅图注，地名识别待核；不能因《》就造书目。
+0395 cand-wdhi-0280 place        迦太基                                        km=undetermined       card=0 loc=5/s3=4 tgt= | 原文“迦太基人（Carthage）”身份错位，地点与群体含义先保留待核。
+0396 cand-wdhi-0393 place        康沃尔                                        km=undetermined       card=0 loc=3/s3=2 tgt= | 仅据所列来源；未载信息不补，书目未阅读全文，访问日期不是本次访问。 名称、署名或断言存疑，不直接写回。
+0397 cand-wdhi-1544 place        京都Saga地区（来源译左贺）                            km=undetermined       card=0 loc=7/s3=1 tgt= | 中文左贺与地名对应未核，不误配为九州佐贺。
+0398 cand-wdhi-1623 place        潘尼达伦（Penydaren Ironworks，来源地点）             km=undetermined       card=0 loc=4/s3=0 tgt= | 地点拼写及铁矿场译法待核，不据此确定机构类型或与煤溪谷同址。
+0399 cand-wdhi-1757 place        米诺尔剧院（Minor Theatre，本段场所）                  km=undetermined       card=0 loc=1/s3=0 tgt= | 正文称Late the Minor Theatre，历史名称和场所关系待核；只作地点，不推定运营机构或建筑设计。
+0400 cand-wdhi-0374 polity       夏朝                                         km=undetermined       card=0 loc=2/s3=0 tgt= | 仅据所列来源；未载信息不补，书目未阅读全文，访问日期不是本次访问。 存在性及年代争议未解除，暂不建确证政体。

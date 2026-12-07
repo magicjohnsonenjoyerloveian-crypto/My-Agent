@@ -1,0 +1,702 @@
+{
+  "cand-wdhi-1404": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1405": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1427": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1448": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1460": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1477": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1491": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1513": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1531": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1559": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1628": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1648": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1650": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1718": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1719": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1720": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1726": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1735": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1755": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1759": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1771": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1788": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1800": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1822": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1845": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1856": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1888": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1908": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1921": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1931": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1942": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1954": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-1969": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-1980": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2035": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-2087": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2112": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2133": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2387": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2409": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2574": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2683": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2686": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2721": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2778": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2814": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2885": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2891": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2900": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2903": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2907": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2915": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2923": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2931": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2935": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2943": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2946": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2952": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2957": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2958": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2963": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2976": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2979": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2987": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2989": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2992": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-2996": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3000": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3035": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3041": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3045": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3050": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3053": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3057": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3061": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3066": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3071": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3083": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3088": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3091": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3097": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3098": {
+    "decision": "applied_lead",
+    "lead_kind": "bibliographic_hint",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "文献载体/OCR/综述边界线索"
+  },
+  "cand-wdhi-3249": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3257": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3262": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3278": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3284": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3289": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3295": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3303": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3309": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3312": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3335": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3356": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3363": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3368": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3372": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3377": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3382": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  },
+  "cand-wdhi-3386": {
+    "decision": "applied_lead",
+    "lead_kind": "source_claim",
+    "km_recheck": "potential_duplicate",
+    "km_note": "旧 km=undetermined 系库仅 48–116 张卡时判定，已按当前全库 3423 卡重查重改判；非真重复，按路线 A 记为来源线索/核验留痕",
+    "note": "源文命题陈述及其疑点留痕，UNC 完整保留"
+  }
+}
