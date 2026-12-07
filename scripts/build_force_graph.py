@@ -50,6 +50,7 @@ except ImportError:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KNOWLEDGE = os.path.join(ROOT, "04-knowledge")
+SOURCES = os.path.join(ROOT, "02-sources")
 TYPES_FILE = os.path.join(KNOWLEDGE, "types.yaml")
 TEMPLATE = os.path.join(ROOT, "scripts", "kg_template.html")
 DEFAULT_OUT = os.path.join(ROOT, "05-outputs", "graph", "force")
@@ -82,7 +83,7 @@ TYPE_LABELS = {
 }
 
 CH_RE = re.compile(r"第\s*(\d+)\s*章\s*([^/\\]*)")
-CHAPTER_ORDER = ["总论", "序言", "附记"]
+CHAPTER_ORDER = ["总论", "序言", "导论", "附记"]
 
 # 来源文件没有章标题（只叫 full1 / full2 …）时，补上正式章名。
 # 后续若这些来源拆出带「第N章」的目录，这里的条目会自动失效，不用再维护。
@@ -90,6 +91,14 @@ CHAPTER_ALIAS = {
     "全文 1": "第1章 史前时代",
     "全文 2": "第2章 早期文明",
     "全文 3": "第3章 古典时期和早期拜占庭",
+}
+
+# 来源目录里不属于正文分章的文件夹
+SOURCE_ROOT_CHAPTERS = {
+    "导论": "导论",
+    "目录": "目录",
+    "参考文献": "参考文献",
+    "参考书目": "参考文献",
 }
 
 
@@ -122,6 +131,9 @@ def iter_cards():
 
 def chapter_of(citation):
     c = str(citation or "").replace("\\", "/")
+    head = c.split("/")[0]
+    if head in SOURCE_ROOT_CHAPTERS:
+        return SOURCE_ROOT_CHAPTERS[head]
     m = CH_RE.search(c)
     if m:
         name = m.group(2).strip()
@@ -137,6 +149,127 @@ def chapter_of(citation):
         name = "全文 %s" % m.group(1)
         return CHAPTER_ALIAS.get(name, name)
     return "其他来源"
+
+
+_SOURCE_INDEX = {}
+
+
+def source_chapter_index(src):
+    """把来源目录下的分章全文拼成一条串，用于给丢了章节信息的 citation 补章节。
+
+    返回 (去空白后的全文, [(起, 止, 章节名)])。
+    """
+    if src in _SOURCE_INDEX:
+        return _SOURCE_INDEX[src]
+    base = os.path.join(SOURCES, src)
+    parts, spans, pos = [], [], 0
+    for path in sorted(glob.glob(os.path.join(base, "*", "*.md"))):
+        try:
+            with open(path, encoding="utf-8") as f:
+                text = f.read()
+        except OSError:
+            continue
+        rel = os.path.relpath(path, base).replace(os.sep, "/")
+        ch = chapter_of(rel)
+        body = re.sub(r"\s+", "", text)
+        parts.append(body)
+        spans.append((pos, pos + len(body), ch))
+        pos += len(body)
+    _SOURCE_INDEX[src] = ("".join(parts), spans)
+    return _SOURCE_INDEX[src]
+
+
+def chapter_from_quote(src, quotes):
+    """用卡片自己的证据原文在来源全文里定位分章；定不到返回 None。
+
+    比猜可靠：命中位置落在哪个分章文件里，就是哪一章，可回原文核对。
+    """
+    text, spans = source_chapter_index(src)
+    if not text:
+        return None
+    for q in quotes:
+        nq = re.sub(r"\s+", "", str(q or ""))
+        if len(nq) < 6:
+            continue
+        at = text.find(nq)
+        if at < 0:
+            continue
+        for start, end, ch in spans:
+            if start <= at < end:
+                return ch
+    return None
+
+
+_SOURCE_LINES = {}
+
+
+def source_lines(src):
+    """把来源目录下各分章文件按行读进来（去空白），用于按行号回定位。"""
+    if src in _SOURCE_LINES:
+        return _SOURCE_LINES[src]
+    base = os.path.join(SOURCES, src)
+    out = []
+    for path in sorted(glob.glob(os.path.join(base, "*", "*.md"))):
+        try:
+            with open(path, encoding="utf-8") as f:
+                lines = f.read().splitlines()
+        except OSError:
+            continue
+        ch = chapter_of(os.path.relpath(path, base).replace(os.sep, "/"))
+        out.append((ch, [re.sub(r"\s+", "", x) for x in lines]))
+    _SOURCE_LINES[src] = out
+    return out
+
+
+def chapter_from_locator(src, locator, quotes):
+    """引文只给了卷根 + 行号（无分章路径）时，用「那一行原文里是否有这句证据」定位分章。
+
+    行的编号是分章文件内部的，所以把每个分章文件同一行取出来比对：
+    只有唯一一章命中才采信，多章命中视为有歧义、返回 None，不猜。
+    """
+    m = re.search(r"(\d+)", str(locator or ""))
+    if not m:
+        return None
+    ln = int(m.group(1))
+    if ln < 1:
+        return None
+    keys = []
+    for q in quotes:
+        k = re.sub(r"\s+", "", str(q or "")).strip("…—–-.·,，。、：:；;")
+        if len(k) >= 2:
+            keys.append(k[:24])
+    if not keys:
+        return None
+    hits = []
+    for ch, rows in source_lines(src):
+        if ln - 1 >= len(rows):
+            continue
+        row = rows[ln - 1]
+        if any(k in row for k in keys) and ch not in hits:
+            hits.append(ch)
+    return hits[0] if len(hits) == 1 else None
+
+
+def chapter_catalogue():
+    """来源目录里出现过的全部分章名（含尚未摄入卡片的章），供侧栏目录补全。"""
+    names = set()
+    for src in sorted(os.listdir(SOURCES)):
+        base = os.path.join(SOURCES, src)
+        if not os.path.isdir(base):
+            continue
+        m = re.fullmatch(r"full(\d+)", src)
+        if m:
+            key = "全文 %s" % m.group(1)
+            names.add(CHAPTER_ALIAS.get(key, key))
+            continue
+        for d in sorted(os.listdir(base)):
+            if not os.path.isdir(os.path.join(base, d)):
+                continue
+            ch = chapter_of(d)
+            # 目录本身不是知识，列出来只是噪音
+            if ch not in ("其他来源", "目录", "参考文献", "参考书目"):
+                names.add(ch)
+    return names
 
 
 def walk_refs(obj, path=""):
@@ -290,19 +423,28 @@ def build():
     cards = list(iter_cards())
     nodes, index = [], {}
     name2ids = collections.defaultdict(set)
+    by_locator = collections.Counter()  # 靠行号补出章节的条数（按章节计）
 
     for rel, card in cards:
         uid = str(card["unit_id"])
         label = str(card.get("label") or uid).strip()
         chs = collections.Counter()
         cits = []
-        for p in (card.get("provenance") or []):
-            if not isinstance(p, dict):
-                continue
-            ch = chapter_of(p.get("citation"))
-            chs[ch] += 1
+        provs = [p for p in (card.get("provenance") or []) if isinstance(p, dict)]
+        # 卡片自己的证据原文，用于给丢了分章路径的 citation 回原书定位
+        quotes = [p.get("quote") or p.get("paraphrase") for p in provs]
+        for p in provs:
             cit = str(p.get("citation") or "")
             loc = str(p.get("locator") or "")
+            ch = chapter_of(cit)
+            if ch == "其他来源" and cit and "/" not in cit and os.path.isdir(os.path.join(SOURCES, cit)):
+                ch = chapter_from_quote(cit, quotes) or ch
+                if ch == "其他来源":
+                    # 原文短到无法在全文里唯一命中（如「在苏黎世」）时，退回按行号定位
+                    ch = chapter_from_locator(cit, loc, quotes) or ch
+                    if ch != "其他来源":
+                        by_locator[ch] += 1
+            chs[ch] += 1
             if cit:
                 cits.append({"c": cit, "l": loc})
         chapter = chs.most_common(1)[0][0] if chs else "其他来源"
@@ -446,6 +588,8 @@ def build():
         "isolated": isolated,
         "by_type": dict(sorted(by_type.items(), key=lambda kv: -kv[1])),
         "by_chapter": {k: v for k, v in sorted(by_ch.items(), key=lambda kv: ch_key(kv[0]))},
+        "chapters": sorted(chapter_catalogue() | set(by_ch), key=ch_key),
+        "by_locator": dict(by_locator),
         "dangling": dangling[:40],
         "source": "04-knowledge/*/*.yaml",
     }
@@ -491,6 +635,8 @@ def report(data):
     print("  类型:", ", ".join("%s=%d" % (k, v) for k, v in m["by_type"].items()))
     if m["dangling"]:
         print("  dangling %d 条（指向不存在的 unit，已忽略）" % len(m["dangling"]))
+    if m.get("by_locator"):
+        print("  按行号补出章节: %s" % ", ".join("%s=%d" % (k, v) for k, v in m["by_locator"].items()))
 
 
 def main():
