@@ -183,6 +183,86 @@ def evidence_texts(card):
     return out
 
 
+# 歧义短名书卡（按 unit_id 精确指定，不按 label 字符串）。
+# 这些书卡的 label 同时是高频通用词/普通名词，若按裸词面匹配会把大量
+# 无关卡片误连到它们（例：书《世纪》wrk-0458 的「世纪」被「公元前10世纪」
+# 误触发；书《家具》wrk-0032 的「家具」被「一套家具」误触发，产生上千条伪边）。
+#
+# 关键：规则按 unit_id 而非 label 施加。因为同一 label 可能同时挂书卡与
+# 术语卡/地点卡（如「工业设计」= wrk-0028 书 + trm-0062 术语），
+# 若按字符串全局加规则会误伤术语卡的正当共现。这里只在命中的 id 集合
+# 完全落在受控书卡集合内时才收紧边界。
+#
+# 判定口径：某 label 在全部证据文本里「普通名词用法」远多于「《X》书名用法」
+# （普遍 90%+），且该 label 独占一张 work 卡。符合者列入。
+STRICT_BOOKS = {
+    "wrk-0458",  # 世纪（The Century）
+    "wrk-0032",  # 家具
+    "wrk-0379",  # 生活
+    "wrk-0979",  # 城市
+    "wrk-0160",  # 新闻
+    "wrk-0701",  # 关于家具
+    "wrk-0551",  # 公报
+    "wrk-0762",  # 和谐
+    "wrk-0926",  # 解放
+    "wrk-0774",  # 世界各地
+    "wrk-0764",  # 视觉诗
+    "wrk-0759",  # 行动
+    "wrk-0548",  # 澳大利亚人（报名，label 又常被用作普通名词「澳大利亚人」）
+}
+
+
+# 子串误命中陷阱：某张短术语卡的 label 恰好是另一常用词的子串，而那个长词
+# 在库里没有独立 KU 卡，裸词面匹配就会从长词中间命中，把无关卡片误连到短名卡。
+# 例：trm-0076「法家」（先秦学派）是「书法家」的后二字，库内无「书法家」卡，
+# 王羲之/怀素/库法体等 54 条边的唯一证据都是「书法家」，与法家学派毫无关系。
+# 同 STRICT_BOOKS，按 unit_id 精确指定，不按 label 字符串全局收紧。
+SUBSTRING_TRAPS = {
+    "trm-0076": ("书法家",),  # 法家（战国诸子）≠ 书法家（书写者）
+    "trm-0472": ("斯柯达",),  # 柯达（Kodak）≠ 斯柯达（Škoda）
+    "plc-0089": ("福图拉",),  # 图拉（Tula 城）≠ 福图拉（Futura 字体）
+}
+
+# 别名黑名单：某些卡的 label_alt 恰好是通用词/普通形容词，若把它写进名字
+# 索引，文本里该词的普通用法就会误连到这张卡。与 SUBSTRING_TRAPS 按卡精确
+# 指定，建索引时跳过这些别名；卡本身的 label 仍保留。
+# 例：wrk-0548《澳大利亚人报》的异写别名 Australian 是裸英文形容词，
+# 「Australian Glass Company / Australian Art」里的 Australian 并非该报。
+ALT_TRAPS = {
+    "wrk-0548": ("Australian",),
+}
+
+
+def trapped_at(uid, nm, text, i0):
+    """本次 nm 在 text[i0] 的出现是否落在 uid 的某个陷阱词内部。"""
+    for w in SUBSTRING_TRAPS.get(uid, ()):
+        off = w.find(nm)
+        if 0 < off < len(w) and i0 >= off and text[i0 - off:i0 - off + len(w)] == w:
+            return True
+    return False
+
+
+def match_ids(nm, text, i0, ids):
+    """返回本次出现允许建共现边的 unit_id 集合（两道过滤，均按 unit_id 施加）。
+
+    1. 子串陷阱：「法家」嵌在「书法家」内部时不认；
+    2. 歧义短名书卡：必须《X》/〈X〉完整书名号成对才算。
+    其余情况原样放行，保持既有共现语义不变。
+    """
+    kept = {u for u in ids if not trapped_at(u, nm, text, i0)}
+    if not kept:
+        return set()
+    if not kept <= STRICT_BOOKS:
+        return kept
+    prev = text[i0 - 1] if i0 > 0 else ""
+    nxt = text[i0 + len(nm)] if i0 + len(nm) < len(text) else ""
+    # 完整书名《X》才算；「10世纪」「大城市」「一套家具」以及
+    # 《世纪末的维也纳》这类以歧义词开头的其他书名都不算。
+    if prev in ("《", "〈") and nxt in ("》", "〉"):
+        return kept
+    return set()
+
+
 def stamp_of(files):
     h = hashlib.sha1()
     for p in files:
@@ -248,7 +328,7 @@ def build():
         index[uid] = node
         name2ids[label].add(uid)
         for a in alt:
-            if a:
+            if a and a not in ALT_TRAPS.get(uid, ()):
                 name2ids[a].add(uid)
 
     # ---- 共现：名字索引（按首字分桶、桶内长名优先，实现最长匹配）
@@ -272,8 +352,9 @@ def build():
                 if cand:
                     for nm, ids in cand:
                         if text.startswith(nm, i0):
-                            if not (ids & own):
-                                for u in ids:
+                            hit = match_ids(nm, text, i0, ids)
+                            if hit and not (hit & own):
+                                for u in hit:
                                     if u in index:
                                         key = (src, u) if src < u else (u, src)
                                         pair_ev[key].add(i)
