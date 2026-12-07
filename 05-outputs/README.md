@@ -40,14 +40,16 @@ python scripts/build_force_graph.py --watch --serve # 再起本地 http，页面
 
 ### 为什么另起一套边
 
-`build_graph.py` 只画 `*_ref`，全库目前 7 条，1593 张卡会摊成散点图。
+`build_graph.py` 只画 `*_ref`，全库目前个位数条，4505 张卡会摊成散点图。
 力导向视图额外抽取一类**可核查的边**：
 
 | 边 | 含义 | 现状 |
 |---|---|---|
-| `ref` 明示 | 卡片字段明写的关系（`related_unit_refs` / `participants` / `*_ref(s)`） | 5 条 |
-| `co` 共现 | A 卡自己的 `provenance.quote` / `paraphrase` / `summary` 原文里出现了 B 卡的 `label` 或 `label_alt`；权重 = 出现该名字的证据条数 | 4286 条 |
-| `dup` 同名 | 两张卡 label 完全相同（重复摄入线索，非语义关系） | 12 条 |
+| `ref` 明示 | 卡片字段明写的关系（`related_unit_refs` / `participants` / `*_ref(s)`） | 29 条 |
+| `co` 共现 | A 卡自己的 `provenance.quote` / `paraphrase` / `summary` 原文里出现了 B 卡的 `label` 或 `label_alt`；权重 = 出现该名字的证据条数 | 12893 条 |
+| `dup` 同名 | 两张卡 label 完全相同（重复摄入线索，非语义关系） | 83 条 |
+
+以上是 2026-12-07 的数字，随知识库增长会变；报数看构建日志即可。
 
 `co` 不推断语义谓词，只陈述「A 的证据原文提到了 B」，任何一条都能回到 A 卡原文核对，
 所以仍然符合「状态诚实」：图上没有一条边是模型补出来的关系。

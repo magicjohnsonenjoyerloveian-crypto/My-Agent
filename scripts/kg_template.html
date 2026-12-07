@@ -234,7 +234,7 @@
 <aside id="side">
   <div class="card">
     <h3>类型 <em id="typeAll">全部</em></h3>
-    <div class="scroll" id="typeList" style="max-height:176px"></div>
+    <div class="scroll" id="typeList" style="max-height:302px"></div>
   </div>
   <div class="card" data-grow="1" style="min-height:300px;display:flex;flex-direction:column">
     <h3>章节 <em id="chAll">全部</em></h3>
@@ -582,6 +582,8 @@ function load(data, opts) {
     gmap.set(name, { x: Math.cos(ang) * rad, y: Math.sin(ang) * rad });
   });
 
+  // 卡片越多，单个点越小，避免整体糊成噪点
+  const nodeScale = clamp(Math.sqrt(1600 / Math.max(1, data.nodes.length)), 0.55, 1.15);
   const nodes = data.nodes.map(raw => {
     const old = prev.get(raw.id);
     let n;
@@ -621,7 +623,7 @@ function load(data, opts) {
   // 半径 / 标签宽度
   ctx.font = LABEL_FONT;
   for (const n of nodes) {
-    n.r = 1.7 + Math.min(6.2, Math.sqrt(n.deg) * 0.92);
+    n.r = (1.7 + Math.min(6.2, Math.sqrt(n.deg) * 0.92)) * nodeScale;
     if (!n.tw) n.tw = ctx.measureText(n.label).width;
   }
 
@@ -705,6 +707,8 @@ function draw() {
     if (e.a.hidden || e.b.hidden) continue;
     if (!S.kinds[e.k]) continue;
     if (e.k === 'co' && e.w < S.minW) continue;
+    // 远看时省掉只共现一次的最细边：结构更清楚，也省绘制开销
+    if (!focus && S.zoom < 0.75 && e.w < 2) continue;
     let b;
     if (focus) {
       const on = e.a.id === focus.id || e.b.id === focus.id;
@@ -752,7 +756,7 @@ function draw() {
     const isFocus = focus && focus.id === n.id;
     const isNeigh = neigh.has(n.id);
     const dim = focus && !isFocus && !isNeigh;
-    const r = Math.max(1.5, n.r * Math.pow(S.zoom, .35));
+    const r = Math.max(1.0, n.r * Math.pow(S.zoom, .35));
 
     // 生成动画
     let scale = 1;
@@ -798,7 +802,7 @@ function draw() {
 
   // 交互命中环
   if (hov && hov !== sel) {
-    ctx.beginPath(); ctx.arc(hov.sx, hov.sy, Math.max(2.6, hov.r * Math.pow(S.zoom, .35)) + 5, 0, 6.2832);
+    ctx.beginPath(); ctx.arc(hov.sx, hov.sy, Math.max(2.0, hov.r * Math.pow(S.zoom, .35)) + 5, 0, 6.2832);
     ctx.strokeStyle = 'rgba(255,255,255,.35)'; ctx.lineWidth = 1; ctx.stroke();
   }
 }
@@ -814,7 +818,8 @@ function drawGrid() {
 }
 
 function drawLabels(focus, neigh) {
-  const budget = clamp(Math.round(22 + 78 * S.zoom), 14, 240);
+  const budget = clamp(Math.round((22 + 78 * S.zoom) *
+    Math.min(1, 1600 / Math.max(1, S.nodes.length) * 1.4)), 12, 240);
   const self = focus;
   const near = [], others = [];
   for (const n of S.nodes) {
@@ -850,7 +855,7 @@ function drawLabels(focus, neigh) {
   // 1) 邻居 / 悬停：最多 16 个，先径向、再上下左右，放不下就放弃
   const shown = near.slice(0, 16);
   for (const n of shown) {
-    const rad = Math.max(1.8, n.r * Math.pow(S.zoom, .35));
+    const rad = Math.max(1.2, n.r * Math.pow(S.zoom, .35));
     const w = n.tw, hh = 8;
     const dx = n.sx - fx, dy = n.sy - fy;
     const d = Math.hypot(dx, dy) || 1;
@@ -873,7 +878,7 @@ function drawLabels(focus, neigh) {
 
   // 2) 选中节点：药丸底 + 白字，永远画
   if (self) {
-    const rad = Math.max(2, self.r * Math.pow(S.zoom, .35));
+    const rad = Math.max(1.6, self.r * Math.pow(S.zoom, .35));
     const x = self.sx, y = self.sy + rad + 14;
     const w = self.tw + 14, h = 19;
     ctx.beginPath();
@@ -892,7 +897,7 @@ function drawLabels(focus, neigh) {
   let drawn = 0;
   for (const n of (self ? [] : others)) {
     if (drawn >= budget) break;
-    const rad = Math.max(1.8, n.r * Math.pow(S.zoom, .35));
+    const rad = Math.max(1.2, n.r * Math.pow(S.zoom, .35));
     const x = n.sx, y = n.sy + rad + 8, w = n.tw;
     const x0 = x - w / 2 - 3, x1 = x + w / 2 + 3;
     if (clash(x0, y - 7, x1, y + 7)) continue;
@@ -942,7 +947,7 @@ function hitTest(sx, sy) {
   let best = null, bd = 1e9;
   for (const n of S.nodes) {
     if (n.hidden) continue;
-    const r = Math.max(2.6, n.r * Math.pow(S.zoom, .35)) + 7;
+    const r = Math.max(2.0, n.r * Math.pow(S.zoom, .35)) + 6;
     const d = Math.hypot(n.sx - sx, n.sy - sy);
     if (d < r && d < bd) { bd = d; best = n; }
   }
