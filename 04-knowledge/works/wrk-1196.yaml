@@ -1,0 +1,15 @@
+unit_id: "wrk-1196"
+label: "《法国装饰艺术：艺术家-装饰家协会，1900—1942》"
+label_alt:
+  - value: "French Decorative Art: The Societé des Artistes Decorateurs, 1900-1942"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "伊冯·布朗汉姆和苏珊娜·泰斯的《法国装饰艺术：艺术家-装饰家协会，1900—1942》叙述了艺术家-装饰家协会的历史"
+    paraphrase: null
+work_kind: "史书"
+summary: "布朗汉姆与泰斯合著，叙述艺术家-装饰家协会历史。 依据：行 305"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1090"
+label: "格鲁斯"
+label_alt:
+  - value: "Grosser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 200"
+    quote: "公司所产的“格鲁斯”（Grosser）型轿车更是将这一点发挥到了极致"
+    paraphrase: null
+work_kind: "其他"
+summary: "梅赛德斯-奔驰20世纪30年代的昂贵轿车（Grosser），以宽敞车身与弧线挡泥板凸显身价（图21.15）。 依据：行 200"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1572"
+label: "《达达约克》"
+label_alt:
+  - value: "Dada-Jok"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 636"
+    quote: "在另一本杂志《达达约克》（Dada-Jok）中对阿列克西奇对达达的解读进行了攻击"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

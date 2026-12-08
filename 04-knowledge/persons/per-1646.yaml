@@ -1,0 +1,14 @@
+unit_id: "per-1646"
+label: "玛丽·施罗德"
+label_alt:
+  - value: "Mary Schoeser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "以及玛丽·施罗德（MarySchoeser)的《玛丽安·斯特劳布（MarianneStraub）》"
+    paraphrase: null
+summary: "英国纺织史学者；著《玛丽安·斯特劳布》小传。 依据：行 359"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1565"
+label: "《世界》"
+label_alt:
+  - value: "Svijet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 618"
+    quote: "是最著名的《世界》(Svijet）的编辑和封面设计师"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

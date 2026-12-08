@@ -1,0 +1,14 @@
+unit_id: "per-1717"
+label: "杰瑞特·佩尔特"
+label_alt:
+  - value: "Gerrit Pelt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 61"
+    quote: "这个家具厂是1910年由杰瑞特·佩尔特（Gerrit Pelt1864—1956）创立的"
+    paraphrase: null
+summary: "LOV 家具厂创办人（1864—1956），主张不诉诸革命而改革社会；在厂内引入八小时工作制、带薪休假与利润分享。 依据：行 61"
+version: 1
+evidence_status: 二次

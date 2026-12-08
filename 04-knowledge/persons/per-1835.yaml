@@ -1,0 +1,13 @@
+unit_id: "per-1835"
+label: "尼克劳斯·施特克林"
+label_alt:
+  - value: "Niklaus Stoecklin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "尼克劳斯·施特克林(Niklaus Stoecklin"
+    paraphrase: null
+version: 1
+evidence_status: 二次

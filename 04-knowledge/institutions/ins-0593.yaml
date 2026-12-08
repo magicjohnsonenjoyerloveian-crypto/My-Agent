@@ -1,0 +1,17 @@
+unit_id: "ins-0593"
+label: "国营法布里克公司"
+label_alt:
+  - value: "Fabrique Nationale"
+    script: "en"
+    kind: "外文"
+  - value: "F.N."
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 366"
+    quote: "摩托车制造商国营法布里克公司（Fabrique Nationale"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: "ins-0446"
+label: "工业设计协会"
+label_alt:
+  - value: "Design and Industries Association"
+    script: "en"
+    kind: "外文"
+  - value: "DIA"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "工业设计协会(Designand Industries Association)也反对英国制造商们对设计的漠视"
+    paraphrase: null
+institution_kind: "行会"
+summary: "英国设计促进团体；以经常性展览与出版物提升设计水平，反对制造商对设计的漠视。 依据：行 19"
+version: 1
+evidence_status: 二次

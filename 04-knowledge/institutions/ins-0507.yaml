@@ -1,0 +1,15 @@
+unit_id: "ins-0507"
+label: "哥尔登可克瑞出版社"
+label_alt:
+  - value: "Golden Cockerel Press"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 287"
+    quote: "而戈尔登可克瑞是专为哥尔登可克瑞出版社设计的"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国出版社；由吉宾斯建立，书籍多以木刻插图为特色。 依据：行 287"
+version: 1
+evidence_status: 二次

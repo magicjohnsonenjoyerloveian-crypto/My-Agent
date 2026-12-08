@@ -1,0 +1,14 @@
+unit_id: "ins-0582"
+label: "应用艺术研究所"
+label_alt:
+  - value: "Institute for Applied Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 285"
+    quote: "豪维是应用艺术研究所(Institute for Applied Arts)的主管"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

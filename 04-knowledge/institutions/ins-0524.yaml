@@ -1,0 +1,15 @@
+unit_id: "ins-0524"
+label: "特纳姆 & 梅森"
+label_alt:
+  - value: "Fortnum & Mason"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 338"
+    quote: "Rex Whistler,19051944)就曾为了给伦敦的特纳姆 & 梅森（Fortnum & Mason）公寓商厦做广告而画过一些诙谐的图纸"
+    paraphrase: null
+institution_kind: "其他"
+summary: "伦敦商厦；惠斯勒为其绘制诙谐广告图纸。 依据：行 338"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2285"
+label: "约翰·哈拉斯"
+label_alt:
+  - value: "John Halas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "而约翰·哈拉斯（John Halas）在《与纳吉相遇》(Encounter with Moholy-Nagy)(见《STA日报》1"
+    paraphrase: null
+version: 1
+evidence_status: 二次

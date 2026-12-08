@@ -1,0 +1,21 @@
+unit_id: per-1187
+label: 埃尔·利西茨基
+label_alt:
+- value: El Lissitzky
+  script: en
+  kind: 外文
+- value: 埃尔·李西茨基
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第20章苏联/full20.md
+  locator: 行 74
+  quote: 在维特伯斯克艺术学院，埃尔·利西茨基(ElLissitzky，1890—1941）和马列维奇一样也偏爱至上主义
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 70
+  quote: 埃尔·李西茨基（El Lissitzky）是俄罗斯人
+  paraphrase: null
+summary: 俄国/苏联艺术家，1890—1941；Proun与展览设计代表人物。 依据：行 74
+version: 2
+evidence_status: 二次

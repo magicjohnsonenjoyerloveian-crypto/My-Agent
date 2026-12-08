@@ -1,0 +1,15 @@
+unit_id: "trm-0610"
+label: "卡贝尔"
+label_alt:
+  - value: "Kabel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 390"
+    quote: "1934)设计“卡贝尔”(Kabel)字体"
+    paraphrase: null
+term_kind: "器物名"
+definition: "柯赫为金世博铸字厂设计的字体（Kabel），以书法笔意与加宽字母为特征。 依据：行 390"
+version: 1
+evidence_status: 二次

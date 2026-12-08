@@ -1,0 +1,15 @@
+unit_id: "wrk-1149"
+label: "《乌托邦的奋斗：罗德琴科、李西茨基、莫霍利·纳吉，1917—1946》"
+label_alt:
+  - value: "The Struggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy, 1917-1946"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "笔者在《乌托邦的奋斗：罗德琴科、李西茨基、莫霍利·纳吉，1917—1946》（TheStruggle for Utopia: Rodchenko, Lissitzky, Moholy-Nagy"
+    paraphrase: null
+work_kind: "史书"
+summary: "马格林所著（The Struggle for Utopia），讨论德国构成主义及三位艺术家。 依据：行 480"
+version: 1
+evidence_status: 二次

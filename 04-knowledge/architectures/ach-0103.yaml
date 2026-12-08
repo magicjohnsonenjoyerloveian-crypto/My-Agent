@@ -1,0 +1,23 @@
+unit_id: "ach-0103"
+label: "装饰艺术大楼"
+label_alt:
+  - value: "Art Deco Carrión"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 584"
+    quote: "为马德里市区的装饰艺术大楼（Art DecoCarrión）设计家具"
+    paraphrase: null
+function_primary: "商业"
+condition: "存"
+site_ref: "plc-0164"
+construction_phases:
+  - period:
+      from: 1931
+      to: 1933
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文未载业主，库内无对应 ins 卡"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1579"
+label: "《中欧前卫：交换与转型1910—1930》"
+label_alt:
+  - value: "Central European Avant-Gardes: Exchange and Transformation 1910-1930"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "主编的《中欧前卫：交换与转型1910—1930》(Central European Avant-Gardes: Exchange andTransformation"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

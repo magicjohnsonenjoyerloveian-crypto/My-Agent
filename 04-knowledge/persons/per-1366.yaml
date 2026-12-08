@@ -1,0 +1,14 @@
+unit_id: "per-1366"
+label: "雅克·杜塞"
+label_alt:
+  - value: "Jacques Doucet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 44"
+    quote: "女装设计师雅克·杜塞（Jacques Doucet,1853—1929）可能是最活跃的一位"
+    paraphrase: null
+summary: "法国女装设计师，最活跃的装饰艺术顾客之一；曾藏毕加索《亚维农少女》。 依据：行 44"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,10 @@
+unit_id: "ins-0601"
+label: "BAG"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "的灯饰制造商BAG进行生产"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

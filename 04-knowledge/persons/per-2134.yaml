@@ -1,0 +1,13 @@
+unit_id: "per-2134"
+label: "塔迪乌斯·特列克斯基"
+label_alt:
+  - value: "Tadeusz Trepkowski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 347"
+    quote: "塔迪乌斯·特列克斯基（TadeuszTrepkowski,1914—1954）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

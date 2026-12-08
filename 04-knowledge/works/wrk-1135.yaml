@@ -1,0 +1,15 @@
+unit_id: "wrk-1135"
+label: "《包豪斯》"
+label_alt:
+  - value: "Bauhaus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 478"
+    quote: "而弗兰克·怀特佛德(Frank Whitford)的《包豪斯》(Bauhaus)一书"
+    paraphrase: null
+work_kind: "史书"
+summary: "怀特佛德所著包豪斯概要（Bauhaus），重心偏向魏玛时期。 依据：行 478"
+version: 1
+evidence_status: 二次

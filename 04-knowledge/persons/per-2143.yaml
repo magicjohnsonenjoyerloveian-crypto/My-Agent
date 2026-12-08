@@ -1,0 +1,13 @@
+unit_id: "per-2143"
+label: "卡斯米尔斯·珀斯德奇"
+label_alt:
+  - value: "Kazimierz Podsadecki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 387"
+    quote: "他与卡斯米尔斯·珀斯德奇（KasimierzPodsadecki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

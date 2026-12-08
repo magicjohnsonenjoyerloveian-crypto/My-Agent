@@ -1,0 +1,23 @@
+unit_id: "ach-0101"
+label: "国家宫"
+label_alt:
+  - value: "National Palace"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 568"
+    quote: "设计的国家宫（National Palace）是巴塞罗那展览中的一个建筑群作品"
+    paraphrase: null
+function_primary: "展示"
+condition: "存"
+site_ref: "plc-0163"
+construction_phases:
+  - period:
+      from: 1926
+      to: 1929
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文载1929年国际展览，库内无对应 ins 卡"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

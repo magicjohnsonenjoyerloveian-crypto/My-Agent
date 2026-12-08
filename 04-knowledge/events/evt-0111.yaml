@@ -1,0 +1,13 @@
+unit_id: "evt-0111"
+label: "都灵展览会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 593"
+    quote: "1911年它在都灵展览会的展馆是以拜占庭风格设计的"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1911
+  to: 1911
+version: 1
+evidence_status: 二次

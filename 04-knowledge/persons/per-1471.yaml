@@ -1,0 +1,21 @@
+unit_id: per-1471
+label: 莱奥内托·卡皮耶罗
+label_alt:
+- value: Leonetto Cappiello
+  script: en
+  kind: 外文
+- value: 莱奥尼托·卡皮罗
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 243
+  quote: 意义更深远的是莱奥内托·卡皮耶罗生动活泼的海报
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 331
+  quote: 和莱奥尼托·卡皮罗（Leonetto Cappiello）
+  paraphrase: null
+summary: 法国海报设计师；以单一人物的动作表现产品、省略背景，影响后辈。 依据：行 243
+version: 2
+evidence_status: 二次

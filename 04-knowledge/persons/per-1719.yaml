@@ -1,0 +1,13 @@
+unit_id: "per-1719"
+label: "皮特·蒙德里安"
+label_alt:
+  - value: "Piet Mondrian"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "还包括艺术家皮特·蒙德里安(PietMondrian"
+    paraphrase: null
+version: 1
+evidence_status: 二次

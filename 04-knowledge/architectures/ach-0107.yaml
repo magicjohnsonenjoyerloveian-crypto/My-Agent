@@ -1,0 +1,19 @@
+unit_id: "ach-0107"
+label: "维特凯维奇的房子"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 252"
+    quote: "维特凯维奇的房子位于冷杉树下"
+    paraphrase: null
+function_primary: "居住"
+condition: "存"
+site_ref: "plc-0174"
+construction_phases:
+  - period:
+      from: 1897
+      to: 1897
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文未载"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

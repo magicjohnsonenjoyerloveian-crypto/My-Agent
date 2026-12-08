@@ -1,0 +1,14 @@
+unit_id: "plc-0169"
+label: "波丹尼奇"
+label_alt:
+  - value: "Bohdaneč"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 31"
+    quote: "在疗养小镇波丹尼奇（Bohdaneč）设计的度假酒店"
+    paraphrase: null
+place_kind: "镇"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1788"
+label: "威廉敏娜女王"
+label_alt:
+  - value: "Queen Wilhelmina"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 289"
+    quote: "兹瓦特将威廉敏娜女王（QueenWilhelmina）的一张摄影肖像放置于船只、飞机和工业的蒙太奇背景之上"
+    paraphrase: null
+version: 1
+evidence_status: 二次

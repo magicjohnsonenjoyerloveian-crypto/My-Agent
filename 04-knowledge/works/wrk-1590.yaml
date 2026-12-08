@@ -1,0 +1,14 @@
+unit_id: "wrk-1590"
+label: "《捷克先锋摄影1918—1948》"
+label_alt:
+  - value: "Czech Photographic Avant-garde, 1918-1948"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "《捷克先锋摄影1918—1948》(Czech Photographic Avant-garde"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

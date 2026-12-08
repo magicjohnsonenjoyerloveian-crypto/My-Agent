@@ -1,0 +1,14 @@
+unit_id: "per-1393"
+label: "乔治·波切-布尔乔亚"
+label_alt:
+  - value: "Georges Djo-Bourgeois"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 96"
+    quote: "和他一样的还有乔治·波切-布尔乔亚（Georges Djo-Bourgeois1898—1937）"
+    paraphrase: null
+summary: "建筑师、设计师，曾在斯塔迪工作室工作；家具朴素几何，后用人造材料。 依据：行 96"
+version: 1
+evidence_status: 二次

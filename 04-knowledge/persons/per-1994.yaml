@@ -1,0 +1,13 @@
+unit_id: "per-1994"
+label: "朱利叶斯·安布罗斯"
+label_alt:
+  - value: "Julius Ambrose"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "应用艺术学院中示实力最雄厚的部门之一是由朱利叶斯·安布罗斯(Julius Ambrose,1857—？)领导的纺织部"
+    paraphrase: null
+version: 1
+evidence_status: 二次

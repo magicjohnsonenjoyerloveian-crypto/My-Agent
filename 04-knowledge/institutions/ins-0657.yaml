@@ -1,0 +1,14 @@
+unit_id: "ins-0657"
+label: "忒弥斯"
+label_alt:
+  - value: "Thermis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 686"
+    quote: "与此目录相似的是由另一家公司忒弥斯（Thermis）制作的广告传单"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

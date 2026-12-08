@@ -1,0 +1,13 @@
+unit_id: "per-2146"
+label: "贝拉·库恩"
+label_alt:
+  - value: "Béla Kun"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 415"
+    quote: "他在来维也纳之前积极支持共产党贝拉·库恩（Bela Kun）拥有短暂政权"
+    paraphrase: null
+version: 1
+evidence_status: 二次

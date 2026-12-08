@@ -1,0 +1,18 @@
+unit_id: per-1401
+label: 夏洛特·贝里安
+label_alt:
+- value: Charlotte Perriand
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 110
+  quote: 1982)和夏洛特·贝里安(CharlottePerriand
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 89
+  quote: 皮埃尔·让纳雷(Pierre Jeanneret)和夏洛特·贝里安（Charlotte Perriand）共同参与的展览
+  paraphrase: null
+summary: 设计师；在拉·迈特瑞斯学习，后加入勒·柯布西耶工作室，设计钢管躺椅。 依据：行 110
+version: 2
+evidence_status: 二次

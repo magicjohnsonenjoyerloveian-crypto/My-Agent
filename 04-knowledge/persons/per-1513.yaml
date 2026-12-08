@@ -1,0 +1,14 @@
+unit_id: "per-1513"
+label: "米沙·布莱克"
+label_alt:
+  - value: "Misha Black"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "一位名叫米沙·布莱克（Misha Black"
+    paraphrase: null
+summary: "英国工业设计师；1930年代中期加盟工业设计公司。 依据：行 15"
+version: 1
+evidence_status: 二次

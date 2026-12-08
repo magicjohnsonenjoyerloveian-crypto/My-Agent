@@ -1,0 +1,14 @@
+unit_id: "per-1446"
+label: "鲍里斯·艾芬"
+label_alt:
+  - value: "Boris Iofan"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 217"
+    quote: "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan"
+    paraphrase: null
+summary: "苏联建筑师，设计1937年巴黎展苏联展厅。 依据：行 217"
+version: 1
+evidence_status: 二次

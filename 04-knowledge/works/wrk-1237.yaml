@@ -1,0 +1,22 @@
+unit_id: wrk-1237
+label: 苏格兰火车头飞人
+label_alt:
+- value: Flying Scotsman
+  script: en
+  kind: 外文
+- value: 飞翔的苏格兰人
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 216
+  quote: 这也是奈吉尔格·雷斯利的A1中“苏格兰火车头飞人”（FlyingScotsman Locomotive）的一个设计品牌
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 364
+  quote: 他最有力量的设计是为英国LNER线路的标志性火车“飞翔的苏格兰人”（Flying Scotsman）创作的后立体主义（post-Cubist）海报
+  paraphrase: null
+work_kind: 其他
+summary: 雷斯利A1机车的设计品牌；其字符与图标采用吉尔字体手绘。 依据：行 216
+version: 2
+evidence_status: 二次

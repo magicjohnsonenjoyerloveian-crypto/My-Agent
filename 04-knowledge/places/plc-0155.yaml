@@ -1,0 +1,14 @@
+unit_id: "plc-0155"
+label: "格罗宁根市"
+label_alt:
+  - value: "Groningen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 295"
+    quote: "他生命中的大部分时间都在格罗宁根市(Groningen）度过"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

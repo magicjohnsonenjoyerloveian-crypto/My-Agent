@@ -1,0 +1,14 @@
+unit_id: "wrk-1389"
+label: "《信息》"
+label_alt:
+  - value: "Information"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 511"
+    quote: "他开始设计社会主义杂志《信息》（Information）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1334"
+label: "列宁"
+label_alt:
+  - value: "Lenin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 456"
+    quote: "列宁（Lenin）要求明岑贝格组织一场国际支援以帮助俄罗斯的饥荒灾民"
+    paraphrase: null
+summary: "1921年要求明岑贝格组织国际支援以救济俄罗斯饥荒灾民。 依据：行 456"
+version: 1
+evidence_status: 二次

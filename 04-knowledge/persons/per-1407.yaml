@@ -1,0 +1,14 @@
+unit_id: "per-1407"
+label: "布莱顿"
+label_alt:
+  - value: "Jules-Louis Breton"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 123"
+    quote: "沙龙的创建者是朱勒斯 - 路易斯·布莱顿（Jules-Louis Breton,1872一1940）"
+    paraphrase: null
+summary: "法国国家科学与工业研究发明办公室创建者；1923年创家居艺术沙龙。 依据：行 123"
+version: 1
+evidence_status: 二次

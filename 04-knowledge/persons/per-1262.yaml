@@ -1,0 +1,21 @@
+unit_id: per-1262
+label: 沃尔特·佩德汉斯
+label_alt:
+- value: Walter Peterhans
+  script: en
+  kind: 外文
+- value: 沃尔特·比特汉斯
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 264
+  quote: 掌管者沃尔特·佩德汉斯(Walter Pederhans
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 229
+  quote: 和沃尔特·比特汉斯（WalterPeterhans）德语广告摄影的先驱
+  paraphrase: null
+summary: 工业与肖像摄影师；掌管包豪斯摄影工作室，擅静物特写。 依据：行 264
+version: 2
+evidence_status: 二次

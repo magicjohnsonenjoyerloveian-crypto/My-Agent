@@ -1,0 +1,15 @@
+unit_id: "ins-0334"
+label: "十一月学社"
+label_alt:
+  - value: "十一月组织"
+    script: "zh"
+    kind: "别称"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 21"
+    quote: "激进艺术组织十一月学社（十一月组织）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "魏玛时期激进艺术组织（又称十一月组织），反感工业设计。 依据：行 21"
+version: 1
+evidence_status: 二次

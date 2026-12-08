@@ -1,0 +1,15 @@
+unit_id: "ins-0427"
+label: "康泰纳仕"
+label_alt:
+  - value: "Condé Nast"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 225"
+    quote: "美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中"
+    paraphrase: null
+institution_kind: "其他"
+summary: "美国出版商，收购 Gazette du Bon Ton 并入《时尚》，1920年推出法国版。 依据：行 225"
+version: 1
+evidence_status: 二次

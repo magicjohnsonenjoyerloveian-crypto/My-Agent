@@ -1,0 +1,15 @@
+unit_id: "wrk-1150"
+label: "《艺术是可以印刷的》"
+label_alt:
+  - value: "Typographie kann unter Umständen Kunst sein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "Dietrich Helms及Konrad Matschke 编辑的《艺术是可以印刷的》( Typographie kann unter Umständen Kunst sein, )一文"
+    paraphrase: null
+work_kind: "图"
+summary: "Rattmeyer 等编辑的四册展览目录之一（Typographie kann unter Umständen Kunst sein），专研施维特斯平面设计。 依据：行 480"
+version: 1
+evidence_status: 二次

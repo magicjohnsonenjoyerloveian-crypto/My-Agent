@@ -1,0 +1,14 @@
+unit_id: "per-1379"
+label: "保罗·德尔梅"
+label_alt:
+  - value: "Paul Dermée"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 67"
+    quote: "和一位诗人保罗·德尔梅(Paul Dermée, 1886—1951)创办了一本《新精神》杂志"
+    paraphrase: null
+summary: "诗人；《新精神》创办者之一。 依据：行 67"
+version: 1
+evidence_status: 二次

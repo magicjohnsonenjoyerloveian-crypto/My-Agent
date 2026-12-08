@@ -1,0 +1,14 @@
+unit_id: "per-1580"
+label: "威廉·沃姆斯利"
+label_alt:
+  - value: "William Walmsley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 170"
+    quote: "1985)和威廉·沃姆斯利（William Walmsley"
+    paraphrase: null
+summary: "英国汽车企业家，1892—1961；与里昂斯共同创立燕子边车公司。 依据：行 170"
+version: 1
+evidence_status: 二次

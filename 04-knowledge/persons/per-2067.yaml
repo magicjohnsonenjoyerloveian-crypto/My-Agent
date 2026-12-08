@@ -1,0 +1,13 @@
+unit_id: "per-2067"
+label: "妙卡·梅尔诺娃"
+label_alt:
+  - value: "Milča Mayerová"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "泰格通过展示舞者妙卡·梅尔诺娃（Milča Mayerova）按照二十六个罗马字母摆出相应姿势的图片实现了版面设计与舞蹈的结合（图25.09）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

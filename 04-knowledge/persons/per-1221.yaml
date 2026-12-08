@@ -1,0 +1,21 @@
+unit_id: per-1221
+label: 伊利亚·爱伦堡
+label_alt:
+- value: Ilya Ehrenburg
+  script: en
+  kind: 外文
+- value: 伊利亚·埃伦堡
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 72
+  quote: 李西茨基还与俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）合作编辑了两期文化杂志《物象》（Veshch）
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 632
+  quote: 埃尔·利西茨基设计了一个与伊利亚·埃伦堡(IlyaEhrenburg)一起编辑的关于俄罗斯前卫艺术的《顶点》（Zenith）特刊的封面
+  paraphrase: null
+summary: 苏俄作家；与李西茨基合编文化杂志《物象》。 依据：行 72
+version: 2
+evidence_status: 二次

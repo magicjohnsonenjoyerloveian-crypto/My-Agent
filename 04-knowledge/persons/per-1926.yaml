@@ -1,0 +1,13 @@
+unit_id: "per-1926"
+label: "安瑞科·克罗斯-比达尔"
+label_alt:
+  - value: "Enric Crous-Vidal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 632"
+    quote: "这是一本在1934年至1935年由安瑞科·克罗斯-比达尔(Enric Crous-Vidal"
+    paraphrase: null
+version: 1
+evidence_status: 二次

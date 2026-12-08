@@ -1,0 +1,14 @@
+unit_id: "per-1623"
+label: "F. H. K. 亨利翁"
+label_alt:
+  - value: "F. H. K. Henrion"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 331"
+    quote: "另外还有F. H. K. 亨利翁（1914—1990）"
+    paraphrase: null
+summary: "设计师，1914—1990；1939年自德国到英国，此前在巴黎与保罗·科林学习。 依据：行 331"
+version: 1
+evidence_status: 二次

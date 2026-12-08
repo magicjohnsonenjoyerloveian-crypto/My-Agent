@@ -1,0 +1,14 @@
+unit_id: "per-1279"
+label: "罗伯特·米歇尔"
+label_alt:
+  - value: "Robert Michel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 310"
+    quote: "另一位艺术家罗伯特·米歇尔（Robert Michel,1897—1983）则在巨大的户外广告牌上绘制了幅构成主义风格的画面"
+    paraphrase: null
+summary: "艺术家；为大型户外广告牌绘制构成主义画面。 依据：行 310"
+version: 1
+evidence_status: 二次

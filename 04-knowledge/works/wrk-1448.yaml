@@ -1,0 +1,14 @@
+unit_id: "wrk-1448"
+label: "《ABC：国际构成主义建筑，1922—1939》"
+label_alt:
+  - value: "ABC: International Constructivist Architecture, 1922—1939"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "的《ABC：国际构成主义建筑，1922—1939》（ABC:International Constructivist Architecture, 1922—1939）是该杂志成立的一个很好说明"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

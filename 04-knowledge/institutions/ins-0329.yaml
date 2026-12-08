@@ -1,0 +1,15 @@
+unit_id: "ins-0329"
+label: "艺术文化学院"
+label_alt:
+  - value: "INKhUK"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。"
+    paraphrase: null
+institution_kind: 其他
+summary: "1920年3月由艺术部设立，构成主义争论中心。 依据：行 93"
+version: 1
+evidence_status: 二次

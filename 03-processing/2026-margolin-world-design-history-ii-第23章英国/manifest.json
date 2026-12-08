@@ -1,0 +1,70 @@
+{
+  "doc_id": "2026-margolin-world-design-history-ii-第23章英国",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md",
+      "original_path": "E:\\1.知识蒸馏系统\\My-Agent\\02-sources\\2026-margolin-world-design-history-ii\\第23章英国\\full23.md",
+      "sha256": "sha256:3c8f991dbebd196b8f6f16ef34ef17923d30ac6ae77c9b20d4bd763900858fb4",
+      "raw_sha256": "sha256:3c8f991dbebd196b8f6f16ef34ef17923d30ac6ae77c9b20d4bd763900858fb4",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 114419,
+      "line_count": 501,
+      "registration": "reused_existing"
+    }
+  ],
+  "processing_scope": {
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md"
+    ]
+  },
+  "input_fingerprint": "sha256:046aaf53944650e134ee40820f5e0825f39311cad896ef599e5c279af15c531b",
+  "input_fingerprint_serialization": "sha256(text_crlf_to_lf_v1)",
+  "registration": {
+    "registered_at": "2026-12-07",
+    "files_total": 1,
+    "files_copied": 0,
+    "files_reused": 1,
+    "hash_verified": 1
+  },
+  "coverage": {
+    "source_blocks_total": 21,
+    "source_blocks_mapped": 21,
+    "source_blocks_reviewed": 21,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "source_lines_total": 501,
+    "source_lines_read": 501,
+    "source_lines_unread": 0,
+    "reading_line_coverage_percent": 100.0,
+    "files_read": 1,
+    "files_total": 1
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent-wdhi2",
+    "reviewed_at": "2026-12-07",
+    "source_version": "sha256:046aaf53944650e134ee40820f5e0825f39311cad896ef599e5c279af15c531b",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent 逐块阅读源文、逐条裁决候选；仅 source_backed_only，未外部核验，图版未逐张核验。"
+  },
+  "candidate_counts": {
+    "total": 407,
+    "pending": 0,
+    "applied": 404,
+    "blocked": 0,
+    "deferred": 0,
+    "duplicate_skipped": 3
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:62128f46e1b25dd56a75dc384fe374ebaf5efcb0b108b96b8d852d24c28eae9a",
+    "semantic-units.jsonl": "sha256:7b56750e94d26b0dec8ddb0eabdc7688fa7c056d134f2ae69de8bf54d5b4ba2b",
+    "candidate-ledger.jsonl": "sha256:949e8e22d08ce95d193da4e72a8108741c408a1f57de2619ac995abd6f08ca30",
+    "summary.md": "sha256:f56eb92d9062ebd96d2f50dbf100e1ee0a2186a992604c47032c5a99630d93db"
+  },
+  "unresolved": []
+}

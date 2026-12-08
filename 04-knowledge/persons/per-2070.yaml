@@ -1,0 +1,13 @@
+unit_id: "per-2070"
+label: "约瑟夫·西玛"
+label_alt:
+  - value: "Josef Šima"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 185"
+    quote: "约瑟夫·西玛（Josef Šima"
+    paraphrase: null
+version: 1
+evidence_status: 二次

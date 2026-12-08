@@ -1,0 +1,13 @@
+unit_id: "per-2062"
+label: "韦杰斯拉夫·勒斯瓦"
+label_alt:
+  - value: "Vítězslav Nezval"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 177"
+    quote: "同时也是他理论的践行者包括诗人韦杰斯拉夫·勒斯瓦（Vit ě slavNezval,1900—1958)、扬诺斯拉夫·赛伊冯特(Jaroslav Seifert"
+    paraphrase: null
+version: 1
+evidence_status: 二次

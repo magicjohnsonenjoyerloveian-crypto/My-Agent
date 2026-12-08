@@ -1,0 +1,22 @@
+unit_id: wrk-1299
+label: 《设计中的现代主义》
+label_alt:
+- value: Modernism in Design
+  script: en
+  kind: 外文
+- value: 《现代主义设计》
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 361
+  quote: 所主编的《设计中的现代主义》
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 734
+  quote: 保罗·格林·哈尔希(Paul Greenhalgh)主编的《现代主义设计》(Modernism in Design)以及芭比·坎贝尔·科尔（Barbie Campbell-C
+  paraphrase: null
+work_kind: 文集
+summary: 格林哈尔希主编的文集；收侯德论英国现代主义之文。 依据：行 361
+version: 2
+evidence_status: 二次

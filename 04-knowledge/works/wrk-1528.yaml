@@ -1,0 +1,14 @@
+unit_id: "wrk-1528"
+label: "《杠杆》"
+label_alt:
+  - value: "Lever"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 378"
+    quote: "她继续为左翼社会政治杂志《杠杆》(Lever)工作"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

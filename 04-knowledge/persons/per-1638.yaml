@@ -1,0 +1,14 @@
+unit_id: "per-1638"
+label: "乔纳森·伍德汉姆"
+label_alt:
+  - value: "Jonathan Woodham"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 353"
+    quote: "以及乔纳森·伍德汉姆（Jonathan Woodham）的文章《设计与帝国"
+    paraphrase: null
+summary: "英国设计史学者；著多篇论英国设计与帝国的论文。 依据：行 353"
+version: 1
+evidence_status: 二次

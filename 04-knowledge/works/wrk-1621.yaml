@@ -1,0 +1,21 @@
+unit_id: wrk-1621
+label: 《维也纳设计师和维纳·维克斯特》
+label_alt:
+- value: Viennese Design and the Wiener Werkstätte
+  script: en
+  kind: 外文
+- value: 《达戈波特·比奇和沃纳·维克斯塔特》
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 692
+  quote: 的《维也纳设计师和维纳·维克斯特》(Viennese Design and the Wiener Werkstätte)提供了维克斯塔特在初期之后的相关信息
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 692
+  quote: Peter Noever)编辑的《达戈波特·比奇和沃纳·维克斯塔特》(Viennese Design and the Wiener Werkstätte)
+  paraphrase: null
+work_kind: 图书
+version: 2
+evidence_status: 二次

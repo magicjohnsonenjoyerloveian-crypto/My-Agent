@@ -1,0 +1,14 @@
+unit_id: "wrk-1451"
+label: "《广告19301940：日常图像》"
+label_alt:
+  - value: "Werbestil 1930—1940"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "1964)和展览目录《广告19301940：日常图像》（Werbestil 19301940: DieAlltägliche Bildersprache Eines)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

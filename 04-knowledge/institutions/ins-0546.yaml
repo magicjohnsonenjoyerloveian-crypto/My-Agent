@@ -1,0 +1,15 @@
+unit_id: "ins-0546"
+label: "“住宅”"
+label_alt:
+  - value: "t'Woonhuys"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "为一家销售高档家具的公司“住宅”(t'Woonhuys)设计了几件家具"
+    paraphrase: null
+institution_kind: "其他"
+summary: "阿姆斯特丹销售高档家具的公司，德·克勒克为其设计家具并在展厅重点展出（图24.02）。 依据：行 37"
+version: 1
+evidence_status: 二次

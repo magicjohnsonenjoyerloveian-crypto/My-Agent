@@ -1,0 +1,18 @@
+unit_id: per-1267
+label: 克里斯汀·戴尔
+label_alt:
+- value: Christian Dell
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 276
+  quote: 曾在包豪斯金属工作室担任技术教员的克里斯汀·戴尔(Christian Dell,1893—1974)开展了一个类似项目
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 144
+  quote: TypK则是由包豪斯的前教学老师克里斯汀·戴尔(Christian Dell)早他一年所设计的款式
+  paraphrase: null
+summary: 曾任包豪斯金属工作室技术教员；在法兰克福开展类似项目。 依据：行 276
+version: 2
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1438"
+label: "《皮特·兹瓦特：1885—1977》"
+label_alt:
+  - value: "Piet Zwart, 1885—1977"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "Anneke vanVeen)主编的《皮特·兹瓦特：1885—1977》(Piet Zwart, 1885—1977)以及迪克·马安(DickMaan）的《保罗·舒特马"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

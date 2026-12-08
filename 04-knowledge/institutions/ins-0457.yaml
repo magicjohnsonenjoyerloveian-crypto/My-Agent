@@ -1,0 +1,15 @@
+unit_id: "ins-0457"
+label: "艺术与工业委员会"
+label_alt:
+  - value: "Council for Art and Industry"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 79"
+    quote: "就是促成商业部1933年成立了艺术与工业委员会"
+    paraphrase: null
+institution_kind: "官署"
+summary: "1933年由英国商业部成立、皮克任主席的设计促进组织；无政府年度资助，以项目申请经费。 依据：行 79"
+version: 1
+evidence_status: 二次

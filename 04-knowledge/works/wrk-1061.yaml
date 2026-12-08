@@ -1,0 +1,15 @@
+unit_id: "wrk-1061"
+label: "《塔特林在家中》"
+label_alt:
+  - value: "Tatlin at Home"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "他创作的《塔特林在家中》（Tatlin atHome）描绘了一个有着机械大脑的男子"
+    paraphrase: null
+work_kind: "其他"
+summary: "豪斯曼1920年蒙太奇作品，描绘机械大脑男子，名指艺术家塔特林（图21.03）。 依据：行 59"
+version: 1
+evidence_status: 二次

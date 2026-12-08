@@ -1,0 +1,14 @@
+unit_id: "wrk-1588"
+label: "《捷克功能主义1918—1938》"
+label_alt:
+  - value: "Czech Functionalism, 1918-1938"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "《捷克功能主义1918—1938》(Czech Functionalism,1918—1938)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

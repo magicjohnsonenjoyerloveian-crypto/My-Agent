@@ -1,0 +1,14 @@
+unit_id: "per-1259"
+label: "汉尼克·舍佩尔"
+label_alt:
+  - value: "Hinnerk Scheper"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 219"
+    quote: "汉尼克·舍佩尔（HinnerkScheper,18971957）则负责壁画工作室"
+    paraphrase: null
+summary: "包豪斯壁画工作室负责人；设计校舍墙面色彩体系与墙纸。 依据：行 219"
+version: 1
+evidence_status: 二次

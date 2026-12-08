@@ -1,0 +1,13 @@
+unit_id: "per-2139"
+label: "斯坦尼斯瓦夫·布鲁兹"
+label_alt:
+  - value: "Stanisław Brucz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "他与诗人斯坦尼斯瓦夫·布鲁兹(StanisławBrucz"
+    paraphrase: null
+version: 1
+evidence_status: 二次

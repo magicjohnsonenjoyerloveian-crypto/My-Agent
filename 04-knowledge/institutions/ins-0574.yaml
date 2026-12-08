@@ -1,0 +1,14 @@
+unit_id: "ins-0574"
+label: "联赛电影"
+label_alt:
+  - value: "Filmliga"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 263"
+    quote: "Nieuw Rusland 和 LinksRichten以及一些由激进的电影公司“联赛电影”(Filmliga）和“八与建设”（De 8 enOpbouw)出版的文化杂志设计过封面和蒙太奇图片"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

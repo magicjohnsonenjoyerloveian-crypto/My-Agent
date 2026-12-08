@@ -1,0 +1,14 @@
+unit_id: "per-1464"
+label: "雷内·朱伯"
+label_alt:
+  - value: "René Zuber"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 231"
+    quote: "雷内·朱伯（RenéZuber,1902—1979）最初着迷于德国摄影家阿尔伯特·伦格-帕契拍摄的连续排列、轮廓清晰的照片"
+    paraphrase: null
+summary: "法国摄影家；初受伦格-帕契影响，后与布歇搭档制作报道。 依据：行 231"
+version: 1
+evidence_status: 二次

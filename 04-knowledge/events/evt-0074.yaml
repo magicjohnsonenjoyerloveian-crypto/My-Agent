@@ -1,0 +1,14 @@
+unit_id: "evt-0074"
+label: "巴塞罗那国际博览会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 334"
+    quote: "当他在巴塞罗那国际博览会上设计德国馆时"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1929
+  to: 1929
+summary: "1929年举办，米斯为其设计德国馆并配巴塞罗那椅。 依据：行 334"
+version: 1
+evidence_status: 二次

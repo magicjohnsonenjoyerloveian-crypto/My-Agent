@@ -1,0 +1,15 @@
+unit_id: "wrk-1080"
+label: "瓦西里椅"
+label_alt:
+  - value: "Wassily"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 228"
+    quote: "早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅"
+    paraphrase: null
+work_kind: "其他"
+summary: "布劳耶1925年设计的钢管椅，原名以康定斯基命名（Wassily），由标准家具公司引入市场。 依据：行 228"
+version: 1
+evidence_status: 二次

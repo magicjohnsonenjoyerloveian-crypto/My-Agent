@@ -1,0 +1,15 @@
+unit_id: "trm-0620"
+label: "装饰艺术"
+label_alt:
+  - value: "Art Deco"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "这次展览与一种今天被称为“装饰艺术”风格的风格相关"
+    paraphrase: null
+term_kind: "概念"
+definition: "1920年代广泛应用的风格（Art Deco），融合历史主义与风格派、构成主义的几何化倾向。 依据：行 19"
+version: 1
+evidence_status: 二次

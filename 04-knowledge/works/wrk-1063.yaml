@@ -1,0 +1,15 @@
+unit_id: "wrk-1063"
+label: "《达达影院》"
+label_alt:
+  - value: "Dada Cino"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 61"
+    quote: "与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩"
+    paraphrase: null
+work_kind: "其他"
+summary: "豪斯曼的蒙太奇作品，与《达达征服者》风格相近。 依据：行 61"
+version: 1
+evidence_status: 二次

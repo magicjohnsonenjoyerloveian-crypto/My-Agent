@@ -1,0 +1,13 @@
+unit_id: "per-1741"
+label: "奥提·伯杰"
+label_alt:
+  - value: "Otti Berger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "奥提·伯杰(Otti Berger, 1898—1944)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

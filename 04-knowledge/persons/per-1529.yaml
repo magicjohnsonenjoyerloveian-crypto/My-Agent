@@ -1,0 +1,17 @@
+unit_id: "per-1529"
+label: "亨利·贝克"
+label_alt:
+  - value: "Henry Beck"
+    script: "en"
+    kind: "外文"
+  - value: "Harry Beck"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 51"
+    quote: "地铁管理系统最富有成就的标志性事件就是亨利·贝克（Henry Beck"
+    paraphrase: null
+summary: "英国工程测绘人员；1931年起设计伦敦地铁示意图，以水平、垂直与对角线重构线路。 依据：行 51"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1767"
+label: "扬·斯吕特"
+label_alt:
+  - value: "Jan Sluijters"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 221"
+    quote: "而画家扬·斯吕特（Jan"
+    paraphrase: null
+version: 1
+evidence_status: 二次

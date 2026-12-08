@@ -1,0 +1,14 @@
+unit_id: "per-1289"
+label: "贝威"
+label_alt:
+  - value: "Bewe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 338"
+    quote: "以及很可能是由托尼特虚拟出来的法国建筑师贝威（Béwé）"
+    paraphrase: null
+summary: "源文称很可能是托尼特虚拟出来的法国建筑师，为其钢管椅署名。 依据：行 338"
+version: 1
+evidence_status: 二次

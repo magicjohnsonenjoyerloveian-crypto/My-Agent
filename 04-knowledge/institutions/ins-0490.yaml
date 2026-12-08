@@ -1,0 +1,18 @@
+unit_id: "ins-0490"
+label: "壳牌公司"
+label_alt:
+  - value: "Shell-Mex"
+    script: "en"
+    kind: "外文"
+  - value: "Shell Mex"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 187"
+    quote: "壳牌公司（Shell Mex）是英国壳牌集团在国际上使用的名称"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国壳牌集团在国际上使用的名称；与「英国石油」联合销售汽油，1930年代转向建立品牌忠诚。 依据：行 187"
+version: 1
+evidence_status: 二次

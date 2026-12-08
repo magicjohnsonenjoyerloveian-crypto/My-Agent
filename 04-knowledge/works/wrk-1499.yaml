@@ -1,0 +1,14 @@
+unit_id: "wrk-1499"
+label: "《左翼艺术》"
+label_alt:
+  - value: "Lef"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 198"
+    quote: "同样受到了亚历山大·罗钦可(Alexander Rodchenko)为苏联艺术杂志《左翼艺术》(Lef)设计的封面中宣言性字母的启发"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

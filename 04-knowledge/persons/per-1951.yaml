@@ -1,0 +1,13 @@
+unit_id: "per-1951"
+label: "塔基斯·西奥多洛保罗斯"
+label_alt:
+  - value: "Takis Theofilopoulos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "由塔基斯·西奥多洛保罗斯（Takis Theofilopoulos)和艾格拉斯·特洛安诺斯（Aggelos Troianos)创办的“梅涅特”(Menetor）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

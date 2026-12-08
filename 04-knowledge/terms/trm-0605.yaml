@@ -1,0 +1,22 @@
+unit_id: trm-0605
+label: 新写实主义
+label_alt:
+- value: Neue Sachlichkeit
+  script: en
+  kind: 外文
+- value: 新客观主义
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 164
+  quote: 转而支持被称作“新写实主义”（Neue Sachlichkeit）的理性审美观念
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 241
+  quote: 法国广告摄影将德国“新客观主义”和超现实主义的影响混合起来
+  paraphrase: null
+term_kind: 概念
+definition: 1920年代德国的理性审美观念（Neue Sachlichkeit），强调简约形式，为进步艺术、设计与建筑的标志性理念。 依据：行 164
+version: 2
+evidence_status: 二次

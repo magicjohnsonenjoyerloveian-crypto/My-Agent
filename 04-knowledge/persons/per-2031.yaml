@@ -1,0 +1,13 @@
+unit_id: "per-2031"
+label: "弗兰迪赛克·派拉特"
+label_alt:
+  - value: "František Pilát"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "弗兰迪赛克·派拉特（FrantišekPilat,1910—1987）和因实验摄影而闻名的亚历山德·哈肯史密德（Alexander Hackenschmied、1907—2004）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

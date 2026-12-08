@@ -1,0 +1,13 @@
+unit_id: "per-1914"
+label: "杰克·伦敦"
+label_alt:
+  - value: "Jack London"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 618"
+    quote: "特别是为杰克·伦敦(JackLondon）的小说和布拉斯科本人的小说"
+    paraphrase: null
+version: 1
+evidence_status: 二次

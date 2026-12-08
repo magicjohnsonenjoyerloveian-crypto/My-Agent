@@ -1,0 +1,15 @@
+unit_id: "ins-0517"
+label: "Eno"
+label_alt:
+  - value: "Eno"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 317"
+    quote: "而他为“Eno水果盐业所设计的招贴和报纸广告上"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国水果盐品牌；哈文登为其设计招贴与报纸广告，以马背士兵与波浪线替换旗帜。 依据：行 317"
+version: 1
+evidence_status: 二次

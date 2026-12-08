@@ -1,0 +1,15 @@
+unit_id: "wrk-1217"
+label: "斜躺长椅"
+label_alt:
+  - value: "Isokon Long Chair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 104"
+    quote: "Isokon 有限责任公司的斜躺长椅"
+    paraphrase: null
+work_kind: "其他"
+summary: "布鲁尔1936年为Isokon设计的胶合板斜躺长椅；产量有限而被称为两战间英国最好的现代家具。 依据：行 104"
+version: 1
+evidence_status: 二次

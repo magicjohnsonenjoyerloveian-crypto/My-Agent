@@ -1,0 +1,15 @@
+unit_id: "plc-0139"
+label: "巨石阵"
+label_alt:
+  - value: "Stonehenge"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 195"
+    quote: "贝丁顿让现代主义者艺术家们去描绘诸如巨石阵、沧海桑田和拉文纳姆的城市广场之类的旅游地标"
+    paraphrase: null
+place_kind: "其他"
+summary: "英格兰史前巨石建筑群；被壳牌招贴列为汽车旅游地标。 依据：行 195"
+version: 1
+evidence_status: 二次

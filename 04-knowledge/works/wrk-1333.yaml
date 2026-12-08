@@ -1,0 +1,15 @@
+unit_id: "wrk-1333"
+label: "《居家》"
+label_alt:
+  - value: "Thuis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 57"
+    quote: "并在他们的展厅和企业杂志《居家》（Thuis）上进行展示"
+    paraphrase: null
+work_kind: "其他"
+summary: "潘德尔公司的企业杂志，用于展示沃达的室内设计作品并宣传公司家具。 依据：行 57"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2266"
+label: "伊瑟·利维格"
+label_alt:
+  - value: "Esther Levinger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "伊瑟·利维格（EstherLevinger）的文章《捷克前卫艺术"
+    paraphrase: null
+version: 1
+evidence_status: 二次

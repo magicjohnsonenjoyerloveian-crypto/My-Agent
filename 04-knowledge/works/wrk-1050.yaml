@@ -1,0 +1,15 @@
+unit_id: "wrk-1050"
+label: "《关于它》"
+label_alt:
+  - value: "Pro Eto"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 268"
+    quote: "1923年，罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图 20.16 和图 20.17）设计封面"
+    paraphrase: null
+work_kind: 其他
+summary: "马雅科夫斯基诗作；1923年罗德琴科设计封面并首次使用摄影蒙太奇。 依据：行 268"
+version: 1
+evidence_status: 二次

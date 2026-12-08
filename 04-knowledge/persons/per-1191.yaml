@@ -1,0 +1,14 @@
+unit_id: "per-1191"
+label: "弗谢沃洛德·梅耶赫德"
+label_alt:
+  - value: "Vsevolod Meyerhold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 180"
+    quote: "维尔托夫与剧院导演弗谢沃洛德·梅耶赫德(Vsevolod Meyerhold, 1874—1940)都渴望突破传统电影的桎梏。"
+    paraphrase: null
+summary: "苏联戏剧导演，1874—1940；提出生物力学表演体系。 依据：行 180"
+version: 1
+evidence_status: 二次

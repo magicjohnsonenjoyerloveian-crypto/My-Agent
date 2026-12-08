@@ -1,0 +1,14 @@
+unit_id: "per-1209"
+label: "维兰特·赫兹菲尔德"
+label_alt:
+  - value: "Wieland Herzfelde"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "维兰特·赫兹菲尔德(Wieland Herzfelde"
+    paraphrase: null
+summary: "德国出版人，经营马利克出版社；发行左翼出版物《新青年》。 依据：行 35"
+version: 1
+evidence_status: 二次

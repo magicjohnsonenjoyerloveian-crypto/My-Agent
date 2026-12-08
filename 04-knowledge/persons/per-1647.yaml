@@ -1,0 +1,14 @@
+unit_id: "per-1647"
+label: "施本·卡特卡罗"
+label_alt:
+  - value: "Sherban Cantacuzino"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "如施本·卡特卡罗（SherbanCantacazuno）的《威尔斯·科茨"
+    paraphrase: null
+summary: "英国建筑学者；著《威尔斯·科茨：专题文章》。 依据：行 359"
+version: 1
+evidence_status: 二次

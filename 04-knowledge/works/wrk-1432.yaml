@@ -1,0 +1,14 @@
+unit_id: "wrk-1432"
+label: "《格里特·托马斯·里特维尔德的家具》"
+label_alt:
+  - value: "The Furniture of Gerrit Thomas Rietveld"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "其中最先研究他的设计作品的要数丹尼尔·巴罗尼(Daniele Baroni)的《格里特·托马斯·里特维尔德的家具》(TheFurniture of Gerrit Thomas Rietveld)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

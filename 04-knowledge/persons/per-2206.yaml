@@ -1,0 +1,13 @@
+unit_id: "per-2206"
+label: "米兰·斯托嘉迪诺维奇"
+label_alt:
+  - value: "Milan Stojadinovic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 585"
+    quote: "并由前财政部长米兰·斯托嘉迪诺维奇（Milan Stojadinovic）担任新总理"
+    paraphrase: null
+version: 1
+evidence_status: 二次

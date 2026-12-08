@@ -1,0 +1,15 @@
+unit_id: "ins-0482"
+label: "H.J.马利纳"
+label_alt:
+  - value: "H. J. Mulliner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 166"
+    quote: "比如H.J.马利纳(HJ.Mulliner）、格尼·尼坦（Gurney Nuttin）和范登·普拉斯（Vanden Plas)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国车厢制造企业；为宾利汽车做车身基础工作。 依据：行 166"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2228"
+label: "杜珊·扬科维奇"
+label_alt:
+  - value: "Dušan Janković"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 624"
+    quote: "塞尔维亚艺术家杜珊·扬科维奇（Dušan Janković）给超现实主义演出只做了一份临时海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

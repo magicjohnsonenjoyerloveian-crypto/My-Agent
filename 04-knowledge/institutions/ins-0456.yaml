@@ -1,0 +1,15 @@
+unit_id: "ins-0456"
+label: "二十世纪团体"
+label_alt:
+  - value: "Twentieth Century Group"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "他们三个成立“二十世纪团体”(Twentieth Century Group)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1930年由瓦尔·迈尔、希玛耶夫与科茨成立；旨在促进英国现代建筑与设计。 依据：行 69"
+version: 1
+evidence_status: 二次

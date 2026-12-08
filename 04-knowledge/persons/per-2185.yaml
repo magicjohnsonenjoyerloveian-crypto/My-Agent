@@ -1,0 +1,13 @@
+unit_id: "per-2185"
+label: "约瑟夫·海斯拉"
+label_alt:
+  - value: "Jószef Heisler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 541"
+    quote: "它由约瑟夫·海斯拉(Jószef Heisler）家具厂投入生产"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1206"
+label: "布朗诺·陶特"
+label_alt:
+  - value: "Bruno Taut"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "格罗皮乌斯与协会的创建者之一建筑师布朗诺·陶特（Bruno Taut, 18801938）观点一致"
+    paraphrase: null
+summary: "德国建筑师，工作者协会创建者之一、制造联盟成员；著《阿尔卑斯山的建筑》《城市的解散》。 依据：行 25"
+version: 1
+evidence_status: 二次

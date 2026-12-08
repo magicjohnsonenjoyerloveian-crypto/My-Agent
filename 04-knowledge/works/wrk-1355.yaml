@@ -1,0 +1,14 @@
+unit_id: "wrk-1355"
+label: "艾拉斜体"
+label_alt:
+  - value: "Ella Italic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "铸造厂发布了他的艾拉斜体（Ella Italic）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

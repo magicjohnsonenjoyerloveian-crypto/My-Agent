@@ -1,0 +1,14 @@
+unit_id: "wrk-1628"
+label: "《匈牙利先锋艺术》"
+label_alt:
+  - value: "Lajos Kassáky la Vanguardia Húngara"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "可见于《匈牙利先锋艺术》(LajosKassáky la VanguardiaHúngara);S. A. 曼斯巴赫(S. A. Mansbach) 的《暴风雨中"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

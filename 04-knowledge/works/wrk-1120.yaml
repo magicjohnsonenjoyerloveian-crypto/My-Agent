@@ -1,0 +1,21 @@
+unit_id: "wrk-1120"
+label: "《工人画报》"
+label_alt:
+  - value: "Arbeiter-Illustrierte-Zeitung"
+    script: "en"
+    kind: "外文"
+  - value: "AIZ"
+    script: "en"
+    kind: "异名"
+  - value: "A/Z"
+    script: "en"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 456"
+    quote: "这个项目从个左翼图书俱乐部画报周刊《工人画报》（ArbeiterIllustrierte Zeitung)起"
+    paraphrase: null
+work_kind: "其他"
+summary: "新德国出版社1924年起出版的画报周刊（Arbeiter-Illustrierte-Zeitung，简称 AIZ），面向工人读者。 依据：行 456"
+version: 1
+evidence_status: 二次

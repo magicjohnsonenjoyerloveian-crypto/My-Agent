@@ -1,0 +1,15 @@
+unit_id: "wrk-1331"
+label: "《工业博览会》"
+label_alt:
+  - value: "Industrial Exhibition"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 18"
+    quote: "《工业博览会》"
+    paraphrase: null
+work_kind: "图"
+summary: "卡谢1917年为荷兰工业博览会设计的海报（图24.01），反映荷兰海报从新艺术装饰转向更简洁的现代风格。 依据：行 18"
+version: 1
+evidence_status: 二次

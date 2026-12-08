@@ -1,0 +1,15 @@
+unit_id: "trm-0646"
+label: "新百年主义"
+label_alt:
+  - value: "Noucentisme"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 568"
+    quote: "甚至是展览整体的设计都是基于“新百年主义”（Noucentisme）"
+    paraphrase: null
+term_kind: "概念"
+definition: "加泰罗尼亚文化取向，1906年左右由奥尔斯表述，呼吁回归古典、完美的秩序与文明，拒绝现代建筑的技术与简约形式。 依据：行 568"
+version: 1
+evidence_status: 二次

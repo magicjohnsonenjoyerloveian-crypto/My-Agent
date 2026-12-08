@@ -1,0 +1,13 @@
+unit_id: "per-2149"
+label: "达戈贝特·贝奇"
+label_alt:
+  - value: "Dagobert Peche"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 445"
+    quote: "新车间的装饰风格的塑造是由达戈贝特·贝奇（Dagobert Peche"
+    paraphrase: null
+version: 1
+evidence_status: 二次

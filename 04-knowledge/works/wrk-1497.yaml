@@ -1,0 +1,14 @@
+unit_id: "wrk-1497"
+label: "《新版式设计》"
+label_alt:
+  - value: "Die Neue Typographie"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 196"
+    quote: "(Typographische Mitteilungen) 和 1928 年出版的《新版式设计》(Die Neue Typographie)中对上述设计原则做出阐释"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1749"
+label: "扬森"
+label_alt:
+  - value: "J.W. Janzen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 122"
+    quote: "它由建筑师 J. W. 扬森（J. W.Janzen"
+    paraphrase: null
+version: 1
+evidence_status: 二次

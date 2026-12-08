@@ -1,0 +1,15 @@
+unit_id: "trm-0599"
+label: "构成主义"
+label_alt:
+  - value: "Constructivism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "一年后，他们的理念被编纂进了阿列克谢·甘的宣言—《构成主义》(Constructivism)，在宣言中他重申反对“为艺术而艺术”，提倡“共产主义在工业生产中的表达”"
+    paraphrase: null
+definition: "苏联艺术与产品设计运动；主张艺术服务工业生产与社会需求。 依据：行 93"
+term_kind: 概念
+version: 1
+evidence_status: 二次

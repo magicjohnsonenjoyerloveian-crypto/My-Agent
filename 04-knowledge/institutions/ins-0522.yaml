@@ -1,0 +1,18 @@
+unit_id: "ins-0522"
+label: "邮政总局"
+label_alt:
+  - value: "GPO"
+    script: "en"
+    kind: "外文"
+  - value: "GPO"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "史蒂芬·塔伦茨在邮政总局担任公关经理"
+    paraphrase: null
+institution_kind: "官署"
+summary: "英国邮政管理机构；1933年塔伦茨任其公关经理，委托专业者作招贴与拍摄。 依据：行 336"
+version: 1
+evidence_status: 二次

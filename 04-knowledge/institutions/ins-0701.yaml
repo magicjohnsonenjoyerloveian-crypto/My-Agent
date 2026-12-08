@@ -1,0 +1,14 @@
+unit_id: "ins-0701"
+label: "帕克德工作室"
+label_alt:
+  - value: "Studio Pacold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "大部分的海报作品由帕克德工作室（Studio Pacold）、布拉格 UR（UR Praga）、笛卡尔（Decart）、魏格特（W"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

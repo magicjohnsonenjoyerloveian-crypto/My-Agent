@@ -1,0 +1,13 @@
+unit_id: "per-2096"
+label: "卡罗尔·斯特列斯基"
+label_alt:
+  - value: "Karol Stryjeński"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 272"
+    quote: "使用了由卡罗尔·斯特列斯基（KarolStryje ń ski,1887—1932）设计的重型木质乡村长椅"
+    paraphrase: null
+version: 1
+evidence_status: 二次

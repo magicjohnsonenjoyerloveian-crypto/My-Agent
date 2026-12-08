@@ -1,0 +1,13 @@
+unit_id: "per-1884"
+label: "欧金尼·奥尔斯"
+label_alt:
+  - value: "Eugeni d’Ors"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 568"
+    quote: "记者兼评论家欧金尼·奥尔斯(Eugeni d'Ors, 1881—1954)在1906年左右"
+    paraphrase: null
+version: 1
+evidence_status: 二次

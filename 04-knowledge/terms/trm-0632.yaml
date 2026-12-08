@@ -1,0 +1,15 @@
+unit_id: "trm-0632"
+label: "海牙学派"
+label_alt:
+  - value: "de Nieuwe Haagse School"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 55"
+    quote: "但他却对一群被阿姆斯特丹派建筑师称为“新海牙学派”（de NieuweHaagse School）的建筑师和家具设计师产生了巨大的影响"
+    paraphrase: null
+term_kind: "概念"
+definition: "受贝尔拉格理性主义影响的荷兰建筑师与家具设计师群体，与阿姆斯特丹学派对立，1925年后转向法国装饰风格。 依据：行 55"
+version: 1
+evidence_status: 二次

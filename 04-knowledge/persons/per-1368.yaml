@@ -1,0 +1,14 @@
+unit_id: "per-1368"
+label: "皮埃尔·勒格林"
+label_alt:
+  - value: "Pierre Legrain"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 44"
+    quote: "杜塞也是皮埃尔·勒格林(Pierre Legrain, 1889—1929)的主要客户"
+    paraphrase: null
+summary: "法国设计师，为杜塞设计受非洲凳子与头枕启发的家具。 依据：行 44"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "plc-0134"
+label: "摩纳哥"
+label_alt:
+  - value: "Monaco"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 254"
+    quote: "卡吕为摩纳哥水族馆设计的海报"
+    paraphrase: null
+place_kind: "区域"
+summary: "卡吕为其水族馆设计海报。 依据：行 254"
+version: 1
+evidence_status: 二次

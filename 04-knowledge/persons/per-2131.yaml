@@ -1,0 +1,24 @@
+unit_id: per-2131
+label: 扬·莱维特
+label_alt:
+- value: Jan Lewitt
+  script: en
+  kind: 外文
+- value: 简·乐·维特
+  script: zh
+  kind: 异名
+- value: Jan Le Witt
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 327
+  quote: 以及简·乐·维特（Jan Le Witt, 1907—1991)和乔治·黑姆（George Him
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 347
+  quote: 扬·莱维特(Jan Lewitt)和耶瑟·赫姆(Jerzy Him
+  paraphrase: null
+version: 2
+evidence_status: 二次
+summary: 波兰艺术家，1907—1991；与黑姆组成团队，因祖国被纳粹占领而到英国。 依据：行 327

@@ -1,0 +1,13 @@
+unit_id: "per-2004"
+label: "托马斯·加里格·马萨里克"
+label_alt:
+  - value: "Tomáš Garrigue Masaryk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 48"
+    quote: "新任总统托马斯·加里格·马萨里克(Tomáš GarrigueMasaryk）任命普尔克尼克作为修复布拉格城堡的总建筑师"
+    paraphrase: null
+version: 1
+evidence_status: 二次

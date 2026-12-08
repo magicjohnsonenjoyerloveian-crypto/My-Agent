@@ -1,0 +1,13 @@
+unit_id: "per-2011"
+label: "贾罗米尔·克约特"
+label_alt:
+  - value: "Jaromír Krejcar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 60"
+    quote: "约瑟夫·戈恰尔的搭档贾罗米尔·克约特(Jaromir Krejar, 1895—1949)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

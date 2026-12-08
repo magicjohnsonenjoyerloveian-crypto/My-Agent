@@ -1,0 +1,15 @@
+unit_id: "wrk-1229"
+label: "奥斯丁7"
+label_alt:
+  - value: "Austin 7"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 176"
+    quote: "该公司引进了“奥斯丁7”"
+    paraphrase: null
+work_kind: "其他"
+summary: "1922年推出的英国小型汽车；四座游览车，为第一辆迎合较低收入家庭的小汽车，1939年前持续生产。 依据：行 176"
+version: 1
+evidence_status: 二次

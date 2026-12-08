@@ -1,0 +1,14 @@
+unit_id: "per-1469"
+label: "弗洛伦斯·亨利"
+label_alt:
+  - value: "Florence Henri"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 233"
+    quote: "拉兹洛·莫霍利-纳吉在包豪斯的前学生弗洛伦斯·亨利(Florence Henri"
+    paraphrase: null
+summary: "莫霍利-纳吉在包豪斯的前学生，从事广告摄影。 依据：行 233"
+version: 1
+evidence_status: 二次

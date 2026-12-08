@@ -1,15 +1,18 @@
-unit_id: "wrk-0306"
-label: "W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,"
+unit_id: wrk-0306
+label: W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,
 label_alt:
-  - value: "本森、机器与英国工艺美术运动"
-    script: "zh"
-    kind: "别名"
+- value: 本森、机器与英国工艺美术运动
+  script: zh
+  kind: 别名
+- value: 装饰与宣传艺术杂志（The Journal of Decorative and Propaganda Arts）
+  script: zh
+  kind: 别名
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
-  locator: "行 415"
-  quote: "Crawford, Alan, \"W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,\" The Journal of Decorative and Propaganda Arts 24 (2002)."
+- citation: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md
+  locator: 行 415
+  quote: Crawford, Alan, "W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain," The Journal of Decorative and Propaganda Arts 24 (2002).
   paraphrase: null
-work_kind: "其他"
-summary: "参考文献列 Crawford, Alan 的《W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,》一条书目，出版项作“The Journal of Decorative and Propaganda Arts 24 (2002).”。 依据：行 415"
-version: 1
+work_kind: 其他
+summary: 参考文献列 Crawford, Alan 的《W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,》一条书目，出版项作“The Journal of Decorative and Propaganda Arts 24 (2002).”。 依据：行 415
+version: 2
 evidence_status: 二次

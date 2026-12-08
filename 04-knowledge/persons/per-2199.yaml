@@ -1,0 +1,13 @@
+unit_id: "per-2199"
+label: "罗伯特·贝尔尼"
+label_alt:
+  - value: "Robert Berény"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 565"
+    quote: "而罗伯特·贝尔尼(Robert Berény)描绘了—个革命性的人物说着“武器！武器”"
+    paraphrase: null
+version: 1
+evidence_status: 二次

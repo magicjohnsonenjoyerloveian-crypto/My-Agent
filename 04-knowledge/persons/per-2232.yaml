@@ -1,0 +1,13 @@
+unit_id: "per-2232"
+label: "布兰科·耶·普兰詹斯基"
+label_alt:
+  - value: "Branko Ve Poljanski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 636"
+    quote: "促使布兰科·耶·普兰詹斯基(Branko Ve Poljanski)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

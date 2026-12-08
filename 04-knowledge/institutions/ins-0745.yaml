@@ -1,0 +1,10 @@
+unit_id: "ins-0745"
+label: "现代艺术博物馆"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 400"
+    quote: "他们取得的主要成就是在罗兹建立了现代艺术博物馆"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

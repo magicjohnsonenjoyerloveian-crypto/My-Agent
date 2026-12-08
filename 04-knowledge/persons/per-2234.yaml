@@ -1,0 +1,13 @@
+unit_id: "per-2234"
+label: "史蒂文·曼斯巴克"
+label_alt:
+  - value: "Steven Mansbach"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 638"
+    quote: "历史学家史蒂文·曼斯巴克（Steven Mansbach）指出"
+    paraphrase: null
+version: 1
+evidence_status: 二次

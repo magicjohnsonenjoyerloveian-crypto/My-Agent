@@ -1,0 +1,14 @@
+unit_id: "ins-0559"
+label: "凡·德·赫姆"
+label_alt:
+  - value: "Van der Heem"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 126"
+    quote: "1957)为凡·德·赫姆(Van Der Heem）设计的流线型收音机和真空吸尘器"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

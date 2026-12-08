@@ -1,0 +1,15 @@
+unit_id: "ins-0361"
+label: "I. G. 法尔本"
+label_alt:
+  - value: "I.G. Farben"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 264"
+    quote: "还获得了I. G. 法尔本（I.G.Farben）这家大型化学工厂所有报纸广告的订单"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国大型化学工厂；委托包豪斯广告印刷工作室承接其报纸广告。 依据：行 264"
+version: 1
+evidence_status: 二次

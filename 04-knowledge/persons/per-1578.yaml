@@ -1,0 +1,14 @@
+unit_id: "per-1578"
+label: "恩里科·贝尔泰利"
+label_alt:
+  - value: "Enrico Bertelli"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 168"
+    quote: "和恩里科·贝尔泰利（EnricoRertelli"
+    paraphrase: null
+summary: "生卒不详；与兄奥古斯托受聘管理阿斯顿·马丁并设计汽车。 依据：行 168"
+version: 1
+evidence_status: 二次

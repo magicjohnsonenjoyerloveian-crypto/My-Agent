@@ -1,0 +1,13 @@
+unit_id: "per-2065"
+label: "奥达卡·马克韦奇卡"
+label_alt:
+  - value: "Otakar Mrkvička"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 177"
+    quote: "德夫采勒成员奥达卡·马克韦奇卡(Otakar Mrkvička, 1898—1957)在1923年为赛伊冯特的诗集《纯爱》(SamaLáska）创作的照片"
+    paraphrase: null
+version: 1
+evidence_status: 二次

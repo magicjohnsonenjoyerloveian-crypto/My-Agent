@@ -1,0 +1,13 @@
+unit_id: "per-2160"
+label: "赫尔曼·科塞尔"
+label_alt:
+  - value: "Herman Kosel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 489"
+    quote: "后来搬到德国的赫尔曼·科塞尔(Herman Kosel,1896—1983)和罗尔夫·弗雷(Rolf Frey)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

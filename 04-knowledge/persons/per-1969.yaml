@@ -1,0 +1,13 @@
+unit_id: "per-1969"
+label: "南希·特洛伊"
+label_alt:
+  - value: "Nancy Troy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "南希·特洛伊（Nancy Troy）的《风格派环境》(The De Stijl Environment)就是相当重要的一部作品"
+    paraphrase: null
+version: 1
+evidence_status: 二次

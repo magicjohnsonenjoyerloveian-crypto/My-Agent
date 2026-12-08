@@ -1,0 +1,14 @@
+unit_id: "wrk-1506"
+label: "《区域》"
+label_alt:
+  - value: "Pásmo"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "他在1924年到1926年间为该分会出版的杂志《区域》（Pásmo）设计布局"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

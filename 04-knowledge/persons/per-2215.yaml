@@ -1,0 +1,13 @@
+unit_id: "per-2215"
+label: "胡博·巴比奇"
+label_alt:
+  - value: "Ljubo Babić"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 604"
+    quote: "胡博·巴比奇（Ljubo Babić"
+    paraphrase: null
+version: 1
+evidence_status: 二次

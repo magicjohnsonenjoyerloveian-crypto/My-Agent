@@ -1,0 +1,15 @@
+unit_id: "wrk-1198"
+label: "《新精神：巴黎的纯粹主义，1918—1925》"
+label_alt:
+  - value: "L'Esprit Nouveau: Purism in Paris, 1918-1925"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "而卡罗尔·S.以列的《新精神：巴黎的纯粹主义，1918—1925》和弗朗索瓦·迪克罗和泰格·格林伯格的论文关注了纯粹主义的发展"
+    paraphrase: null
+work_kind: "史书"
+summary: "以列所著（L'Esprit Nouveau: Purism in Paris），论纯粹主义发展。 依据：行 305"
+version: 1
+evidence_status: 二次

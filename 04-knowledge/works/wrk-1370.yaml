@@ -1,0 +1,14 @@
+unit_id: "wrk-1370"
+label: "《PTT之书》"
+label_alt:
+  - value: "Het boek van PTT"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "兹瓦特为这家公司所做的主要项目是《PTT之书》(Het boek van PTT)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

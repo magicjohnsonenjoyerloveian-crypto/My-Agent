@@ -1,0 +1,21 @@
+unit_id: per-1406
+label: 保罗·柯林
+label_alt:
+- value: Paul Colin
+  script: en
+  kind: 外文
+- value: 保罗·科林
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 117
+  quote: 让·卡吕和保罗·柯林
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 331
+  quote: 而这期间正好亨利翁与保罗·科林（Paul Colin）在巴黎学习
+  paraphrase: null
+summary: 平面设计师，现代艺术家联盟成员。 依据：行 117
+version: 2
+evidence_status: 二次

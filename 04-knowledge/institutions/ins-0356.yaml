@@ -1,0 +1,18 @@
+unit_id: "ins-0356"
+label: "宝马"
+label_alt:
+  - value: "BMW"
+    script: "en"
+    kind: "外文"
+  - value: "巴伐利亚汽车制造厂"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 204"
+    quote: "“宝马”（BMW）是巴伐利亚汽车制造厂的简称"
+    paraphrase: null
+institution_kind: "其他"
+summary: "巴伐利亚汽车制造厂简称（BMW），1928年成立，30年代后期形成独特样式。 依据：行 204"
+version: 1
+evidence_status: 二次

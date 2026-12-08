@@ -1,0 +1,13 @@
+unit_id: "per-2111"
+label: "卡西米尔·泽布鲁斯基"
+label_alt:
+  - value: "Kazimierz Zembrzuski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 319"
+    quote: "壳体设计由卡西米尔·泽布鲁斯基（KazimierzZembrzuski,1905—1981）带领的团队完成"
+    paraphrase: null
+version: 1
+evidence_status: 二次

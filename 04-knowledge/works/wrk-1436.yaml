@@ -1,0 +1,14 @@
+unit_id: "wrk-1436"
+label: "《荷兰书籍版式设计150年》"
+label_alt:
+  - value: "150 Years of Book Typography in the Netherlands"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "G. W. 欧文科(G.W.Ovink)的《荷兰书籍版式设计150年》(150Years of Book Typography in the Netherlands )"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

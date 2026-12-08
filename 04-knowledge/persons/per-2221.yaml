@@ -1,0 +1,13 @@
+unit_id: "per-2221"
+label: "奥托·安东尼尼"
+label_alt:
+  - value: "Otto Antonini"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 618"
+    quote: "奥托·安东尼尼(Otto Antonini, 1892—1959)是萨格勒布的商业艺术家"
+    paraphrase: null
+version: 1
+evidence_status: 二次

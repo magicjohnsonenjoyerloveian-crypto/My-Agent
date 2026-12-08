@@ -1,0 +1,14 @@
+unit_id: "wrk-1491"
+label: "《无线电波》"
+label_alt:
+  - value: "Na vlnách TSF"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "泰格与赛伊冯特合作出版了诗集《无线电波》（Na vjnach TSF)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1583"
+label: "《中欧装饰艺术》"
+label_alt:
+  - value: "Art Deco in Central Europe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "戴维德·克劳利(David Crowley)在《中欧装饰艺术》(Art Deco in Central Europe)上发表了一篇文章"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

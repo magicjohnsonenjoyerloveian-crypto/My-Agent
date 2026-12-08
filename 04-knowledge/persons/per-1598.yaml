@@ -1,0 +1,14 @@
+unit_id: "per-1598"
+label: "汤姆·珀维斯"
+label_alt:
+  - value: "Tom Purvis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 214"
+    quote: "这家公司最有名的图像是汤姆·珀维斯(Tom Purvis"
+    paraphrase: null
+summary: "英国招贴艺术家，1888—1959；以色彩单调、缺乏表现力线条的海报呈现LNER早期情境，承巴格斯大夫技法。 依据：行 214"
+version: 1
+evidence_status: 二次

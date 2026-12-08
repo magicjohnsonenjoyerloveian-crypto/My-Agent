@@ -1,0 +1,15 @@
+unit_id: "wrk-1225"
+label: "《艺术与工业》"
+label_alt:
+  - value: "Art and Industry"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 154"
+    quote: "他在《艺术与工业》这本书中说"
+    paraphrase: null
+work_kind: "其他"
+summary: "里德1934年出版的著作；主张抽象艺术家是机器产品最好的设计灵感之源。 依据：行 154"
+version: 1
+evidence_status: 二次

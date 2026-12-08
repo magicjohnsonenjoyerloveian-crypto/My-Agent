@@ -1,0 +1,14 @@
+unit_id: "wrk-1617"
+label: "《波兰艺术海报》"
+label_alt:
+  - value: "Polska Sztuka Plakatu"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "的《波兰艺术海报》(Polska Sztuka Plakatu)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

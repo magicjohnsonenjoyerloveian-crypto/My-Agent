@@ -1,0 +1,15 @@
+unit_id: "ins-0474"
+label: "爱丁堡纺织厂"
+label_alt:
+  - value: "Edinburgh Weavers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 131"
+    quote: "威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国纺织厂；可生产抽象设计地毯，后为「俄里翁」等轮船供货。 依据：行 131"
+version: 1
+evidence_status: 二次

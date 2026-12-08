@@ -1,0 +1,15 @@
+unit_id: "ins-0516"
+label: "辛普森·皮卡迪利"
+label_alt:
+  - value: "Simpson Piccadilly"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 317"
+    quote: "计划以“辛普森·皮卡迪利”（SimpsonPiccadilly）为名在伦敦开一家商店"
+    paraphrase: null
+institution_kind: "其他"
+summary: "辛普森家族企业在伦敦开设的商店；哈文登为其作全套零售企业形象设计。 依据：行 317"
+version: 1
+evidence_status: 二次

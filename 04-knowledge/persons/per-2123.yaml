@@ -1,0 +1,13 @@
+unit_id: "per-2123"
+label: "斯坦尼斯拉瓦·桑德斯卡"
+label_alt:
+  - value: "Stanisława Sandecka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 341"
+    quote: "斯坦尼斯拉瓦·桑德斯卡(Stanisława Sandecka"
+    paraphrase: null
+version: 1
+evidence_status: 二次

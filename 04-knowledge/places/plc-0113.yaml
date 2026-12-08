@@ -1,0 +1,15 @@
+unit_id: "plc-0113"
+label: "斯图加特"
+label_alt:
+  - value: "Stuttgart"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 276"
+    quote: "在斯图加特"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，艺术学院与魏森霍夫住宅展所在地。 依据：行 276"
+version: 1
+evidence_status: 二次

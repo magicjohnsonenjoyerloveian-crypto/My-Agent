@@ -1,0 +1,13 @@
+unit_id: "per-1742"
+label: "保罗·布朗伯格"
+label_alt:
+  - value: "Paul Bromberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 116"
+    quote: "就聘请了保罗·布朗伯格（Paul Bromberg）为其设计家具"
+    paraphrase: null
+version: 1
+evidence_status: 二次

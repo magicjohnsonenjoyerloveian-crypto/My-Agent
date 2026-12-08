@@ -1,0 +1,14 @@
+unit_id: "per-1635"
+label: "堂娜·拉芙黛"
+label_alt:
+  - value: "Donna Loveday"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 353"
+    quote: "James Peto)和堂娜·拉芙黛(DonnaLoveday）的《现代英国（1929—1939)》"
+    paraphrase: null
+summary: "英国设计史学者；与皮托合编《现代英国（1929—1939)》。 依据：行 353"
+version: 1
+evidence_status: 二次

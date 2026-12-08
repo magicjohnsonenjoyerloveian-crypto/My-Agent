@@ -1,0 +1,11 @@
+unit_id: "trm-0638"
+label: "Philite"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "并将其命名为“Philite”"
+    paraphrase: null
+term_kind: "器物名"
+definition: "飞利浦自产酚醛树脂的商品名，用于收音机外壳等部件。 依据：行 135"
+version: 1
+evidence_status: 二次

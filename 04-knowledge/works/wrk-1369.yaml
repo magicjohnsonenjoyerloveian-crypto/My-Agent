@@ -1,0 +1,14 @@
+unit_id: "wrk-1369"
+label: "《独裁者的奥运会》"
+label_alt:
+  - value: "The Dictators’ Olympics"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "《独裁者的奥运会》"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

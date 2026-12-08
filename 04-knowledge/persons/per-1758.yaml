@@ -1,0 +1,13 @@
+unit_id: "per-1758"
+label: "马塞尔·巴格涅特"
+label_alt:
+  - value: "Marcel Baugniet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 141"
+    quote: "其中包括比利时的马塞尔·巴格涅特(Marcel Baugniet )和法国的 A. M. 卡桑德尔（A. M. Cassandre)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

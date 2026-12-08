@@ -1,0 +1,14 @@
+unit_id: "per-1348"
+label: "雷内·吉列尔"
+label_alt:
+  - value: "René Guilleré"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "由艺术家-装饰家协会前会长雷内·吉列尔(René Guilleré"
+    paraphrase: null
+summary: "艺术家-装饰家协会前会长；建立巴黎春天百货的普里马韦拉工作室。 依据：行 17"
+version: 1
+evidence_status: 二次

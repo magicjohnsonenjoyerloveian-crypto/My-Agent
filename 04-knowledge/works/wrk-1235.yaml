@@ -1,0 +1,15 @@
+unit_id: "wrk-1235"
+label: "飞行的汉堡包"
+label_alt:
+  - value: "Fliegende Hamburger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 210"
+    quote: "所设计的“飞行的汉堡包”(Fliegende Hamburger）被看成是美国第一辆流线型火车"
+    paraphrase: null
+work_kind: "其他"
+summary: "源文所载美国第一辆流线型火车；体量远小于A4机车。 依据：行 210"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2141"
+label: "米切斯拉夫·博曼"
+label_alt:
+  - value: "Mieczysław Berman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 380"
+    quote: "另一位具左翼政治目的且喜爱使用蒙太奇照片的设计师米切斯拉夫·博曼(Mieczysław Berman"
+    paraphrase: null
+version: 1
+evidence_status: 二次

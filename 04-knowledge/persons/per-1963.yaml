@@ -1,0 +1,28 @@
+unit_id: per-1963
+label: 肯尼斯·戴
+label_alt:
+- value: Kenneth Day
+  script: en
+  kind: 外文
+- value: 肯尼思·德
+  script: zh
+  kind: 异名
+- value: 肯尼恩·戴
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md
+  locator: 行 596
+  quote: '关于美国的广告业可以参考以下文献：米歇尔·H. 博格（Michele H. Bogart）的《艺术家、广告和艺术的界限》（Artists, Advertising, andthe Borders of Art)；克拉伦斯·霍尔农(ClarenceHornung）的《美国广告艺术200年》（200Years of American Advertising Art)；维克托·马格林（Victor Margolin）、艾拉·布丽塔（IraBrichta)和薇薇安·布丽塔（Vivian Brichta）共同编撰的《承诺和产品：美国广告海报200年》(The Promise and the Product: 200 Years ofAmerican Advertising Posters)；以及哈尔·莫尔甘（Hal Morgan）的广告商标历史《美国标志》(Symbols of America)。重要而关键的文献还有沃尔特·迪尔·斯科特（Walter Dill Scott)的《广告理论》（The Theory of Advertising)和《广告心理学》（The Psychology of Advertising)。关于美国印刷术可参考以下文献：大卫·孔苏埃格拉（David Consuegra）的《美国的字体设计和设计师》(American Type Design & Designers)和马克·麦格劳（Mac McGrew）的《美国 20 世纪的金属字体》(American Metal Typefaces of theTwentieth Century)；塞巴斯蒂安·卡特(SebastianCarter），《二十世纪的字体设计师》（TwentiethCentury Type Designers)介绍了这一领域的重要设计师，而肯尼恩·戴(Kenneth Day)的《1815—1965年欧洲和美国的书籍板式》（Typography1815—1965 in Europe and the United States ofAmerica）则是这一领域杰出的学术典藏论文。'
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 369
+  quote: 该文收于肯尼思·德（KennethDay）主编的《欧洲与美国的书籍印刷（19151965）》
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 734
+  quote: 肯尼斯·戴（Kenneth Day）主编的《欧美书籍版式设计
+  paraphrase: null
+version: 2
+evidence_status: 二次
+summary: 主编《欧洲与美国的书籍印刷（19151965）》。 依据：行 369

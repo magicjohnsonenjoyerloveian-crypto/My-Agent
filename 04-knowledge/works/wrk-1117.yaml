@@ -1,0 +1,15 @@
+unit_id: "wrk-1117"
+label: "《失败》"
+label_alt:
+  - value: "Die Pleite"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 436"
+    quote: "如《失败》（DiePleite)和《反对者》(Der Gegner)"
+    paraphrase: null
+work_kind: "其他"
+summary: "马利克出版社短暂出版的文化政治期刊（Die Pleite）。 依据：行 436"
+version: 1
+evidence_status: 二次

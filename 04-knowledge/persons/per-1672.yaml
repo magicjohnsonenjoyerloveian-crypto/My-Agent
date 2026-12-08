@@ -1,0 +1,14 @@
+unit_id: "per-1672"
+label: "迈克尔·哈文登"
+label_alt:
+  - value: "Michael Havinden"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "其中有迈克尔·哈文登(Michael Havinden)的《广告与艺术家"
+    paraphrase: null
+summary: "《广告与艺术家：艾希莉·哈文登》作者。 依据：行 369"
+version: 1
+evidence_status: 二次

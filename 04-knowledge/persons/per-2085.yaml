@@ -1,0 +1,13 @@
+unit_id: "per-2085"
+label: "约瑟夫·毕苏斯基"
+label_alt:
+  - value: "Józef Piłsudski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 240"
+    quote: "约瑟夫·毕苏斯基（JózefPilsudski）将军接管政权"
+    paraphrase: null
+version: 1
+evidence_status: 二次

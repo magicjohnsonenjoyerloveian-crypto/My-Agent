@@ -1,0 +1,15 @@
+unit_id: "wrk-1153"
+label: "《鲁道夫·柯赫：文字、版式设计师，教师》"
+label_alt:
+  - value: "Rudolf Koch: Letterer, Type Designer, Teacher"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "Gerald Cinamon 的《鲁道夫·柯赫：文字、版式设计师，教师》（RudolfKoch: Letterer, Type Designer, Teacher)、 Ru"
+    paraphrase: null
+work_kind: "史书"
+summary: "Cinamon 所著（Rudolf Koch: Letterer, Type Designer, Teacher）。 依据：行 482"
+version: 1
+evidence_status: 二次

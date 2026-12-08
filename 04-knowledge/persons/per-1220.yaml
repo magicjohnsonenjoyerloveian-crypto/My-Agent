@@ -1,0 +1,14 @@
+unit_id: "per-1220"
+label: "拉兹洛·莫霍利·纳吉"
+label_alt:
+  - value: "Laszlo Moholy-Nagy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 70"
+    quote: "拉兹洛·莫霍利·纳吉(László Moholy-Nagy)则是匈牙利人"
+    paraphrase: null
+summary: "匈牙利艺术家，包豪斯教员；接管基础课与金属工作室，倡导功能性设计。 依据：行 70"
+version: 1
+evidence_status: 二次

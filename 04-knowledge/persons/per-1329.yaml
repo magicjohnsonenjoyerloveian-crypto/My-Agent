@@ -1,0 +1,14 @@
+unit_id: "per-1329"
+label: "厄普顿·辛克莱"
+label_alt:
+  - value: "Upton Sinclair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 440"
+    quote: "哈特菲尔德出版了4本美国左翼作家厄普顿·辛克莱（Upton Sinclair）的作品"
+    paraphrase: null
+summary: "美国左翼作家；马利克出版社出版其四部小说，含《油》。 依据：行 440"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1864"
+label: "里奥·卢比"
+label_alt:
+  - value: "Leo Leuppi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 491"
+    quote: "并和抽象艺术家里奥·卢比(Leo Leuppi"
+    paraphrase: null
+version: 1
+evidence_status: 二次

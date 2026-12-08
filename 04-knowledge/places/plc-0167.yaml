@@ -1,0 +1,17 @@
+unit_id: "plc-0167"
+label: "士麦那"
+label_alt:
+  - value: "Smyrna"
+    script: "en"
+    kind: "外文"
+  - value: "伊兹密尔"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 669"
+    quote: "当时由于土耳其的士麦那（Smyma"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

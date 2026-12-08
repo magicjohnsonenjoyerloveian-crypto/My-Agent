@@ -1,0 +1,17 @@
+unit_id: "evt-0090"
+label: "黄金分割"
+label_alt:
+  - value: "Section d’Or"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 162"
+    quote: "1920年他为“黄金分割”（Section d'Or）展览会设计海报时又采用了这一字体"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1920
+  to: 1920
+version: 1
+evidence_status: 二次

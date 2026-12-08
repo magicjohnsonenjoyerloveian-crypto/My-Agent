@@ -1,0 +1,15 @@
+unit_id: "plc-0116"
+label: "曼海姆"
+label_alt:
+  - value: "Mannheim"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 200"
+    quote: "梅赛德斯-奔驰公司专注于生产如斯图加特和曼海姆这样的昂贵产品"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，与斯图加特同为梅赛德斯-奔驰昂贵产品的产地。 依据：行 200"
+version: 1
+evidence_status: 二次

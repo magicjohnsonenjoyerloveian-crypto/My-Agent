@@ -1,0 +1,14 @@
+unit_id: "per-1304"
+label: "卡尔·施匹克"
+label_alt:
+  - value: "Karl Schulpig"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 371"
+    quote: "以商标设计著称的卡尔·施匹克（KarlSchulpig"
+    paraphrase: null
+summary: "以商标设计著称的商业艺术家，兼绘小型连环画。 依据：行 371"
+version: 1
+evidence_status: 二次

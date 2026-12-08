@@ -1,0 +1,14 @@
+unit_id: "wrk-1463"
+label: "《二十世纪希腊广告史》"
+label_alt:
+  - value: "A History of Twentieth Century Greek Advertising"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 748"
+    quote: "玛丽亚·尼古拉斯的硕士论文《二十世纪希腊广告史》(A History of Twentieth CenturyGreek Advertising)则是我研究这一时期希腊广告和商业艺术主要的信息来源"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

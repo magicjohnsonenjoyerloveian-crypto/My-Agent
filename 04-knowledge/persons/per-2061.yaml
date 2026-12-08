@@ -1,0 +1,13 @@
+unit_id: "per-2061"
+label: "奥尔德里奇·门哈特"
+label_alt:
+  - value: "Oldřich Menhart"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 165"
+    quote: "奥尔德里奇·门哈特（Oldřich Menhart"
+    paraphrase: null
+version: 1
+evidence_status: 二次

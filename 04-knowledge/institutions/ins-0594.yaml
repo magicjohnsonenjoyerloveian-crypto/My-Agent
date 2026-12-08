@@ -1,0 +1,14 @@
+unit_id: "ins-0594"
+label: "“东戈”"
+label_alt:
+  - value: "Dongo"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 379"
+    quote: "他们将其工作室命名为“东戈”（Dongo）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

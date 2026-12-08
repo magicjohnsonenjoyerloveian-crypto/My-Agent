@@ -1,0 +1,13 @@
+unit_id: "per-1793"
+label: "阿尔伯特一世"
+label_alt:
+  - value: "King Albert I"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 321"
+    quote: "国王阿尔伯特一世（King Albert1）鼓励他回比利时"
+    paraphrase: null
+version: 1
+evidence_status: 二次

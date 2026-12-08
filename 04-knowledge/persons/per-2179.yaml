@@ -1,0 +1,13 @@
+unit_id: "per-2179"
+label: "格萨·法拉格"
+label_alt:
+  - value: "Géza Faragó"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 527"
+    quote: "海报设计师中最好表现了在霍尔蒂上台后匈牙利中产阶级在双君主制下情形的一幅图像是格萨·法拉格(Géza Faragó1877—1928）曾在巴黎与艾尔冯斯·慕恰一起进行研究"
+    paraphrase: null
+version: 1
+evidence_status: 二次

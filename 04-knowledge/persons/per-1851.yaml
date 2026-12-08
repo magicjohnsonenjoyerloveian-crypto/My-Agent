@@ -1,0 +1,13 @@
+unit_id: "per-1851"
+label: "沃尔特·塞利克斯"
+label_alt:
+  - value: "Walter Cyliax"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 459"
+    quote: "最早拥护现代图形风格的设计师包括德国的沃尔特·塞利克斯（Walter Cyliax"
+    paraphrase: null
+version: 1
+evidence_status: 二次

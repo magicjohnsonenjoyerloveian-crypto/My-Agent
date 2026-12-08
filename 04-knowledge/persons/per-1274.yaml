@@ -1,0 +1,14 @@
+unit_id: "per-1274"
+label: "弗兰兹·舒斯特"
+label_alt:
+  - value: "Franz Schuster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 300"
+    quote: "奥地利设计师弗兰兹·舒斯特(Franz Schuster,1892—1972)曾在法兰克福工艺美术学校参加过建筑艺术班的短期学习"
+    paraphrase: null
+summary: "奥地利设计师；与克莱默合作设计法兰克福标准化家具。 依据：行 300"
+version: 1
+evidence_status: 二次

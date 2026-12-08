@@ -1,0 +1,15 @@
+unit_id: "wrk-1108"
+label: "《汉堡画报》"
+label_alt:
+  - value: "Die Hamburger Illustrierte"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "《汉堡画报》(Die"
+    paraphrase: null
+work_kind: "其他"
+summary: "汉堡画报杂志（Die Hamburger Illustrierte）。 依据：行 424"
+version: 1
+evidence_status: 二次

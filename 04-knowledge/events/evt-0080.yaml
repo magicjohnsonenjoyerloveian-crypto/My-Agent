@@ -1,0 +1,12 @@
+unit_id: "evt-0080"
+label: "德国麦森瓷展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 63"
+    quote: "不锈钢家具在1927年于斯图加特举行的德国麦森瓷展(Weissenh of Exhibition)之后被引荐给德国公众"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1927"
+summary: "源文所载1927年斯图加特举办的展览（译作「麦森瓷展」）；不锈钢家具经此引介给德国公众。 依据：行 63"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1216"
+label: "乔治·格罗兹"
+label_alt:
+  - value: "George Grosz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "和乔治·格罗兹（George Grosz"
+    paraphrase: null
+summary: "德国达达派画家；与哈特菲尔德合办《达达派》，后专注讽刺绘画。 依据：行 37"
+version: 1
+evidence_status: 二次

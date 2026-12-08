@@ -1,0 +1,14 @@
+unit_id: "per-1318"
+label: "威利·鲍迈斯特"
+label_alt:
+  - value: "Willi Baumeister"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 411"
+    quote: "威利·鲍迈斯特（Willi Baumeister"
+    paraphrase: null
+summary: "新版式拥护者之一。 依据：行 411"
+version: 1
+evidence_status: 二次

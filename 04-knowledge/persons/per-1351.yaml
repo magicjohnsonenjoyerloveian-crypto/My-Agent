@@ -1,0 +1,14 @@
+unit_id: "per-1351"
+label: "保罗·福洛"
+label_alt:
+  - value: "Paul Follot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "而保罗·福洛（Paul Follot, 1877—1941)负责乐蓬马歇百货公司的工作室“波莫纳”(Pomone)"
+    paraphrase: null
+summary: "设计师，负责乐蓬马歇百货的波莫纳工作室。 依据：行 17"
+version: 1
+evidence_status: 二次

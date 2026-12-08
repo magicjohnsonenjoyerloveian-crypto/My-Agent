@@ -1,0 +1,15 @@
+unit_id: "wrk-1095"
+label: "《新家政：家庭管理中的效率研究》"
+label_alt:
+  - value: "The New Housekeeping: Efficiency Studies in Home Management"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 306"
+    quote: "她的著作《新家政：家庭管理中的效率研究》(The New Housekeeping:Efficiency Studies in Home Management) 在 1922年被翻译成德语"
+    paraphrase: null
+work_kind: "其他"
+summary: "弗雷德里克著作（The New Housekeeping: Efficiency Studies in Home Management），1922年译成德语，传播合理化家居观念。 依据：行 306"
+version: 1
+evidence_status: 二次

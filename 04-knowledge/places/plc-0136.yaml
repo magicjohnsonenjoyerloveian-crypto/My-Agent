@@ -1,0 +1,15 @@
+unit_id: "plc-0136"
+label: "纽约"
+label_alt:
+  - value: "New York"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 207"
+    quote: "当“诺曼底”号停泊在纽约港时"
+    paraphrase: null
+place_kind: "城"
+summary: "美国城市；“诺曼底”号1940年法国沦陷后停泊于此港，被美国海军截获改为运兵舰。 依据：行 207"
+version: 1
+evidence_status: 二次

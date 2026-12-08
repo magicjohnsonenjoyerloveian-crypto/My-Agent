@@ -1,0 +1,14 @@
+unit_id: "per-1595"
+label: "亚历山大·阿雷克塞耶夫"
+label_alt:
+  - value: "Alexander Alexeieff"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 214"
+    quote: "电影制作人和插图画家亚历山大·阿雷克塞耶夫（AlexanderAlexeieff, 1901—1982)"
+    paraphrase: null
+summary: "商业艺术家、电影制作人与插图画家，1901—1982；为伦敦与东北地区铁路公司作招贴。 依据：行 214"
+version: 1
+evidence_status: 二次

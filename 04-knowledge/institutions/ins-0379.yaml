@@ -1,0 +1,15 @@
+unit_id: "ins-0379"
+label: "鲍尔铸字厂"
+label_alt:
+  - value: "Bauer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 390"
+    quote: "鲍尔铸字厂使用了“未来”字体"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国铸字厂；1927年采用未来体，并出品黑人等字体。 依据：行 390"
+version: 1
+evidence_status: 二次

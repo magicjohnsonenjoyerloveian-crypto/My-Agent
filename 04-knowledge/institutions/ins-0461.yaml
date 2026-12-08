@@ -1,0 +1,22 @@
+unit_id: ins-0461
+label: Venesta
+label_alt:
+- value: Venesta
+  script: en
+  kind: 外文
+- value: 维涅斯塔
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 89
+  quote: 他在“Venesta”胶合板工厂担任市场经理的时候就开始着手提升相关方面的现代设计水平
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 673
+  quote: 维涅斯塔（Venesta）胶合板公司
+  paraphrase: null
+institution_kind: 其他
+summary: 胶合板工厂；普里查德任市场经理期间举办过勒·柯布西耶等参与的展览。 依据：行 89
+version: 2
+evidence_status: 二次

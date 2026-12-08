@@ -1,0 +1,14 @@
+unit_id: "per-1665"
+label: "大卫·耶利米"
+label_alt:
+  - value: "David Jeremiah"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "还有大卫·耶利米（David Jeremiah）的《英国经验（1896—1940）》"
+    paraphrase: null
+summary: "英国设计史学者；撰《英国经验（1896—1940）》，整理英国早期加油站史。 依据：行 363"
+version: 1
+evidence_status: 二次

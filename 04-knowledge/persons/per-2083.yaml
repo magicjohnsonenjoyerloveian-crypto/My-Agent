@@ -1,0 +1,13 @@
+unit_id: "per-2083"
+label: "博米尔·斯塔斯特尼"
+label_alt:
+  - value: "Bohumil Šťastný"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 234"
+    quote: "博米尔·斯塔斯特尼（BohumilSt'astny,1905—1991）也是一个多才多艺的广告摄影师"
+    paraphrase: null
+version: 1
+evidence_status: 二次

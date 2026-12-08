@@ -1,0 +1,14 @@
+unit_id: "per-1570"
+label: "约翰·格劳克"
+label_alt:
+  - value: "John Gloag"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 150"
+    quote: "一个对工业设计协会有影响的是批评家约翰·格劳克(John Gloag"
+    paraphrase: null
+summary: "英国设计与建筑作家，1896—1981；寻求英国风格与大众生产、现代性相糅合。 依据：行 150"
+version: 1
+evidence_status: 二次

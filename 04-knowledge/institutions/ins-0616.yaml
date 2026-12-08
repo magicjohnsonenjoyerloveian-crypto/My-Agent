@@ -1,0 +1,14 @@
+unit_id: "ins-0616"
+label: "李比希"
+label_alt:
+  - value: "Liebig"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 483"
+    quote: "如在1933到1935年间他为李比希(Liebig）——一家固体肉汤生产商提供的艺术指导"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1386"
+label: "弗朗西斯·毕卡比亚"
+label_alt:
+  - value: "Francis Picabia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "曼·雷和弗朗西斯·毕卡比亚和苏黎世的特里斯坦·查拉发起的达达主义运动"
+    paraphrase: null
+summary: "法国艺术家；在巴黎继续出版先锋派报纸《391》。 依据：行 82"
+version: 1
+evidence_status: 二次

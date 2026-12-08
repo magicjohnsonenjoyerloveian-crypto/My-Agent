@@ -1,0 +1,14 @@
+unit_id: "per-1667"
+label: "波林·马奇"
+label_alt:
+  - value: "Pauline Madge"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: "还有波林·马奇（PaulineMadge）的《关于佩夫斯纳调查的采访》"
+    paraphrase: null
+summary: "英国设计史学者；撰《关于佩夫斯纳调查的采访》。 依据：行 367"
+version: 1
+evidence_status: 二次

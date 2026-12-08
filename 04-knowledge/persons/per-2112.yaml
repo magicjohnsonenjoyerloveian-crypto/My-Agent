@@ -1,0 +1,13 @@
+unit_id: "per-2112"
+label: "特尔多拉·埃克森托维斯"
+label_alt:
+  - value: "Teodor Axentowicz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 327"
+    quote: "如设计师特尔多拉·埃克森托维斯(Teodor Axentowicz"
+    paraphrase: null
+version: 1
+evidence_status: 二次

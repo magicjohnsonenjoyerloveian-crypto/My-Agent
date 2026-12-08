@@ -1,0 +1,13 @@
+unit_id: "per-2118"
+label: "塔迪乌斯·格诺夫斯基"
+label_alt:
+  - value: "Tadeusz Gronowski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 335"
+    quote: "其中最成功的是塔迪乌斯·格诺夫斯基(Tadeusz Gronowski, 1894—1990)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

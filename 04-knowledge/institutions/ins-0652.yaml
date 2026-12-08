@@ -1,0 +1,14 @@
+unit_id: "ins-0652"
+label: "普拉多"
+label_alt:
+  - value: "Prado"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 659"
+    quote: "在那里他负责监督马德里普拉多(Prado)博物馆许多珍贵绘画的撤离工作"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

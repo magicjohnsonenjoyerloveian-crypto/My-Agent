@@ -1,0 +1,15 @@
+unit_id: "ins-0420"
+label: "雷诺"
+label_alt:
+  - value: "Renault"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 155"
+    quote: "路易斯·雷诺在巴黎车展上推出了他的两款新车"
+    paraphrase: null
+institution_kind: "其他"
+summary: "法国汽车公司，1899年推出新车；以耐久性与经济油耗著称。 依据：行 155"
+version: 1
+evidence_status: 二次

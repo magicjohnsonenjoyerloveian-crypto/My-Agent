@@ -1,0 +1,14 @@
+unit_id: "wrk-1605"
+label: "《捷克前卫艺术：五感诗歌》"
+label_alt:
+  - value: "Czech Avant-Garde Art: Poetry for the Five Senses"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "的文章《捷克前卫艺术：五感诗歌》(Czech Avant-Garde Art: Poetry for the FiveSenses)(见《艺术公报》81"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0445"
+label: "布雷恩 & 梅菲尔公司"
+label_alt:
+  - value: "E. Brain & Co.'s Mayfair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "格雷曾为布雷恩 & 梅菲尔公司(E. Brain & Co.'sMayfair）的茶具做过设计"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国茶具制造企业；米尔纳·格雷为其设计带英国传统人物与场景的茶具。 依据：行 17"
+version: 1
+evidence_status: 二次

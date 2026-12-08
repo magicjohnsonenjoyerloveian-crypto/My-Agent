@@ -1,0 +1,13 @@
+unit_id: "per-1784"
+label: "凡·罗延"
+label_alt:
+  - value: "Jean François van Royen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 281"
+    quote: "让·弗郎索瓦·凡·罗延(Jean François van Royen, 18781942)在荷兰邮局（PTT）中也发挥了可与之相提并论的作用"
+    paraphrase: null
+version: 1
+evidence_status: 二次

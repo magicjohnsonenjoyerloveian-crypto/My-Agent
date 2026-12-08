@@ -1,0 +1,13 @@
+unit_id: "per-1862"
+label: "卡米尔·格雷塞"
+label_alt:
+  - value: "Camille Graeser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 491"
+    quote: "和卡米尔·格雷塞（Camille Graeser, 1882—1980)、马克斯·比尔以及设计师汉斯·科雷的妻子维丽"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1528"
+label: "玛丽安·斯特劳布"
+label_alt:
+  - value: "Marianne Straub"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 47"
+    quote: "和玛丽安·斯特劳布（Marianne Straub,"
+    paraphrase: null
+summary: "英国纺织设计师；为伦敦交通车辆设计内饰织物，后任赫利俄斯首席设计师。 依据：行 47"
+version: 1
+evidence_status: 二次

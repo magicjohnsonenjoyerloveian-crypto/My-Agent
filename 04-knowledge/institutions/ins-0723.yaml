@@ -1,0 +1,14 @@
+unit_id: "ins-0723"
+label: "“和谐”"
+label_alt:
+  - value: "Ład"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 276"
+    quote: "命名为“和谐”（Lad）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

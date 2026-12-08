@@ -1,0 +1,14 @@
+unit_id: "ins-0760"
+label: "奥地利平面设计师联盟"
+label_alt:
+  - value: "Bund Österreichischer Gebrauchsgraphiker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 507"
+    quote: "许多人加入了奥地利平面设计师联盟（theBundÖsterreichischer Gebrauchsgraphiker)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

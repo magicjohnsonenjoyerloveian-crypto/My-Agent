@@ -1,0 +1,14 @@
+unit_id: "ins-0662"
+label: "雅典国家技术大学"
+label_alt:
+  - value: "National Technical University of Athens"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "斯维塔蒂斯工艺美术学校董事会成员包括雅典国家技术大学(National Technical University ofAthens)、希腊工业家和手工艺"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

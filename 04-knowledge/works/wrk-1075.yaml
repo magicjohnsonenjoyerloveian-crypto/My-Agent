@@ -1,0 +1,15 @@
+unit_id: "wrk-1075"
+label: "《演讲与写作》"
+label_alt:
+  - value: "Sprach und Schrift"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 248"
+    quote: "他在1920年出版的专著《演讲与写作》（Sprachund Schrift）中认为大写字母是无效率的"
+    paraphrase: null
+work_kind: "其他"
+summary: "博斯曼1920年专著（Sprach und Schrift），主张大写字母无效率。 依据：行 248"
+version: 1
+evidence_status: 二次

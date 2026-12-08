@@ -1,0 +1,15 @@
+unit_id: "ins-0396"
+label: "国际工人救济组织"
+label_alt:
+  - value: "Internationale Arbeiterhilfe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 456"
+    quote: "成立了国际工人救济组织（IntermationaleArbeiterhilfe）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "明岑贝格创立的国际支援组织（Internationale Arbeiterhilfe），救济俄罗斯饥荒灾民。 依据：行 456"
+version: 1
+evidence_status: 二次

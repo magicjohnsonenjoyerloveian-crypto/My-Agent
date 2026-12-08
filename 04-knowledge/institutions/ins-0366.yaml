@@ -1,0 +1,15 @@
+unit_id: "ins-0366"
+label: "黎曼学校"
+label_alt:
+  - value: "Riemann-Schule"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 286"
+    quote: "另一所是柏林的黎曼学校（Riemann-"
+    paraphrase: null
+institution_kind: "其他"
+summary: "黎曼夫妇1902年创办于柏林的实用美术学校，以橱窗展示见长。 依据：行 286"
+version: 1
+evidence_status: 二次

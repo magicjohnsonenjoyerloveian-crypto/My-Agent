@@ -1,0 +1,14 @@
+unit_id: "per-1650"
+label: "帕特·柯克汉姆"
+label_alt:
+  - value: "Pat Kirkham"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "Judy Attfield)与帕特·柯克汉姆（PatKirkham）所主编的《室内设计观察"
+    paraphrase: null
+summary: "英国设计史学者；与阿迪菲尔德合编《室内设计观察》。 依据：行 359"
+version: 1
+evidence_status: 二次

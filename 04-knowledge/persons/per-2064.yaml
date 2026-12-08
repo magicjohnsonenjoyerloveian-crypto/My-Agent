@@ -1,0 +1,13 @@
+unit_id: "per-2064"
+label: "康斯坦丁·比伯"
+label_alt:
+  - value: "Konstantin Biebl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 177"
+    quote: "康斯坦丁·比伯（Konstantin Biebl,1898—1951) 以及德夫采勒（Devětsil）的所有成员"
+    paraphrase: null
+version: 1
+evidence_status: 二次

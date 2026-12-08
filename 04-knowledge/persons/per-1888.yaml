@@ -1,0 +1,13 @@
+unit_id: "per-1888"
+label: "西克斯特·伊列斯卡斯"
+label_alt:
+  - value: "Sixt Illescas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "1987)和西克斯特·伊列斯卡斯（Sixt Illescas,1903—1986）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

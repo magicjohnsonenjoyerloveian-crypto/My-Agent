@@ -1,0 +1,14 @@
+unit_id: "per-1448"
+label: "阿尔伯特·斯佩尔"
+label_alt:
+  - value: "Albert Speer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 217"
+    quote: "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+    paraphrase: null
+summary: "希特勒的首席建筑师，设计1937年巴黎展德国展厅。 依据：行 217"
+version: 1
+evidence_status: 二次

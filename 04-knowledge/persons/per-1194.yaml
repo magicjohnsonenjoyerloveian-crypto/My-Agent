@@ -1,0 +1,14 @@
+unit_id: "per-1194"
+label: "弗拉基米尔·斯坦伯格"
+label_alt:
+  - value: "Vladimir Stenberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 237"
+    quote: "包括吉尔吉·斯坦伯格（GyorgyStenberg)、弗拉基米尔·斯坦伯格"
+    paraphrase: null
+summary: "苏联电影海报设计师，斯坦伯格兄弟之一。 依据：行 237"
+version: 1
+evidence_status: 二次

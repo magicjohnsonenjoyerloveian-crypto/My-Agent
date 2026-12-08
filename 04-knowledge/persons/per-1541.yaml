@@ -1,0 +1,14 @@
+unit_id: "per-1541"
+label: "杰克·普里查德"
+label_alt:
+  - value: "Jack Pritchard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 89"
+    quote: "得提到杰克·普里查德(Jack Pritchard"
+    paraphrase: null
+summary: "1899—1992；任Venesta胶合板工厂市场经理时提升现代设计，后与科茨创办Isokon。 依据：行 89"
+version: 1
+evidence_status: 二次

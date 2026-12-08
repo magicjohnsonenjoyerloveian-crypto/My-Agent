@@ -1,10 +1,18 @@
-unit_id: "per-0540"
-label: "约瑟夫·霍夫曼"
+unit_id: per-0540
+label: 约瑟夫·霍夫曼
+label_alt:
+- value: Josef Hoffmann
+  script: en
+  kind: 外文
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
-  locator: "行 107"
-  quote: "通过多方面的活动，莫里斯成为新设计师的代表，他忙于所生活时代里的社会议题以及商品的设计。他不但让自己的公司高效运转着，还让自己展现出作为设计师所具有的新可能，这对其他设计师，尤其是欧洲大陆上的，如何构思并组织自己的实践产生了极大的影响，但他们一般都没有像莫里斯那样参与社会活动。商行的工作，以其多样的委托和不同的产品模型，理所当然地成为其他工作室和车间的先例，比如约瑟夫·霍夫曼(Josef Hofmann)和卡洛·穆萨(KoloMoser)成立的“维也纳工作室”，以及理查德·雷曼施密特（Richard Riemerschmid)和几个同事在慕尼黑成立的“手艺中的艺术联合工作室”。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md
+  locator: 行 107
+  quote: 通过多方面的活动，莫里斯成为新设计师的代表，他忙于所生活时代里的社会议题以及商品的设计。他不但让自己的公司高效运转着，还让自己展现出作为设计师所具有的新可能，这对其他设计师，尤其是欧洲大陆上的，如何构思并组织自己的实践产生了极大的影响，但他们一般都没有像莫里斯那样参与社会活动。商行的工作，以其多样的委托和不同的产品模型，理所当然地成为其他工作室和车间的先例，比如约瑟夫·霍夫曼(Josef Hofmann)和卡洛·穆萨(KoloMoser)成立的“维也纳工作室”，以及理查德·雷曼施密特（Richard Riemerschmid)和几个同事在慕尼黑成立的“手艺中的艺术联合工作室”。
   paraphrase: null
-summary: "本章记莫里斯成为新设计师的代表，其公司工作以多样委托与不同产品模型成为其他工作室与车间的先例，如约瑟夫·霍夫曼与卡洛·穆萨成立的「维也纳工作室」。 依据：行 107"
-version: 1
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 96
+  quote: 马莱特-史提文斯的灵感来自建筑师查尔斯·伦尼·麦金托什和约瑟夫·霍夫曼
+  paraphrase: null
+summary: 本章记莫里斯成为新设计师的代表，其公司工作以多样委托与不同产品模型成为其他工作室与车间的先例，如约瑟夫·霍夫曼与卡洛·穆萨成立的「维也纳工作室」。 依据：行 107
+version: 2
 evidence_status: 二次

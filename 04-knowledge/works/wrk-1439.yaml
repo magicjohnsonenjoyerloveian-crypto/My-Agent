@@ -1,0 +1,14 @@
+unit_id: "wrk-1439"
+label: "《保罗·舒特马：视觉组织者》"
+label_alt:
+  - value: "Paul Schuitema: Visual Organizer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "的《保罗·舒特马：视觉组织者》（PaulSchuitema:Visual Organizer)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1863"
+label: "维丽娜·罗温伯格"
+label_alt:
+  - value: "Verena Loewensberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 491"
+    quote: "马克斯·比尔以及设计师汉斯·科雷的妻子维丽娜·罗温伯格(Verena Loewensberg1912—1986）这几位艺术家一起"
+    paraphrase: null
+version: 1
+evidence_status: 二次

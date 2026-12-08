@@ -1,0 +1,13 @@
+unit_id: "per-2170"
+label: "查尔斯四世"
+label_alt:
+  - value: "Charles IV"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 511"
+    quote: "国王查尔斯四世没有呼吁回归"
+    paraphrase: null
+version: 1
+evidence_status: 二次

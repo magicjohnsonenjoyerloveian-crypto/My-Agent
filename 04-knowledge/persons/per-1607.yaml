@@ -1,0 +1,14 @@
+unit_id: "per-1607"
+label: "奥利弗·西蒙"
+label_alt:
+  - value: "Oliver Simon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "当时的加盟创始人有奥利弗·西蒙（OliverSimon"
+    paraphrase: null
+summary: "英国印刷出版者，1895—1956；装饰协会创办成员，与柯温出版社长期往来。 依据：行 271"
+version: 1
+evidence_status: 二次

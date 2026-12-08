@@ -1,0 +1,15 @@
+unit_id: "ins-0349"
+label: "柏林皇家瓷厂"
+label_alt:
+  - value: "KPM"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "为柏林皇家瓷厂（KPM）提供的设计使其成为现代陶瓷生产中的引领者"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国瓷器厂（KPM）；弗里德兰德·维尔登海恩与佩特里的设计使其引领现代陶瓷生产。 依据：行 179"
+version: 1
+evidence_status: 二次

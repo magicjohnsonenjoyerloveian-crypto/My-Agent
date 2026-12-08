@@ -1,0 +1,13 @@
+unit_id: "per-2174"
+label: "拉齐斯·克兹玛"
+label_alt:
+  - value: "Lajos Kozma"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 517"
+    quote: "拉齐斯·克兹玛(Lajos Kozma"
+    paraphrase: null
+version: 1
+evidence_status: 二次

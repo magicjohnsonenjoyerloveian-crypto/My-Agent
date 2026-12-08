@@ -1,0 +1,21 @@
+unit_id: per-1542
+label: 皮埃尔·让纳雷
+label_alt:
+- value: Pierre Jeanneret
+  script: en
+  kind: 外文
+- value: 皮埃尔·纳雷
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 112
+  quote: 贝里安加入勒·柯布西埃和皮埃尔·纳雷的工作室之前
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 89
+  quote: 皮埃尔·让纳雷(Pierre Jeanneret)和夏洛特·贝里安（Charlotte Perriand）共同参与的展览
+  paraphrase: null
+summary: 瑞士建筑师；与勒·柯布西耶、贝里安共同参与Venesta的展览。 依据：行 89
+version: 2
+evidence_status: 二次

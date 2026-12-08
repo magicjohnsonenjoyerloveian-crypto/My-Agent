@@ -1,0 +1,18 @@
+unit_id: per-1417
+label: 埃托雷·布加蒂
+label_alt:
+- value: Ettore Bugatti
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md
+  locator: 行 54
+  quote: 图17.03：埃托雷·布加蒂，布加蒂13型赛车，1911年。版权信息：Heritage Image Partnership Ltd/Alamy
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 142
+  quote: 其中意大利的埃托雷·布加蒂（Ettore Bugatti,1881—1947）是最早的设计师之一
+  paraphrase: null
+summary: 意大利汽车设计师；1905年完成「宝贝」汽车第一版。 依据：行 142
+version: 2
+evidence_status: 二次

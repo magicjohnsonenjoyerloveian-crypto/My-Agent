@@ -1,0 +1,15 @@
+unit_id: "wrk-1054"
+label: "《新青年》"
+label_alt:
+  - value: "Neue Jugend"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "这家出版社公开出版的第一份政治性报纸名为《新青年》（NeueJugend）"
+    paraphrase: null
+work_kind: "其他"
+summary: "马利克出版社发行的首份政治性报纸，被查禁前共出两期。 依据：行 35"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1131"
+label: "《魏森霍夫国际建筑展：德意志制造联盟的住宅建造实验》"
+label_alt:
+  - value: "The Weissenhofsiedlung: Experimental Housing Built for the Deutscher Werkbund"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "的《魏森霍夫国际建筑展：德意志制造联盟的住宅建造实验》（The eissenhofsiedlung: ExperimentalHousing Built"
+    paraphrase: null
+work_kind: "史书"
+summary: "基尔希所著（The Weissenhofsiedlung），研究魏森霍夫住宅实验。 依据：行 476"
+version: 1
+evidence_status: 二次

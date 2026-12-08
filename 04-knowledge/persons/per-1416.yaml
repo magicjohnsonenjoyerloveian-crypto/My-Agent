@@ -1,0 +1,14 @@
+unit_id: "per-1416"
+label: "阿尔芒·标致"
+label_alt:
+  - value: "Armand Peugeot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 142"
+    quote: "阿尔芒·标致积极转向戴姆勒内燃机的制造"
+    paraphrase: null
+summary: "标致公司经营者；转向戴姆勒内燃机制造，1900年使标致成为法国领先汽车商。 依据：行 142"
+version: 1
+evidence_status: 二次

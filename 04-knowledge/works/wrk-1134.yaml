@@ -1,0 +1,15 @@
+unit_id: "wrk-1134"
+label: "《包豪斯：魏玛、德绍、柏林、芝加哥》"
+label_alt:
+  - value: "Bauhaus: Weimar, Dessau, Berlin, Chicago"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 478"
+    quote: "所作《包豪斯：魏玛、德绍、柏林、芝加哥》（Bauhaus: Weimar, Dessau, Berlin,Chicago)中囊括了极为丰富的图像和档案资料"
+    paraphrase: null
+work_kind: "史书"
+summary: "温勒所编（Bauhaus: Weimar, Dessau, Berlin, Chicago），囊括丰富图像与档案。 依据：行 478"
+version: 1
+evidence_status: 二次

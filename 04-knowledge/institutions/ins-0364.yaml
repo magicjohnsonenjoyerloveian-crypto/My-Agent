@@ -1,0 +1,15 @@
+unit_id: "ins-0364"
+label: "哈雷艺术和设计学院"
+label_alt:
+  - value: "Burg Giebichenstein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 278"
+    quote: "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichensteinin Halle)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1915年成立的艺术设计学院（Burg Giebichenstein）；1928年马克斯任校长。 依据：行 278"
+version: 1
+evidence_status: 二次

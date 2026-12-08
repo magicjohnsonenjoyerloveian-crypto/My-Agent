@@ -1,0 +1,14 @@
+unit_id: "per-1382"
+label: "安德烈·布莱顿"
+label_alt:
+  - value: "André Breton"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡"
+    paraphrase: null
+summary: "作家，继承阿波利奈尔思想的文学团体主力；后开创超现实主义。 依据：行 82"
+version: 1
+evidence_status: 二次

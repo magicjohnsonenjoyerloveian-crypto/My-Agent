@@ -1,0 +1,13 @@
+unit_id: "per-1833"
+label: "爱德华·潘菲尔德"
+label_alt:
+  - value: "Edward Penfield"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 422"
+    quote: "这与19世纪末的美国海报设计师爱德华·潘菲尔德(EdwardPenfield）相似"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1373"
+label: "《综述》"
+label_alt:
+  - value: "The Overview"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 362"
+    quote: "又名“FernantBerckelaers”)都是佛兰德先锋期刊《综述》(TheOverview）的联合编辑"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

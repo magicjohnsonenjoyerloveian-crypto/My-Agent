@@ -1,0 +1,13 @@
+unit_id: "per-1908"
+label: "帕科·里维拉"
+label_alt:
+  - value: "Paco Ribera"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 616"
+    quote: "帕科·里维拉（Paco Ribera"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0564"
+label: "比利时航空"
+label_alt:
+  - value: "Belgian airlines"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 147"
+    quote: "其他航空公司如比利时航空、瑞士航空公司也购买了福克公司的飞机"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

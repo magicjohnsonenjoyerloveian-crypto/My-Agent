@@ -1,0 +1,14 @@
+unit_id: "per-1670"
+label: "P.M. 汉德欧"
+label_alt:
+  - value: "P. M. Handover"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "P.M. 汉德欧（P.M.Handover）的《英国的书籍印刷》"
+    paraphrase: null
+summary: "英国印刷史学者；撰《英国的书籍印刷》。 依据：行 369"
+version: 1
+evidence_status: 二次

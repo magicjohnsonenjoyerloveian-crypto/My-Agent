@@ -1,0 +1,13 @@
+unit_id: "per-1923"
+label: "何塞普·萨拉"
+label_alt:
+  - value: "Josep Sala"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 626"
+    quote: "何塞普·萨拉（Josep Sala, 18961962）也制作了类似使用犀利聚焦特写镜头的摄影广告"
+    paraphrase: null
+version: 1
+evidence_status: 二次

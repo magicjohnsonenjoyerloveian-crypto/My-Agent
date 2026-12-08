@@ -1,0 +1,17 @@
+unit_id: "evt-0101"
+label: "希腊产品常设展"
+label_alt:
+  - value: "Permanent Exhibition of Greek Products"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 682"
+    quote: "希腊产品常设展"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1922
+  to: 1938
+version: 1
+evidence_status: 二次

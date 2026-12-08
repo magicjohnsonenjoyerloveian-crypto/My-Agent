@@ -1,0 +1,15 @@
+unit_id: "ins-0363"
+label: "豪斯特"
+label_alt:
+  - value: "Hausrat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 300"
+    quote: "这些以直线为主要形态的设计由市政府设立的非营利性生产商豪斯特（Hausrat）批量生产"
+    paraphrase: null
+institution_kind: "其他"
+summary: "法兰克福市政府设立的非营利性家具生产商（Hausrat），批量生产标准化家具。 依据：行 300"
+version: 1
+evidence_status: 二次

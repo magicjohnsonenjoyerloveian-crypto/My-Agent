@@ -1,0 +1,15 @@
+unit_id: "wrk-1154"
+label: "《扬·奇肖尔德：版式设计师》"
+label_alt:
+  - value: "Jan Tschichold: Typographer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "RuariMcLean的《扬·奇肖尔德：版式设计师》（JanTschichold: Typographer) 以 及 Werner Klemke编辑的期"
+    paraphrase: null
+work_kind: "史书"
+summary: "McLean 所著（Jan Tschichold: Typographer）。 依据：行 482"
+version: 1
+evidence_status: 二次

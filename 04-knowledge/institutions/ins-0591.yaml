@@ -1,0 +1,14 @@
+unit_id: "ins-0591"
+label: "范德·埃尔斯特"
+label_alt:
+  - value: "Vander Elst"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 364"
+    quote: "他与范德·埃尔斯特（VanderElst）的合作始于1923年"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

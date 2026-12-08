@@ -1,0 +1,14 @@
+unit_id: "evt-0067"
+label: "新法兰克福博览会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 27"
+    quote: "由联盟之家主办的新法兰克福博览会旨在仿效战前的同类博览会"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1921
+  to: 1921
+summary: "1921年由联盟之家主办，仿效战前同类博览会推动优质产品设计。 依据：行 27"
+version: 1
+evidence_status: 二次

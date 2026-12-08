@@ -1,0 +1,14 @@
+unit_id: "wrk-1449"
+label: "《瑞士平面设计：国际风格的起源和成长，1920—1965》"
+label_alt:
+  - value: "Swiss Graphic Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "的《瑞士平面设计：国际风格的起源和成长，1920—1965》(Swiss GraphicDesign: The Origin and Growth of an"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

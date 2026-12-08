@@ -1,0 +1,15 @@
+unit_id: "ins-0508"
+label: "剑桥大学出版社"
+label_alt:
+  - value: "Cambridge University Press"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "与剑桥大学出版社提过许多字母印刷方面的建议"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国大学出版社；莫里森曾就其字母印刷提供建议。 依据：行 291"
+version: 1
+evidence_status: 二次

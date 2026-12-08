@@ -1,0 +1,14 @@
+unit_id: "per-1385"
+label: "路易斯·阿拉贡"
+label_alt:
+  - value: "Louis Aragon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "菲利普·苏波特和路易斯·阿拉贡"
+    paraphrase: null
+summary: "作家，达达与超现实主义团体成员。 依据：行 82"
+version: 1
+evidence_status: 二次

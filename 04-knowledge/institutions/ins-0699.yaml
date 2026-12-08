@@ -1,0 +1,14 @@
+unit_id: "ins-0699"
+label: "捷克国家印刷局"
+label_alt:
+  - value: "Czech State Printing Office"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 141"
+    quote: "最终捷克国家印刷局(Czech Sate Printing Office) 于 1925 年将其剪切并发布为派西古字体（Preissig Antikva）"
+    paraphrase: null
+institution_kind: "官署"
+version: 1
+evidence_status: 二次

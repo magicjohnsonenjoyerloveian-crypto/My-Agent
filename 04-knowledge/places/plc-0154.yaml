@@ -1,0 +1,14 @@
+unit_id: "plc-0154"
+label: "豪达镇"
+label_alt:
+  - value: "Gouda"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 289"
+    quote: "以更为蒙太奇的设计纪念豪达镇（Gouda）上的教堂修复工程基金"
+    paraphrase: null
+place_kind: "镇"
+version: 1
+evidence_status: 二次

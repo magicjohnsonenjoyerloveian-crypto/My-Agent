@@ -1,0 +1,13 @@
+unit_id: "per-1868"
+label: "恩斯特·凯勒"
+label_alt:
+  - value: "Ernst Keller"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 529"
+    quote: "恩斯特·凯勒(Ernst Keller, 1891—1968）是位有创造性的教师"
+    paraphrase: null
+version: 1
+evidence_status: 二次

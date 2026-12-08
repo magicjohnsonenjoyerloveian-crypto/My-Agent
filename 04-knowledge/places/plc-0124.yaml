@@ -1,0 +1,15 @@
+unit_id: "plc-0124"
+label: "德累斯顿"
+label_alt:
+  - value: "Dresden"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: "其中最重要的当属居住于德累斯顿的朵拉·蒙克梅耶·科蒂(DoraMönkmeyer Corty"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，海报艺术家科蒂居于此。 依据：行 367"
+version: 1
+evidence_status: 二次

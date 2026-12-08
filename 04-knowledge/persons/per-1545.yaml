@@ -1,0 +1,14 @@
+unit_id: "per-1545"
+label: "亨利·摩尔"
+label_alt:
+  - value: "Henry Moore"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "雕刻家亨利·摩尔（HenryMoore, 1898—1986)与芭芭拉·赫普沃斯(BarbaraHepworth"
+    paraphrase: null
+summary: "英国雕刻家，1898—1986；「第一单元」成员。 依据：行 93"
+version: 1
+evidence_status: 二次

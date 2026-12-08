@@ -1,0 +1,14 @@
+unit_id: "per-1278"
+label: "卡尔·彼得·罗尔"
+label_alt:
+  - value: "Karl Peter Rohl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 310"
+    quote: "曾在法兰克福工艺美术学校任职的艺术家卡尔·彼得·罗尔(Karl Peter Rohl, 1890—1975)也曾是包豪斯的学生"
+    paraphrase: null
+summary: "艺术家，曾为包豪斯学生；为医疗行业设计标准化公共识别系统。 依据：行 310"
+version: 1
+evidence_status: 二次

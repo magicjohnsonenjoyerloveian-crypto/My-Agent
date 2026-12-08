@@ -1,0 +1,14 @@
+unit_id: "per-1632"
+label: "约翰·罗伊"
+label_alt:
+  - value: "John Gilroy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 340"
+    quote: "最有名的是约翰·罗伊(John Gilroy"
+    paraphrase: null
+summary: "英国广告艺术家，1898—1985；为吉尼斯啤酒设计系列幽默招贴。 依据：行 340"
+version: 1
+evidence_status: 二次

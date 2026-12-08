@@ -1,0 +1,14 @@
+unit_id: "wrk-1625"
+label: "《奥托·纽拉特：全球化希腊的语言》"
+label_alt:
+  - value: "Otto Neurath: The Language of the Global Polis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "Nader Vossoughian)的《奥托·纽拉特：全球化希腊的语言》（OttoNeurath: The Language of the Global Polis)是奥地"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

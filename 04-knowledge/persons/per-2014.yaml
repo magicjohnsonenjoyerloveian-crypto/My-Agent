@@ -1,0 +1,13 @@
+unit_id: "per-2014"
+label: "哈那·库切诺娃·亚维斯卡"
+label_alt:
+  - value: "Hana Kučerová-Záveská"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 75"
+    quote: "他的合作者之一哈那·库切诺娃·亚维斯卡(Hana Kučerovà Záveská, 1885—1940) 推出了一系列厨房家具"
+    paraphrase: null
+version: 1
+evidence_status: 二次

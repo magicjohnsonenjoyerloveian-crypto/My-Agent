@@ -1,0 +1,13 @@
+unit_id: "per-1852"
+label: "赫伯特·马特"
+label_alt:
+  - value: "Herbert Matter"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 459"
+    quote: "尤其是相比起赫伯特·马特(Herbert Matter, 1907—1984)为 TM 设计的封面和为“弗雷茨兄弟”印刷厂设计的宣传材料"
+    paraphrase: null
+version: 1
+evidence_status: 二次

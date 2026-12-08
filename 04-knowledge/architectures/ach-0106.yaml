@@ -1,0 +1,23 @@
+unit_id: "ach-0106"
+label: "图跟哈特别墅"
+label_alt:
+  - value: "Villa Tugendhat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 87"
+    quote: "而是密斯·凡·德·罗于1932年在布尔诺为图跟哈特别墅（Villa Tugendhat）设计的钢制皮革餐椅（图25.03）"
+    paraphrase: null
+function_primary: "居住"
+condition: "存"
+site_ref: "plc-0118"
+construction_phases:
+  - period:
+      from: 1932
+      to: 1932
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文未载"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

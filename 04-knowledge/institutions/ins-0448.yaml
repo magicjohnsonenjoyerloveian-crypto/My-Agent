@@ -1,0 +1,15 @@
+unit_id: "ins-0448"
+label: "墨菲收音机公司"
+label_alt:
+  - value: "Murphy Radio Ltd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 27"
+    quote: "为墨菲收音机公司（MurphyRadioLtd）所做的设计"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国收音机制造企业；1930年委托R. D. 拉塞尔设计木质收音机盒。 依据：行 27"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "trm-0619"
+label: "普朗恩"
+label_alt:
+  - value: "Proun"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 401"
+    quote: "如同李西茨基的版式革新与其多元素的绘画作品“普朗恩”（Proun）有关一样"
+    paraphrase: null
+term_kind: "概念"
+definition: "李西茨基的多元素绘画作品（Proun），其版式革新与此相关。 依据：行 401"
+version: 1
+evidence_status: 二次

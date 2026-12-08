@@ -1,0 +1,15 @@
+unit_id: "wrk-1158"
+label: "《照片与社会》"
+label_alt:
+  - value: "Photography and Society"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "Gisèle Freund 的《照片与社会》（Photography and Society)和蒂姆(Tim N.Gidal）的《现代摄影报道"
+    paraphrase: null
+work_kind: "史书"
+summary: "Freund 所著（Photography and Society），记载魏玛画报杂志与新闻摄影素材。 依据：行 482"
+version: 1
+evidence_status: 二次

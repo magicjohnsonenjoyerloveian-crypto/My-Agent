@@ -1,0 +1,15 @@
+unit_id: "ins-0498"
+label: "帝国航空"
+label_alt:
+  - value: "Imperial Airways"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 240"
+    quote: "帝国航空由此成立了"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1924年成立的英国航空公司；开辟至欧洲、亚洲与中东的远行航线，以航空展现帝国风范。 依据：行 240"
+version: 1
+evidence_status: 二次

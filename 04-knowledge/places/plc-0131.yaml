@@ -1,0 +1,15 @@
+unit_id: "plc-0131"
+label: "马赛"
+label_alt:
+  - value: "Marseille"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 182"
+    quote: "1906年到1922年曾在马赛举办过其他几次展览"
+    paraphrase: null
+place_kind: "城"
+summary: "法国城市，1906至1922年间举办过殖民地展览。 依据：行 182"
+version: 1
+evidence_status: 二次

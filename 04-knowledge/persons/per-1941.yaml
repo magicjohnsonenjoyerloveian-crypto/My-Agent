@@ -1,0 +1,13 @@
+unit_id: "per-1941"
+label: "伊万尼斯·梅塔克萨斯"
+label_alt:
+  - value: "Ioannis Metaxas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 673"
+    quote: "右翼将军伊万尼斯·梅塔克萨斯(Ioannis Metaxas)成为总理"
+    paraphrase: null
+version: 1
+evidence_status: 二次

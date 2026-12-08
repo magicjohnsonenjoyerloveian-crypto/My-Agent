@@ -1,0 +1,14 @@
+unit_id: "ins-0554"
+label: "利伯提"
+label_alt:
+  - value: "Liberty's"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "在1902年获得了伦敦百货商店利伯提（Liberty's）商品的售卖许可权"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

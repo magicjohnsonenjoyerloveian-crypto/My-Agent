@@ -1,0 +1,14 @@
+unit_id: "wrk-1407"
+label: "《黑白》"
+label_alt:
+  - value: "Blanco y Negro"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 628"
+    quote: "《黑白》(Blancoy Negro)和《八方》（D'Acii d'Allà)的许多封面上都显而易见"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1073"
+label: "《新版式》"
+label_alt:
+  - value: "The New Typography"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 158"
+    quote: "他还在图册中发表了一篇名为《新版式》（TheNewTypography）的随笔"
+    paraphrase: null
+work_kind: "其他"
+summary: "莫霍利·纳吉发表于包豪斯图册的随笔（The New Typography），主张版式无碍于交流、摄影是新海报艺术核心。 依据：行 158"
+version: 1
+evidence_status: 二次

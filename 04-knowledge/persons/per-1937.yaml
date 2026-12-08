@@ -1,0 +1,13 @@
+unit_id: "per-1937"
+label: "路易斯·拉卡萨"
+label_alt:
+  - value: "Luis Lacasa"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 661"
+    quote: "由理性主义建筑师约瑟夫·尤伊斯·塞尔特(Josep Lluis Sert)和路易斯·拉卡萨（Luis Lacasa"
+    paraphrase: null
+version: 1
+evidence_status: 二次

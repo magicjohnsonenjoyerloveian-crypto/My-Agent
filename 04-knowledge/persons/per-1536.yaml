@@ -1,0 +1,14 @@
+unit_id: "per-1536"
+label: "威尔斯·科茨"
+label_alt:
+  - value: "Wells Coates"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "并介绍塞吉·希玛耶夫和建筑师威尔斯·科茨(Wells Coates, 1895—1958）来到公司"
+    paraphrase: null
+summary: "英国建筑师与设计师，1895—1958；参与BBC室内设计，后与普里查德创办Isokon。 依据：行 69"
+version: 1
+evidence_status: 二次

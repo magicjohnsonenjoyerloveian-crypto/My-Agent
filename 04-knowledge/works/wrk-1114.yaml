@@ -1,0 +1,15 @@
+unit_id: "wrk-1114"
+label: "《竞技》"
+label_alt:
+  - value: "Arena"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 426"
+    quote: "其他各类关注角度不同的专业出版物包括由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》(Arena)"
+    paraphrase: null
+work_kind: "其他"
+summary: "短命体育杂志（Arena），哈特菲尔德任艺术总监。 依据：行 426"
+version: 1
+evidence_status: 二次

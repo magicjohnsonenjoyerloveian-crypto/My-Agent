@@ -1,0 +1,14 @@
+unit_id: "per-1531"
+label: "J.F.约翰逊"
+label_alt:
+  - value: "J. F. Johnson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "但是希尔家工厂中有一个名叫J.F.约翰逊（生卒不详）的专门负责橱柜设计的人"
+    paraphrase: null
+summary: "希尔家工厂专责橱柜设计者，生卒不详；将尔曼的轻奢优雅转为沉重块面以迎合英国品位。 依据：行 59"
+version: 1
+evidence_status: 二次

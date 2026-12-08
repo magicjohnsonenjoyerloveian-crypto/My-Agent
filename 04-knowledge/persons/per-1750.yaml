@@ -1,0 +1,13 @@
+unit_id: "per-1750"
+label: "皮特·兹瓦特"
+label_alt:
+  - value: "Piet Zwart"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 124"
+    quote: "以图形设计师为人所知的皮特·兹瓦特（Piet Zwart, 1885—1997)为Bruynzeel 公司设计了一个厨房"
+    paraphrase: null
+version: 1
+evidence_status: 二次

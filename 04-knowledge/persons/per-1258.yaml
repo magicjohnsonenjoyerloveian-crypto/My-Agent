@@ -1,0 +1,14 @@
+unit_id: "per-1258"
+label: "根塔·斯托尔兹"
+label_alt:
+  - value: "Gunta Stölzl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 219"
+    quote: "根塔·斯托尔兹(Gunta Stötzl, 1897—1983)协助乔格·穆赫管理纺织工作室"
+    paraphrase: null
+summary: "包豪斯纺织工作室管理者；引入机械化生产新材料教学。 依据：行 219"
+version: 1
+evidence_status: 二次

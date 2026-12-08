@@ -1,0 +1,13 @@
+unit_id: "per-1834"
+label: "奥托·鲍姆贝格尔"
+label_alt:
+  - value: "Otto Baumberger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "如奥托·鲍姆贝格尔(OttcBaumberge"
+    paraphrase: null
+version: 1
+evidence_status: 二次

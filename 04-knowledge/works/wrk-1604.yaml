@@ -1,0 +1,14 @@
+unit_id: "wrk-1604"
+label: "《好的排印：书籍艺术评论》"
+label_alt:
+  - value: "Fine Print: The Review for the Arts of the Book"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "zech Avant-Garde and the Book, 19001945) ;捷克斯洛伐克杂志《好的排印：书籍艺术评论》(Fine Print: The Review for the Arts of the Book)专"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

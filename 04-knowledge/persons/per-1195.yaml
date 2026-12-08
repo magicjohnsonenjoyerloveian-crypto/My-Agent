@@ -1,0 +1,14 @@
+unit_id: "per-1195"
+label: "西泽·克莱因"
+label_alt:
+  - value: "Cesar Klein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "如西泽·克莱因（Cesar Klein， 1881—1955)、海因茨·富克斯(Heinz Fuchs，1886—1961)和马克思·佩克斯坦（Max Pechstein， 1881—1955)。"
+    paraphrase: null
+summary: "德国表现主义画家，1881—1955；受委托为魏玛共和国绘制海报。 依据：行 7"
+version: 1
+evidence_status: 二次

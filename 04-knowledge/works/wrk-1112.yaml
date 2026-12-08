@@ -1,0 +1,15 @@
+unit_id: "wrk-1112"
+label: "《友好》"
+label_alt:
+  - value: "Uhu"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 426"
+    quote: "如思想先进的文化杂志《友好》（Uhu）"
+    paraphrase: null
+work_kind: "其他"
+summary: "乌尔斯坦因出版公司所出思想先进的文化杂志（Uhu）。 依据：行 426"
+version: 1
+evidence_status: 二次

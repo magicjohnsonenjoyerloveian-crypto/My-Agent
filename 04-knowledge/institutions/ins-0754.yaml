@@ -1,0 +1,14 @@
+unit_id: "ins-0754"
+label: "美术教育和研究机构"
+label_alt:
+  - value: "Graphische Lehr- und Versuchsanstalt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 485"
+    quote: "美术教育和研究机构（Graphische Lehr undVersuchsanstalt）同时任教"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

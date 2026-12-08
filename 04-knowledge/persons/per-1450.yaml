@@ -1,0 +1,14 @@
+unit_id: "per-1450"
+label: "乔治·勒帕普"
+label_alt:
+  - value: "George Lepape"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "乔治·勒帕普（GeorgeLepape"
+    paraphrase: null
+summary: "法国插画家；为《时尚》法国版绘封面至1939年，风格转向立体主义。 依据：行 223"
+version: 1
+evidence_status: 二次

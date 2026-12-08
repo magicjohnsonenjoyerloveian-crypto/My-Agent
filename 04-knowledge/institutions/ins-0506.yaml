@@ -1,0 +1,15 @@
+unit_id: "ins-0506"
+label: "莎士比亚头像出版社"
+label_alt:
+  - value: "Shakespeare Head Press"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "而纽迪吉特为出版商巴兹尔·布莱克维尔(Basil Blackwell)管理过其下属的莎士比亚头像出版社（ShakespeareHead Press)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国出版社；属出版商巴兹尔·布莱克维尔，由纽迪吉特管理。 依据：行 271"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2076"
+label: "乔治·伯纳德·肖"
+label_alt:
+  - value: "George Bernard Shaw"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 220"
+    quote: "苏特纳尔对英国爱尔兰剧作家乔治·伯纳德·肖的戏剧集合的封面处理更为有趣"
+    paraphrase: null
+version: 1
+evidence_status: 二次

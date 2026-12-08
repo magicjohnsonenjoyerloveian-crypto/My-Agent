@@ -1,0 +1,14 @@
+unit_id: "per-1565"
+label: "罗伯特·杜德利·贝斯特"
+label_alt:
+  - value: "Robert Dudley Best"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 144"
+    quote: "也有罗伯特·杜德利·贝斯特(Robert Dudley Best, 1892—1984)所设计的.贝斯特是灯具设计师和制造商"
+    paraphrase: null
+summary: "英国灯具设计师与制造商，1892—1984；1930年设计贝斯特莱特桌灯。 依据：行 144"
+version: 1
+evidence_status: 二次

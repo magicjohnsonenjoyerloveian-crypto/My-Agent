@@ -1,0 +1,14 @@
+unit_id: "wrk-1362"
+label: "卢泰西亚体"
+label_alt:
+  - value: "Lutetia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 215"
+    quote: "凡·科里本为恩斯赫德公司设计的第一款字体是卢泰西亚体(Lutetia)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

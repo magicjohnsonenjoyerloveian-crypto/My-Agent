@@ -1,0 +1,14 @@
+unit_id: "wrk-1578"
+label: "《积分》"
+label_alt:
+  - value: "Integral"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 660"
+    quote: "又成立了另一本名为《积分》（Integral）的杂志"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

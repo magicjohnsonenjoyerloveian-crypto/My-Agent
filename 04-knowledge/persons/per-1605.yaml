@@ -1,0 +1,14 @@
+unit_id: "per-1605"
+label: "斯坦利·莫里森"
+label_alt:
+  - value: "Stanley Morison"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 269"
+    quote: "斯坦利·莫里森（Stanley Morison,1889—1967)被任命为蒙纳公司的版式设计顾问"
+    paraphrase: null
+summary: "英国版式设计顾问与印刷史家，1889—1967；1922年任蒙纳公司顾问四十年，设计新罗马字体。 依据：行 269"
+version: 1
+evidence_status: 二次

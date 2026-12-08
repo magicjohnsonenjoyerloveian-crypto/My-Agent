@@ -1,0 +1,13 @@
+unit_id: "per-2098"
+label: "沃杰赫·亚斯杰博斯基"
+label_alt:
+  - value: "Wojciech Jastrzębowski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 276"
+    quote: "沃杰赫·亚斯杰博斯基（Wojciech Jastrzębowski, 18841963)、斯特列斯基（Strye n ski）和蒂奇等"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1285"
+label: "《戈登·拉塞尔》"
+label_alt:
+  - value: "Gordon Russell"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "KateBaynes)的《戈登·拉塞尔》"
+    paraphrase: null
+work_kind: "其他"
+summary: "设计委员会出版的戈登·拉塞尔小传。 依据：行 359"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1232"
+label: "卡尔·雅各布·尤克尔"
+label_alt:
+  - value: "Karl Jacob Jucker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 134"
+    quote: "卡尔·雅各布·尤克尔(Karl Jacob Jucker"
+    paraphrase: null
+summary: "包豪斯学生；与华根菲尔德合作设计可移动台灯。 依据：行 134"
+version: 1
+evidence_status: 二次

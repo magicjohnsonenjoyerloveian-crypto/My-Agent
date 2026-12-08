@@ -1,0 +1,15 @@
+unit_id: "ins-0545"
+label: "蜂巢"
+label_alt:
+  - value: "De Bijenkorf"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "克雷莫为海牙的蜂巢（De Bijenkorf）百货公司所做的室内设计"
+    paraphrase: null
+institution_kind: "其他"
+summary: "海牙的百货公司；克雷莫1924—1926年为其做室内设计，以繁复地毯、彩色玻璃与挂毯营造梦幻零售空间。 依据：行 37"
+version: 1
+evidence_status: 二次

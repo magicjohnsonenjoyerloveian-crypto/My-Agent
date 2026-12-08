@@ -1,0 +1,15 @@
+unit_id: "ins-0481"
+label: "宾利"
+label_alt:
+  - value: "Bentley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 166"
+    quote: "“银魅”最主要的竞争对手是“宾利”"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国豪华汽车制造企业；W.O. 宾利1920年代初建厂，1931年为劳斯莱斯收购。 依据：行 166"
+version: 1
+evidence_status: 二次

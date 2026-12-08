@@ -1,0 +1,14 @@
+unit_id: "wrk-1470"
+label: "《建筑》"
+label_alt:
+  - value: "Stavba"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 75"
+    quote: "泰格也在为《建筑》撰写的文章中支持瓦涅克推广工业生产的理念"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0641"
+label: "赫利奥斯-百讯达"
+label_alt:
+  - value: "Helios-Publicitas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 620"
+    quote: "“赫利奥斯-百讯达”（Helios-Publicitas）和“洛斯·蒂罗勒斯”（Los Tiroleses）是位于马德里的西班牙公司"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

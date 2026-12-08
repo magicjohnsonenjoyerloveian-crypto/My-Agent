@@ -1,0 +1,15 @@
+unit_id: "wrk-1243"
+label: "奥卡德斯"
+label_alt:
+  - value: "Orcades"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 234"
+    quote: "有着现代室内设计风格的两艘轮船是“俄里翁(Orion)”和“奥卡德斯（Orcades)”"
+    paraphrase: null
+work_kind: "其他"
+summary: "1937年建成的客轮；与「俄里翁」同为安德森家族所有，室内由罗克设计。 依据：行 234"
+version: 1
+evidence_status: 二次

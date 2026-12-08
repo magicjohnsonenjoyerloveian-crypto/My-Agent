@@ -1,0 +1,14 @@
+unit_id: "per-1365"
+label: "让·迪帕"
+label_alt:
+  - value: "Jean Dupas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "而他的另一位朋友让·迪帕（Jean Dupas,1882—1964）创作的巨大的具有异国情调的绘画《鹦鹉》"
+    paraphrase: null
+summary: "艺术家，作巨幅异国情调绘画《鹦鹉》，悬于大沙龙壁炉上方。 依据：行 37"
+version: 1
+evidence_status: 二次

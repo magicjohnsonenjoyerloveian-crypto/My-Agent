@@ -1,0 +1,14 @@
+unit_id: "per-1419"
+label: "乔治·波林"
+label_alt:
+  - value: "Georges Paulin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 144"
+    quote: "这个顶棚由一位牙科技师乔治·波林（Georges Paulin,1902—1942)发明"
+    paraphrase: null
+summary: "牙科技师出身，发明可伸缩硬质车顶并获专利；后设计铝质车身。 依据：行 144"
+version: 1
+evidence_status: 二次

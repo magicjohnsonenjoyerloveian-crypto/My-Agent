@@ -1,0 +1,15 @@
+unit_id: "ins-0393"
+label: "德国图书印刷协会"
+label_alt:
+  - value: "Bildungsverband der Deutschen Buchdrucker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 444"
+    quote: "不仅是德国图书印刷协会（Bildungsverband derDeutschen Buchdrucker）的成员"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德雷斯勒所属的印刷业组织（Bildungsverband der Deutschen Buchdrucker）。 依据：行 444"
+version: 1
+evidence_status: 二次

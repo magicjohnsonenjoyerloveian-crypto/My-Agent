@@ -1,0 +1,15 @@
+unit_id: "ins-0372"
+label: "巴伐利亚家居生活"
+label_alt:
+  - value: "Bayerische Hausrathilfe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 317"
+    quote: "以及为德国南部的“巴伐利亚家居生活”(Bayerische Hausrathilfe)设计的一条批量化的家具生产流水线"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国南部的家居机构，施内克为其设计批量家具流水线。 依据：行 317"
+version: 1
+evidence_status: 二次

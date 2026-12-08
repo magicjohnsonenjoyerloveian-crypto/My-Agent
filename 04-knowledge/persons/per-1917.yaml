@@ -1,0 +1,13 @@
+unit_id: "per-1917"
+label: "马蒂·巴斯"
+label_alt:
+  - value: "Martí Bas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "马蒂·巴斯(Martí Bas,1910—1966)、洛伦佐·戈尼伊(Lorenzo Goñi 1911—19"
+    paraphrase: null
+version: 1
+evidence_status: 二次

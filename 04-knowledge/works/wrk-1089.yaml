@@ -1,0 +1,15 @@
+unit_id: "wrk-1089"
+label: "士官"
+label_alt:
+  - value: "Kadett"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 198"
+    quote: "1932年的“士官”（Kadett）型汽车就是此类新产品"
+    paraphrase: null
+work_kind: "其他"
+summary: "欧宝1932年型汽车（Kadett），圆角驾驶室与拱形梁架沿用通用普利茅斯形式。 依据：行 198"
+version: 1
+evidence_status: 二次

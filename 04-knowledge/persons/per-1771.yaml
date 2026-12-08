@@ -1,0 +1,13 @@
+unit_id: "per-1771"
+label: "C. H. 凡·德·里乌夫"
+label_alt:
+  - value: "C.H. van der Leeuw"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 230"
+    quote: "雇用他的是主管 C. H. 凡·德·里乌夫(C. H. van der"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1405"
+label: "让·卡吕"
+label_alt:
+  - value: "Jean Carlu"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 117"
+    quote: "让·卡吕和保罗·柯林"
+    paraphrase: null
+summary: "平面设计师，现代艺术家联盟成员；为家居艺术沙龙设计海报。 依据：行 117"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1478"
+label: "蜜丝婷瑰"
+label_alt:
+  - value: "Mistinguett"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 264"
+    quote: "蜜丝婷瑰是法国最流行的歌唱家之一"
+    paraphrase: null
+summary: "法国流行歌唱家，盖斯曼多为其作海报。 依据：行 264"
+version: 1
+evidence_status: 二次

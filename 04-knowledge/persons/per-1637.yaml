@@ -1,0 +1,14 @@
+unit_id: "per-1637"
+label: "佩妮·斯帕克"
+label_alt:
+  - value: "Penny Sparke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 353"
+    quote: "佩妮·斯帕克(PennySparke）的《大英帝国"
+    paraphrase: null
+summary: "英国设计史学者；著《大英帝国》一文与《汽车设计百年》。 依据：行 353"
+version: 1
+evidence_status: 二次

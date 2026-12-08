@@ -1,0 +1,14 @@
+unit_id: "per-1609"
+label: "伯纳德·纽迪吉特"
+label_alt:
+  - value: "Bernard Newdigate"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "1975)和伯纳德·纽迪吉特(Bernard Newdigate, 1869—1944)"
+    paraphrase: null
+summary: "英国印刷者，1869—1944；为巴兹尔·布莱克维尔管理莎士比亚头像出版社。 依据：行 271"
+version: 1
+evidence_status: 二次

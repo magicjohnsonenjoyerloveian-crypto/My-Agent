@@ -1,0 +1,14 @@
+unit_id: "wrk-1458"
+label: "《广告与城市规划》"
+label_alt:
+  - value: "La Publicidad en el Diseño Urbano"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 746"
+    quote: "可参考《广告与城市规划》（La Publicidaden elDiseñoUrbano)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

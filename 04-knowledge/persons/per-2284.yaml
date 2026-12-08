@@ -1,0 +1,13 @@
+unit_id: "per-2284"
+label: "艾娃·巴卡-罗斯克"
+label_alt:
+  - value: "Eva Bajkay-Rosch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "艾娃·巴卡-罗斯克（Eva Bajkay-Rosch）在会议论文《ICSAC笔记》（ICSAC Cahier)(6/71987)中说明了关于“包豪斯的匈牙利人问题"
+    paraphrase: null
+version: 1
+evidence_status: 二次

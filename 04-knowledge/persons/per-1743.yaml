@@ -1,0 +1,13 @@
+unit_id: "per-1743"
+label: "迪欧·布儒瓦"
+label_alt:
+  - value: "Djo-Bourgeois"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 118"
+    quote: "德·里乌夫委托现代主义艺术装饰设计师迪欧·布儒瓦（Djo-Bourgeois)设计家具"
+    paraphrase: null
+version: 1
+evidence_status: 二次

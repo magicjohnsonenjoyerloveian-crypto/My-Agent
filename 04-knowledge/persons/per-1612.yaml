@@ -1,0 +1,14 @@
+unit_id: "per-1612"
+label: "罗伯特·吉宾斯"
+label_alt:
+  - value: "Robert Gibbings"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 287"
+    quote: "这是一家由罗伯特·吉宾斯（RobertGibbings,1889—1958）建立的专门采用传统工艺印刷的出版社"
+    paraphrase: null
+summary: "英国出版者，1889—1958；建立哥尔登可克瑞出版社，专用传统工艺印刷。 依据：行 287"
+version: 1
+evidence_status: 二次

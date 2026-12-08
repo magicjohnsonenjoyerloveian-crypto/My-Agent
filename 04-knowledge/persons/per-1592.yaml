@@ -1,0 +1,14 @@
+unit_id: "per-1592"
+label: "威廉·蒂斯代尔"
+label_alt:
+  - value: "William Teasdale"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 212"
+    quote: "这个经理名为威廉·蒂斯代尔（WilliamTeasdale"
+    paraphrase: null
+summary: "伦敦与东北地区铁路公司广告经理，生卒不详；在72000块广告牌上开展旅游招贴活动。 依据：行 212"
+version: 1
+evidence_status: 二次

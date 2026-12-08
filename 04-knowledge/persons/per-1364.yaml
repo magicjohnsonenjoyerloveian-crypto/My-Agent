@@ -1,0 +1,14 @@
+unit_id: "per-1364"
+label: "路易斯·里加尔"
+label_alt:
+  - value: "Louis Rigal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "圆形大厅别具特色的绘画出自他的朋友艺术家路易斯·里加尔(LouisRigal,18801955）之手"
+    paraphrase: null
+summary: "艺术家，为收藏家之家圆形大厅作以贝多芬交响乐为主题的绘画。 依据：行 37"
+version: 1
+evidence_status: 二次

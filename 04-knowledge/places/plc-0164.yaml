@@ -1,0 +1,14 @@
+unit_id: "plc-0164"
+label: "马德里"
+label_alt:
+  - value: "Madrid"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "以及马德里"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

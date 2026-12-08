@@ -1,0 +1,13 @@
+unit_id: "per-1930"
+label: "卡尔斯·丰奇塞雷"
+label_alt:
+  - value: "Carles Fontserè"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 644"
+    quote: "卡尔斯·丰奇塞雷(Carles Fontsere"
+    paraphrase: null
+version: 1
+evidence_status: 二次

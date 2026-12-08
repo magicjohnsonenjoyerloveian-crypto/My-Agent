@@ -1,0 +1,15 @@
+unit_id: "ins-0458"
+label: "皮尔金顿兄弟公司"
+label_alt:
+  - value: "Pilkington Brothers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 81"
+    quote: "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国玻璃制造商；1933年多兰大厅展展出其玻璃家具。 依据：行 81"
+version: 1
+evidence_status: 二次

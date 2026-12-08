@@ -1,0 +1,14 @@
+unit_id: "per-1467"
+label: "弗朗索瓦·科勒"
+label_alt:
+  - value: "François Kollar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 233"
+    quote: "弗朗索瓦·科勒(François Kollar, 1904—1979）和布歇相似"
+    paraphrase: null
+summary: "商业与工业摄影师；客户包括克里斯托夫勒、爱马仕与科蒂。 依据：行 233"
+version: 1
+evidence_status: 二次

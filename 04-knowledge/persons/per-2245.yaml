@@ -1,0 +1,13 @@
+unit_id: "per-2245"
+label: "维克多·布劳纳"
+label_alt:
+  - value: "Victor Brauner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 653"
+    quote: "和他的朋友艺术家维克多·布劳纳（Victor版权信息"
+    paraphrase: null
+version: 1
+evidence_status: 二次

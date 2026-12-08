@@ -1,31 +1,44 @@
-unit_id: "ach-0027"
-label: "红屋"
+unit_id: ach-0027
+label: 红屋
 label_alt:
-  - value: "Red House"
-    script: "en"
-    kind: "外文"
+- value: Red House
+  script: en
+  kind: 外文
+- value: 红房子
+  script: zh
+  kind: 异名
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
-  locator: "行 50"
-  quote: "图 10.01：菲利普·韦伯，红屋，贝克斯利希斯，1859年。版权信息：David Ball/Alamy"
+- citation: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md
+  locator: 行 43
+  quote: 在斯特里特的事务所里，他认识了菲利普·韦伯(Philip Webb，1831—1915年）。韦伯后来成为莫里斯的另一个亲密朋友，并于1859年在伦敦南部为莫里斯设计了第一处私人住所“红屋”(图10.01）。
   paraphrase: null
-- citation: "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md"
-  locator: "行 43"
-  quote: "在斯特里特的事务所里，他认识了菲利普·韦伯(Philip Webb，1831—1915年）。韦伯后来成为莫里斯的另一个亲密朋友，并于1859年在伦敦南部为莫里斯设计了第一处私人住所“红屋”(图10.01）。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md
+  locator: 行 50
+  quote: 图 10.01：菲利普·韦伯，红屋，贝克斯利希斯，1859年。版权信息：David Ball/Alamy
   paraphrase: null
-site_ref: "unresolved: 源文载「贝克斯利希斯」，库内无 plc 卡"
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 35
+  quote: 的红房子（Red House）、查尔斯·沃伊齐（Charles Voysey）的大的花屋（Perrycrof
+  paraphrase: null
+site_ref: 'unresolved: 源文载「贝克斯利希斯」，库内无 plc 卡'
 footprint_area: null
 storey_count: null
-function_primary: "居住"
-condition: "未载"
+function_primary: 居住
+condition: 未载
 construction_phases:
-  - period:
-      from: "1859"
-      to: "1859"
-    change_kind: "始建"
-    sponsor_ref: null
-    note: "源文作1859年由韦伯设计"
-    evidence_ref: "unresolved: 源文未载"
-summary: "源文述及红屋，该处原文作：“红屋，贝克斯利希斯，1859年”。源文称其以朴素红砖建造，为莫里斯夫妇第一处私人住所。 依据：行 50"
-version: 1
+- period:
+    from: '1859'
+    to: '1859'
+  change_kind: 始建
+  sponsor_ref: null
+  note: 源文作1859年由韦伯设计
+  evidence_ref: 'unresolved: 源文未载'
+- period:
+    from: 1859
+    to: 1860
+  change_kind: 新建
+  sponsor_ref: per-0052
+  evidence_ref: 'unresolved: 源文未载'
+summary: 源文述及红屋，该处原文作：“红屋，贝克斯利希斯，1859年”。源文称其以朴素红砖建造，为莫里斯夫妇第一处私人住所。 依据：行 50
+version: 2
 evidence_status: 二次

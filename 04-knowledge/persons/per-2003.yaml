@@ -1,0 +1,13 @@
+unit_id: "per-2003"
+label: "乔泽·普尔克尼克"
+label_alt:
+  - value: "Jože Plečnik"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 48"
+    quote: "另一个可能存在民族风格的作品来源于斯洛文尼亚建筑师乔泽·普尔克尼克(Jože Plečnik"
+    paraphrase: null
+version: 1
+evidence_status: 二次

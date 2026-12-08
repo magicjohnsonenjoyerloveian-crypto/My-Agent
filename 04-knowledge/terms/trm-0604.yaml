@@ -1,0 +1,15 @@
+unit_id: "trm-0604"
+label: "墨茨"
+label_alt:
+  - value: "Merz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 84"
+    quote: "施维特斯开始了一项名为“墨茨”(Merz)的单人运动"
+    paraphrase: null
+term_kind: "概念"
+definition: "施维特斯在汉诺威发起的单人艺术运动（Merz），取德语「商业」一词末四字母。 依据：行 84"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1487"
+label: "马西米兰·沃克斯"
+label_alt:
+  - value: "Maximilian Vox"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "美术总监和批评家马西米兰·沃克斯(Maximilian Vox"
+    paraphrase: null
+summary: "排版师、美术总监与批评家；与佩尼奥合作「印刷娱乐」样本书。 依据：行 291"
+version: 1
+evidence_status: 二次

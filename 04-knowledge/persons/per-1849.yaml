@@ -1,0 +1,13 @@
+unit_id: "per-1849"
+label: "卡罗拉·吉迪翁·维科尔"
+label_alt:
+  - value: "Carola Giedion-Welcker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 449"
+    quote: "艺术评论家西格弗里德·吉迪翁和他的妻子卡罗拉·吉迪翁·维科尔（CarolaGiedion-Welcker,1893—1979）在搬到德绍后开始推广包豪斯"
+    paraphrase: null
+version: 1
+evidence_status: 二次

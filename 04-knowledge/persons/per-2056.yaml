@@ -1,0 +1,13 @@
+unit_id: "per-2056"
+label: "爱德华·米伦"
+label_alt:
+  - value: "Eduard Milén"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 159"
+    quote: "生卒不详)和爱德华·米伦(EduardMilén"
+    paraphrase: null
+version: 1
+evidence_status: 二次

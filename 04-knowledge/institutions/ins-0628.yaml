@@ -1,0 +1,14 @@
+unit_id: "ins-0628"
+label: "GATEPAC"
+label_alt:
+  - value: "Grupo de Artistas y Técnicos Españoles para el Progreso de la Arquitectura Contemporánea"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "简称GATEPAC）的新组织建立"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

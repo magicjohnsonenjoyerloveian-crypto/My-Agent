@@ -1,0 +1,14 @@
+unit_id: "wrk-1608"
+label: "《扬·科特拉，1871—1923：现代捷克建筑的创始人》"
+label_alt:
+  - value: "Jan Kotera, 1871-1923: The Founder of Modern Czech Architecture"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "《扬·科特拉，1871—1923：现代捷克建筑的创始人》(Jan Kotera, 1871—1923: The Founder of ModernCzech Architecture)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2278"
+label: "彼得·诺维尔"
+label_alt:
+  - value: "Peter Noever"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "也可参见彼得·诺维尔（Peter Noever)编辑的《达戈波特·比奇和沃纳·维克斯塔特》(Viennese Design and the Wiener Werkstätte)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

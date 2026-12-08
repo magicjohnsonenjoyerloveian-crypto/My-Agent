@@ -1,0 +1,14 @@
+unit_id: "wrk-1459"
+label: "《西班牙的平面设计：作为一种交流新形式的历史》"
+label_alt:
+  - value: "El Diseño Gráfico en España"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 746"
+    quote: "的《西班牙的平面设计：作为一种交流新形式的历史》(El Diseño Gráfico en España:Historia de una Forma"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

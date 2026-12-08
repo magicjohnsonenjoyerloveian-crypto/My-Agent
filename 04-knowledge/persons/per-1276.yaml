@@ -1,0 +1,28 @@
+unit_id: per-1276
+label: 凯瑟琳·比彻
+label_alt:
+- value: Catherine Beecher
+  script: en
+  kind: 外文
+- value: 凯瑟琳·比切
+  script: zh
+  kind: 异名
+- value: 凯瑟琳·毕秋
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md
+  locator: 行 390
+  quote: 图13.13：凯瑟琳·比切设计的炉子，《美国妇女之家》，1869年。版权信息：University of California Library
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 306
+  quote: 这一观点是受美国人凯瑟琳·比彻(CatherineBeecher)和克里斯汀·弗雷德里克（ChristineFrederick）的激发
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 122
+  quote: 效率提倡者凯瑟琳·毕秋(Catherine Beecher)和克里斯汀·弗雷德里克(Christine Frederick
+  paraphrase: null
+summary: 美国人；其家居效率观念激发许特·利霍茨基设计法兰克福厨房。 依据：行 306
+version: 2
+evidence_status: 二次

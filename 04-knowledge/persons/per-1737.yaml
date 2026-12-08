@@ -1,0 +1,13 @@
+unit_id: "per-1737"
+label: "雅克·琼戈特"
+label_alt:
+  - value: "Jac Jongert"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "和图形艺术家雅克·琼戈特（Jac Jongert,1883—1942）为他们进行设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0543"
+label: "荷兰工业博览会"
+label_alt:
+  - value: "Nederlandsche Jaarbeurs"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 21"
+    quote: "是荷兰工业博览会(Nederlandsche Jaarbeurs)的举办"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1917年举办首届展览会的荷兰工业博览机构；1921年后邀请外国参展，其年度海报见证荷兰图形风格演变。 依据：行 21"
+version: 1
+evidence_status: 二次

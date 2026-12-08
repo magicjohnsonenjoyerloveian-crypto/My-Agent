@@ -1,0 +1,13 @@
+unit_id: "per-1938"
+label: "埃莱夫塞里奥斯·韦尼泽洛斯"
+label_alt:
+  - value: "Eleuthérios Venizelos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 667"
+    quote: "希腊人希望由来自克里特岛的政治家埃莱夫塞里奥斯·韦尼泽洛斯（EleuthériosVenizelos）来完成这个重任"
+    paraphrase: null
+version: 1
+evidence_status: 二次

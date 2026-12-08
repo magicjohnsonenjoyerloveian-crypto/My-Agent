@@ -1,0 +1,15 @@
+unit_id: "wrk-1085"
+label: "树蛙"
+label_alt:
+  - value: "Tree Frog"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 196"
+    quote: "公司开始生产一款广为流行的绿色双人座汽车“树蛙”（Tree Frog）（图21.14)"
+    paraphrase: null
+work_kind: "其他"
+summary: "欧宝1924年投产的绿色双人座汽车（Tree Frog），德国首款流水线生产的大众汽车（图21.14）。 依据：行 196"
+version: 1
+evidence_status: 二次

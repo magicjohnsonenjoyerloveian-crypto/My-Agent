@@ -1,0 +1,14 @@
+unit_id: "wrk-1403"
+label: "“莫诺普尔汽油”"
+label_alt:
+  - value: "Monopol Gasoline"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 614"
+    quote: "他的“莫诺普尔汽油”(Monopol Gasoline)海报作品从一只虫子的视角来刻画一个气泵"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

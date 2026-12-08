@@ -1,0 +1,13 @@
+unit_id: "per-2133"
+label: "斯特凡·诺布林"
+label_alt:
+  - value: "Stefan Norblin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 347"
+    quote: "斯特凡·诺布林(StefanNorblin"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1502"
+label: "弗兰克·纽伯德"
+label_alt:
+  - value: "Frank Newbould"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "弗兰克·纽伯德(Frank Newbould"
+    paraphrase: null
+summary: "英国海报艺术家；帝国营销管理局海报作者之一。 依据：行 7"
+version: 1
+evidence_status: 二次

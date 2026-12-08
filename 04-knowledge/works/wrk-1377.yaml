@@ -1,0 +1,14 @@
+unit_id: "wrk-1377"
+label: "《形象的叛逆》"
+label_alt:
+  - value: "The Treachery of Images"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 379"
+    quote: "如《形象的叛逆》（TheTreachery ofImages)"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

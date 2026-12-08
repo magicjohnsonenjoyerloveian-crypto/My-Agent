@@ -1,0 +1,13 @@
+unit_id: "per-1811"
+label: "勒内·马格利特"
+label_alt:
+  - value: "René Magritte"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 379"
+    quote: "勒内·马格利特(ReneMagritte"
+    paraphrase: null
+version: 1
+evidence_status: 二次

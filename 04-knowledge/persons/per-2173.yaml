@@ -1,0 +1,13 @@
+unit_id: "per-2173"
+label: "乔赛夫·瓦戈"
+label_alt:
+  - value: "József Vago"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 517"
+    quote: "乔赛夫·瓦戈(József Vago"
+    paraphrase: null
+version: 1
+evidence_status: 二次

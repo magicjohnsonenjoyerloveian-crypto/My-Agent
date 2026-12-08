@@ -1,0 +1,13 @@
+unit_id: "per-2102"
+label: "瓦德斯拉夫·歇米斯基"
+label_alt:
+  - value: "Władysław Strzemiński"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "展览的两个联合组织者之一瓦德斯拉夫·歇米斯基(Władysław Strzemi n ski, 1893—1952）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

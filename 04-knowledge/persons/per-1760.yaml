@@ -1,0 +1,13 @@
+unit_id: "per-1760"
+label: "埃德塞尔"
+label_alt:
+  - value: "Edsel Ford"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 143"
+    quote: "的儿子埃德塞尔（Edsel）资助的“铁皮鹅”几乎是福克F-7的翻版"
+    paraphrase: null
+version: 1
+evidence_status: 二次

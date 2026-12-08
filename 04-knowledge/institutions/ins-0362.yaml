@@ -1,0 +1,15 @@
+unit_id: "ins-0362"
+label: "社会主义建筑组织"
+label_alt:
+  - value: "GEHAG"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 294"
+    quote: "社会主义建筑组织（GEHAG）在投资布里茨住宅时就希望能够为工薪阶层提供廉价的都市住宅"
+    paraphrase: null
+institution_kind: "其他"
+summary: "投资布里茨住宅的建房组织（GEHAG），旨在为工薪阶层提供廉价都市住宅。 依据：行 294"
+version: 1
+evidence_status: 二次

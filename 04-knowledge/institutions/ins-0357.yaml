@@ -1,0 +1,15 @@
+unit_id: "ins-0357"
+label: "阿德勒公司"
+label_alt:
+  - value: "Adler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 209"
+    quote: "阿德勒公司也同时涉及自行车、打字机和摩托车等领域"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国汽车厂，兼产自行车、打字机与摩托车；30年代委托格罗皮乌斯设计车身。 依据：行 209"
+version: 1
+evidence_status: 二次

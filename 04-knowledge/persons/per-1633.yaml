@@ -1,0 +1,14 @@
+unit_id: "per-1633"
+label: "亨利·G. 道林"
+label_alt:
+  - value: "Henry G. Dowling"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 351"
+    quote: "最早的是亨利·G. 道林（Henry GDowling）的《英国工业艺术调查》"
+    paraphrase: null
+summary: "英国设计著者；其《英国工业艺术调查》为1900—1939年间英国设计出版物中最早者。 依据：行 351"
+version: 1
+evidence_status: 二次

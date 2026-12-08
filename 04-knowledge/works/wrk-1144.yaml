@@ -1,0 +1,15 @@
+unit_id: "wrk-1144"
+label: "《路德维希·霍尔维恩》"
+label_alt:
+  - value: "Ludwig Hohlwein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "H. K.Frenzel 的《路德维希·霍尔维恩》(Ludwig Hohlwein)与 ChristianSchneegass编辑的期刊《路德维希·霍尔维恩"
+    paraphrase: null
+work_kind: "图"
+summary: "Frenzel 所著（Ludwig Hohlwein），展现霍尔韦恩为商业客户所作广告海报。 依据：行 480"
+version: 1
+evidence_status: 二次

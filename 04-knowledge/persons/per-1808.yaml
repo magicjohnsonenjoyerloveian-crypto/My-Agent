@@ -1,0 +1,13 @@
+unit_id: "per-1808"
+label: "奥古斯特·曼波"
+label_alt:
+  - value: "August Mambour"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 366"
+    quote: "奥古斯特·曼波(August Mambour"
+    paraphrase: null
+version: 1
+evidence_status: 二次

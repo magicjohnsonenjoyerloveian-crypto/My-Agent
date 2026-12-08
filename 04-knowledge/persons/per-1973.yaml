@@ -1,0 +1,13 @@
+unit_id: "per-1973"
+label: "马丁·F.勒·库尔特"
+label_alt:
+  - value: "Martijn F. Le Coultre"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "马丁·F.勒·库尔特（MartijnF. Le Coultre)的《一本关于艺术的杂志"
+    paraphrase: null
+version: 1
+evidence_status: 二次

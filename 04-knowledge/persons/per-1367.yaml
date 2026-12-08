@@ -1,0 +1,14 @@
+unit_id: "per-1367"
+label: "艾琳·格雷"
+label_alt:
+  - value: "Eileen Gray"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 44"
+    quote: "他聘请了年轻的爱尔兰设计师艾琳·格雷（Eileen Gray"
+    paraphrase: null
+summary: "爱尔兰设计师；先作漆艺家具，后转向钢管与玻璃现代家具，设计灵活家具。 依据：行 44"
+version: 1
+evidence_status: 二次

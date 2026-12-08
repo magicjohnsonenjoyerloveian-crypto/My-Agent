@@ -1,0 +1,13 @@
+unit_id: "per-1827"
+label: "狄奥斐卢斯·史丹林"
+label_alt:
+  - value: "Théophile Steinlen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 418"
+    quote: "来自瑞士法属区洛桑的尤金·格拉赛(Eugène Grasset)和狄奥斐卢斯·史丹林（Théophile Steinlen）成为巴黎20世纪初首屈一指的插画家和海报艺术家"
+    paraphrase: null
+version: 1
+evidence_status: 二次

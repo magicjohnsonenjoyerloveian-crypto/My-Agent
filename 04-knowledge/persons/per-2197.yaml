@@ -1,0 +1,13 @@
+unit_id: "per-2197"
+label: "贝拉·乌兹"
+label_alt:
+  - value: "Béla Uitz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 565"
+    quote: "贝拉·乌兹（Béla Uitz）的《红军士兵"
+    paraphrase: null
+version: 1
+evidence_status: 二次

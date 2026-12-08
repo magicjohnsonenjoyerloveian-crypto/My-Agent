@@ -1,0 +1,14 @@
+unit_id: "per-1577"
+label: "W.O. 宾利"
+label_alt:
+  - value: "W. O. Bentley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 166"
+    quote: "这是在由 W.O. 宾利(1888—1971）20世纪20年代早期建立的工厂所制造的"
+    paraphrase: null
+summary: "英国汽车工程师与企业家，1888—1971；1920年代初建厂制造宾利汽车。 依据：行 166"
+version: 1
+evidence_status: 二次

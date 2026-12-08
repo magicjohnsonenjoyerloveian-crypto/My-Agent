@@ -1,0 +1,13 @@
+unit_id: "fam-0010"
+label: "斯坦伯格兄弟"
+label_alt:
+  - value: "Stenberg Brothers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 648"
+    quote: "巴列斯特尔特别推崇设计苏联电影海报的斯坦伯格兄弟(Stenberg Brothers)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

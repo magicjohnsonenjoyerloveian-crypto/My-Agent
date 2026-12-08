@@ -1,0 +1,15 @@
+unit_id: "ins-0385"
+label: "福克旺工艺美术学校"
+label_alt:
+  - value: "Folkwangschule"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 413"
+    quote: "布肖茨前往艾森的福克旺工艺美术学校（Folkwangschule）讲授图像设计、摄影集广告设计课程"
+    paraphrase: null
+institution_kind: "其他"
+summary: "艾森的设计学校（Folkwangschule）；1927年布肖茨在此讲授图像设计与广告。 依据：行 413"
+version: 1
+evidence_status: 二次

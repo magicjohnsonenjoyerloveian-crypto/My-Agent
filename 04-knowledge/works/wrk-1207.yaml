@@ -1,0 +1,15 @@
+unit_id: "wrk-1207"
+label: "《布罗多维奇》"
+label_alt:
+  - value: "Brodovitch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 307"
+    quote: "和安迪·格伦德伯格的《布罗多维奇》"
+    paraphrase: null
+work_kind: "史书"
+summary: "格伦德伯格所著（Brodovitch）。 依据：行 307"
+version: 1
+evidence_status: 二次

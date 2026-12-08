@@ -1,0 +1,13 @@
+unit_id: "per-1934"
+label: "何塞普·艾斯博特"
+label_alt:
+  - value: "Josep Espert"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 648"
+    quote: "何塞普·艾斯博特（Josep Espert1907—？)、何塞·布里奥内斯(José Briones"
+    paraphrase: null
+version: 1
+evidence_status: 二次

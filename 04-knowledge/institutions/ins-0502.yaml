@@ -1,0 +1,15 @@
+unit_id: "ins-0502"
+label: "斯图尔特广告公司"
+label_alt:
+  - value: "Stuart Advertising Agency Ltd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 253"
+    quote: "斯图尔特广告公司(Stuart Advertising Agency Ltd)是伦敦最大的代理公司之一"
+    paraphrase: null
+institution_kind: "其他"
+summary: "伦敦最大的广告代理公司之一；承接帝国航空的部分广告业务。 依据：行 253"
+version: 1
+evidence_status: 二次

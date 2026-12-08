@@ -1,0 +1,14 @@
+unit_id: "ins-0744"
+label: "革命艺术家协会"
+label_alt:
+  - value: "a.r."
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 398"
+    quote: "由革命艺术家协会（a.r.）的一个前卫团体所出版"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

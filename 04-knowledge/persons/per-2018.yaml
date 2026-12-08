@@ -1,0 +1,13 @@
+unit_id: "per-2018"
+label: "拉迪斯拉夫·苏特纳尔"
+label_alt:
+  - value: "Ladislav Sutnar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 89"
+    quote: "美丽家装的艺术总监是曾就读于布拉格应用艺术学院的平面设计师拉迪斯拉夫·苏特纳尔(LadislavSutnar"
+    paraphrase: null
+version: 1
+evidence_status: 二次

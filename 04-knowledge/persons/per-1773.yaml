@@ -1,0 +1,13 @@
+unit_id: "per-1773"
+label: "杰勒德·基尔扬"
+label_alt:
+  - value: "Gerard Kiljan"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 238"
+    quote: "保罗·舒特马和杰勒德·基尔扬都是其代表人物"
+    paraphrase: null
+version: 1
+evidence_status: 二次

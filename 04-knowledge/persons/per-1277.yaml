@@ -1,0 +1,21 @@
+unit_id: per-1277
+label: 沃尔特·德雷赛尔
+label_alt:
+- value: Walter Dexel
+  script: en
+  kind: 外文
+- value: 沃尔特·德克赛尔
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 310
+  quote: 图像设计师和画廊负责人沃尔特·德雷赛尔(WalterDexel
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 507
+  quote: 沃尔特·德克赛尔(Walter Dexel）和其他理解排版和图像的德国现代设计师的海报——无论逼真或抽象—都成了统一的正式秩序的一部分
+  paraphrase: null
+summary: 图像设计师、画廊负责人；任新法兰克福设计顾问，主管城市广告与灯光广告位置。 依据：行 310
+version: 2
+evidence_status: 二次

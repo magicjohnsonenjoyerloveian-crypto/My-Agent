@@ -1,0 +1,14 @@
+unit_id: "wrk-1630"
+label: "《匈牙利前卫艺术，八，活动家》"
+label_alt:
+  - value: "The Hungarian Avant-Garde, The Eight, and The Activists"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "海沃德画廊目录《匈牙利前卫艺术，八，活动家》（The Hungarian Avant-Garde, The Eight, and The Activists)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

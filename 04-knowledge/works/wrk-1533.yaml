@@ -1,0 +1,14 @@
+unit_id: "wrk-1533"
+label: "《掌舵》"
+label_alt:
+  - value: "Zwrotnica"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 389"
+    quote: "他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

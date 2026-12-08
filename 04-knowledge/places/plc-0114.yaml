@@ -1,0 +1,15 @@
+unit_id: "plc-0114"
+label: "哈雷"
+label_alt:
+  - value: "Halle"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 284"
+    quote: "哈雷以及其他的城市中还有许多成功完成过设计项目的私人艺术学校"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，哈雷艺术和设计学院所在地。 依据：行 284"
+version: 1
+evidence_status: 二次

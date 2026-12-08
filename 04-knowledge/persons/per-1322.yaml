@@ -1,0 +1,14 @@
+unit_id: "per-1322"
+label: "艾瑞克·萨洛蒙"
+label_alt:
+  - value: "Erich Salomon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 430"
+    quote: "为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon"
+    paraphrase: null
+summary: "摄影记者，为科尔夫及各家杂志工作。 依据：行 430"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1175"
+label: "《今日装饰艺术》"
+label_alt:
+  - value: "L'Art décoratif d'aujourd'hui"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 106"
+    quote: "勒·柯布西耶出版了《今日装饰艺术》"
+    paraphrase: null
+work_kind: "其他"
+summary: "勒·柯布西耶1925年出版的文集（L'Art décoratif d'aujourd'hui），收录《新精神》论文。 依据：行 106"
+version: 1
+evidence_status: 二次

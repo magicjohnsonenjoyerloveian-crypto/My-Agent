@@ -1,0 +1,14 @@
+unit_id: "wrk-1378"
+label: "《技术和构造的艺术风格》"
+label_alt:
+  - value: "Der Stil"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 383"
+    quote: "他也完成了自己的重要著作《技术和构造的艺术风格》(Der Stil in der technischen undtektonischen Kunsten）"
+    paraphrase: null
+work_kind: "文集"
+version: 1
+evidence_status: 二次

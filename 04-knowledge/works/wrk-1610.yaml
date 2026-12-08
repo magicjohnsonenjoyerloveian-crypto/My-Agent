@@ -1,0 +1,14 @@
+unit_id: "wrk-1610"
+label: "《艾尔冯斯·慕恰：他的生活和艺术》"
+label_alt:
+  - value: "Alphonse Maria Mucha: His Life and Art"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "的《艾尔冯斯·慕恰：他的生活和艺术》(Alphonse Maria Mucha; His Life andArt)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0676"
+label: "布拉格艺术工作坊"
+label_alt:
+  - value: "Prague Art Workshops (PUD)"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 31"
+    quote: "大多数立体主题家具都是在戈恰尔和亚那科于1912年建立的布拉格艺术工作坊 Prague ArtWorshops（PUD）进行生产"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1299"
+label: "贾博·维尔兹"
+label_alt:
+  - value: "Jupp Wiertz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "贾博·维尔兹(Jupp Wiertz"
+    paraphrase: null
+summary: "海报艺术家；绘画风格近法国时尚插画的拉长人物形象。 依据：行 365"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,21 @@
+unit_id: per-1396
+label: 索妮娅·德劳内
+label_alt:
+- value: Sonia Delaunay
+  script: en
+  kind: 外文
+- value: 索尼亚·德劳内
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 96
+  quote: 索妮娅·德劳内（SoniaDelaunay,18851979)曾和她的丈夫罗伯特·德劳内(Robert Delau
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 118
+  quote: 委托索尼亚·德劳内(SoniaDelaunay）设计面料
+  paraphrase: null
+summary: 艺术家；与丈夫共创奥弗斯主义，将几何色彩用于装饰艺术、时装与纺织品。 依据：行 96
+version: 2
+evidence_status: 二次

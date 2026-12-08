@@ -1,0 +1,14 @@
+unit_id: "per-1370"
+label: "马德琳·维奥"
+label_alt:
+  - value: "Madeleine Vionnet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 51"
+    quote: "一位设计有造型感的服装的先锋设计师女裁缝马德琳·维奥（MadeleineVionnet,1876—1975)和女帽商人艾格尼丝夫人（生卒不详）委托让·杜南设计了许多家具"
+    paraphrase: null
+summary: "先锋女装设计师；委托杜南设计家具。 依据：行 51"
+version: 1
+evidence_status: 二次

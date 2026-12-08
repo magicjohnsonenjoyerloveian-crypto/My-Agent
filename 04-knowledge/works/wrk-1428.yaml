@@ -1,0 +1,14 @@
+unit_id: "wrk-1428"
+label: "《风格派1917—1931》"
+label_alt:
+  - value: "De Stijl 1917—1931"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "Carsten-Peter Warneke)的《风格派1917—1931》(DeStijl 1917—1931）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

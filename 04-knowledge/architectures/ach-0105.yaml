@@ -1,0 +1,23 @@
+unit_id: "ach-0105"
+label: "布拉格城堡"
+label_alt:
+  - value: "Prague Castle"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 48"
+    quote: "任命普尔克尼克作为修复布拉格城堡的总建筑师"
+    paraphrase: null
+function_primary: "行政"
+condition: "存"
+site_ref: "plc-0091"
+construction_phases:
+  - period:
+      from: 1920
+      to: 1935
+    change_kind: "改建"
+    sponsor_ref: "per-2004"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1428"
+label: "弗拉米尼奥·贝托尼"
+label_alt:
+  - value: "Flaminio Bertoni"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 168"
+    quote: "这款车的设计师是意大利人弗拉米尼奥·贝托尼(Flaminio Bertoni,1903—1964）"
+    paraphrase: null
+summary: "意大利设计师，1931年加入雪铁龙；设计7型车与2CV车身。 依据：行 168"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,21 @@
+unit_id: per-1459
+label: 埃尔特
+label_alt:
+- value: Erté
+  script: en
+  kind: 外文
+- value: 厄特
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 227
+  quote: 和其他杂志的时尚编辑还继续使用埃尔特(Erté
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 605
+  quote: 参考了厄特(Erté)在巴黎为一些法国时尚杂志设计的时装插图和杂志封面（见第22章）以及法国世纪之交的艺术家朱尔斯·谢雷特（Jules Chéret）设计的海报
+  paraphrase: null
+summary: 插画家（Erté），为《时尚》等杂志绘时装插图。 依据：行 227
+version: 2
+evidence_status: 二次

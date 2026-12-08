@@ -1,0 +1,13 @@
+unit_id: "per-1939"
+label: "乔治二世"
+label_alt:
+  - value: "George II"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 671"
+    quote: "导致前希腊国王乔治二世（GeorgeⅡ）讽刺性地重新夺回了皇位"
+    paraphrase: null
+version: 1
+evidence_status: 二次

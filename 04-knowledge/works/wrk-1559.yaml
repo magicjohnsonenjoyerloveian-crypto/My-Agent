@@ -1,0 +1,14 @@
+unit_id: "wrk-1559"
+label: "《工作》"
+label_alt:
+  - value: "Munka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 572"
+    quote: "卡萨克在他的一个新的杂志《工作》(Munka)转向更多的地方主题"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

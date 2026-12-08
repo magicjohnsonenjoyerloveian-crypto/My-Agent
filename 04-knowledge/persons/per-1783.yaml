@@ -1,0 +1,13 @@
+unit_id: "per-1783"
+label: "汉乔·罗斯"
+label_alt:
+  - value: "Hajo Rose"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 275"
+    quote: "摄影师汉乔·罗斯（Hajo Rose,19101989）也是一位德国人"
+    paraphrase: null
+version: 1
+evidence_status: 二次

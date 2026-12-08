@@ -1,0 +1,14 @@
+unit_id: "per-1461"
+label: "德里昂"
+label_alt:
+  - value: "Drian"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "德里昂（Drian"
+    paraphrase: null
+summary: "插画家（Drian）。 依据：行 227"
+version: 1
+evidence_status: 二次

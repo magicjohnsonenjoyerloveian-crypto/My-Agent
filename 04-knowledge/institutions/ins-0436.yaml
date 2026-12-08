@@ -1,0 +1,15 @@
+unit_id: "ins-0436"
+label: "德贝尔尼和佩尼奥"
+label_alt:
+  - value: "Deberny et Peignot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 281"
+    quote: "两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1923年两家字厂合并而成（Deberny et Peignot），20世纪二三十年代最重要的造字公司。 依据：行 281"
+version: 1
+evidence_status: 二次

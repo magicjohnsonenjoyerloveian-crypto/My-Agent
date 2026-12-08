@@ -1,0 +1,14 @@
+unit_id: "wrk-1493"
+label: "《带来茶和咖啡的船》"
+label_alt:
+  - value: "S lodi jež dováží čaj a kávu"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 181"
+    quote: "在康斯坦丁·比伯1928年出版的两部诗集《带来茶和咖啡的船》(S lodi jež dovázi caj akávu）和《裂缝》（Zlom）中"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

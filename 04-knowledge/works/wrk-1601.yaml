@@ -1,0 +1,14 @@
+unit_id: "wrk-1601"
+label: "《后像》"
+label_alt:
+  - value: "Afterimage"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "可以在杂志《后像》(Afterimage)1984年的特刊看到《捷克前卫和捷克书籍设计"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

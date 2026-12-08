@@ -1,0 +1,15 @@
+unit_id: "plc-0137"
+label: "基辅"
+label_alt:
+  - value: "Kiev"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 295"
+    quote: "曾在基辅短暂地读过艺术学校"
+    paraphrase: null
+place_kind: "城"
+summary: "阿迦曾在此短暂就读艺术学校。 依据：行 295"
+version: 1
+evidence_status: 二次

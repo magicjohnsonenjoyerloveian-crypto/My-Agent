@@ -1,0 +1,14 @@
+unit_id: "per-1282"
+label: "勒·柯布西耶"
+label_alt:
+  - value: "Le Corbusier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 315"
+    quote: "勒·柯布西耶(Le Corbusier)、汉斯·夏隆(Hans Scharoun"
+    paraphrase: null
+summary: "法国建筑师，现代主义代表；参与魏森霍夫国际建筑展住宅设计。 依据：行 315"
+version: 1
+evidence_status: 二次

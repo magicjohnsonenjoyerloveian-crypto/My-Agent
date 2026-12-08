@@ -1,0 +1,15 @@
+unit_id: "ins-0526"
+label: "吉尼斯"
+label_alt:
+  - value: "Guinness"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 340"
+    quote: "1985)为吉尼斯啤酒设计的一系列招贴广告"
+    paraphrase: null
+institution_kind: "其他"
+summary: "爱尔兰黑啤酒品牌；其幽默招贴由罗伊设计，形成「吉尼斯黑啤酒的美好一天」等主题。 依据：行 340"
+version: 1
+evidence_status: 二次

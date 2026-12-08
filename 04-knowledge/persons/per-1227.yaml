@@ -1,0 +1,14 @@
+unit_id: "per-1227"
+label: "贝妮塔·奥特"
+label_alt:
+  - value: "Benita Otte"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 121"
+    quote: "编织工作室中的学生贝妮塔·奥特(Benita Otte"
+    paraphrase: null
+summary: "包豪斯编织工作室学生；作儿童房小地毯。 依据：行 121"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "evt-0065"
+label: "道威斯计划"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "1924年制定的赔款支付计划（道威斯计划）稳定了德国的金融状况"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1924
+  to: null
+summary: "1924 年制定的德国一战赔款支付计划，稳定了魏玛德国金融。 依据：行 13"
+version: 1
+evidence_status: 二次

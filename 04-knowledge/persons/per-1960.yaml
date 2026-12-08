@@ -1,0 +1,13 @@
+unit_id: "per-1960"
+label: "弗瑞德雷克·威尔哈根"
+label_alt:
+  - value: "Fredrik Wildhagen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "安迪·潘塞拉(Anty Pansera)和弗瑞德雷克·威尔哈根（Fredrik Wildhagen）合编的《传统与现代主义"
+    paraphrase: null
+version: 1
+evidence_status: 二次

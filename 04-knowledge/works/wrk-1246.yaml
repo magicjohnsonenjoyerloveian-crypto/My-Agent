@@ -1,0 +1,22 @@
+unit_id: wrk-1246
+label: 《每日前锋报》
+label_alt:
+- value: Daily Herald
+  script: en
+  kind: 外文
+- value: 《每日信使报》
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 261
+  quote: 《每日前锋报》（Daily Herald）中的有棱角的鸟进行了改造
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 319
+  quote: 他在为伦敦的《每日信使报》(Daily Herald)进行的招贴设计中获得过大众的关注
+  paraphrase: null
+work_kind: 其他
+summary: 英国报纸；考福尔曾以其有棱角的鸟形作招贴，后被李-艾略特改造为帝国航空的鸟形标志。 依据：行 261
+version: 2
+evidence_status: 二次

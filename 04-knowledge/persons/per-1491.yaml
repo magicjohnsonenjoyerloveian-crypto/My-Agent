@@ -1,0 +1,14 @@
+unit_id: "per-1491"
+label: "阿列克谢·布罗多维奇"
+label_alt:
+  - value: "Alexey Brodovitch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 295"
+    quote: "还有一名是布尔什维克革命造成的俄国难民阿列克谢·布罗多维奇"
+    paraphrase: null
+summary: "俄国移民设计师；为巴黎春天、乐蓬马歇等作设计与海报，创阿瑟利亚工作室作品。 依据：行 295"
+version: 1
+evidence_status: 二次

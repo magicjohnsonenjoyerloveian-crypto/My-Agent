@@ -1,0 +1,14 @@
+unit_id: "wrk-1484"
+label: "《流行报》"
+label_alt:
+  - value: "Lidové noviny"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 159"
+    quote: "米伦还将大部分时间一投入到文学杂志《流行报》（Lidove noviny）中"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

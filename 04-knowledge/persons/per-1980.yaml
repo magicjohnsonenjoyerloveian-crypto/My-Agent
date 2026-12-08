@@ -1,0 +1,13 @@
+unit_id: "per-1980"
+label: "大卫·斯科特"
+label_alt:
+  - value: "David Scott"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "—1965 in Europe andThe United States of America)以及大卫·斯科特（David Scott）被收录在《装饰与宣传艺术杂志》[The Journal of Decora"
+    paraphrase: null
+version: 1
+evidence_status: 二次

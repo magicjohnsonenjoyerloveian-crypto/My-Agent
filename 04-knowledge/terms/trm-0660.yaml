@@ -1,0 +1,15 @@
+unit_id: "trm-0660"
+label: "联合（Unizm）"
+label_alt:
+  - value: "Unizm"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 299"
+    quote: "一个基于斯塔夫斯基的联合（Unizm）理论"
+    paraphrase: null
+term_kind: "概念"
+definition: "斯塔夫斯基提出的理论，把艺术定义为一个可以影响生活的自主实践活动，与斯杜卡主张艺术由社会需求决定的功利理论相对；《方块》集团因此分裂为两派。 依据：行 299"
+version: 1
+evidence_status: 二次

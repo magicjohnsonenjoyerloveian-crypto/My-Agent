@@ -1,0 +1,17 @@
+unit_id: "per-1509"
+label: "唐纳德·吉尔"
+label_alt:
+  - value: "MacDonald Gill"
+    script: "en"
+    kind: "外文"
+  - value: "MacDonald Gill"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "1970)和唐纳德·吉尔(MacDonaldGill"
+    paraphrase: null
+summary: "英国海报艺术家与字体设计者；早期伦敦地铁地图设计已获声誉。 依据：行 7"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0570"
+label: "荷兰恩斯赫德公司"
+label_alt:
+  - value: "Joh. Enschedé en Zonen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 213"
+    quote: "的一家铸字厂荷兰恩斯赫德公司（Joh. Enschedé en Zonen）开始合作"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

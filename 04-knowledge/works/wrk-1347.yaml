@@ -1,0 +1,14 @@
+unit_id: "wrk-1347"
+label: "“歌唱大师”"
+label_alt:
+  - value: "Master Singer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "公司又生产出了七面型的被称作“歌唱大师”（Master Singer)的收音机"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

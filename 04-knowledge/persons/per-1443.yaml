@@ -1,0 +1,14 @@
+unit_id: "per-1443"
+label: "罗杰-亨利·艾斯珀特"
+label_alt:
+  - value: "Roger-Henri Expert"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 205"
+    quote: "建筑师罗杰-亨利·艾斯珀特(Roger-Henri Expert, 1882—1955)设计了主沙龙"
+    paraphrase: null
+summary: "建筑师；设计「诺曼底」号主沙龙，饰黑金挂毯与镀银玻璃板（图22.14）。 依据：行 205"
+version: 1
+evidence_status: 二次

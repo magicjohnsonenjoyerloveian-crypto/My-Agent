@@ -1,0 +1,14 @@
+unit_id: "ins-0625"
+label: "苏黎世应用艺术学校"
+label_alt:
+  - value: "Zurich School of Applied Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 529"
+    quote: "于1918年开始在苏黎世应用艺术学校执教"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

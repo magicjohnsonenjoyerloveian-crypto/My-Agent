@@ -1,0 +1,15 @@
+unit_id: "ins-0355"
+label: "奥迪"
+label_alt:
+  - value: "Audi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "August Horch)还有另一家自主生产的汽车公司奥迪"
+    paraphrase: null
+institution_kind: "其他"
+summary: "奥古斯特·霍希所创汽车公司；1932年与霍希等合并为新的奥迪公司。 依据：行 202"
+version: 1
+evidence_status: 二次

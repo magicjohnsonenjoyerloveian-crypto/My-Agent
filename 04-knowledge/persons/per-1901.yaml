@@ -1,0 +1,13 @@
+unit_id: "per-1901"
+label: "拉斐尔·佩纳戈斯"
+label_alt:
+  - value: "Rafael de Penagos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 605"
+    quote: "拉斐尔·佩纳戈斯(Rafael de Penagos"
+    paraphrase: null
+version: 1
+evidence_status: 二次

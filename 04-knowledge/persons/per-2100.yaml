@@ -1,0 +1,13 @@
+unit_id: "per-2100"
+label: "阿道夫·瑟斯加夫·沃夫斯"
+label_alt:
+  - value: "Adolf Szyszko-Bohusz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 280"
+    quote: "建筑师阿道夫·瑟斯加夫·沃夫斯（Adolf Szyszko-"
+    paraphrase: null
+version: 1
+evidence_status: 二次

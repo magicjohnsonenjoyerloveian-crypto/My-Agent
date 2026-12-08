@@ -1,0 +1,14 @@
+unit_id: "per-1337"
+label: "萨穆尔·宾"
+label_alt:
+  - value: "Samuel Bing"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "“法国艺术品公司”的成员学习了萨穆尔·宾的新艺术运动工作室和保罗·波切利的马丁工作室"
+    paraphrase: null
+summary: "新艺术运动商人，其工作室为法国艺术品公司成员的学习对象。 依据：行 13"
+version: 1
+evidence_status: 二次

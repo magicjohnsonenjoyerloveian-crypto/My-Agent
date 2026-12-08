@@ -1,0 +1,11 @@
+unit_id: "evt-0106"
+label: "第一届国际现代建筑展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 303"
+    quote: "然而斯杜卡的实际工作之一是作为1926年第一届国际现代建筑展的组织者"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1926"
+version: 1
+evidence_status: 二次

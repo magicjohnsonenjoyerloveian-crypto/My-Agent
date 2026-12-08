@@ -1,0 +1,14 @@
+unit_id: "wrk-1568"
+label: "《应急车辆》"
+label_alt:
+  - value: "Kola za spasavanje"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 634"
+    quote: "包括1922年的《应急车辆》(Kola za spasavanje)和1925年的《没有发动机的飞机》(Aeroplan bez motora)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1700"
+label: "弗朗西斯科·佛朗哥"
+label_alt:
+  - value: "Francisco Franco"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 5"
+    quote: "最后是1939 年西班牙的弗朗西斯科·佛朗哥（Francisco Franco）"
+    paraphrase: null
+summary: "西班牙将军，1939年建立独裁统治；源文称其军队获胜后建立了持久的独裁政权。 依据：行 5"
+version: 1
+evidence_status: 二次

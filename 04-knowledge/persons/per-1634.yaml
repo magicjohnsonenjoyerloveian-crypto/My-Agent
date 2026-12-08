@@ -1,0 +1,14 @@
+unit_id: "per-1634"
+label: "詹姆斯·皮托"
+label_alt:
+  - value: "James Peto"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 353"
+    quote: "詹姆斯·皮托（James Peto)和堂娜·拉芙黛(DonnaLoveday）的《现代英国（1929—1939)》"
+    paraphrase: null
+summary: "英国策展人；与拉芙黛合编《现代英国（1929—1939)》。 依据：行 353"
+version: 1
+evidence_status: 二次

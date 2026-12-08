@@ -1,0 +1,13 @@
+unit_id: "per-2005"
+label: "约瑟夫·德雷霍诺夫斯基"
+label_alt:
+  - value: "Josef Drahoňovský"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 52"
+    quote: "分别由玻璃雕刻专家约瑟夫·德雷霍诺夫斯基（JosefDraho ň ovsky"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: "ins-0486"
+label: "捷豹汽车公司"
+label_alt:
+  - value: "Jaguar"
+    script: "en"
+    kind: "外文"
+  - value: "捷豹"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 170"
+    quote: "就再次改为捷豹汽车公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国汽车企业；源于1922年成立的燕子边车公司，1933年更名SS汽车公司后改称捷豹。 依据：行 170"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1625"
+label: "埃里克·隆贝尔"
+label_alt:
+  - value: "Eric Lombers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 331"
+    quote: "他在英国与埃里克·隆贝尔(EricLombers"
+    paraphrase: null
+summary: "英国设计师，1914—1978；与埃克斯利合作承接壳牌、伦敦交通与邮政总局业务。 依据：行 331"
+version: 1
+evidence_status: 二次

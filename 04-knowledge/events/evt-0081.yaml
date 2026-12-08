@@ -1,0 +1,12 @@
+unit_id: "evt-0081"
+label: "工业中的英国艺术"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 81"
+    quote: "“工业中的英国艺术”展览在伦敦举行"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1935"
+summary: "1935年在伦敦举行的展览，由皇家艺术研究院与英国皇家艺术学会赞助；批评家认为作品独特但部分构思较差。 依据：行 81"
+version: 1
+evidence_status: 二次

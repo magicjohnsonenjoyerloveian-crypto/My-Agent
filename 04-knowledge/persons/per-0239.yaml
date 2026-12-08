@@ -1,10 +1,25 @@
-unit_id: "per-0239"
-label: "鲁道夫·科赫"
+unit_id: per-0239
+label: 鲁道夫·科赫
+label_alt:
+- value: 鲁道夫·柯赫
+  script: zh
+  kind: 异名
+- value: Rudolf Koch
+  script: en
+  kind: 外文
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md"
-  locator: "行 293"
-  quote: "德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计。伴随着新罗马字体的使用，意大利、法国和英国的一些书籍中还使用着哥特体，特别是大学课本和法律方面的书籍。直到19世纪末，在德国境内，新艺术运动的改革为保罗·瑞纳（PaulRenner)、鲁道夫·科赫(Rudolph Koch)和简·塔希萧尔特（Jan Tschichold）等德国排版师的设计与现代罗马字体的工作打下了基础。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md
+  locator: 行 293
+  quote: 德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计。伴随着新罗马字体的使用，意大利、法国和英国的一些书籍中还使用着哥特体，特别是大学课本和法律方面的书籍。直到19世纪末，在德国境内，新艺术运动的改革为保罗·瑞纳（PaulRenner)、鲁道夫·科赫(Rudolph Koch)和简·塔希萧尔特（Jan Tschichold）等德国排版师的设计与现代罗马字体的工作打下了基础。
   paraphrase: null
-summary: "本章记新艺术运动的改革为鲁道夫·科赫(Rudolph Koch)与保罗·瑞纳、简·塔希萧尔特等德国排版师的设计与现代罗马字体工作打下基础。 依据：行 293"
-version: 1
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 390
+  quote: 金世博铸字厂委托厂内造型设计师鲁道夫·柯赫（Rudolf Koch
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 301
+  quote: 为了唤起人们关于鲁道夫·科赫的厚黑体的感觉和记忆
+  paraphrase: null
+summary: 本章记新艺术运动的改革为鲁道夫·科赫(Rudolph Koch)与保罗·瑞纳、简·塔希萧尔特等德国排版师的设计与现代罗马字体工作打下基础。 依据：行 293
+version: 2
 evidence_status: 二次

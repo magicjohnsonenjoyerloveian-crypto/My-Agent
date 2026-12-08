@@ -1,0 +1,13 @@
+unit_id: "per-1961"
+label: "菲利普·加纳"
+label_alt:
+  - value: "Philippe Garner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "有关某一个国家的设计简史的文献包括菲利普·加纳（Philippe Garner）的《装饰艺术百科全书"
+    paraphrase: null
+version: 1
+evidence_status: 二次

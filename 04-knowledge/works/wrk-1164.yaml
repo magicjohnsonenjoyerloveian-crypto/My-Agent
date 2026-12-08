@@ -1,0 +1,19 @@
+unit_id: wrk-1164
+label: 《新精神》
+label_alt:
+- value: L'Esprit Nouveau
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 67
+  quote: 1951)创办了一本《新精神》杂志
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 58
+  quote: 受到勒·柯布西耶(Le Corbusier)和吉那瑞德(Jeanneret) 的杂志《新精神》（L'Esprit Nouveau)启发
+  paraphrase: null
+work_kind: 其他
+summary: 勒·柯布西耶、奥泽方与德尔梅1919年创办的杂志（L'Esprit Nouveau）。 依据：行 67
+version: 2
+evidence_status: 二次

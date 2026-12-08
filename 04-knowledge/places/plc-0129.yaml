@@ -1,0 +1,15 @@
+unit_id: "plc-0129"
+label: "斯特拉斯堡"
+label_alt:
+  - value: "Strasbourg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "斯特拉斯堡的黎明宫咖啡舞蹈厅的室内设计"
+    paraphrase: null
+place_kind: "城"
+summary: "法国城市，黎明宫咖啡舞蹈厅所在。 依据：行 59"
+version: 1
+evidence_status: 二次

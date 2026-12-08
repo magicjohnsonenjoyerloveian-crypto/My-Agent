@@ -1,0 +1,24 @@
+unit_id: "ach-0086"
+label: "朗街公寓"
+label_alt:
+  - value: "Lawn Road Flats"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 91"
+    quote: "这一雄心壮志很快被纳入公司的第一个大项目朗街公寓(Lawn Road Flats)中"
+    paraphrase: null
+function_primary: "居住"
+condition: "存"
+construction_phases:
+  - period:
+      from: null
+      to: 1934
+    change_kind: "新建"
+    sponsor_ref: "ins-0462"
+    evidence_ref: "unresolved: 源文未载"
+site_ref: "unresolved: 源文载伦敦，库内无 plc 卡"
+summary: "1934年完成的伦敦钢筋混凝土四层标准化公寓；科茨设计内嵌式家具与厨卫设备，体现「极少主义」。 依据：行 91"
+version: 1
+evidence_status: 二次

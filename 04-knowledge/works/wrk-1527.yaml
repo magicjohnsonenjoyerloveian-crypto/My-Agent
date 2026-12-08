@@ -1,0 +1,14 @@
+unit_id: "wrk-1527"
+label: "《大赦政治犯》"
+label_alt:
+  - value: "Amnesty for Political Prisoners"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 378"
+    quote: "正如他为1926年的海报《大赦政治犯》（Amnestyfor Political Prisoners）所设计的那样"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

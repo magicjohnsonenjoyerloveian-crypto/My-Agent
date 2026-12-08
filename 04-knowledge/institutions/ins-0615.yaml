@@ -1,0 +1,14 @@
+unit_id: "ins-0615"
+label: "苏尔寿兄弟"
+label_alt:
+  - value: "Sulzer Brothers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 481"
+    quote: "苏尔寿兄弟（Sulzer Brothers）公司的广告活动"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

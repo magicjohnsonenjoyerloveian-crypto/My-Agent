@@ -1,0 +1,14 @@
+unit_id: "wrk-1599"
+label: "《斯洛伐克和捷克前卫艺术 1928—1939》"
+label_alt:
+  - value: "Slowakische und Tschechische Avantgarde, 1928-1939"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "DasBauhaus im Osten)和《斯洛伐克和捷克前卫艺术 1928—1939》(Slowakische und TschechischeAvantgarde, 1928—1939"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

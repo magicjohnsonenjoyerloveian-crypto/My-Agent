@@ -1,0 +1,13 @@
+unit_id: "per-2246"
+label: "马克思·赫曼·马克西"
+label_alt:
+  - value: "Max Herman Maxy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 660"
+    quote: "和画家马克思·赫曼·马克西（MaxHerman Maxy"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2093"
+label: "杨·斯特普克斯基"
+label_alt:
+  - value: "Jan Szczepkowski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 256"
+    quote: "雕塑家杨·斯特普克斯基（JanSzczepkowski,1878—1963）和建筑师约瑟夫·柴可夫斯基(Józef Czajkowski,1872—1947)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,26 @@
+unit_id: "ach-0076"
+label: "托腾住宅"
+label_alt:
+  - value: "Törten housing"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 260"
+    quote: "建筑学院成为格罗皮乌斯在德绍完成托腾住宅(Törten housing)时最为重要的支撑者"
+    paraphrase: null
+site_ref: "plc-0109"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "存"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: "unresolved: 源文未载营建主体"
+    evidence_ref: "unresolved: 源文未载具体年份"
+summary: "格罗皮乌斯在德绍完成的标准化组件住宅项目，倡导廉价高效住宅模式，然存在结构问题。 依据：行 260"
+version: 1
+evidence_status: 二次

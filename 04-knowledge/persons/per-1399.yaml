@@ -1,0 +1,14 @@
+unit_id: "per-1399"
+label: "让·皮福尔卡"
+label_alt:
+  - value: "Jean Puiforcat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 101"
+    quote: "现代主义风格的另一位实践者是银匠让·皮福尔卡(Jean Puiforcat, 1897—1945)"
+    paraphrase: null
+summary: "银匠、雕塑家；将几何形态用于银器，30年代引入黄金分割比例。 依据：行 101"
+version: 1
+evidence_status: 二次

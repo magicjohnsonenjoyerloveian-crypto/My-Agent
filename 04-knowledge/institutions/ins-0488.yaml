@@ -1,0 +1,15 @@
+unit_id: "ins-0488"
+label: "韦恩-德雷瑟"
+label_alt:
+  - value: "Wayne-Dresser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 178"
+    quote: "从中西部和德克萨斯州的韦恩-德雷瑟(Wayne-Dresser)使用了美国最早的加油车"
+    paraphrase: null
+institution_kind: "其他"
+summary: "美国加油设备企业；其加油车为英国1914年引进路边汽油泵的先例。 依据：行 178"
+version: 1
+evidence_status: 二次

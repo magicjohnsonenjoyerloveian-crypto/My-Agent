@@ -1,0 +1,21 @@
+unit_id: per-1235
+label: 约斯特·施密特
+label_alt:
+- value: Joost Schmidt
+  script: en
+  kind: 外文
+- value: 乔斯特·施密特
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 141
+  quote: 约斯特·施密特(JoostSchmidt
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 118
+  quote: 登涅克·罗斯曼从包豪斯带回了乔斯特·施密特(JoostSchmidt）的平面设计方法
+  paraphrase: null
+summary: 包豪斯教员；设计萨默菲尔德别墅的雕花外梁与室内门窗墙。 依据：行 141
+version: 2
+evidence_status: 二次

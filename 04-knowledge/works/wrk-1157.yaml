@@ -1,0 +1,15 @@
+unit_id: "wrk-1157"
+label: "《马利克出版社，1916—1947：柏林、布拉格、纽约》"
+label_alt:
+  - value: "Malik-Verlag, 1916-1947: Berlin, Prague, New York"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "以及一本由詹姆斯(James Fraser)编辑的马利克出版社的展览小册页《马利克出版社，1916—1947：柏林、布拉格、纽约》(Malik-Verlag, 1916—1947:Berlin, Prague,New York)"
+    paraphrase: null
+work_kind: "其他"
+summary: "Fraser 编辑的马利克出版社展览小册页（Malik-Verlag, 1916-1947）。 依据：行 482"
+version: 1
+evidence_status: 二次

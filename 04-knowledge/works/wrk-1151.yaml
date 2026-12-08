@@ -1,0 +1,15 @@
+unit_id: "wrk-1151"
+label: "《20 世纪的代表性设计师》"
+label_alt:
+  - value: "Twentieth Century Type Designers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "Sebastian Carter在《20 世纪的代表性设计师》(Twentieth Century Type Designers)中介绍了版式设计师鲁道夫·柯赫、乔治·特朗普以及扬·奇肖尔德"
+    paraphrase: null
+work_kind: "史书"
+summary: "Carter 所著（Twentieth Century Type Designers），介绍柯赫、特朗普与奇肖尔德。 依据：行 482"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2229"
+label: "胡波米·密西奇"
+label_alt:
+  - value: "Ljubomir Micić"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 628"
+    quote: "尽管诗人胡波米·密西奇（Ljubomir Micić,1895一1971）试图发展前卫运动"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2153"
+label: "奥斯卡·乌拉奇"
+label_alt:
+  - value: "Oskar Wlach"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 451"
+    quote: "1967)和奥斯卡·乌拉奇(Oskar Wlach1881—1963）在1925年和1933年期间创造的"
+    paraphrase: null
+version: 1
+evidence_status: 二次

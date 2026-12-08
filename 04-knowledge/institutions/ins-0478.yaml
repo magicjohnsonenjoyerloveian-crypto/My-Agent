@@ -1,0 +1,15 @@
+unit_id: "ins-0478"
+label: "女性电器协会"
+label_alt:
+  - value: "Women's Electrical Association"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 148"
+    quote: "美国的高效电器使用专家们促使了女性电器协会的成立"
+    paraphrase: null
+institution_kind: "行会"
+summary: "美国高效电器使用专家促成的协会；组织现代厨房模型展览并赞助《家务劳动研究》影片。 依据：行 148"
+version: 1
+evidence_status: 二次

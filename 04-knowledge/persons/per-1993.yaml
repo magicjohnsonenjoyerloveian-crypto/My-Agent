@@ -1,0 +1,13 @@
+unit_id: "per-1993"
+label: "艾尔冯斯·慕恰"
+label_alt:
+  - value: "Alphonse Mucha"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "艾尔冯斯·慕恰（AlfonseMucha）以具有感染力的海报和装饰设计在巴黎赢得了良好的声誉"
+    paraphrase: null
+version: 1
+evidence_status: 二次

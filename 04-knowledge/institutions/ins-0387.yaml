@@ -1,0 +1,15 @@
+unit_id: "ins-0387"
+label: "广告构造"
+label_alt:
+  - value: "WERBEBAU"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 413"
+    quote: "创办了德国第一个现代图像设计工作室“广告构造”（WERBEBAU）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1924年布肖茨与肯尼斯创办的德国第一个现代图像设计工作室（WERBEBAU），位于波鸿。 依据：行 413"
+version: 1
+evidence_status: 二次

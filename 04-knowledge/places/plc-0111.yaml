@@ -1,0 +1,15 @@
+unit_id: "plc-0111"
+label: "柏林"
+label_alt:
+  - value: "Berlin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "尤其是柏林、法兰克福和斯图加特成为崇尚理性设计的新建筑风格的展示窗口"
+    paraphrase: null
+place_kind: "城"
+summary: "德国首都，理性主义新建筑的展示窗口，包豪斯末期迁此。 依据：行 292"
+version: 1
+evidence_status: 二次

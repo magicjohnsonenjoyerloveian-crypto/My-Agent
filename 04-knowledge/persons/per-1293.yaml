@@ -1,0 +1,14 @@
+unit_id: "per-1293"
+label: "沃尔特·施纳肯伯格"
+label_alt:
+  - value: "Walter Schnackenberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 360"
+    quote: "艺术家和插画师沃尔特·施纳肯伯格(WalterSchnackenberg"
+    paraphrase: null
+summary: "艺术家、插画师；参考19世纪90年代法国酒吧海报创造插画风格。 依据：行 360"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1791"
+label: "桑德伯格"
+label_alt:
+  - value: "Willem Sandberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 301"
+    quote: "沃克曼的影响在威廉·桑德伯格（WillemSandberg"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0375"
+label: "德国广告艺术协会"
+label_alt:
+  - value: "Bund der Deutschen Gebrauchsgraphiker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 352"
+    quote: "他们大多是成立于1919年的德国广告艺术协会会员(Bund der DeutschenGebrauchsgraphiker）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1919年成立的商业艺术家组织。 依据：行 352"
+version: 1
+evidence_status: 二次

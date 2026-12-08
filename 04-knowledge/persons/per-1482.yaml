@@ -1,0 +1,14 @@
+unit_id: "per-1482"
+label: "雷蒙德·萨维那"
+label_alt:
+  - value: "Raymond Savignac"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 266"
+    quote: "如雷蒙德·萨维那(Raymond Savignac"
+    paraphrase: null
+summary: "卡桑德拉学校出身的海报设计师。 依据：行 266"
+version: 1
+evidence_status: 二次

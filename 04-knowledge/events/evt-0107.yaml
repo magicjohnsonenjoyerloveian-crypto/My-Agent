@@ -1,0 +1,11 @@
+unit_id: "evt-0107"
+label: "华沙最小单元展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "建筑师关于现代住房的想法在1930年举行的华沙最小单元展中表现得更加明显"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1930"
+version: 1
+evidence_status: 二次

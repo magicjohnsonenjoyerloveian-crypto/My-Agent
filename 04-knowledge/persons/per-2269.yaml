@@ -1,0 +1,13 @@
+unit_id: "per-2269"
+label: "艾瑞克·德拉霍思奇"
+label_alt:
+  - value: "Eric Dluhosch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "JaroslavRössler: Czech Avant-Garde Photographer); 艾瑞克·德拉霍思奇(Eric Dluhosch)和罗斯特拉夫·斯瓦奇（RostislavSvácha)的《卡雷尔·泰格"
+    paraphrase: null
+version: 1
+evidence_status: 二次

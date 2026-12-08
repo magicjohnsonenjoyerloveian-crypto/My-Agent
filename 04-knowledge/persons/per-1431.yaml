@@ -1,0 +1,14 @@
+unit_id: "per-1431"
+label: "亨利·波泰"
+label_alt:
+  - value: "Henri Potez"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 174"
+    quote: "同样有航空工程师背景的亨利·波泰（HenriPotez"
+    paraphrase: null
+summary: "航空工程师；与布洛克合作，1919年自建公司，设计波泰25、36、60、661等机型。 依据：行 174"
+version: 1
+evidence_status: 二次

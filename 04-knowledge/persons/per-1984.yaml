@@ -1,0 +1,13 @@
+unit_id: "per-1984"
+label: "泽格·戈恩斯·德休斯茨"
+label_alt:
+  - value: "Serge Goyens de Heusch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "泽格·戈恩斯·德休斯茨（SergeGoyens de Heusch)的《“7艺术”布鲁塞尔1922—1929"
+    paraphrase: null
+version: 1
+evidence_status: 二次

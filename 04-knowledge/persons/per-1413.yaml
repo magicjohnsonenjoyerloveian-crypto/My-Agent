@@ -1,0 +1,14 @@
+unit_id: "per-1413"
+label: "亨利·帕孔"
+label_alt:
+  - value: "Henri Pacon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 138"
+    quote: "他1926年委托建筑师和设计师亨利·帕孔（HenrPacon"
+    paraphrase: null
+summary: "建筑师、设计师；监督铁路机车、车厢与车站设计，重设计241-101Etat火车。 依据：行 138"
+version: 1
+evidence_status: 二次

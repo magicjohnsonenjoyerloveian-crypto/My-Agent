@@ -1,0 +1,14 @@
+unit_id: "per-1424"
+label: "安德烈·雪铁龙"
+label_alt:
+  - value: "Andrè Citroën"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "机械工程师安德烈·雪铁龙（Andrè Citroēn"
+    paraphrase: null
+summary: "机械工程师，雪铁龙公司创办人；1919年推出模仿福特A型的A型车，欧洲首款流水线汽车。 依据：行 161"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1794"
+label: "卡米勒·胡斯曼"
+label_alt:
+  - value: "Camille Huysmans"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 321"
+    quote: "凡·德·威尔德早期在社会学家圈子结识的卡米勒·胡斯曼（CamilleHuysmans）也给他提供了建立管理新的艺术学校的机会"
+    paraphrase: null
+version: 1
+evidence_status: 二次

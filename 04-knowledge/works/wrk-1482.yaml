@@ -1,0 +1,14 @@
+unit_id: "wrk-1482"
+label: "《六月》"
+label_alt:
+  - value: "Červen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 157"
+    quote: "在于1918年为小型文艺刊物《六月》（Cerven）设计的海报中"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

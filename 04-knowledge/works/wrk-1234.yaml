@@ -1,0 +1,15 @@
+unit_id: "wrk-1234"
+label: "加冕礼"
+label_alt:
+  - value: "Coronation Scot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 210"
+    quote: "设计了当时的加冕礼（CoronationScot）"
+    paraphrase: null
+work_kind: "其他"
+summary: "伦敦、英格兰中部和苏格兰铁路公司1937年发布的流线型机车；由斯坦菲尔德设计。 依据：行 210"
+version: 1
+evidence_status: 二次

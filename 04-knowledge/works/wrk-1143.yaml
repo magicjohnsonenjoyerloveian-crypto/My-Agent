@@ -1,0 +1,15 @@
+unit_id: "wrk-1143"
+label: "《德国现代：从威廉时期到魏玛时期的图像设计》"
+label_alt:
+  - value: "German Modern: Graphic Design from Wilhelm to Weimar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "1937)及 Steven Heller 与 LouiseFili合著的《德国现代：从威廉时期到魏玛时期的图像设计》(German Modern: Graphic Designfrom Wilhelm to Weim"
+    paraphrase: null
+work_kind: "图"
+summary: "Heller 与 Fili 合著（German Modern），德国广告图像视觉汇编。 依据：行 480"
+version: 1
+evidence_status: 二次

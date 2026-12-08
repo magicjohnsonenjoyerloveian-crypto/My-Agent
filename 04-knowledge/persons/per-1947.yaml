@@ -1,0 +1,13 @@
+unit_id: "per-1947"
+label: "艾格拉斯·西奥多洛保罗斯"
+label_alt:
+  - value: "Aggelos Theodoropoulos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 714"
+    quote: "由毕业于美术学院的画家兼雕刻家艾格拉斯·西奥多洛保罗斯(Aggelos Theodoropoulos"
+    paraphrase: null
+version: 1
+evidence_status: 二次

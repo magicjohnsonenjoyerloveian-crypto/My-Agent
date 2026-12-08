@@ -1,0 +1,14 @@
+unit_id: "per-1524"
+label: "查尔斯·霍顿"
+label_alt:
+  - value: "Charles Holden"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 45"
+    quote: "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden,1875—1960）"
+    paraphrase: null
+summary: "英国建筑设计师；受皮克雇用设计二三十年代伦敦地铁新站。 依据：行 45"
+version: 1
+evidence_status: 二次

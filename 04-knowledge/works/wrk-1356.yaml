@@ -1,0 +1,14 @@
+unit_id: "wrk-1356"
+label: "中世纪伊拉斯谟体"
+label_alt:
+  - value: "Erasmus Mediaeval"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "中世纪伊拉斯谟体（Erasmus Mediaeval）也相继出现"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1959"
+label: "乔治斯·古纳罗伯勒斯"
+label_alt:
+  - value: "Georgios Gounaropoulos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 722"
+    quote: "这其中就包括1940年画家乔治斯·古纳罗伯勒斯（GeorgiosGounaropoulos,1889—1977)所设计的著名海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

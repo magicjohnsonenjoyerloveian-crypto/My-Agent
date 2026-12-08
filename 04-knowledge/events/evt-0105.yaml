@@ -1,0 +1,11 @@
+unit_id: "evt-0105"
+label: "新艺术展览"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "在拉脱维亚维尔纽斯举行的新艺术展览上"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1923"
+version: 1
+evidence_status: 二次

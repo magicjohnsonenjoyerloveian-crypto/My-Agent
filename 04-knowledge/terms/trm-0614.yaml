@@ -1,0 +1,15 @@
+unit_id: "trm-0614"
+label: "黑人"
+label_alt:
+  - value: "Negro"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "他们给鲁西安·伯恩哈特设计的字体取名“黑人”（Negro）"
+    paraphrase: null
+term_kind: "器物名"
+definition: "鲍尔铸字厂给伯恩哈特所设计字体所取之名（Negro），源文指为蓄意的种族歧视事件。 依据：行 395"
+version: 1
+evidence_status: 二次

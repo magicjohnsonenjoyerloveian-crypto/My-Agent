@@ -1,0 +1,14 @@
+unit_id: "per-1708"
+label: "查尔斯·沃伊齐"
+label_alt:
+  - value: "Charles Voysey"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "查尔斯·沃伊齐（Charles Voysey）的大的花屋（Perrycroft）以及格拉斯哥城外查尔斯·雷尼·马金"
+    paraphrase: null
+summary: "英国工艺美术运动建筑师，花屋（Perrycroft）的设计者；源文将其与韦伯、马金托什并列为阿姆斯特丹学派住宅的先例。 依据：行 35"
+version: 1
+evidence_status: 二次

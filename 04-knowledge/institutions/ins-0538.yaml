@@ -1,0 +1,15 @@
+unit_id: "ins-0538"
+label: "国际联盟"
+label_alt:
+  - value: "League of Nations"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 5"
+    quote: "成立于日内瓦的国际联盟（TheLeague of Nations）虽然在建立欧洲各国家的外交关系上有一定成就"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1920年成立于日内瓦的国际组织；源文评其在外交关系上有一定成就，但完全不能阻止欧洲各地独裁统治的兴起。 依据：行 5"
+version: 1
+evidence_status: 二次

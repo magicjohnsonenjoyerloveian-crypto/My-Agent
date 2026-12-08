@@ -1,0 +1,13 @@
+unit_id: "per-2099"
+label: "伊格纳齐·莫希奇茨基"
+label_alt:
+  - value: "Ignacy Mościcki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 280"
+    quote: "国家总统伊格纳齐·莫希奇茨基（IgnacyMoscicki）夏季宅邸的设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

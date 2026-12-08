@@ -1,0 +1,13 @@
+unit_id: "per-1762"
+label: "凡·科里本"
+label_alt:
+  - value: "Jan van Krimpen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 151"
+    quote: "扬·凡·科里本（Jan van Krimpen"
+    paraphrase: null
+version: 1
+evidence_status: 二次

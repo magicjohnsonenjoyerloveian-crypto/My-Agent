@@ -1,0 +1,15 @@
+unit_id: "wrk-1060"
+label: "《人人足球》"
+label_alt:
+  - value: "Jedermann sein eigner Fussball"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 49"
+    quote: "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》(Jedermann sein eigner Fussball)上"
+    paraphrase: null
+work_kind: "其他"
+summary: "1919年马利克出版社发行的政治报纸，哈特菲尔德设计封面并试作图像排版。 依据：行 49"
+version: 1
+evidence_status: 二次

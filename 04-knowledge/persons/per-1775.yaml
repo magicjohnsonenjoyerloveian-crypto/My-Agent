@@ -1,0 +1,21 @@
+unit_id: per-1775
+label: 麦克斯·布尔查兹
+label_alt:
+- value: Max Burchartz
+  script: en
+  kind: 外文
+- value: 马克斯·布肖茨
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 401
+  quote: 赫伯特·拜耳和马克斯·布肖茨（MaxBurchartz）在内的先锋派艺术家和设计师为例
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 258
+  quote: 正如麦克斯·布尔查兹(Max Burchartz)和约翰尼斯·卡尼斯（Johannis Canis）为德国波鸿联合公司（Bochumer Verein）所做的工作一样
+  paraphrase: null
+version: 2
+evidence_status: 二次
+summary: 画家、图像设计师；与肯尼斯创办广告构造工作室，后任教福克旺学校。 依据：行 401

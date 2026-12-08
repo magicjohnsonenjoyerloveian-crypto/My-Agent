@@ -1,0 +1,13 @@
+unit_id: "per-1990"
+label: "安瑞科·萨图"
+label_alt:
+  - value: "Enric Satué"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 746"
+    quote: "安瑞科·萨图（EnricSatué）的《西班牙的平面设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

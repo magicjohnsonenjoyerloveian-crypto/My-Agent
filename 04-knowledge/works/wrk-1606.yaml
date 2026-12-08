@@ -1,0 +1,14 @@
+unit_id: "wrk-1606"
+label: "《雅罗斯拉夫·罗斯勒：捷克前卫摄影师》"
+label_alt:
+  - value: "Jaroslav Rössler: Czech Avant-Garde Photographer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "编辑的《雅罗斯拉夫·罗斯勒：捷克前卫摄影师》(JaroslavRössler: Czech Avant-Garde Photographer);"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

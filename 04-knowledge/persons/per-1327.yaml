@@ -1,0 +1,14 @@
+unit_id: "per-1327"
+label: "奥斯卡·巴纳克"
+label_alt:
+  - value: "Oskar Barnack"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 430"
+    quote: "完全得益于1913年奥斯卡·巴纳克（OskarBarmack"
+    paraphrase: null
+summary: "1913年发明轻便型莱卡相机，使摄影记者摆脱笨重平板相机。 依据：行 430"
+version: 1
+evidence_status: 二次

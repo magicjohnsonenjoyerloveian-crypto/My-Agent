@@ -1,0 +1,15 @@
+unit_id: "ins-0374"
+label: "托尼特"
+label_alt:
+  - value: "Tonet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "令奥地利托尼特（Tonet）公司这样的少数家具生产商发现了一个有关于新设计的潜在市场"
+    paraphrase: null
+institution_kind: "其他"
+summary: "奥地利家具公司；首家向大众市场介绍钢管家具，生产布劳耶、米斯等设计。 依据：行 336"
+version: 1
+evidence_status: 二次

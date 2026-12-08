@@ -1,0 +1,13 @@
+unit_id: "per-1756"
+label: "亚历山大·霍洛维茨"
+label_alt:
+  - value: "Alexandre Horowitz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 137"
+    quote: "由工程师亚历山大·霍洛维茨(Alexandre Horowitz,1904—1982)设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

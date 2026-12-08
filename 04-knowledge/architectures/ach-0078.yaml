@@ -1,0 +1,22 @@
+unit_id: "ach-0078"
+label: "收藏家之家"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”"
+    paraphrase: null
+site_ref: "plc-0128"
+footprint_area: null
+storey_count: null
+function_primary: "展示"
+condition: "毁"
+construction_phases:
+  - period:
+      from: 1925
+      to: 1925
+    change_kind: "始建"
+    sponsor_ref: "unresolved: 源文未载营建主体"
+    evidence_ref: "unresolved: 源文未载"
+summary: "1925年博览会最受好评的展区，帕图设计建筑，鲁尔曼设计大沙龙，主题为音乐。 依据：行 37"
+version: 1
+evidence_status: 二次

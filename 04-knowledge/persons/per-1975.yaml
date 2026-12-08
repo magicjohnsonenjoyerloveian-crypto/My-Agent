@@ -1,0 +1,13 @@
+unit_id: "per-1975"
+label: "基斯·布鲁斯"
+label_alt:
+  - value: "Kees Broos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "像是基斯·布鲁斯(Kees Broos）和保罗·荷弗汀（Paul Hefting）的《荷兰平面设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0696"
+label: "劳林与克里门特公司"
+label_alt:
+  - value: "Laurin & Klement"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 122"
+    quote: "制造自行车的劳林与克里门特公司（Laurin&Klement）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

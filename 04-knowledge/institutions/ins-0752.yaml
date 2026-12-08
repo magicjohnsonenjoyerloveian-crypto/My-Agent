@@ -1,0 +1,14 @@
+unit_id: "ins-0752"
+label: "科恩·慕达斯"
+label_alt:
+  - value: "Kohn-Mundus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 457"
+    quote: "索耐特加入了世界最大的家具企业集团科恩·慕达斯(Kohn-Mundus)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1986"
+label: "西马·恩格贝曼"
+label_alt:
+  - value: "Sima Ingberman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "(Hans Coray: Künstler und Entwerfer);西马·恩格贝曼（Sima Ingberman）的《ABC"
+    paraphrase: null
+version: 1
+evidence_status: 二次

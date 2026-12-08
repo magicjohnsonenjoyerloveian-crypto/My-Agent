@@ -1,0 +1,15 @@
+unit_id: "ins-0397"
+label: "新德国出版社"
+label_alt:
+  - value: "Neue Deutsche Verlag"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 456"
+    quote: "明岑贝格的出版冒险发生在新德国出版社(Neue Deutsche Verlag）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "明岑贝格的出版机构（Neue Deutsche Verlag），出版《工人画报》等左翼刊物。 依据：行 456"
+version: 1
+evidence_status: 二次

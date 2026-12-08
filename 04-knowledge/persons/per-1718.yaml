@@ -1,0 +1,14 @@
+unit_id: "per-1718"
+label: "塞米"
+label_alt:
+  - value: "J.F. Semey"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 65"
+    quote: "潘德尔公司聘请了比利时设计师塞米(J. F. Semey, 1891—1973)"
+    paraphrase: null
+summary: "比利时设计师（1891—1973），1933年受聘潘德尔公司，带来法国装饰风格，并从事船舶内饰设计。 依据：行 65"
+version: 1
+evidence_status: 二次

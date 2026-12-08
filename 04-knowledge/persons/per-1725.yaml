@@ -1,0 +1,21 @@
+unit_id: per-1725
+label: J.J.P. 奥德
+label_alt:
+- value: J.J.P. Oud
+  script: en
+  kind: 外文
+- value: J. J.P. 乌德琴
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 315
+  quote: 1986)和 J. J.P. 乌德琴(J.J.P.Oud,1890—1963）为低收入群体设计的联排住宅的存在
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 96
+  quote: 成员包括J.J.P. 奥德（J.J.P.Oud)、L.C. 凡·德·瓦特(L. C. van der Vlugt, 1894—
+  paraphrase: null
+version: 2
+evidence_status: 二次
+summary: 荷兰建筑师；为低收入群体设计魏森霍夫联排住宅。 依据：行 315

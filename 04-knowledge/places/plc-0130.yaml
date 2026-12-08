@@ -1,0 +1,15 @@
+unit_id: "plc-0130"
+label: "波尔多"
+label_alt:
+  - value: "Bordeaux"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 78"
+    quote: "包括波尔多市附近的佩萨克工人住宅、嘉尔西的斯坦别墅和巴黎外的萨伏耶别墅"
+    paraphrase: null
+place_kind: "城"
+summary: "法国城市，其附近有佩萨克工人住宅。 依据：行 78"
+version: 1
+evidence_status: 二次

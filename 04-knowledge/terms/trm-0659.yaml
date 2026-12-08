@@ -1,0 +1,15 @@
+unit_id: "trm-0659"
+label: "情色主义"
+label_alt:
+  - value: "Eroticism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 192"
+    quote: "来展示诗人自身对超现实主义与情色主义（Eroticism）愈加浓厚的迷恋"
+    paraphrase: null
+term_kind: "概念"
+definition: "捷克先锋（尤其泰格与勒斯瓦）1930年代创作中的主题取向，与超现实主义对无意识欲望的关注相合。 依据：行 192"
+version: 1
+evidence_status: 二次

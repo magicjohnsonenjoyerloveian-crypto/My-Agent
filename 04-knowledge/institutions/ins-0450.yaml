@@ -1,0 +1,18 @@
+unit_id: "ins-0450"
+label: "希尔家"
+label_alt:
+  - value: "Heal & Sons"
+    script: "en"
+    kind: "外文"
+  - value: "Heal & Sons"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "安布罗斯·希尔有一个家具工厂名叫“希尔家”（Heal& Sons）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "希尔的家族家具工厂；承工艺美术运动理念，长期专注农村硬木家具。 依据：行 59"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2176"
+label: "桑德·布赫瓦尔德"
+label_alt:
+  - value: "Sándor Buchwald"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 521"
+    quote: "然而拥有一个家具公司的桑德·布赫瓦尔德(Sándor Buchwald"
+    paraphrase: null
+version: 1
+evidence_status: 二次

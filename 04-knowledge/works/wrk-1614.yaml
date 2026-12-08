@@ -1,0 +1,14 @@
+unit_id: "wrk-1614"
+label: "《克拉科夫研讨会，1913—1926》"
+label_alt:
+  - value: "Warsztaty Krakowskie, 1913-1926 / The Krakow Workshops"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "编辑的《克拉科夫研讨会，1913—1926》 (Warsztaty Krakowskie, 1913—1926/TheKrakow Workshops, 1913—1926)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

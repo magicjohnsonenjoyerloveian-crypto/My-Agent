@@ -1,0 +1,14 @@
+unit_id: "ins-0639"
+label: "米高梅"
+label_alt:
+  - value: "Metro-Goldwyn-Mayer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 616"
+    quote: "为米高梅(Metro-Goldwyn-Mayer)以及其他的电影公司设计海报"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

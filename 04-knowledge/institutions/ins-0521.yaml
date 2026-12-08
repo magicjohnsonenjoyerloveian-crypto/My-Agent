@@ -1,0 +1,15 @@
+unit_id: "ins-0521"
+label: "莱维特-黑姆"
+label_alt:
+  - value: "Lewitt-Him"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 331"
+    quote: "莱维特-黑姆（Lewitt-Him）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "乐·维特与黑姆组成的设计伙伴团队；1930年代中期移民英国后广泛使用现代主义手法。 依据：行 331"
+version: 1
+evidence_status: 二次

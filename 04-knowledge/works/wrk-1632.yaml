@@ -1,0 +1,14 @@
+unit_id: "wrk-1632"
+label: "《ICSAC笔记》"
+label_alt:
+  - value: "ICSAC Cahier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "在会议论文《ICSAC笔记》（ICSAC Cahier)(6/71987)中说明了关于“包豪斯的匈牙利人问题"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2053"
+label: "瓦萨夫·斯帕拉"
+label_alt:
+  - value: "Václav Spála"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 157"
+    quote: "和瓦萨夫·斯帕拉（VáclavSpála,1893—1974） 在 1918至 1920年间将立体主义语汇引入海报设计中"
+    paraphrase: null
+version: 1
+evidence_status: 二次

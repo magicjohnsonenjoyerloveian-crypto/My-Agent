@@ -1,0 +1,13 @@
+unit_id: "per-1776"
+label: "约翰尼斯·卡尼斯"
+label_alt:
+  - value: "Johannis Canis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 258"
+    quote: "正如麦克斯·布尔查兹(Max Burchartz)和约翰尼斯·卡尼斯（Johannis Canis）为德国波鸿联合公司（Bochumer Verein）所做的工作一样"
+    paraphrase: null
+version: 1
+evidence_status: 二次

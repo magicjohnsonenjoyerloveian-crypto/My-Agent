@@ -1,0 +1,15 @@
+unit_id: "wrk-1260"
+label: "《水晶高脚杯》"
+label_alt:
+  - value: "The Crystal Goblet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 303"
+    quote: "这篇文章就以其著名的题目《水晶高脚杯》(The Crystal Goblet)而刊发"
+    paraphrase: null
+work_kind: "其他"
+summary: "沃德1932年发表的印刷论文（初题《印刷是无形的》）；以水晶玻璃的透明性比喻好的印刷。 依据：行 303"
+version: 1
+evidence_status: 二次

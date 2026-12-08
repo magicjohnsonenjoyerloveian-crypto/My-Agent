@@ -1,0 +1,15 @@
+unit_id: "ins-0432"
+label: "爱马仕"
+label_alt:
+  - value: "Hermès"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 233"
+    quote: "皮革用品制造商爱马仕以及香水制造商科蒂"
+    paraphrase: null
+institution_kind: "其他"
+summary: "皮革用品制造商，科勒的广告摄影客户。 依据：行 233"
+version: 1
+evidence_status: 二次

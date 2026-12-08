@@ -1,0 +1,13 @@
+unit_id: "per-2088"
+label: "斯坦尼斯拉夫·维特凯维奇"
+label_alt:
+  - value: "Stanisław Witkiewicz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 250"
+    quote: "作家兼艺术家兼艺术评论家斯坦尼斯拉夫·维特凯维奇(Stanisław Witkiewicz"
+    paraphrase: null
+version: 1
+evidence_status: 二次

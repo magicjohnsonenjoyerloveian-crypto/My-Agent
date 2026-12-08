@@ -1,0 +1,15 @@
+unit_id: "wrk-1081"
+label: "康登台灯"
+label_alt:
+  - value: "Kandem"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 242"
+    quote: "康登台灯"
+    paraphrase: null
+work_kind: "其他"
+summary: "布兰德设计的床头灯（Kandem），灯罩与底座间设可旋转支架（图21.18）。 依据：行 242"
+version: 1
+evidence_status: 二次

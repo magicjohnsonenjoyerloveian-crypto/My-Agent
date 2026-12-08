@@ -1,0 +1,14 @@
+unit_id: "evt-0078"
+label: "1937年展览"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 215"
+    quote: "当1929年人们开始计划1937年展览时"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1937
+  to: 1937
+summary: "1937年巴黎国际博览会，法国政府出资，40余国参展，苏德展厅对峙。 依据：行 215"
+version: 1
+evidence_status: 二次

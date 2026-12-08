@@ -1,0 +1,13 @@
+unit_id: "per-2219"
+label: "德雷吉萨·布拉索文"
+label_alt:
+  - value: "Dragiša Brašovan"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 614"
+    quote: "其中一个成员德雷吉萨·布拉索文(Dragiša Brašovan"
+    paraphrase: null
+version: 1
+evidence_status: 二次

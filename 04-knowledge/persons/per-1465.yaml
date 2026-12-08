@@ -1,0 +1,21 @@
+unit_id: per-1465
+label: 阿尔伯特·伦格-帕契
+label_alt:
+- value: Albert Renger-Patzsch
+  script: en
+  kind: 外文
+- value: 艾伯特·伦杰·帕茨西
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 231
+  quote: 最初着迷于德国摄影家阿尔伯特·伦格-帕契拍摄的连续排列、轮廓清晰的照片
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 229
+  quote: 萨德克为美丽的吉兹巴画廊进行的实验性工作是艾伯特·伦杰·帕茨西（AlbertRenger-Patzsch）和沃尔特·比特汉斯（WalterPeterhans）德语广告摄影的先驱
+  paraphrase: null
+summary: 德国摄影家，以连续排列、轮廓清晰的照片著称。 依据：行 231
+version: 2
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1584"
+label: "《德国、奥地利和荷兰》"
+label_alt:
+  - value: "Germany, Austria and the Netherlands"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "在《德国、奥地利和荷兰》(Germany, Austria andthe Netherlands)上发表了一篇文章"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

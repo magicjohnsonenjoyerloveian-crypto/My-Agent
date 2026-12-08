@@ -1,0 +1,14 @@
+unit_id: "evt-0072"
+label: "德意志制造联盟家用标准化家具大赛"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 272"
+    quote: "并在1931年德意志制造联盟家用标准化家具大赛中获得了奖项"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1931
+  to: 1931
+summary: "1931年举办，包豪斯学生以精密结构绘图技巧获奖。 依据：行 272"
+version: 1
+evidence_status: 二次

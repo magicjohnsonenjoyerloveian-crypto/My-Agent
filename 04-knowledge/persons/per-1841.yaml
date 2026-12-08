@@ -1,0 +1,13 @@
+unit_id: "per-1841"
+label: "赫尔曼·布莱瑟尔"
+label_alt:
+  - value: "Hermann Blaser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 441"
+    quote: "？ )和赫尔曼·布莱瑟尔(HermannBlaser"
+    paraphrase: null
+version: 1
+evidence_status: 二次

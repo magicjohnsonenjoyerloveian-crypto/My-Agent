@@ -1,0 +1,14 @@
+unit_id: "wrk-1569"
+label: "《没有发动机的飞机》"
+label_alt:
+  - value: "Aeroplan bez motora"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 634"
+    quote: "(Kola za spasavanje)和1925年的《没有发动机的飞机》(Aeroplan bez motora)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

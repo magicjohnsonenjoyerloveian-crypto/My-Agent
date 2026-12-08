@@ -1,0 +1,15 @@
+unit_id: "wrk-1141"
+label: "《图像设计在德国，18901945》"
+label_alt:
+  - value: "Graphic Design in Germany, 1890-1945"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "ionalGraphic Design in the 20's), Jeremy Aynsley 的《图像设计在德国，18901945》(GraphicDesign in Germany, 1890—1945)则提供了更为广阔的视野"
+    paraphrase: null
+work_kind: "史书"
+summary: "Aynsley 所著（Graphic Design in Germany, 1890-1945），提供广阔视野。 依据：行 480"
+version: 1
+evidence_status: 二次

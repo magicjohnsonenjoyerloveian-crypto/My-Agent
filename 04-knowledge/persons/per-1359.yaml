@@ -1,0 +1,14 @@
+unit_id: "per-1359"
+label: "弗朗西斯·茹尔丹"
+label_alt:
+  - value: "Francis Jourdain"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 32"
+    quote: "而趋向更功能化的设计的是弗朗西斯·茹尔丹设计的吸烟室和其中布置的书柜、壁柜和座椅"
+    paraphrase: null
+summary: "法国设计师，设计博览会吸烟室及其书柜、壁柜与座椅。 依据：行 32"
+version: 1
+evidence_status: 二次

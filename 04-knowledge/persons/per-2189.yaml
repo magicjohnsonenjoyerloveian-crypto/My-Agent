@@ -1,0 +1,13 @@
+unit_id: "per-2189"
+label: "古拉·埃尔尼伊"
+label_alt:
+  - value: "Gyula Ernyey"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 545"
+    quote: "历史学家古拉·埃尔尼伊(GyulaEmyey）认为"
+    paraphrase: null
+version: 1
+evidence_status: 二次

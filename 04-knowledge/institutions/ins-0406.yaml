@@ -1,0 +1,15 @@
+unit_id: "ins-0406"
+label: "拉·迈特瑞斯"
+label_alt:
+  - value: "La Maîtrise"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "1955)领导了拉斐德百货商店的工作室“拉·迈特瑞斯”(LaMäitrise）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "拉斐德百货商店的设计工作室，由杜弗莱纳领导。 依据：行 17"
+version: 1
+evidence_status: 二次

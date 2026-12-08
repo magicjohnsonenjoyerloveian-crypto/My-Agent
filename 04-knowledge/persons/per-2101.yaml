@@ -1,0 +1,13 @@
+unit_id: "per-2101"
+label: "瓦德斯拉夫·斯高切拉斯"
+label_alt:
+  - value: "Władysław Skoczylas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 284"
+    quote: "瓦德斯拉夫·斯高切拉斯(Władysław Skoczylas"
+    paraphrase: null
+version: 1
+evidence_status: 二次

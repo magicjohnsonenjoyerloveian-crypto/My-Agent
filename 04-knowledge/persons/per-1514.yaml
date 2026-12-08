@@ -1,0 +1,14 @@
+unit_id: "per-1514"
+label: "戈登·拉塞尔"
+label_alt:
+  - value: "Gordon Russell"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "最成功的是戈登·拉塞尔（1892—1980）"
+    paraphrase: null
+summary: "英国家具设计师；1929年成立戈登拉塞尔有限责任公司，由乡村工艺美术形式渐趋简化。 依据：行 19"
+version: 1
+evidence_status: 二次

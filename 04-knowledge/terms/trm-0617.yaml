@@ -1,0 +1,15 @@
+unit_id: "trm-0617"
+label: "符号"
+label_alt:
+  - value: "Signum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 397"
+    quote: "以及1955年创造的一款有着超高X坐标的紧缩衬线型字体“符号”（Signum）"
+    paraphrase: null
+term_kind: "器物名"
+definition: "特朗普1955年所作紧缩衬线字体（Signum），具超高X坐标。 依据：行 397"
+version: 1
+evidence_status: 二次

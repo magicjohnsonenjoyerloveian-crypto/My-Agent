@@ -1,0 +1,14 @@
+unit_id: "per-1350"
+label: "毛里斯·杜弗莱纳"
+label_alt:
+  - value: "Maurice Dufrène"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "毛里斯·杜弗莱纳(Maurice Dufrène"
+    paraphrase: null
+summary: "设计师，领导拉斐德百货的拉·迈特瑞斯工作室。 依据：行 17"
+version: 1
+evidence_status: 二次

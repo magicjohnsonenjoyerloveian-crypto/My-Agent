@@ -1,0 +1,15 @@
+unit_id: "wrk-1323"
+label: "《汤姆·珀维斯的商业艺术》"
+label_alt:
+  - value: "The Commercial Art of Tom Purvis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "其中著作是《汤姆·珀维斯的商业艺术》"
+    paraphrase: null
+work_kind: "其他"
+summary: "休伊特所著珀维斯研究，1996年出版。 依据：行 369"
+version: 1
+evidence_status: 二次

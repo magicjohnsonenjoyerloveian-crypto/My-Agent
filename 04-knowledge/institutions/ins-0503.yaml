@@ -1,0 +1,18 @@
+unit_id: "ins-0503"
+label: "装饰协会"
+label_alt:
+  - value: "Fleuron Society"
+    script: "en"
+    kind: "外文"
+  - value: "Fleuron Society"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "莫里森成为装饰协会(Fleuron Society）的创立者成员之一"
+    paraphrase: null
+institution_kind: "行会"
+summary: "1922年莫里森等创立的印本协会；旨在发行具手印本品质的印本。 依据：行 271"
+version: 1
+evidence_status: 二次

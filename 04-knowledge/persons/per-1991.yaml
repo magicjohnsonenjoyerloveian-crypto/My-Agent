@@ -1,0 +1,13 @@
+unit_id: "per-1991"
+label: "约翰·提撒"
+label_alt:
+  - value: "John Tisa"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 746"
+    quote: "paña:Historia de una Forma Comunicativa Nueva), 以及约翰·提撒(JohnTisa)的著作《调色板和火焰:西班牙内战时期的海报》(The Palette and t"
+    paraphrase: null
+version: 1
+evidence_status: 二次

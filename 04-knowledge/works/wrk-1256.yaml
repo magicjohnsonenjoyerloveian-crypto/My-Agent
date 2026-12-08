@@ -1,0 +1,15 @@
+unit_id: "wrk-1256"
+label: "艾希莉·克劳福德"
+label_alt:
+  - value: "Ashley Crawford"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 301"
+    quote: "其中就有艾希莉·克劳福德（AshleyCrawford)（1930)"
+    paraphrase: null
+work_kind: "其他"
+summary: "哈文登1930年为W.S.克洛福德公司设计的大写字母字体，用于克莱斯勒汽车广告。 依据：行 301"
+version: 1
+evidence_status: 二次

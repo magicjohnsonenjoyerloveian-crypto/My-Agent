@@ -1,0 +1,15 @@
+unit_id: "wrk-1193"
+label: "《二十世纪家具设计》"
+label_alt:
+  - value: "Twentieth-Century Furniture Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "《二十世纪家具设计》"
+    paraphrase: null
+work_kind: "史书"
+summary: "申巴赫、劳斯奥瑟与戈塞尔合著（Twentieth-Century Furniture Design）。 依据：行 305"
+version: 1
+evidence_status: 二次

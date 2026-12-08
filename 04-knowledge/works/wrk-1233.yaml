@@ -1,0 +1,15 @@
+unit_id: "wrk-1233"
+label: "A4"
+label_alt:
+  - value: "LNER Class A4"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 201"
+    quote: "雷斯利在A4设计中使用流线型设计"
+    paraphrase: null
+work_kind: "其他"
+summary: "雷斯利采用流线型设计的机车；1935年作为完整流线型火车「银禧」发布，为庆祝乔治五世登基。 依据：行 201"
+version: 1
+evidence_status: 二次

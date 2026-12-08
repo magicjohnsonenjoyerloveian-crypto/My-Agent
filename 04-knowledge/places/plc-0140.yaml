@@ -1,0 +1,15 @@
+unit_id: "plc-0140"
+label: "拉文纳姆"
+label_alt:
+  - value: "Lavenham"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 195"
+    quote: "沧海桑田和拉文纳姆的城市广场之类的旅游地标"
+    paraphrase: null
+place_kind: "镇"
+summary: "英格兰城镇；其城市广场被壳牌招贴列为汽车旅游地标。 依据：行 195"
+version: 1
+evidence_status: 二次

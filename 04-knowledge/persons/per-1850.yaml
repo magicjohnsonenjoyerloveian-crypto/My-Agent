@@ -1,0 +1,13 @@
+unit_id: "per-1850"
+label: "格奥尔·施密特"
+label_alt:
+  - value: "Georg Schmidt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 449"
+    quote: "巴塞尔应用艺术博物馆馆长格奥尔·施密特(GeorgSchmidt,1896—1965)一起热情支持构成主义艺术"
+    paraphrase: null
+version: 1
+evidence_status: 二次

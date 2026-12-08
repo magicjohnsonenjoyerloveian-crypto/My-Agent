@@ -1,0 +1,13 @@
+unit_id: "per-1940"
+label: "阿塔图尔克"
+label_alt:
+  - value: "Ataturk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 669"
+    quote: "希腊与土耳其的阿塔图尔克（Ataturk）政府签署了友好条约"
+    paraphrase: null
+version: 1
+evidence_status: 二次

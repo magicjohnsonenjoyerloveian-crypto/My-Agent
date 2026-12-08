@@ -1,0 +1,13 @@
+unit_id: "per-1879"
+label: "海琳·哈斯鲍尔-瓦拉斯"
+label_alt:
+  - value: "Helene Haasbauer-Wallrath"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 552"
+    quote: "海琳·哈斯鲍尔-瓦拉斯(Helene Haasbauer-Wallrath, 1885—1968) 是—位海报艺术家"
+    paraphrase: null
+version: 1
+evidence_status: 二次

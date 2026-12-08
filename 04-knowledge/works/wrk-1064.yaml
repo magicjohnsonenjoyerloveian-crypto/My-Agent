@@ -1,0 +1,15 @@
+unit_id: "wrk-1064"
+label: "《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》"
+label_alt:
+  - value: "Schnitt mit dem Kuchenmesser Dada durch die letzte Weimarer Bierbauchkulturepoche Deutschlands"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 61"
+    quote: "在她的那件恢宏的蒙太奇作品《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》（Schnitt mitdem Küchenmesser Dada durch die Letzte"
+    paraphrase: null
+work_kind: "图"
+summary: "汉娜·霍克的大型蒙太奇作品，拼合威廉二世政权、军队与魏玛共和国各色人物图像。 依据：行 61"
+version: 1
+evidence_status: 二次

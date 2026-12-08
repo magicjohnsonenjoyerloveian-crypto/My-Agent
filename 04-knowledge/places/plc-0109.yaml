@@ -1,0 +1,15 @@
+unit_id: "plc-0109"
+label: "德绍"
+label_alt:
+  - value: "Dessau"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 136"
+    quote: "但直到1927年学校搬至德绍之前"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，1927年包豪斯迁此。 依据：行 136"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1047"
+label: "《红色的楔子打击白色》"
+label_alt:
+  - value: "Beat the Whites with the Red Wedge"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 76"
+    quote: "利西茨基在1920 年的海报《红色的楔子打击白色》(Beat the Whites with the RedWedge)（图 20.06)中采用了一种更具体的至上主义语言变体。"
+    paraphrase: null
+work_kind: 其他
+summary: "1920年利西茨基海报；用红色楔子与白色圆形表达内战双方。 依据：行 76"
+version: 1
+evidence_status: 二次

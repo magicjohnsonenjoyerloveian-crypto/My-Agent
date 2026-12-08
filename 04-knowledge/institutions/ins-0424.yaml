@@ -1,0 +1,11 @@
+unit_id: "ins-0424"
+label: "法国航空"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "五家法国航空公司联合起来组成法国航空"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1933年五家法国航空公司合并组成，后成为法国国家乘用飞机公司。 依据：行 172"
+version: 1
+evidence_status: 二次

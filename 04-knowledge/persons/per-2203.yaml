@@ -1,0 +1,13 @@
+unit_id: "per-2203"
+label: "吉乔治·柯内斯尼"
+label_alt:
+  - value: "György Konecsni"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 579"
+    quote: "由包括吉乔治·柯内斯尼(GyörgyKonecsni1908一1970）的匈牙利艺术家们为匈牙利旅游局设计的官方海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

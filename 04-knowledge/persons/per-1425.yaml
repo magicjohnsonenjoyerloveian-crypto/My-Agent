@@ -1,0 +1,14 @@
+unit_id: "per-1425"
+label: "爱德蒙·莫雅哥"
+label_alt:
+  - value: "Edmond Moyet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "由爱德蒙·莫雅哥（Edmond Moyet,1884—1961)设计"
+    paraphrase: null
+summary: "雪铁龙驻厂设计中心设计师；设计C型小型两座车。 依据：行 161"
+version: 1
+evidence_status: 二次

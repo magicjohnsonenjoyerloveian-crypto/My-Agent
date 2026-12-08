@@ -1,0 +1,14 @@
+unit_id: "per-1573"
+label: "查尔斯·特雷克"
+label_alt:
+  - value: "Charles Eastlake"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 152"
+    quote: "并将19世纪查尔斯·特雷克（CharlesEastlake）和其他设计改革者所建立的原则联系起来"
+    paraphrase: null
+summary: "英国19世纪设计改革者；其朴素美学、适用性设计与材料原则为后世评论家援引。 依据：行 152"
+version: 1
+evidence_status: 二次

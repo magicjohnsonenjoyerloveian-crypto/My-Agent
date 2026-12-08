@@ -1,0 +1,15 @@
+unit_id: "plc-0123"
+label: "杜塞多夫"
+label_alt:
+  - value: "Dusseldorf"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 397"
+    quote: "施耐德勒曾在杜塞多夫跟随彼得·贝伦斯和F.H.艾姆克学习"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，施耐德勒曾在此随贝伦斯与艾姆克学习。 依据：行 397"
+version: 1
+evidence_status: 二次

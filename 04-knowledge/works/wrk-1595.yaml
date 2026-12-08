@@ -1,0 +1,14 @@
+unit_id: "wrk-1595"
+label: "《德夫采勒：捷克前卫艺术》"
+label_alt:
+  - value: "Devētsil: Ceska Vytvarna Avantgarda"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "布拉格展览目录《德夫采勒：捷克前卫艺术》（Devētsil: Ceska VytvarnaAvantgarda)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

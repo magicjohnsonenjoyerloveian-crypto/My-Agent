@@ -1,0 +1,14 @@
+unit_id: "wrk-1501"
+label: "《符号、迷、字母》"
+label_alt:
+  - value: "Symbol, Rébus, Písmeno"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 204"
+    quote: "名为《符号、迷、字母》(Symbol, Rébus, Pismeno)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

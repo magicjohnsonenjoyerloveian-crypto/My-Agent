@@ -1,0 +1,13 @@
+unit_id: "per-2110"
+label: "斯德凡·西尼基"
+label_alt:
+  - value: "Stefan Sienicki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 313"
+    quote: "室内设计和器具的工作室由建筑师斯德凡·西尼基（Stefan Sienicki,1897—1970）在华沙理工学院的建筑学院成立"
+    paraphrase: null
+version: 1
+evidence_status: 二次

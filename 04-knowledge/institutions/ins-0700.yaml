@@ -1,0 +1,14 @@
+unit_id: "ins-0700"
+label: "蒙马特美国酒吧"
+label_alt:
+  - value: "Montmartre American Bar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 145"
+    quote: "在于1914年为布拉格前卫艺术的聚集地蒙马特美国酒吧（MontmartreAmerican Bar）设计的海报中"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

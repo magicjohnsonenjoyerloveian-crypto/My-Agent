@@ -1,0 +1,15 @@
+unit_id: "wrk-1067"
+label: "《机械》"
+label_alt:
+  - value: "Mecano"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "他同时还在《机械》(Mécano)杂志中表明了自己达达主义者的身份"
+    paraphrase: null
+work_kind: "其他"
+summary: "凡·杜斯伯格1922至1923年出版四期的杂志（Mecano）。 依据：行 82"
+version: 1
+evidence_status: 二次

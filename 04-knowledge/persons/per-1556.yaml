@@ -1,0 +1,14 @@
+unit_id: "per-1556"
+label: "A.J. 威尔金森"
+label_alt:
+  - value: "A. J. Wilkinson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 123"
+    quote: "这是她老板 A.J. 威尔金森（A.JWilkinson）的一个子公司"
+    paraphrase: null
+summary: "英国陶瓷企业家；纽波特陶器厂所属公司老板，1930年代初任克利夫为艺术总监。 依据：行 123"
+version: 1
+evidence_status: 二次

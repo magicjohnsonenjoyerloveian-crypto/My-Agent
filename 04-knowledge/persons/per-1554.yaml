@@ -1,0 +1,14 @@
+unit_id: "per-1554"
+label: "苏西·库珀"
+label_alt:
+  - value: "Susie Cooper"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 123"
+    quote: "很多彩色瓷器是由苏西·库珀（SusieCooper, 1902—1995)和克拉里斯·克利夫(ClariceCliff"
+    paraphrase: null
+summary: "英国陶瓷设计师，1902—1995；1929年自建陶瓷厂，以平版印刷过度纹饰作彩色表面。 依据：行 123"
+version: 1
+evidence_status: 二次

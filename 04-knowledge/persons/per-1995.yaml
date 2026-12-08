@@ -1,0 +1,13 @@
+unit_id: "per-1995"
+label: "弗兰迪谢克·格塞拉"
+label_alt:
+  - value: "František Kysela"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "该团体成员包括平面设计艺术家弗兰迪谢克·格塞拉(FrantišekKysela"
+    paraphrase: null
+version: 1
+evidence_status: 二次

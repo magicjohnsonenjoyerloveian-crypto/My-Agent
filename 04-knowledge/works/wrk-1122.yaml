@@ -1,0 +1,15 @@
+unit_id: "wrk-1122"
+label: "《棍棒》"
+label_alt:
+  - value: "Der Knüppel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 458"
+    quote: "他成为KPD政党旗下嘲讽类杂志《棍棒》（Der Knüppel）和党报《红旗》(Die Rote Fahne)的编辑及设计师"
+    paraphrase: null
+work_kind: "其他"
+summary: "德国共产党旗下嘲讽类杂志（Der Knüppel），哈特菲尔德任编辑及设计师。 依据：行 458"
+version: 1
+evidence_status: 二次

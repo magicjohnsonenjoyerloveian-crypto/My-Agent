@@ -1,0 +1,14 @@
+unit_id: "wrk-1623"
+label: "《红色维也纳：19191934年的工作阶层文化实验》"
+label_alt:
+  - value: "Red Vienna: Experiment in Working-Class Culture, 1919-1934"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "赫尔穆特·格鲁伯(Helmut Gruber)的《红色维也纳：19191934年的工作阶层文化实验》(Red Vienna: Experiment in Working-ClassCulture,19"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

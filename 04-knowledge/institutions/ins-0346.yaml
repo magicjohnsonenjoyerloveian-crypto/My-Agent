@@ -1,0 +1,11 @@
+unit_id: "ins-0346"
+label: "德国标准委员会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 168"
+    quote: "这项合理化运动由德国标准委员会所倡导"
+    paraphrase: null
+institution_kind: "官署"
+summary: "1916年成立，推行效率方案与标准化生产，出版德国工业标准（DIN）。 依据：行 168"
+version: 1
+evidence_status: 二次

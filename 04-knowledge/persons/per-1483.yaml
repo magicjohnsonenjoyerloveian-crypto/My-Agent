@@ -1,0 +1,14 @@
+unit_id: "per-1483"
+label: "本杰明·拉比耶"
+label_alt:
+  - value: "Benjamin Rabier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 272"
+    quote: "这个商标的设计者是本杰明·拉比耶(Benjamin Rabier, 18641939)"
+    paraphrase: null
+summary: "多产插图画家；设计「微笑奶牛」与「鲸鱼盐」商标（图22.19）。 依据：行 272"
+version: 1
+evidence_status: 二次

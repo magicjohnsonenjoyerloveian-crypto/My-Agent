@@ -1,0 +1,14 @@
+unit_id: "per-1641"
+label: "斯蒂芬·康斯坦丁"
+label_alt:
+  - value: "Stephen Constantine"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 357"
+    quote: "斯蒂芬·康斯坦丁(Stephen Constantine)在其文章中讨论了帝国营销管理局"
+    paraphrase: null
+summary: "英国历史学者；撰文讨论帝国营销管理局的广告招贴。 依据：行 357"
+version: 1
+evidence_status: 二次

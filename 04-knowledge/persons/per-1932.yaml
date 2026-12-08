@@ -1,0 +1,13 @@
+unit_id: "per-1932"
+label: "德米特里·摩尔"
+label_alt:
+  - value: "Dmitri Moor"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 644"
+    quote: "借鉴自詹姆斯·蒙哥马利·弗莱格(James Montgomery Flagg)的美国一战征兵海报以及其后俄罗斯海报艺术家德米特里·摩尔（Dmitri Moor)的俄国十月革命"
+    paraphrase: null
+version: 1
+evidence_status: 二次

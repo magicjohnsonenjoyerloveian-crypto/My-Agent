@@ -1,0 +1,14 @@
+unit_id: "per-1354"
+label: "毛里斯·玛泰特"
+label_alt:
+  - value: "Maurice Matet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "1988)和毛里斯·玛泰特（Maurice Matet,1903—1989)"
+    paraphrase: null
+summary: "斯塔迪工作室领导者之一。 依据：行 17"
+version: 1
+evidence_status: 二次

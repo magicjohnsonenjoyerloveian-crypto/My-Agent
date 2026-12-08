@@ -1,0 +1,14 @@
+unit_id: "wrk-1612"
+label: "《共同财富，波兰产品，1899—1999》"
+label_alt:
+  - value: "Rzecy Pospolite, Polskie Wyroby, 1899-1999 / Common Wealth, Polish Products"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "关于波兰设计的更多材料可以在《共同财富，波兰产品，1899—1999》(Rzecy Pospolite, Polskie Wyroby,1899—1999/Common"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

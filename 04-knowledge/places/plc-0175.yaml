@@ -1,0 +1,14 @@
+unit_id: "plc-0175"
+label: "波兹南"
+label_alt:
+  - value: "Poznań"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 286"
+    quote: "“和谐”被邀请在波兰主要工业中心之一的波兹南举行的国际博览会设计十个房间"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

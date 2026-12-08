@@ -1,0 +1,14 @@
+unit_id: "per-1651"
+label: "苏特·沃登"
+label_alt:
+  - value: "Suzette Worden"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "苏特·沃登(Suzette Worden）的《女性力量"
+    paraphrase: null
+summary: "英国设计史学者；撰《女性力量：家庭电学》与英国女性设计师研究。 依据：行 359"
+version: 1
+evidence_status: 二次

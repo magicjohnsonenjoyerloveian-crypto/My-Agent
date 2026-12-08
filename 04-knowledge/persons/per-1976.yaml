@@ -1,0 +1,13 @@
+unit_id: "per-1976"
+label: "保罗·荷弗汀"
+label_alt:
+  - value: "Paul Hefting"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "和保罗·荷弗汀（Paul Hefting）的《荷兰平面设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

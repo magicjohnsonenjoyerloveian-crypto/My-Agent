@@ -1,0 +1,18 @@
+unit_id: "evt-0069"
+label: "第一届俄罗斯博览会"
+label_alt:
+  - value: "First Russian Exhibition"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 80"
+    quote: "他在图像构成中所使用的建筑学手法也充分地展现在了1922年为柏林范迪门画廊“第一届俄罗斯博览会”（the FirstRussianExhibition）所做的封面设计中"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1922
+  to: 1922
+summary: "1922年于柏林范迪门画廊举办，李西茨基为其设计封面。 依据：行 80"
+version: 1
+evidence_status: 二次

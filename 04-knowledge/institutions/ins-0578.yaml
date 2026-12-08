@@ -1,0 +1,14 @@
+unit_id: "ins-0578"
+label: "新艺术学院"
+label_alt:
+  - value: "Nieuwe Kunst school"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "包豪斯对荷兰的影响在新艺术学院（NieuweKunst school）的课程设置中十分明显"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

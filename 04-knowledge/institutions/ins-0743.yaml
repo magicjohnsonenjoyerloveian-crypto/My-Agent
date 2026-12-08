@@ -1,0 +1,14 @@
+unit_id: "ins-0743"
+label: "克拉科夫工作室"
+label_alt:
+  - value: "SPAF"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 387"
+    quote: "一起创立了克拉科夫工作室（SPAF)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

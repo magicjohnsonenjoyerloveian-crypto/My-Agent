@@ -1,0 +1,13 @@
+unit_id: "per-1812"
+label: "拉波拉特尼"
+label_alt:
+  - value: "Charles L’Eplattenier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 387"
+    quote: "艺术家兼工匠查尔斯·拉波拉特尼（Charles L'Eplattinier,1874—1946)成为拉绍德封（La Chaux-de-Fonds）应用艺术学校的校长"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1469"
+label: "《房屋文化》"
+label_alt:
+  - value: "Bytová kultura"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 75"
+    quote: "瓦涅克在1923年和1924年出版了杂志《房屋文化》（Bytovā kultura）来补充其制造活动"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

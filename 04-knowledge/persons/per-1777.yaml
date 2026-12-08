@@ -1,0 +1,13 @@
+unit_id: "per-1777"
+label: "维姆·布鲁斯"
+label_alt:
+  - value: "Wim Brusse"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 265"
+    quote: "比如维姆·布鲁斯（Wim Brusse,1910—1978)和亨尼·卡恩(Henny Cahn, 1908—"
+    paraphrase: null
+version: 1
+evidence_status: 二次

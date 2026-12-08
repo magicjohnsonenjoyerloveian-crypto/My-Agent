@@ -1,0 +1,15 @@
+unit_id: "ins-0480"
+label: "劳斯莱斯"
+label_alt:
+  - value: "Rolls-Royce"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 166"
+    quote: "劳斯莱斯发布了其有名的“银魅”(SilverGhost）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国豪华汽车制造企业；1907年发布「银魅」，1931年购入宾利等公司全部产权。 依据：行 166"
+version: 1
+evidence_status: 二次

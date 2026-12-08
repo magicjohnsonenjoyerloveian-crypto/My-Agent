@@ -1,0 +1,13 @@
+unit_id: "per-1745"
+label: "艾尔玛·别尔科维奇"
+label_alt:
+  - value: "Elmar Berkovich"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 118"
+    quote: "家具生产由艾尔玛·别尔科维奇（Elmar Berkovich"
+    paraphrase: null
+version: 1
+evidence_status: 二次

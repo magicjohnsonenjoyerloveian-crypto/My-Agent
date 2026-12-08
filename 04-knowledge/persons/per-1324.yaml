@@ -1,0 +1,14 @@
+unit_id: "per-1324"
+label: "乔格·锡达尔"
+label_alt:
+  - value: "George Gidal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 430"
+    quote: "乔格·锡达尔（GeorgeGidal"
+    paraphrase: null
+summary: "摄影记者。 依据：行 430"
+version: 1
+evidence_status: 二次

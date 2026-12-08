@@ -1,0 +1,14 @@
+unit_id: "ins-0780"
+label: "盆卡拉-莫斯特公司"
+label_alt:
+  - value: "Penkala-Moster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 595"
+    quote: "他和一名助手迅速组建了盆卡拉-莫斯特公司(Penkala-Moster)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

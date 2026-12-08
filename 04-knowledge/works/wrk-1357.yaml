@@ -1,0 +1,14 @@
+unit_id: "wrk-1357"
+label: "格劳秀斯体"
+label_alt:
+  - value: "Grotius"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "它的特粗体版本格劳秀斯体（Grotius）也问世了"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

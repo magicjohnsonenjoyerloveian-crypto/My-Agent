@@ -1,0 +1,15 @@
+unit_id: "ins-0330"
+label: "莫斯科高等艺术暨技术学院"
+label_alt:
+  - value: "Vkhutemas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 124"
+    quote: "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院(Vkhutemas)，这是一所为工业行业培养艺术和设计大师的新式学校。"
+    paraphrase: null
+institution_kind: 其他
+summary: "1920年成立、1930年关闭的苏联艺术与设计学校。 依据：行 124"
+version: 1
+evidence_status: 二次

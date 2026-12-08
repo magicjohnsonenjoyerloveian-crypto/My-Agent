@@ -1,0 +1,15 @@
+unit_id: "ins-0326"
+label: "艺术世界"
+label_alt:
+  - value: "World of Art"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "一些漫画家像谢罗夫一样，成为“艺术世界”（World of Art）的成员。"
+    paraphrase: null
+institution_kind: 其他
+summary: "俄国艺术团体；部分讽刺期刊漫画家为其成员。 依据：行 9"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2250"
+label: "H.约翰逊"
+label_alt:
+  - value: "H.Johanson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 673"
+    quote: "H.约翰逊(H.Johanson)为议会大会堂设计了几种不同的椅子"
+    paraphrase: null
+version: 1
+evidence_status: 二次

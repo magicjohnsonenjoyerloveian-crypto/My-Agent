@@ -1,0 +1,14 @@
+unit_id: "wrk-1540"
+label: "《大杜鹃》"
+label_alt:
+  - value: "Der Kuckuck"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 423"
+    quote: "《大杜鹃》（Der Kuckuck）是画报杂志之一"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

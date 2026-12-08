@@ -1,0 +1,14 @@
+unit_id: "per-1594"
+label: "弗兰克·勃朗琼"
+label_alt:
+  - value: "Frank Brangwyn"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 214"
+    quote: "和弗兰克·勃朗琼（FrankBrangwyn"
+    paraphrase: null
+summary: "英国艺术家，1867—1956；以浪漫方式描绘自然美景作铁路招贴。 依据：行 214"
+version: 1
+evidence_status: 二次

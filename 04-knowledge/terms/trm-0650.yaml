@@ -1,0 +1,15 @@
+unit_id: "trm-0650"
+label: "回旋立体主义"
+label_alt:
+  - value: "Rondo-Cubism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 44"
+    quote: "当这种被称为回旋立体主义（Rondo-Cubism）的新方法与民族颜色红、白、蓝相混融且结合多种民俗元素时"
+    paraphrase: null
+term_kind: "概念"
+definition: "战后捷克以曲线与圆取代战前棱角设计的新取向，与民族色红、白、蓝及民俗元素混合后被认作潜在民族风格，1925年巴黎国际装饰艺术博览会的捷克展馆为其顶峰。 依据：行 44"
+version: 1
+evidence_status: 二次

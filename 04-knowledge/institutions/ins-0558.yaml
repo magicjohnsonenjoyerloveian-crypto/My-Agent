@@ -1,0 +1,14 @@
+unit_id: "ins-0558"
+label: "Bruynzeel 公司"
+label_alt:
+  - value: "Bruynzeel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 124"
+    quote: "1997)为Bruynzeel 公司设计了一个厨房"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

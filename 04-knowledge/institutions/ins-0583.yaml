@@ -1,0 +1,14 @@
+unit_id: "ins-0583"
+label: "鹿特丹学院协会"
+label_alt:
+  - value: "Rotterdam School Association"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "德·古的客户还包括鹿特丹学院协会(Rotterdam SchoolAssociation）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

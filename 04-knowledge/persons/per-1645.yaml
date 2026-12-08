@@ -1,0 +1,14 @@
+unit_id: "per-1645"
+label: "艾薇尔·布莱克"
+label_alt:
+  - value: "Avril Blake"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "艾薇尔·布莱克(Avril Blake)的《米尔纳·格雷与米沙·布莱克（Misha Black）》"
+    paraphrase: null
+summary: "设计委员会出版的设计师小传作者之一；著《米尔纳·格雷》。 依据：行 359"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0585"
+label: "布鲁塞尔皇家美术学院"
+label_alt:
+  - value: "Académie Royale des Beaux-Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 317"
+    quote: "已经成为布鲁塞尔皇家美术学院(Academie Royale des BeauxArts in Brussels)的院长"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

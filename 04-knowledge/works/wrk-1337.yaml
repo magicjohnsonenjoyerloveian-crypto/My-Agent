@@ -1,0 +1,14 @@
+unit_id: "wrk-1337"
+label: "榉木餐具柜"
+label_alt:
+  - value: "Beechwood sideboard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 86"
+    quote: "以里特维德1919年设计的榉木餐具柜为例"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1384"
+label: "ABC"
+label_alt:
+  - value: "ABC: Beiträge zum Bauen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 451"
+    quote: "他们将“ABC”作为其小组的名称以及该杂志的名称"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

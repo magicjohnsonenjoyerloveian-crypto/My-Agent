@@ -1,0 +1,15 @@
+unit_id: "wrk-1159"
+label: "《现代摄影报道：起源与演化，1910—1933》"
+label_alt:
+  - value: "Modern Photojournalism: Origin and Evolution, 1910-1933"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "的《现代摄影报道：起源与演化，1910—1933》(Modern Photojournalism: OriginandEvolution"
+    paraphrase: null
+work_kind: "史书"
+summary: "Gidal 所著（Modern Photojournalism: Origin and Evolution, 1910-1933）。 依据：行 482"
+version: 1
+evidence_status: 二次

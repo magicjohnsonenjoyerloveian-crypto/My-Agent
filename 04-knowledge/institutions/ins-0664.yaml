@@ -1,0 +1,14 @@
+unit_id: "ins-0664"
+label: "朗布罗普洛斯兄弟"
+label_alt:
+  - value: "Lambropoulos Brothers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 704"
+    quote: "1924年广告中的视觉元素的呈现已经发展到可以为雅典的朗布罗普洛斯兄弟(Lambropoulos Brothers)百货公司出版一整版广告的程度"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

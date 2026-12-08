@@ -1,0 +1,15 @@
+unit_id: "wrk-1187"
+label: "《工艺美术图形》"
+label_alt:
+  - value: "Arts et Métiers Graphiques"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 231"
+    quote: "他为平面设计杂志《工艺美术图形》创作了一些摄影封面"
+    paraphrase: null
+work_kind: "其他"
+summary: "法国平面设计杂志（Arts et Métiers Graphiques），1927年佩尼奥创办。 依据：行 231"
+version: 1
+evidence_status: 二次

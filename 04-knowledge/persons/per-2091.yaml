@@ -1,0 +1,13 @@
+unit_id: "per-2091"
+label: "卡罗尔·蒂奇"
+label_alt:
+  - value: "Karol Tichy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 256"
+    quote: "协会的领导成员有艺术家卡罗尔·蒂奇(Karol Tichy,1871—1939)、斯坦尼斯拉夫·维斯彼斯基(Stanisław Wys"
+    paraphrase: null
+version: 1
+evidence_status: 二次

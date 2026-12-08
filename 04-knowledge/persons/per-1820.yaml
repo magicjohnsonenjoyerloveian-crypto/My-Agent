@@ -1,0 +1,13 @@
+unit_id: "per-1820"
+label: "艾铁恩·沃达斯"
+label_alt:
+  - value: "Etienne Vadasz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 400"
+    quote: "和艾铁恩·沃达斯(Etienne Vadasz"
+    paraphrase: null
+version: 1
+evidence_status: 二次

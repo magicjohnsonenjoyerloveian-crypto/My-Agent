@@ -1,0 +1,15 @@
+unit_id: "wrk-1259"
+label: "《蒙纳纪事》"
+label_alt:
+  - value: "Monotype Recorder"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 303"
+    quote: "通过杂志《蒙纳纪事》（MonotypeRecorder）的影响提升了自身的声誉"
+    paraphrase: null
+work_kind: "其他"
+summary: "蒙纳公司的杂志；1927年起由沃德编辑，提升公司声誉并把活动传递到大众。 依据：行 303"
+version: 1
+evidence_status: 二次

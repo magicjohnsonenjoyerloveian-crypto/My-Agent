@@ -1,0 +1,17 @@
+unit_id: "wrk-1445"
+label: "《80年代建筑室内家具设计》"
+label_alt:
+  - value: "Les Ateliers d’Art de Courtrai De Coene Frères"
+    script: "en"
+    kind: "外文"
+  - value: "《德科恩兄弟：80年手工艺与工业》"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "《80年代建筑室内家具设计》（Les"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

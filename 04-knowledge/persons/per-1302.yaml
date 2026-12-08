@@ -1,0 +1,14 @@
+unit_id: "per-1302"
+label: "弗里茨·海尔默特·埃姆克"
+label_alt:
+  - value: "Fritz Hellmut Ehmcke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位"
+    paraphrase: null
+summary: "版式与书籍设计师、制造联盟成员；为1914年科隆制造联盟展设计海报。 依据：行 369"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0687"
+label: "社会民主党工人学院"
+label_alt:
+  - value: "Social Democrats’ Workers’ Academy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 89"
+    quote: "他曾在社会民主党工人学院(Social Democrats’Workers’Academy) 教导木偶戏"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

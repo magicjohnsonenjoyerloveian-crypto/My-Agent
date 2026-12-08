@@ -1,0 +1,13 @@
+unit_id: "per-1728"
+label: "爱德华·哥德温"
+label_alt:
+  - value: "E.W. Godwin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 86"
+    quote: "其开放式构架让人想起英国建筑师爱德华·哥德温（E.W. Godwin）在1867年设计的日式餐具柜"
+    paraphrase: null
+version: 1
+evidence_status: 二次

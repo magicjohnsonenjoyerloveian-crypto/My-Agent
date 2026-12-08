@@ -1,0 +1,13 @@
+unit_id: "per-2265"
+label: "伊娃·莫斯索娃"
+label_alt:
+  - value: "Iva Mojzisova"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "伊娃·莫斯索娃（Iva Mojzisova）在她的文章《布拉迪斯拉发的前卫派克鲁斯和应用艺术学院"
+    paraphrase: null
+version: 1
+evidence_status: 二次

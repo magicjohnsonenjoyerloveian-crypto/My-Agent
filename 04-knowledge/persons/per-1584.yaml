@@ -1,0 +1,14 @@
+unit_id: "per-1584"
+label: "乔治·德诺姆·阿默"
+label_alt:
+  - value: "George Denholm Armour"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 185"
+    quote: "壳牌公司主要雇用了艺术家乔治·德诺姆·阿默(George Denholm Armour, 1864—1949)"
+    paraphrase: null
+summary: "英国艺术家，1864—1949；以画英国运动员闻名，为壳牌绘制广告。 依据：行 185"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1821"
+label: "凯斯廷"
+label_alt:
+  - value: "Walter Kesting"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 402"
+    quote: "然而他们的305S系原型却几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机"
+    paraphrase: null
+version: 1
+evidence_status: 二次

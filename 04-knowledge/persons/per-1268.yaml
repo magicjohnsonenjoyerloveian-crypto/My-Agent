@@ -1,0 +1,14 @@
+unit_id: "per-1268"
+label: "伯恩哈德·潘科"
+label_alt:
+  - value: "Bernhard Pankok"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 276"
+    quote: "设计师伯恩哈德·潘科(Bernhard Pankok"
+    paraphrase: null
+summary: "斯图加特艺术学院领导者，青年风格设计师；发展家居与版式设计项目。 依据：行 276"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2273"
+label: "玛丽亚·登泽斯"
+label_alt:
+  - value: "Maria Dziedzec"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "玛丽亚·登泽斯（MariaDziedzec）编辑的《克拉科夫研讨会"
+    paraphrase: null
+version: 1
+evidence_status: 二次

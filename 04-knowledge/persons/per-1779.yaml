@@ -1,0 +1,13 @@
+unit_id: "per-1779"
+label: "卡斯·奥修斯"
+label_alt:
+  - value: "Cas Oorthuys"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 269"
+    quote: "“新版面”设计的视觉修辞和约翰·哈特菲尔德(John Heartfield)的德国蒙太奇手法都被左翼摄影师卡斯·奥修斯(CasOorthuys"
+    paraphrase: null
+version: 1
+evidence_status: 二次

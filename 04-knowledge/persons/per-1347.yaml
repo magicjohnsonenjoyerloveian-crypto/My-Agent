@@ -1,0 +1,14 @@
+unit_id: "per-1347"
+label: "马塞尔·桧林"
+label_alt:
+  - value: "Marcel Genévrière"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "1962)和马塞尔·桧林（MarcelGenévrière"
+    paraphrase: null
+summary: "多米尼克工作室创办者之一。 依据：行 15"
+version: 1
+evidence_status: 二次

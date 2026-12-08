@@ -1,0 +1,14 @@
+unit_id: "per-1254"
+label: "威廉·梅耶胡佛"
+label_alt:
+  - value: "Wilhelm Meyerhuber"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 204"
+    quote: "首席设计师威廉·梅耶胡佛（Wilhelm Meyerhuber, 1888—1978)带领新成立的设计部门创造了独具特色的宝马汽车样式"
+    paraphrase: null
+summary: "宝马首席设计师；30年代后期带领设计部门确立宝马样式。 依据：行 204"
+version: 1
+evidence_status: 二次

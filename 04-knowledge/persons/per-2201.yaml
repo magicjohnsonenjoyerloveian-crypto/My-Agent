@@ -1,0 +1,13 @@
+unit_id: "per-2201"
+label: "斯特万·伊沙"
+label_alt:
+  - value: "István Irsai"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 579"
+    quote: "后来在巴勒斯坦工作的斯特万·伊沙(István Irsai"
+    paraphrase: null
+version: 1
+evidence_status: 二次

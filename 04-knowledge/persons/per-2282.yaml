@@ -1,0 +1,13 @@
+unit_id: "per-2282"
+label: "朱丽叶特·肯奇"
+label_alt:
+  - value: "Juliet Kinchin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "朱丽叶特·肯奇（Juliet Kinchin）在《现代与传统匈牙利家具"
+    paraphrase: null
+version: 1
+evidence_status: 二次

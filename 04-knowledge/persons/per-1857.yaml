@@ -1,0 +1,13 @@
+unit_id: "per-1857"
+label: "理查德·保罗·洛斯"
+label_alt:
+  - value: "Richard Paul Lohse"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 471"
+    quote: "达兰雇用了理查德·保罗·洛斯(Richard Paul Lohse"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1508"
+label: "《广告中的文字与图片》"
+label_alt:
+  - value: "Lettering and Photography in Advertising"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "《广告中的文字与图片》(Lettering and Photographyin Advertising)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1100"
+label: "《死亡记分牌》"
+label_alt:
+  - value: "Die Anzeiger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: "阅读着一份名为《死亡记分牌》(Die Anzeiger)的报纸"
+    paraphrase: null
+work_kind: "其他"
+summary: "报纸（Die Anzeiger），见于科蒂的海报中，一男子坐着阅读该报。 依据：行 367"
+version: 1
+evidence_status: 二次

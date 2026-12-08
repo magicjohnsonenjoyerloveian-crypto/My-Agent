@@ -1,0 +1,14 @@
+unit_id: "wrk-1413"
+label: "《胜利，自由：圣母与他同在》"
+label_alt:
+  - value: "Victory, Freedom. May the Virgin Be With Him"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 726"
+    quote: "《胜利，自由：圣母与他同在》(Victory"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

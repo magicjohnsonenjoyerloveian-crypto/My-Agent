@@ -1,0 +1,13 @@
+unit_id: "per-1958"
+label: "赛勒斯·波丽克罗尼埃迪"
+label_alt:
+  - value: "Celest Polychroniadi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 722"
+    quote: "包括希腊为数不多的女海报设计师之一的赛勒斯·波丽克罗尼埃迪(Celest Polychroniadi,1904—1985）也被邀请创作海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

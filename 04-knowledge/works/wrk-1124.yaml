@@ -1,0 +1,15 @@
+unit_id: "wrk-1124"
+label: "《新俄罗斯》"
+label_alt:
+  - value: "Das Neue Russland"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 458"
+    quote: "如《新俄罗斯》(Das Neue Russland)"
+    paraphrase: null
+work_kind: "其他"
+summary: "杂志（Das Neue Russland），哈特菲尔德为其设计封面图片。 依据：行 458"
+version: 1
+evidence_status: 二次

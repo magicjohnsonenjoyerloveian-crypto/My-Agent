@@ -1,0 +1,15 @@
+unit_id: "ins-0353"
+label: "欧宝"
+label_alt:
+  - value: "Opel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 186"
+    quote: "欧宝（Opel）可能是其中第一个正式引入设计的汽车公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国汽车公司，最早正式引入设计；1909年设计医生汽车，1924年产树蛙。 依据：行 186"
+version: 1
+evidence_status: 二次

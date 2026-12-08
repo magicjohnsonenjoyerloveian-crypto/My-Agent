@@ -1,0 +1,14 @@
+unit_id: "wrk-1573"
+label: "《坦克》"
+label_alt:
+  - value: "Tank"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 638"
+    quote: "《坦克》始创于1927年"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

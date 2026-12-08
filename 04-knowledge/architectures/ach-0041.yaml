@@ -1,30 +1,43 @@
-unit_id: "ach-0041"
-label: "居住的房子"
+unit_id: ach-0041
+label: 居住的房子
 label_alt:
-  - value: "Bloemenwerf"
-    script: "en"
-    kind: "外文"
-  - value: "布鲁门韦夫住宅"
-    script: "zh"
-    kind: "别名"
+- value: Bloemenwerf
+  script: en
+  kind: 外文
+- value: 布鲁门韦夫住宅
+  script: zh
+  kind: 别名
+- value: 花场
+  script: zh
+  kind: 异名
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md"
-  locator: "行 59"
-  quote: "凡·德·维尔德对于作为象征主义者的灵巧对立面的质朴美学的承诺在“居住的房子”(Bloemenwerf)中得到呈现，这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的。“居住的房子”被比作威廉·莫里斯的“红屋”，因为它展示了房主对于生活的判断（图12.02）。然而，莫里斯邀请朋友进行合作，凡·德·维尔德则自己设计了所有的东西—房子以及所有的家具、室内设计，甚至包括为妻子设计的一件与房子装饰格调相一致的长裙。这个村舍一样的房子外观更接近于韦伯和沃塞的英国乡村建筑而不是霍塔的都市别墅。凡·德·维尔德对于简单生活的喜好在室内设计中也同样明显，尤其是“二十人”成员，他的妻子玛利亚(Maria，出生日期不详—1943年)"
+- citation: 02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md
+  locator: 行 59
+  quote: 凡·德·维尔德对于作为象征主义者的灵巧对立面的质朴美学的承诺在“居住的房子”(Bloemenwerf)中得到呈现，这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的。“居住的房子”被比作威廉·莫里斯的“红屋”，因为它展示了房主对于生活的判断（图12.02）。然而，莫里斯邀请朋友进行合作，凡·德·维尔德则自己设计了所有的东西—房子以及所有的家具、室内设计，甚至包括为妻子设计的一件与房子装饰格调相一致的长裙。这个村舍一样的房子外观更接近于韦伯和沃塞的英国乡村建筑而不是霍塔的都市别墅。凡·德·维尔德对于简单生活的喜好在室内设计中也同样明显，尤其是“二十人”成员，他的妻子玛利亚(Maria，出生日期不详—1943年)
   paraphrase: null
-site_ref: "unresolved: 源文载「于克勒」，库内无 plc 卡"
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 252
+  quote: 比利时亨利·范·德费尔·德(Henry van de Velde )的花场( Bloemenwerf)的地位相近
+  paraphrase: null
+site_ref: 'unresolved: 源文载「于克勒」，库内无 plc 卡'
 footprint_area: null
 storey_count: null
-function_primary: "居住"
-condition: "未载"
+function_primary: 居住
+condition: 未载
 construction_phases:
-  - period:
-      from: "1895"
-      to: "1896"
-    change_kind: "始建"
-    sponsor_ref: null
-    note: "源文作1895至1896年间建造"
-    evidence_ref: "unresolved: 源文未载"
-summary: "源文述及居住的房子，该处原文作：“德·维尔德对于作为象征主义者的灵巧对立面的质朴美学的承诺在“居住的房子”(Bloemenwerf)中得到呈现，这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的”。源文称凡·德·维尔德为自己与妻子设计此宅并自做全部家具与室内。 依据：行 59"
-version: 1
+- period:
+    from: '1895'
+    to: '1896'
+  change_kind: 始建
+  sponsor_ref: null
+  note: 源文作1895至1896年间建造
+  evidence_ref: 'unresolved: 源文未载'
+- period:
+    from: 1895
+    to: 1895
+  change_kind: 新建
+  sponsor_ref: 'unresolved: 源文未载'
+  evidence_ref: 'unresolved: 源文未载'
+summary: 源文述及居住的房子，该处原文作：“德·维尔德对于作为象征主义者的灵巧对立面的质朴美学的承诺在“居住的房子”(Bloemenwerf)中得到呈现，这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的”。源文称凡·德·维尔德为自己与妻子设计此宅并自做全部家具与室内。 依据：行 59
+version: 2
 evidence_status: 二次

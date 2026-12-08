@@ -1,0 +1,14 @@
+unit_id: "per-1470"
+label: "安德烈·维哥诺"
+label_alt:
+  - value: "André Vigneau"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 233"
+    quote: "以及安德烈·维哥诺(André Vigneau"
+    paraphrase: null
+summary: "广告摄影家；为佩鲁贾鞋所作广告混合新客观主义与超现实主义。 依据：行 233"
+version: 1
+evidence_status: 二次

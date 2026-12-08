@@ -1,0 +1,15 @@
+unit_id: "ins-0504"
+label: "柯温出版社"
+label_alt:
+  - value: "Curwen Press"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "西蒙与柯温出版社（CurwenPress）有较长时间的来往"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国出版社；奥利弗·西蒙在此长期工作，推动商业印刷的现代标准。 依据：行 271"
+version: 1
+evidence_status: 二次

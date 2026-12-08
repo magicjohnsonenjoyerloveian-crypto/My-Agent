@@ -1,0 +1,14 @@
+unit_id: "per-1214"
+label: "约翰内斯·巴德"
+label_alt:
+  - value: "Johannes Baader"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "约翰内斯·巴德（Johannes Baader, 1875—1955)、弗兰兹·荣格（Franz Jung, 1888—1961）和乔治·格罗兹（George Grosz"
+    paraphrase: null
+summary: "德国达达派艺术家，达达俱乐部成员。 依据：行 37"
+version: 1
+evidence_status: 二次

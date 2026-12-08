@@ -1,0 +1,14 @@
+unit_id: "per-1454"
+label: "可可·香奈儿"
+label_alt:
+  - value: "Coco Chanel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 225"
+    quote: "包括可可·香奈儿、让娜·朗文和玛德琳·维奥"
+    paraphrase: null
+summary: "法国女装设计师，勒帕普插画中的新锐设计师之一。 依据：行 225"
+version: 1
+evidence_status: 二次

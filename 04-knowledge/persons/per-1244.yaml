@@ -1,0 +1,14 @@
+unit_id: "per-1244"
+label: "弗里茨·赫西"
+label_alt:
+  - value: "Fritz Hesse"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 160"
+    quote: "因为弗里茨·赫西（FritzHesse）市长清楚地意识到"
+    paraphrase: null
+summary: "德绍市长；推动包豪斯迁至德绍以建设现代工业城市。 依据：行 160"
+version: 1
+evidence_status: 二次

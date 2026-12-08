@@ -1,0 +1,13 @@
+unit_id: "per-2043"
+label: "汉斯·莱德温卡"
+label_alt:
+  - value: "Hans Ledwinka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 124"
+    quote: "奥地利设计师汉斯·莱德温卡（HansLedwinka"
+    paraphrase: null
+version: 1
+evidence_status: 二次

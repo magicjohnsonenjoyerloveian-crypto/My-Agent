@@ -1,0 +1,14 @@
+unit_id: "per-1673"
+label: "马克·霍沃思-布斯"
+label_alt:
+  - value: "Mark Haworth-Booth"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "马克·霍沃思-布斯（Mark Haworth-Booth)的《麦克莱特·考福尔（E. McKnight Kauffer）"
+    paraphrase: null
+summary: "英国摄影史学者；著《麦克莱特·考福尔：设计师与大众》。 依据：行 369"
+version: 1
+evidence_status: 二次

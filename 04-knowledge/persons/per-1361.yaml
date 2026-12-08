@@ -1,0 +1,14 @@
+unit_id: "per-1361"
+label: "菅原精造"
+label_alt:
+  - value: "Sugawara Seizo"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 32"
+    quote: "后在巴黎跟随日本漆艺师菅原精造(SugawaraSeizo"
+    paraphrase: null
+summary: "日本漆艺师，杜南在巴黎随其学习漆艺。 依据：行 32"
+version: 1
+evidence_status: 二次

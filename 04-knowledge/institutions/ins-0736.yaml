@@ -1,0 +1,14 @@
+unit_id: "ins-0736"
+label: "“海报”（Plakat）"
+label_alt:
+  - value: "Plakat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 335"
+    quote: "等人共同创立了波兰第一个广告工作室“海报”（Plakat）c"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0539"
+label: "雷克斯特党"
+label_alt:
+  - value: "Rexist Party"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "以雷克斯特党（Rexist Party）的形式存在着"
+    paraphrase: null
+institution_kind: "其他"
+summary: "比利时20世纪30年代的右翼运动，企图以独裁的社团主义国家取代民主政府。 依据：行 7"
+version: 1
+evidence_status: 二次

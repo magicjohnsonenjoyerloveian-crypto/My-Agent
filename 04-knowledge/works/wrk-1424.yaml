@@ -1,0 +1,14 @@
+unit_id: "wrk-1424"
+label: "《先锋设计：荷兰装饰艺术 1880—1940》"
+label_alt:
+  - value: "Avant-Garde Design: Dutch Decorative Arts 1880—1940"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "合编的《先锋设计：荷兰装饰艺术 1880—1940》(Avant-Garde Design: DutchDecorative Arts 1880—1940)里就收录了关于这个主题的简短文章"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

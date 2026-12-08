@@ -1,0 +1,23 @@
+unit_id: "ach-0100"
+label: "香格里拉坎布尔修道院"
+label_alt:
+  - value: "Abbey of La Cambre"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 323"
+    quote: "简称 ISAD)于1927年在历史上著名的香格里拉坎布尔修道院(Abbey of LaCambre）敞开了大门"
+    paraphrase: null
+function_primary: "教育"
+condition: "存"
+site_ref: "plc-0156"
+construction_phases:
+  - period:
+      from: 1927
+      to: 1927
+    change_kind: "用途变更"
+    sponsor_ref: "ins-0587"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

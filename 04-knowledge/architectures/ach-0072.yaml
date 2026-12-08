@@ -1,0 +1,23 @@
+unit_id: "ach-0072"
+label: "法格斯鞋楦厂"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 23"
+    quote: "设计了德国最早的玻璃幕墙建筑—法格斯鞋楦厂"
+    paraphrase: null
+site_ref: "unresolved: 源文未载具体地点卡"
+footprint_area: null
+storey_count: null
+function_primary: "生产"
+condition: "未载"
+construction_phases:
+  - period:
+      from: "未载"
+      to: "未载"
+    change_kind: "未载"
+    sponsor_ref: null
+    note: "源文未载建造年份与阶段"
+    evidence_ref: "unresolved: 源文未载"
+summary: "德国最早的玻璃幕墙建筑，由格罗皮乌斯与阿道夫·迈耶设计；源文未载具体地点与建造年份。 依据：行 23"
+version: 1
+evidence_status: 二次

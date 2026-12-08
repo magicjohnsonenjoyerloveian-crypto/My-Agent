@@ -1,0 +1,15 @@
+unit_id: "wrk-1334"
+label: "“新阿姆斯特丹”"
+label_alt:
+  - value: "Nieuw Amsterdam"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 65"
+    quote: "譬如他于1936年至1938年完成了荷美邮轮“新阿姆斯特丹”(Nieuw Amsterdam)号的室内设计"
+    paraphrase: null
+work_kind: "其他"
+summary: "荷美邮轮客轮，塞米1936—1938年完成其室内设计；源文以此说明荷兰船舶内饰的装饰风格实践。 依据：行 65"
+version: 1
+evidence_status: 二次

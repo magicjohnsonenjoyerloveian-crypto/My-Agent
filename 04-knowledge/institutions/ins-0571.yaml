@@ -1,0 +1,14 @@
+unit_id: "ins-0571"
+label: "P.凡·贝克尔肉类公司"
+label_alt:
+  - value: "P Van Berkel Meat Company"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 258"
+    quote: "舒特马最重要的两个客户是P.凡·贝克尔肉类公司(P Van Berkel Meat Company)和凡·贝克尔专利量表和切割机械厂(Van Be"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

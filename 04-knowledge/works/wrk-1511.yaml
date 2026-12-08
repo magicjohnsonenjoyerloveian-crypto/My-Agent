@@ -1,0 +1,14 @@
+unit_id: "wrk-1511"
+label: "《方块》"
+label_alt:
+  - value: "Blok"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "并推出一本名叫《方块》（Blok）的杂志"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1564"
+label: "《美丽声音》"
+label_alt:
+  - value: "Genzettedu Bon Ton"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 616"
+    quote: "和《美丽声音》（Genzettedu Bon Ton）这样的杂志来了解"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

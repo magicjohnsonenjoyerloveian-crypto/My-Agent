@@ -1,0 +1,14 @@
+unit_id: "per-1215"
+label: "弗兰兹·荣格"
+label_alt:
+  - value: "Franz Jung"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "弗兰兹·荣格（Franz Jung, 1888—1961）和乔治·格罗兹（George Grosz"
+    paraphrase: null
+summary: "德国作家，达达俱乐部成员。 依据：行 37"
+version: 1
+evidence_status: 二次

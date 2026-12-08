@@ -1,0 +1,15 @@
+unit_id: "ins-0444"
+label: "工业设计公司"
+label_alt:
+  - value: "Industrial Design Partnership"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "“巴西特-格雷”在“工业设计公司”的名义下进行改革"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1935年由「巴西特-格雷」改组而成的英国新型多功能设计工作室。 依据：行 15"
+version: 1
+evidence_status: 二次

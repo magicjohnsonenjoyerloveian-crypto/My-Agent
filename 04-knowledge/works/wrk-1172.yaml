@@ -1,0 +1,15 @@
+unit_id: "wrk-1172"
+label: "《带刺的心灵》"
+label_alt:
+  - value: "Le Coeur à Barbe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 90"
+    quote: "查拉试图通过创建一本新期刊《带刺的心灵》拯救这场运动"
+    paraphrase: null
+work_kind: "其他"
+summary: "查拉创办的新期刊（Le Coeur à Barbe），仅出一期，1922年4月出版（图22.06）。 依据：行 90"
+version: 1
+evidence_status: 二次

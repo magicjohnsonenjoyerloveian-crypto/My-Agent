@@ -1,0 +1,15 @@
+unit_id: "wrk-1248"
+label: "佩尔佩图阿"
+label_alt:
+  - value: "Perpetua"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 287"
+    quote: "吉尔设计的其他字体如“佩尔佩图阿”(Perpetua）（19291930）和“戈尔登可克瑞”(Golden Cockerel)（1929)"
+    paraphrase: null
+work_kind: "其他"
+summary: "吉尔设计的字体，1929—1930年；为莫里森为蒙纳机型设计的第一批新字体之一。 依据：行 287"
+version: 1
+evidence_status: 二次

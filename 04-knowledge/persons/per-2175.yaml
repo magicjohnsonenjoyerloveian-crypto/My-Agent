@@ -1,0 +1,13 @@
+unit_id: "per-2175"
+label: "约翰·克森卡"
+label_alt:
+  - value: "János Csonka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 519"
+    quote: "这两家工厂都使用的是由机械师和发明家约翰·克森卡（JánosCsonka"
+    paraphrase: null
+version: 1
+evidence_status: 二次

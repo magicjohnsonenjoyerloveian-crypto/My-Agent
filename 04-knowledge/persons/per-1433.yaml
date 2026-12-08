@@ -1,0 +1,14 @@
+unit_id: "per-1433"
+label: "路易斯-查尔斯·宝玑"
+label_alt:
+  - value: "Louis-Charles Bréguet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 178"
+    quote: "法国飞机设计中第三位重要人物是电气工程师路易斯-查尔斯·宝玑（Louis-CharlesBréguet"
+    paraphrase: null
+summary: "电气工程师、飞机制造者；1907年设计旋翼机原型，1919年创航空快运公司。 依据：行 178"
+version: 1
+evidence_status: 二次

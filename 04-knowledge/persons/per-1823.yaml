@@ -1,0 +1,13 @@
+unit_id: "per-1823"
+label: "戈沙"
+label_alt:
+  - value: "Pierre Gauchat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 410"
+    quote: "这在皮埃尔·戈沙(Pierre Gauchat,1902—1956)设计的由三个部分组成的海报上可以体现出来"
+    paraphrase: null
+version: 1
+evidence_status: 二次

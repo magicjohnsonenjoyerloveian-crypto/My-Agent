@@ -1,0 +1,14 @@
+unit_id: "per-1572"
+label: "安东尼·伯特伦"
+label_alt:
+  - value: "Anthony Bertram"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 152"
+    quote: "小说家和艺术评论家安东尼·伯特伦(Anthony Bertram1897—1978）也写了一些关于设计的文章"
+    paraphrase: null
+summary: "英国小说家与艺术评论家，1897—1978；著《日常生活的设计》《设计》并参与BBC设计广播。 依据：行 152"
+version: 1
+evidence_status: 二次

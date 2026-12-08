@@ -1,0 +1,14 @@
+unit_id: "ins-0629"
+label: "MIDVA"
+label_alt:
+  - value: "Muebles y Decoración para la Vivienda Actual"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 582"
+    quote: "简称 MIDVA）的商店"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

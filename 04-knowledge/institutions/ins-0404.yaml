@@ -1,0 +1,15 @@
+unit_id: "ins-0404"
+label: "多米尼克工作室"
+label_alt:
+  - value: "Dominique"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "1967)创办的多米尼克工作室(Dominique)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1922年多明与桧林创办的工作室（Dominique），承接多种设计业务。 依据：行 15"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2029"
+label: "帕威尔·海德里奇卡"
+label_alt:
+  - value: "Pavel Hrdlička"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "之后公司于1933年聘请了专业的广告摄影师帕威尔·海德里奇卡(Pavel Hrdlička"
+    paraphrase: null
+version: 1
+evidence_status: 二次

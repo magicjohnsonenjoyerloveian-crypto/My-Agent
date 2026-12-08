@@ -1,0 +1,15 @@
+unit_id: "ins-0470"
+label: "威治伍德陶器"
+label_alt:
+  - value: "Wedgwood"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 121"
+    quote: "还有为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国最老的陶瓷制造商；莫里为其设计咖啡器具、陶瓷啤酒杯与水壶。 依据：行 121"
+version: 1
+evidence_status: 二次

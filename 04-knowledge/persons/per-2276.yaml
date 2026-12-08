@@ -1,0 +1,13 @@
+unit_id: "per-2276"
+label: "斯泽蒙·波克"
+label_alt:
+  - value: "Szymon Bojko"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "关于波兰海报的详细文献包括斯泽蒙·波克(Szymon Bojko）的《波兰艺术海报》(Polska Sztuka Plakatu)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

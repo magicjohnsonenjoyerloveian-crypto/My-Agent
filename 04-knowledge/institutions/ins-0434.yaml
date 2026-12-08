@@ -1,0 +1,15 @@
+unit_id: "ins-0434"
+label: "奥克斯第三区"
+label_alt:
+  - value: "Aux Trois Quartiers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 297"
+    quote: "巴黎百货公司“奥克斯第三区”（Aux Trois Quartiers)聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作"
+    paraphrase: null
+institution_kind: "其他"
+summary: "巴黎百货公司（Aux Trois Quartiers），1928年聘布罗多维奇为其工作室工作。 依据：行 297"
+version: 1
+evidence_status: 二次

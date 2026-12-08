@@ -1,0 +1,14 @@
+unit_id: "ins-0666"
+label: "帕帕斯查特斯"
+label_alt:
+  - value: "Papastratos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 712"
+    quote: "该工作室的客户包括“帕帕斯查特斯”（Papastratos）烟草公司"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

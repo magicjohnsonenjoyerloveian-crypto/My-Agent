@@ -1,0 +1,13 @@
+unit_id: "per-1929"
+label: "赫利奥斯·戈麦斯"
+label_alt:
+  - value: "Helios Gómez"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 644"
+    quote: "其中包括赫利奥斯·戈麦斯(HeliosGómez,1905—1956)、马蒂·巴斯、卡尔斯·丰奇塞雷(Carles Fontsere"
+    paraphrase: null
+version: 1
+evidence_status: 二次

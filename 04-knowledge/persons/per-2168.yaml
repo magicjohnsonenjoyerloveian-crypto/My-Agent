@@ -1,0 +1,13 @@
+unit_id: "per-2168"
+label: "罗伊斯·咖戈"
+label_alt:
+  - value: "Lois Gaigg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 505"
+    quote: "例如罗伊斯·咖戈(LoisGaigg）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

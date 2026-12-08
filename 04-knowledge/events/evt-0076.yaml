@@ -1,0 +1,14 @@
+unit_id: "evt-0076"
+label: "1925年装饰艺术博览会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 106"
+    quote: "1925年装饰艺术博览会时"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1925
+  to: 1925
+summary: "1925年巴黎国际装饰艺术与现代工业博览会，法国馆只展奢侈品，苏联展厅由梅尔尼科夫设计。 依据：行 106"
+version: 1
+evidence_status: 二次

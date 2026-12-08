@@ -1,0 +1,13 @@
+unit_id: "per-2135"
+label: "阿达姆·耶瑟·博达夫斯基"
+label_alt:
+  - value: "Adam Jerzy Półtawski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 354"
+    quote: "只有阿达姆·耶瑟·博达夫斯基(Adam Jerzy Półtawski,1881—1952）在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1460"
+label: "克里斯蒂安·贝拉尔"
+label_alt:
+  - value: "Christian Bérard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "克里斯蒂安·贝拉尔（Christian Bérard"
+    paraphrase: null
+summary: "插画家，为时尚杂志强调著名服装设计师的作品。 依据：行 227"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1669"
+label: "马尔科姆·约克"
+label_alt:
+  - value: "Malcolm Yorke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: ".另外非常有帮助的是马尔科姆·约克（MalcolmYorke)的《埃里克·吉尔"
+    paraphrase: null
+summary: "英国作者；著《埃里克·吉尔：肉体与精神》。 依据：行 367"
+version: 1
+evidence_status: 二次

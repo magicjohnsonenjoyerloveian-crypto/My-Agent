@@ -1,0 +1,13 @@
+unit_id: "per-1816"
+label: "格雷伯"
+label_alt:
+  - value: "Rudolf Graber"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "18961970)和实业家鲁道夫·格雷伯(Rudolf Graber"
+    paraphrase: null
+version: 1
+evidence_status: 二次

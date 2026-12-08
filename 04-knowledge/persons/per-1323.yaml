@@ -1,0 +1,14 @@
+unit_id: "per-1323"
+label: "蒂姆"
+label_alt:
+  - value: "Tim Gidal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 430"
+    quote: "蒂姆（Tim"
+    paraphrase: null
+summary: "摄影记者。 依据：行 430"
+version: 1
+evidence_status: 二次

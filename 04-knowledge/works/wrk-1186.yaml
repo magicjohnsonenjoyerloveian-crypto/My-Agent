@@ -1,0 +1,15 @@
+unit_id: "wrk-1186"
+label: "《时尚芭莎》"
+label_alt:
+  - value: "Harper's Bazaar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 233"
+    quote: "他为《时尚芭莎》以及某些女装设计师"
+    paraphrase: null
+work_kind: "其他"
+summary: "时装杂志（Harper's Bazaar），科勒为其拍摄时装照片。 依据：行 233"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1942"
+label: "阿耳特弥斯·亚戈"
+label_alt:
+  - value: "Artemis Yagou"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 679"
+    quote: "按照阿耳特弥斯·亚戈（Artemis Yagou）的说法"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1629"
+label: "帕·基利"
+label_alt:
+  - value: "Pat Keely"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "还有帕·基利（Pat Keely"
+    paraphrase: null
+summary: "英国设计师，卒于1970；为伦敦交通、南方铁路与邮政总局设计招贴，如「深夜邮件」。 依据：行 336"
+version: 1
+evidence_status: 二次

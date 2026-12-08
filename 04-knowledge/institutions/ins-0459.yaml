@@ -1,0 +1,15 @@
+unit_id: "ins-0459"
+label: "皇家艺术研究院"
+label_alt:
+  - value: "Royal Academy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 81"
+    quote: "这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会(Royal Academy and the Royal Society of Arts)赞助的"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国艺术机构；与英国皇家艺术学会共同赞助1935年「工业中的英国艺术」展。 依据：行 81"
+version: 1
+evidence_status: 二次

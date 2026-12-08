@@ -1,0 +1,14 @@
+unit_id: "ins-0602"
+label: "“派拉德”"
+label_alt:
+  - value: "E. Paillard & Cie"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 400"
+    quote: "自1898年起制造唱机的一家名为“派拉德”的公司（E. Paillard & Cie)生产了种与众不同的精密设备—微型扩音器"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1555"
+label: "克拉里斯·克利夫"
+label_alt:
+  - value: "Clarice Cliff"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 123"
+    quote: "1995)和克拉里斯·克利夫(ClariceCliff"
+    paraphrase: null
+summary: "英国陶瓷设计师，1899—1972；1928年起为纽波特陶器厂设计「传奇器具」系列。 依据：行 123"
+version: 1
+evidence_status: 二次

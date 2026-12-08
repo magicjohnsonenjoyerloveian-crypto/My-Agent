@@ -1,0 +1,15 @@
+unit_id: "wrk-1125"
+label: "《超人阿道夫，吞下金子并喷出锡》"
+label_alt:
+  - value: "Adolf the Superman. Swallows Gold and Spouts Tin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 460"
+    quote: "在一幅名为《超人阿道夫，吞下金子并喷出锡》(Adolf the Superman. SwallowsGold and Spouts Tin)的蒙太奇照片中"
+    paraphrase: null
+work_kind: "图"
+summary: "哈特菲尔德1932年 AIZ 蒙太奇，将希特勒描绘为金币脊梁的病态形象（图21.27）。 依据：行 460"
+version: 1
+evidence_status: 二次

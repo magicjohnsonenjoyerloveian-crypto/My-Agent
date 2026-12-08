@@ -1,0 +1,15 @@
+unit_id: "plc-0121"
+label: "艾森"
+label_alt:
+  - value: "Essen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 413"
+    quote: "布肖茨前往艾森的福克旺工艺美术学校（Folkwangschule）讲授图像设计、摄影集广告设计课程"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，福克旺工艺美术学校所在。 依据：行 413"
+version: 1
+evidence_status: 二次

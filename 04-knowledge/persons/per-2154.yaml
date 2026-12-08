@@ -1,0 +1,13 @@
+unit_id: "per-2154"
+label: "理查德·纽特"
+label_alt:
+  - value: "Richard Neutra"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 471"
+    quote: "1933)和理查德·纽特(Richard Neutra, 1892—1970)、来自荷兰的赫里特·里特费尔德（Gerrit"
+    paraphrase: null
+version: 1
+evidence_status: 二次

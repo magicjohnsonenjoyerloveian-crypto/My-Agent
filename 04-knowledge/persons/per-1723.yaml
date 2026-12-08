@@ -1,0 +1,13 @@
+unit_id: "per-1723"
+label: "舍恩马克尔斯"
+label_alt:
+  - value: "M.H.J. Schoenmaekers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 71"
+    quote: "其实他是受荷兰哲学家M. H.J.舍恩马克尔斯（M. H. J. Schoenmaekers)作品的影响"
+    paraphrase: null
+version: 1
+evidence_status: 二次

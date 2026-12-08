@@ -1,0 +1,15 @@
+unit_id: "plc-0141"
+label: "德文郡"
+label_alt:
+  - value: "Devon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "麦克莱特·考福尔为德文郡（Devon）做过一系列设计"
+    paraphrase: null
+place_kind: "区域"
+summary: "英格兰西南部郡；考福尔为大西部铁路作系列招贴。 依据：行 223"
+version: 1
+evidence_status: 二次

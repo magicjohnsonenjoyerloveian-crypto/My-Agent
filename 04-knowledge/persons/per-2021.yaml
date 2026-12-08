@@ -1,0 +1,13 @@
+unit_id: "per-2021"
+label: "安东尼·凯博尔"
+label_alt:
+  - value: "Antonín Kybal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "安东尼·凯博尔（AntoninKybal"
+    paraphrase: null
+version: 1
+evidence_status: 二次

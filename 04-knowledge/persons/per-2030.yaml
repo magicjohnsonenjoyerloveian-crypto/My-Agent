@@ -1,0 +1,13 @@
+unit_id: "per-2030"
+label: "埃尔默·哈桑"
+label_alt:
+  - value: "Elmer Haas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "包括埃尔默·哈桑（ElmerHas"
+    paraphrase: null
+version: 1
+evidence_status: 二次

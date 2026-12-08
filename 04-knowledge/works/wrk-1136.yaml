@@ -1,0 +1,15 @@
+unit_id: "wrk-1136"
+label: "《包豪斯和包豪斯的人们》"
+label_alt:
+  - value: "Bauhaus and Bauhaus People"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 478"
+    quote: "编辑的《包豪斯和包豪斯的人们》(Bauhausand Bauhaus People)中使用了包豪斯的教授们及其他重要相关人员的第一手资料"
+    paraphrase: null
+work_kind: "文集"
+summary: "纽曼编辑（Bauhaus and Bauhaus People），收录包豪斯教授及相关人员第一手资料。 依据：行 478"
+version: 1
+evidence_status: 二次

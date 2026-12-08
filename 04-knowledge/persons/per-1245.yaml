@@ -1,0 +1,14 @@
+unit_id: "per-1245"
+label: "玛格丽特·弗里德兰德·维尔登海恩"
+label_alt:
+  - value: "Marguerite Friedlander-Wildenhain"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "玛格丽特·弗里德兰德·维尔登海恩(Marguerite Friedlander-Wildenhain, 18961985)和特鲁多·佩特里(Trude Petri"
+    paraphrase: null
+summary: "陶艺设计师，包豪斯出身；为柏林皇家瓷厂设计哈雷系列茶具。 依据：行 179"
+version: 1
+evidence_status: 二次

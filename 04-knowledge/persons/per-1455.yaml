@@ -1,0 +1,14 @@
+unit_id: "per-1455"
+label: "列昂·贝尼尼"
+label_alt:
+  - value: "Leon Benigni"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 225"
+    quote: "其他擅长描绘新造型的温文尔雅的男士和时髦女郎的插画家还有列昂·贝尼尼(Leon Benigni"
+    paraphrase: null
+summary: "法国插画家，擅绘新造型的男士与时髦女郎。 依据：行 225"
+version: 1
+evidence_status: 二次

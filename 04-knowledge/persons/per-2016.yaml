@@ -1,0 +1,13 @@
+unit_id: "per-2016"
+label: "安东尼·奈忍"
+label_alt:
+  - value: "Antonín Heythum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 77"
+    quote: "还有安东尼·奈忍（Antonin Heythum,"
+    paraphrase: null
+version: 1
+evidence_status: 二次

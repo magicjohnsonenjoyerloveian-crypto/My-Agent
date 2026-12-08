@@ -1,0 +1,15 @@
+unit_id: "ins-0454"
+label: "勒克哈特兄弟公司"
+label_alt:
+  - value: "Luckhardt brothers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 67"
+    quote: "即由德国勒克哈特兄弟公司（Luckhardt brothers）所供应的椅子框架模型"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国椅架供应企业；P.E.L.的软椅采用其椅架模型。 依据：行 67"
+version: 1
+evidence_status: 二次

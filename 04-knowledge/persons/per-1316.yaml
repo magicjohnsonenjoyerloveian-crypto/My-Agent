@@ -1,0 +1,14 @@
+unit_id: "per-1316"
+label: "约翰内斯·肯尼斯"
+label_alt:
+  - value: "Johannes Canis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 411"
+    quote: "约翰内斯·肯尼斯（JohannesCanis,"
+    paraphrase: null
+summary: "图像设计师；与布肖茨创办德国第一个现代图像设计工作室广告构造。 依据：行 411"
+version: 1
+evidence_status: 二次

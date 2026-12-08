@@ -1,0 +1,15 @@
+unit_id: "wrk-1130"
+label: "《新建筑，新设计：新法兰克福/新的城市。从1926年至1933年的一本杂志》"
+label_alt:
+  - value: "Neues Bauen, Neues Gestalten"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "HeinzHirdina的《新建筑，新设计：新法兰克福/新的城市。从1926年至1933年的一本杂志》(NeuesBauen,Neues Gestalten: Das Neue Frankfurt/Di"
+    paraphrase: null
+work_kind: "史书"
+summary: "Hirdina 所著（Neues Bauen, Neues Gestalten），聚焦新法兰克福杂志与住宅建筑。 依据：行 476"
+version: 1
+evidence_status: 二次

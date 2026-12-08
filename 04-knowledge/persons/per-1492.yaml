@@ -1,0 +1,14 @@
+unit_id: "per-1492"
+label: "谢列特"
+label_alt:
+  - value: "Chéret"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 252"
+    quote: "卡桑德拉不像谢列特或卡皮耶罗"
+    paraphrase: null
+summary: "法国海报艺术家；本书将其与卡皮耶罗并举，作为卡桑德拉之前的海报传统，卡桑德拉以其一丝不苟的字体设计与他们相区别。 依据：行 252"
+version: 1
+evidence_status: 二次

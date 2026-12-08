@@ -1,0 +1,15 @@
+unit_id: "trm-0635"
+label: "“新建筑”"
+label_alt:
+  - value: "Nieuwe Bouwen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 104"
+    quote: "他们与“新建筑”（Nieuwe Bouwen）运动有所关联"
+    paraphrase: null
+term_kind: "概念"
+definition: "荷兰现代建筑运动，与功能主义、基建相连，范内尔工厂即其代表作。 依据：行 104"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1955"
+label: "科斯塔斯·西奥罗基蒂斯"
+label_alt:
+  - value: "Kostas Theologidis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 720"
+    quote: "的科斯塔斯·西奥罗基蒂斯（Kostas Theologidis"
+    paraphrase: null
+version: 1
+evidence_status: 二次

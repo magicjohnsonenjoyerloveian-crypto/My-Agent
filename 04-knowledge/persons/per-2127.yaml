@@ -1,0 +1,13 @@
+unit_id: "per-2127"
+label: "叶瑟·斯哥里摩斯基"
+label_alt:
+  - value: "Jerzy Skolimowski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 341"
+    quote: "1989)和叶瑟·斯哥里摩斯基(Jerzy Skolimowski, 1907—1985)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

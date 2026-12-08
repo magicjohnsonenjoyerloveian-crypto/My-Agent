@@ -1,0 +1,14 @@
+unit_id: "per-1666"
+label: "罗宾·金罗斯"
+label_alt:
+  - value: "Robin Kinross"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "罗宾·金罗斯"
+    paraphrase: null
+summary: "英国印刷史学者；撰《赫伯特·里德的（艺术与工业）：一种历史》。 依据：行 365"
+version: 1
+evidence_status: 二次

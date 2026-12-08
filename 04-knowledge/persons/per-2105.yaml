@@ -1,0 +1,13 @@
+unit_id: "per-2105"
+label: "亨瑞克·斯塔夫斯基"
+label_alt:
+  - value: "Henryk Stażewski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "亨瑞克·斯塔夫斯基(Henryk Stažewski,1894—1988)和特蕾莎·阿诺尔(Teresa Žarnower, 1895—1950)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0622"
+label: "苏黎世美术馆"
+label_alt:
+  - value: "Zurich Kunsthaus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 495"
+    quote: "1936年在苏黎世美术馆（Zurich Kunsthaus）现代艺术和雕塑重要展览简介中"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1166"
+label: "《走向新建筑》"
+label_alt:
+  - value: "Vers une architecture"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "他在1923年出版的著作《走向新建筑》一书中坚持自己对机器美学的论战"
+    paraphrase: null
+work_kind: "其他"
+summary: "勒·柯布西耶1923年出版的著作（Vers une architecture），倡机器美学。 依据：行 69"
+version: 1
+evidence_status: 二次

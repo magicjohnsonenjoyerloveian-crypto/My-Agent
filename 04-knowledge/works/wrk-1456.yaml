@@ -1,0 +1,14 @@
+unit_id: "wrk-1456"
+label: "《构成主义概念：立体主义至今的构成艺术历史》"
+label_alt:
+  - value: "Constructive Concepts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "的《构成主义概念：立体主义至今的构成艺术历史》(Constructive Concepts: A History of ConstructiveA"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

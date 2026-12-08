@@ -1,0 +1,13 @@
+unit_id: "per-1751"
+label: "奥托·凡·图森布鲁克"
+label_alt:
+  - value: "Otto van Tussenbroek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 126"
+    quote: "其他用于家庭的新电器产品包括艺术家奥托·凡·图森布鲁克(Otto van Tussenbroek,1882—1957)为凡·德·赫姆(Van Der Heem）设计的流线型收音机和真空吸尘器"
+    paraphrase: null
+version: 1
+evidence_status: 二次

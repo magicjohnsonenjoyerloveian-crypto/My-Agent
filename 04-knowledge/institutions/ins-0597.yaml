@@ -1,0 +1,17 @@
+unit_id: "ins-0597"
+label: "工业同盟的瑞士分部"
+label_alt:
+  - value: "Swiss Werkbund"
+    script: "en"
+    kind: "外文"
+  - value: "瑞士工业同盟"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 389"
+    quote: "还有一个是工业同盟的瑞士分部"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

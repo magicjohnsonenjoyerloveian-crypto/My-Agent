@@ -1,0 +1,14 @@
+unit_id: "ins-0680"
+label: "德夫采勒"
+label_alt:
+  - value: "Devětsil"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 56"
+    quote: "战争期间捷克最有影响的先锋运动由德夫采勒（Devětsil）协会引领"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

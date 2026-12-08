@@ -1,0 +1,15 @@
+unit_id: "plc-0122"
+label: "波鸿"
+label_alt:
+  - value: "Bochum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 413"
+    quote: "它坐落于德国鲁尔地区的一座工业小镇波鸿境内"
+    paraphrase: null
+place_kind: "镇"
+summary: "德国鲁尔区工业小镇，广告构造工作室所在。 依据：行 413"
+version: 1
+evidence_status: 二次

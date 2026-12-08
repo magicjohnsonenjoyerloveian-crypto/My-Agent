@@ -1,0 +1,14 @@
+unit_id: "wrk-1581"
+label: "《东欧现代艺术：从波罗的海到巴尔干地区约 189C—1939》"
+label_alt:
+  - value: "Modern Art in Eastern Europe: From the Baltic to the Balkans, ca 1890-1939"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "还有 S. A. 曼斯巴赫(S.A. Mansbach)编辑的《东欧现代艺术：从波罗的海到巴尔干地区约 189C—1939》(Modern Art inEastern Europe: From the Baltic to t"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

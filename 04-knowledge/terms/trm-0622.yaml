@@ -1,0 +1,11 @@
+unit_id: "trm-0622"
+label: "机器美学"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "他们所宣称的“机器美学”也是如此"
+    paraphrase: null
+term_kind: "概念"
+definition: "勒·柯布西耶所倡，以机器为设计理想模板、住宅为居住的机器。 依据：行 69"
+version: 1
+evidence_status: 二次

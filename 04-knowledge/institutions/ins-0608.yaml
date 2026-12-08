@@ -1,0 +1,17 @@
+unit_id: "ins-0608"
+label: "PKZ"
+label_alt:
+  - value: "Burger-Kehl & Co."
+    script: "en"
+    kind: "外文"
+  - value: "汉堡-凯尔"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 437"
+    quote: "以“PKZ”的商标推广自己的时尚男装"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

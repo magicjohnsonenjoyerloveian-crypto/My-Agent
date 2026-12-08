@@ -1,0 +1,14 @@
+unit_id: "plc-0168"
+label: "塞萨洛尼基"
+label_alt:
+  - value: "Thessaloniki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 686"
+    quote: "位于塞萨洛尼基（Thessaloniki）的宇宙（Kosmos）冶金公司制作了希腊语和法语的双语目录"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

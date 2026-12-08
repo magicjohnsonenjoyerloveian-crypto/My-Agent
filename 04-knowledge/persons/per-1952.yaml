@@ -1,0 +1,13 @@
+unit_id: "per-1952"
+label: "艾格拉斯·特洛安诺斯"
+label_alt:
+  - value: "Aggelos Troianos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "Takis Theofilopoulos)和艾格拉斯·特洛安诺斯（Aggelos Troianos)创办的“梅涅特”(Menetor）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

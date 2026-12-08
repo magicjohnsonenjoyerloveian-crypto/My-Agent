@@ -1,0 +1,13 @@
+unit_id: "per-2129"
+label: "安托尼·瓦沃德"
+label_alt:
+  - value: "Antoni Wajwód"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 345"
+    quote: "安托尼·瓦沃德（Antoni Wajwód, 1905—1944）和亚德维嘉·.华德奇(Jadwiga Hładki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

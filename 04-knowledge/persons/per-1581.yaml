@@ -1,0 +1,14 @@
+unit_id: "per-1581"
+label: "威廉·莫里斯"
+label_alt:
+  - value: "William Morris (Lord Nuffield)"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "威廉·莫里斯(William Morris,1877—1963)在开始向汽车生产转行前生产自行车"
+    paraphrase: null
+summary: "英国汽车企业家，1877—1963；先产自行车后转汽车，1913年推出「牛津」，1924年成为英国最大汽车制造商。（与工艺美术运动的威廉·莫里斯同名不同人，源文明确要求区分） 依据：行 172"
+version: 1
+evidence_status: 二次

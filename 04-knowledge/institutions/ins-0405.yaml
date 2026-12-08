@@ -1,0 +1,15 @@
+unit_id: "ins-0405"
+label: "普里马韦拉"
+label_alt:
+  - value: "Primavera"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "“巴黎春天”百货公司的应用艺术工作室“普里马韦拉”（Primavera）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "巴黎春天百货的应用艺术工作室（Primavera），由吉列尔建立。 依据：行 17"
+version: 1
+evidence_status: 二次

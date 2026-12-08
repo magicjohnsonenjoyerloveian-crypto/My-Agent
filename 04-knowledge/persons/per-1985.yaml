@@ -1,0 +1,13 @@
+unit_id: "per-1985"
+label: "亚瑟·鲁格"
+label_alt:
+  - value: "Arthur Rüegg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "尤其是亚瑟·鲁格(Arthur Rüegg)主编的《20世纪瑞士家具和室内设计》(Swiss Furniture a"
+    paraphrase: null
+version: 1
+evidence_status: 二次

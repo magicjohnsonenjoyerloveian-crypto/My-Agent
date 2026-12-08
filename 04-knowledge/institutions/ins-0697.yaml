@@ -1,0 +1,14 @@
+unit_id: "ins-0697"
+label: "内瑟尔斯铎·沃根博公司"
+label_alt:
+  - value: "Nesselsdorfer Wagenbau-Fabriksgesellschaft"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 124"
+    quote: "中欧第一家汽车制造商内瑟尔斯铎·沃根博公司（Nesselsdorfer Wagenbau-Fabriksgesellschaft）更名为塔特拉"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

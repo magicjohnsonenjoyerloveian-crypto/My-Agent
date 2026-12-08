@@ -1,0 +1,14 @@
+unit_id: "per-1441"
+label: "诺曼·贝尔·盖迪斯"
+label_alt:
+  - value: "Norman Bel Geddes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 138"
+    quote: "尽管和美国设计师诺曼·贝尔·盖迪斯仅仅一年后在经典著作《地平线》中提出的火车相比"
+    paraphrase: null
+summary: "美国设计师，其著作《地平线》提出流线型火车。 依据：行 138"
+version: 1
+evidence_status: 二次

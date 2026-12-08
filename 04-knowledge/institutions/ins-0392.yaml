@@ -1,0 +1,15 @@
+unit_id: "ins-0392"
+label: "图书行会"
+label_alt:
+  - value: "Bücherkreis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 444"
+    quote: "和图书行会（Bücherkreis）都成立于1924年"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1924年成立，奇肖尔德为其设计系列封面。 依据：行 444"
+version: 1
+evidence_status: 二次

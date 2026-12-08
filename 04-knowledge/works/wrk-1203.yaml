@@ -1,0 +1,15 @@
+unit_id: "wrk-1203"
+label: "《1925年装饰艺术：巴黎展会的个人回忆》"
+label_alt:
+  - value: "Arts Décoratifs 1925: A Personal Recollection of the Paris Exhibition"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "关于20世纪20年代和30年代的重要的巴黎展览的著作有弗兰克·斯嘉丽和马乔里·汤利的《1925年装饰艺术：巴黎展会的个人回忆》和《巴黎1937"
+    paraphrase: null
+work_kind: "史书"
+summary: "斯嘉丽与汤利合著（Arts Décoratifs 1925）。 依据：行 305"
+version: 1
+evidence_status: 二次

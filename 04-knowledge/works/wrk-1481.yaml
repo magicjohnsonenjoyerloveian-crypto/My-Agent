@@ -1,0 +1,14 @@
+unit_id: "wrk-1481"
+label: "斯拉夫史诗"
+label_alt:
+  - value: "Slav Epic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 155"
+    quote: "被称为斯拉夫史诗（Slav Epic）的组画"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0603"
+label: "积家"
+label_alt:
+  - value: "Jaeger Le Coultre"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 402"
+    quote: "另一种微型产品是由日内瓦的一家公司“积家”（Jaeger Le Coultre）于1937 年生产的指南针相机（Compass Camera）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1874"
+label: "沃尔特·哈代格"
+label_alt:
+  - value: "Walter Herdeg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "1983)和沃尔特·哈代格（Walter Herdeg"
+    paraphrase: null
+version: 1
+evidence_status: 二次

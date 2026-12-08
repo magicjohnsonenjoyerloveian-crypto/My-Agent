@@ -1,0 +1,18 @@
+unit_id: "wrk-1210"
+label: "《英格兰工业设计探索》"
+label_alt:
+  - value: "An Enquiry into Industrial Art in England"
+    script: "en"
+    kind: "外文"
+  - value: "《英格兰工业艺术调查》"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "在《英格兰工业设计探索》这本书的最后章节里"
+    paraphrase: null
+work_kind: "其他"
+summary: "佩夫斯纳1937年出版的英国工业设计调查，结论称九成英国工业在艺术品位上有异议。 依据：行 13"
+version: 1
+evidence_status: 二次

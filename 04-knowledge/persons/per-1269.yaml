@@ -1,0 +1,14 @@
+unit_id: "per-1269"
+label: "保罗·泰尔施"
+label_alt:
+  - value: "Paul Tiersch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 278"
+    quote: "保罗·泰尔施(Paul Tiersch"
+    paraphrase: null
+summary: "哈雷艺术和设计学院创办者；以艺术项目与工业原型工作室实践制造联盟理念。 依据：行 278"
+version: 1
+evidence_status: 二次

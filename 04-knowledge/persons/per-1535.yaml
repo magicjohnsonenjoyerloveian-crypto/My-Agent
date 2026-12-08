@@ -1,0 +1,14 @@
+unit_id: "per-1535"
+label: "乔治·瓦尔·迈尔"
+label_alt:
+  - value: "George Val Myer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "这是由乔治·瓦尔·迈尔(George Val Myer, 1883—1959)来进行设计的"
+    paraphrase: null
+summary: "建筑设计师，1883—1959；设计BBC广播大厦并任公司「装饰顾问」，统筹其室内设计。 依据：行 69"
+version: 1
+evidence_status: 二次

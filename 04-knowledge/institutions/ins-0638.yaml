@@ -1,0 +1,14 @@
+unit_id: "ins-0638"
+label: "20世纪福克斯"
+label_alt:
+  - value: "20th Century Fox"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 614"
+    quote: "而他给 20世纪福克斯（20th CenturyFox）公司设计的电影海报则在场景处理方面加入了更为严肃的情感内容"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

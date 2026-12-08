@@ -1,0 +1,14 @@
+unit_id: "plc-0158"
+label: "泽布吕赫"
+label_alt:
+  - value: "Zeebrugge"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 366"
+    quote: "他曾设计了一张在海滨度假胜地泽布吕赫（Zeebrugge）微笑着的一家人的海报"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

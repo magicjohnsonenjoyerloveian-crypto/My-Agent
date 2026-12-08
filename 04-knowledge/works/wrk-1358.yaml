@@ -1,0 +1,14 @@
+unit_id: "wrk-1358"
+label: "诺贝尔体"
+label_alt:
+  - value: "Nobel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "诺贝尔体（Nobel）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

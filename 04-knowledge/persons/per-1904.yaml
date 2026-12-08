@@ -1,0 +1,13 @@
+unit_id: "per-1904"
+label: "爱德华多·詹纳"
+label_alt:
+  - value: "Eduardo Jenner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 605"
+    quote: "后者的艺术总监是爱德华多·詹纳（Eduardo Jenner, 1882—1967)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

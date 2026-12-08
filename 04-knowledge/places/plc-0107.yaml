@@ -1,0 +1,15 @@
+unit_id: "plc-0107"
+label: "苏黎世"
+label_alt:
+  - value: "Zurich"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 33"
+    quote: "在苏黎世"
+    paraphrase: null
+place_kind: "城"
+summary: "瑞士城市，达达主义者常于伏尔泰酒馆组织抗议活动。 依据：行 33"
+version: 1
+evidence_status: 二次

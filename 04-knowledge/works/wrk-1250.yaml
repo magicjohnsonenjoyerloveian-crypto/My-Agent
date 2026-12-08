@@ -1,0 +1,15 @@
+unit_id: "wrk-1250"
+label: "《四福音》"
+label_alt:
+  - value: "Four Gospels"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 287"
+    quote: "1931年出版的《四福音》（Four Gospels)"
+    paraphrase: null
+work_kind: "其他"
+summary: "1931年由吉尔亲自雕刻插图出版的庄重豪华本；含瘦长人物、叶片装饰与手绘字母。 依据：行 287"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,23 @@
+unit_id: "ach-0104"
+label: "奇科特酒吧"
+label_alt:
+  - value: "Bar Chicote"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 591"
+    quote: "他参与了马德里“奇科特酒吧”(Bar Chicote)的家具设计"
+    paraphrase: null
+function_primary: "商业"
+condition: "存"
+site_ref: "plc-0164"
+construction_phases:
+  - period:
+      from: 1931
+      to: 1933
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文未载业主"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

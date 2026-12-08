@@ -1,0 +1,13 @@
+unit_id: "per-2128"
+label: "爱德华德·曼提夫"
+label_alt:
+  - value: "Edward Manteuffel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 345"
+    quote: "这些人中包括爱德华德·曼提夫(Edward Manteuffel, 1908—1941)、安托尼·瓦沃德（Antoni Wajw"
+    paraphrase: null
+version: 1
+evidence_status: 二次

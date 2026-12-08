@@ -1,0 +1,14 @@
+unit_id: "wrk-1548"
+label: "《空间与形式》"
+label_alt:
+  - value: "Tér és Forma"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 539"
+    quote: "进步性的建筑和设计杂志《空间与形式》(Tér és Forma)诞生"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1414"
+label: "《装饰艺术百科全书，1890—1940》"
+label_alt:
+  - value: "Encyclopedia of the Decorative Arts, 1890—1940"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "的《装饰艺术百科全书，1890—1940》(Encyclopedia of the DecorativeArts,1890—1940）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

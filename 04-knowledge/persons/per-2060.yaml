@@ -1,0 +1,13 @@
+unit_id: "per-2060"
+label: "日登涅克·里克尔"
+label_alt:
+  - value: "Zdeněk Rykr"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 163"
+    quote: "FrantišekKysela) 和日登涅克·里克尔(Zdeněk Rykr1900—1940）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

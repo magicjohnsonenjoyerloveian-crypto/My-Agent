@@ -1,0 +1,14 @@
+unit_id: "per-1204"
+label: "席勒"
+label_alt:
+  - value: "Schiller"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "和席勒（Schiller）"
+    paraphrase: null
+summary: "德国诗人、剧作家；源文述其曾居于魏玛。 依据：行 9"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1321"
+label: "库尔特·科尔夫"
+label_alt:
+  - value: "Kurt Korff"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 428"
+    quote: "库尔特·科尔夫（KurtKorf"
+    paraphrase: null
+summary: "《柏林画报》编辑；较早感知图片报道潜力并培养摄影记者。 依据：行 428"
+version: 1
+evidence_status: 二次

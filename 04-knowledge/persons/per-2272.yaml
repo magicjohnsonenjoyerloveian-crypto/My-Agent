@@ -1,0 +1,13 @@
+unit_id: "per-2272"
+label: "切斯拉瓦·弗瑞里奇"
+label_alt:
+  - value: "Czesława Frejlich"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "还有切斯拉瓦·弗瑞里奇(Czesława Frejlich）编辑的《与众不同"
+    paraphrase: null
+version: 1
+evidence_status: 二次

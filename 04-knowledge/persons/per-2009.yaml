@@ -1,0 +1,13 @@
+unit_id: "per-2009"
+label: "贝德里奇·费因斯坦"
+label_alt:
+  - value: "Bedřich Feuerstein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 60"
+    quote: "参与辩论的建筑师包括贝德里奇·费因斯坦(Bedřich Feuerstein,1892—1936)、卡尔·霍奇克（Karel Honzik, 19001966)和杨·科特拉以前的学生"
+    paraphrase: null
+version: 1
+evidence_status: 二次

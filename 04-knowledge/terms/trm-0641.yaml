@@ -1,0 +1,15 @@
+unit_id: "trm-0641"
+label: "“7艺术”"
+label_alt:
+  - value: "7 Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 329"
+    quote: "与之相反的是活跃于1922年到1929年间前卫的“7艺术”运动"
+    paraphrase: null
+term_kind: "概念"
+definition: "1922—1929年活跃的比利时前卫运动，成员涵盖画家、雕塑家、建筑师、规划师、设计师与作家，主张艺术的统一与批量生产。 依据：行 329"
+version: 1
+evidence_status: 二次

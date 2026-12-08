@@ -1,15 +1,25 @@
-unit_id: "wrk-0702"
-label: "德国的装饰艺术运动"
+unit_id: wrk-0702
+label: 德国的装饰艺术运动
 label_alt:
-  - value: "Étude sur le mouvement d'art décoratif en Allemagne（1912）"
-    script: "en"
-    kind: "别名"
+- value: Étude sur le mouvement d'art décoratif en Allemagne（1912）
+  script: en
+  kind: 别名
+- value: 《德国装饰艺术运动研究》
+  script: zh
+  kind: 异名
+- value: Étude sur le mouvement d’art décoratif en Allemagne
+  script: en
+  kind: 外文
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
-  locator: "行 305"
-  quote: "相比德国或欧洲其他地区，法国对异域文化的抵触或许是最强烈的。而以瑞士建筑学家查尔斯·让妮雷（Charles Jeanneret)又名勒·柯布西耶为代表，却在法国积极介绍现代建筑和设计原则。与那些对德国风格和艺术组织保持怀疑的批判家相比，勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫里斯”，并且称赞那些他在德国观察到的实用艺术的新方向。通过比较，他表达出法国所处的那种毫无亮点，无可展示的尴尬境地。这本书争论的核心直指法国较它的瑞士同胞所表现出的更多的缺点。在去德国之前，勒·柯布西耶已经联系好去法国，并在1917年定居巴黎。在巴黎，他进行建筑实践并建了工作室生产现代家具，后又将法国的建筑和设计进一步推向了那层障壁，也许文化的彻底交流与发展就在不远。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md
+  locator: 行 305
+  quote: 相比德国或欧洲其他地区，法国对异域文化的抵触或许是最强烈的。而以瑞士建筑学家查尔斯·让妮雷（Charles Jeanneret)又名勒·柯布西耶为代表，却在法国积极介绍现代建筑和设计原则。与那些对德国风格和艺术组织保持怀疑的批判家相比，勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫里斯”，并且称赞那些他在德国观察到的实用艺术的新方向。通过比较，他表达出法国所处的那种毫无亮点，无可展示的尴尬境地。这本书争论的核心直指法国较它的瑞士同胞所表现出的更多的缺点。在去德国之前，勒·柯布西耶已经联系好去法国，并在1917年定居巴黎。在巴黎，他进行建筑实践并建了工作室生产现代家具，后又将法国的建筑和设计进一步推向了那层障壁，也许文化的彻底交流与发展就在不远。
   paraphrase: null
-work_kind: "其他"
-summary: "文献综述述及《德国的装饰艺术运动》，该处原文作：“勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫…”。 依据：行 305"
-version: 1
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 387
+  quote: 两年后柯布西耶完成了他的报告《德国装饰艺术运动研究》(Étude sur le movement d'artdecorative en Allemagne)
+  paraphrase: null
+work_kind: 其他
+summary: 文献综述述及《德国的装饰艺术运动》，该处原文作：“勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫…”。 依据：行 305
+version: 2
 evidence_status: 二次

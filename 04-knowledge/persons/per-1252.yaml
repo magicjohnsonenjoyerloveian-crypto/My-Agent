@@ -1,0 +1,14 @@
+unit_id: "per-1252"
+label: "O. W. H. 哈丹克"
+label_alt:
+  - value: "O. W. H. Hadank"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "公司曾委托知名商业艺术家 O. W. H. 哈丹克（O. W.H. Hadank）设计汽车样式"
+    paraphrase: null
+summary: "商业艺术家；1928年受霍希公司委托设计汽车样式。 依据：行 202"
+version: 1
+evidence_status: 二次

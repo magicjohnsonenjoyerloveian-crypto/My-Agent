@@ -1,0 +1,13 @@
+unit_id: "per-1740"
+label: "约瑟夫·德·里乌夫"
+label_alt:
+  - value: "Joseph de Leeuw"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "1900年成为商店主人的约瑟夫·德·里乌夫（Joseph deLeeuw）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

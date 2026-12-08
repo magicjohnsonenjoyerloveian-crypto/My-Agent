@@ -1,0 +1,13 @@
+unit_id: "per-2242"
+label: "米洛斯拉瓦·克勒萨"
+label_alt:
+  - value: "Miroslav Krleža"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 645"
+    quote: "为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面"
+    paraphrase: null
+version: 1
+evidence_status: 二次

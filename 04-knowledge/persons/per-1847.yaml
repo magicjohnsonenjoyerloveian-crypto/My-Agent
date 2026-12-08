@@ -1,0 +1,13 @@
+unit_id: "per-1847"
+label: "西奥·巴尔莫"
+label_alt:
+  - value: "Theo Ballmer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 449"
+    quote: "西奥·巴尔莫(Theo Ballmer,1902—1965)和马克斯·比尔（Max Bill,1908—1994）为代表"
+    paraphrase: null
+version: 1
+evidence_status: 二次

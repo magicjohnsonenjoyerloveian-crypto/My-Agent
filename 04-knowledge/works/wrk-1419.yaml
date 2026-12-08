@@ -1,0 +1,14 @@
+unit_id: "wrk-1419"
+label: "《传统与现代主义：设计1918—1940》"
+label_alt:
+  - value: "Tradition and Modernism: Design 1918—1940"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "合编的《传统与现代主义：设计1918—1940》（Tradition andModernism: Design 1918—1940)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

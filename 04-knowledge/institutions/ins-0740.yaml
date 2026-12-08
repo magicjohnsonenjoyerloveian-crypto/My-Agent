@@ -1,0 +1,14 @@
+unit_id: "ins-0740"
+label: "平面广告艺术家圈"
+label_alt:
+  - value: "KAGR"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 352"
+    quote: "组成了平面广告艺术家圈（KAGR）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

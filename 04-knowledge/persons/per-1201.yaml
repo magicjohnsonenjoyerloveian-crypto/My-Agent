@@ -1,0 +1,14 @@
+unit_id: "per-1201"
+label: "彼得·贝伦斯"
+label_alt:
+  - value: "Peter Behrens"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 23"
+    quote: "格罗皮乌斯曾短暂地任职于彼得·贝伦斯（Peter Behrens）工作室"
+    paraphrase: null
+summary: "德国建筑师与设计先驱，格罗皮乌斯曾任职于其工作室。 依据：行 23"
+version: 1
+evidence_status: 二次

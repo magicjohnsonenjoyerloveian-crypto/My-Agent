@@ -1,0 +1,13 @@
+unit_id: "per-1836"
+label: "奥托·莫拉克"
+label_alt:
+  - value: "Otto Morach"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "1982)和奥托·莫拉克（Otto Morach"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "trm-0607"
+label: "商业异体"
+label_alt:
+  - value: "Akzidenz Grotesk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 384"
+    quote: "“商业异体”(Akzidenz Grotesk)是德国早期的无衬线字体样式"
+    paraphrase: null
+term_kind: "器物名"
+definition: "德国早期无衬线字体样式（Akzidenz Grotesk），19世纪晚期停用，为德国现代无衬线字体先声。 依据：行 384"
+version: 1
+evidence_status: 二次

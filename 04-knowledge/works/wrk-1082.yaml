@@ -1,0 +1,15 @@
+unit_id: "wrk-1082"
+label: "辛特拉咖啡渗滤壶"
+label_alt:
+  - value: "Sintrax coffee percolator"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 278"
+    quote: "设计了那款著名的辛特拉咖啡渗滤壶(Sintrax coffee percolator)"
+    paraphrase: null
+work_kind: "其他"
+summary: "马克斯与华根菲尔德1925至1930年为耶钠玻璃制品公司设计的咖啡壶（Sintrax）。 依据：行 278"
+version: 1
+evidence_status: 二次

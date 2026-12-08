@@ -1,0 +1,13 @@
+unit_id: "per-2036"
+label: "茱莉亚·哈罗瓦"
+label_alt:
+  - value: "Júlia Horová"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "陶瓷艺术家茱莉亚·哈罗瓦(Júlia Horova, 1906—1978)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

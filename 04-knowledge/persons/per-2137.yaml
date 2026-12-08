@@ -1,0 +1,13 @@
+unit_id: "per-2137"
+label: "阿纳托尔·斯特恩"
+label_alt:
+  - value: "Anatol Stern"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 356"
+    quote: "19001967)和阿纳托尔·斯特恩(AnatolStern"
+    paraphrase: null
+version: 1
+evidence_status: 二次

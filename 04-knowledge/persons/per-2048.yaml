@@ -1,0 +1,13 @@
+unit_id: "per-2048"
+label: "弗兰迪谢克·比拉克"
+label_alt:
+  - value: "František Bílek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 149"
+    quote: "新艺术运动相关领域的哲学思想家弗兰迪谢克·比拉克(František Bilak"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1517"
+label: "C. R. W. 内文森"
+label_alt:
+  - value: "C. R. W. Nevinson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 34"
+    quote: "他们主要是 C. R. W. 内文森（C. R. W.Nevinson"
+    paraphrase: null
+summary: "英国画家；为伦敦地铁绘制目的地意象招贴，并影响考福尔的飞鸟母题。 依据：行 34"
+version: 1
+evidence_status: 二次

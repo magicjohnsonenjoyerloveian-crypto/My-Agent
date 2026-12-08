@@ -1,0 +1,15 @@
+unit_id: "ins-0414"
+label: "现代艺术家联盟"
+label_alt:
+  - value: "UAM"
+    script: "en"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 117"
+    quote: "组建了“现代艺术家联盟”(Union of ModernArtists）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1929年SAD部分成员退出后组建（UAM），涵盖建筑师、设计师与平面设计师。 依据：行 117"
+version: 1
+evidence_status: 二次

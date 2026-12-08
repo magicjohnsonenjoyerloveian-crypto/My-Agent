@@ -1,0 +1,13 @@
+unit_id: "per-1726"
+label: "巴特·德·里赫特"
+label_alt:
+  - value: "Bart de Ligt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 75"
+    quote: "这是一个为巴特·德·里赫特（Bart de Ligt）改造住宅的项目"
+    paraphrase: null
+version: 1
+evidence_status: 二次

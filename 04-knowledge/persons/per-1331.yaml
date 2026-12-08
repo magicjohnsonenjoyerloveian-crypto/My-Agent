@@ -1,0 +1,14 @@
+unit_id: "per-1331"
+label: "布朗诺·德雷斯勒"
+label_alt:
+  - value: "Bruno Dressler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 444"
+    quote: "布朗诺·德雷斯勒（Bruno Dressler）不仅是德国图书印刷协会（Bildungsverband derDeutschen Buchdrucker）的成员"
+    paraphrase: null
+summary: "德国图书印刷协会成员，与社会民主党关系紧密。 依据：行 444"
+version: 1
+evidence_status: 二次

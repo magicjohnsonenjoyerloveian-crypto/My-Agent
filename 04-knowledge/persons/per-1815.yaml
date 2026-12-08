@@ -1,0 +1,13 @@
+unit_id: "per-1815"
+label: "莫泽"
+label_alt:
+  - value: "Werner Moser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "建筑师维尔纳·莫泽(WernerMoser"
+    paraphrase: null
+version: 1
+evidence_status: 二次

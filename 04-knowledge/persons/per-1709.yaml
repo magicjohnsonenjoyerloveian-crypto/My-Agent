@@ -1,0 +1,14 @@
+unit_id: "per-1709"
+label: "克洛普"
+label_alt:
+  - value: "Hildo Krop"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "各种各样的学校和桥梁主要以克洛普（HildoKrop"
+    paraphrase: null
+summary: "荷兰雕塑家（1884—1970），为阿姆斯特丹的住宅区、学校与桥梁创作人物或动物石雕，并与克雷莫合作家具。 依据：行 35"
+version: 1
+evidence_status: 二次

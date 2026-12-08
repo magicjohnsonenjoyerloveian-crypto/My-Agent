@@ -1,0 +1,15 @@
+unit_id: "ins-0428"
+label: "奥迪恩唱片公司"
+label_alt:
+  - value: "Odéon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 254"
+    quote: "而1929年他为由奥迪恩唱片公司设计的海报包括一些环的形式"
+    paraphrase: null
+institution_kind: "其他"
+summary: "唱片公司，卡吕1929年为其设计海报。 依据：行 254"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,21 @@
+unit_id: per-1656
+label: 夏洛特·本顿
+label_alt:
+- value: Charlotte Benton
+  script: en
+  kind: 外文
+- value: 卡洛特·本登
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 361
+  quote: 该文收在夏洛特·本顿（Charlotte Benton）、蒂姆·本顿（TimBenton）与吉莱纳·伍德（Ghislaine Wood）所主编的《装饰艺术（1910—1939）》
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 688
+  quote: 卡洛特·本登（Charlotte Benton）在《德国、奥地利和荷兰》(Germany, Austria andthe Netherlands)上发表了一篇文章
+  paraphrase: null
+summary: 英国设计史学者；与本顿、伍德合编《装饰艺术（1910—1939）》。 依据：行 361
+version: 2
+evidence_status: 二次

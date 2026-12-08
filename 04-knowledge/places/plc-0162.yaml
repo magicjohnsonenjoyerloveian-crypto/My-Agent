@@ -1,0 +1,14 @@
+unit_id: "plc-0162"
+label: "图尔吉"
+label_alt:
+  - value: "Turgi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "并由位于图尔吉（Turgi）的灯饰制造商BAG进行生产"
+    paraphrase: null
+place_kind: "镇"
+version: 1
+evidence_status: 二次

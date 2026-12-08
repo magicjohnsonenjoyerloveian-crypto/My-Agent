@@ -1,0 +1,13 @@
+unit_id: "per-1729"
+label: "特鲁斯·施罗德"
+label_alt:
+  - value: "Truus Schröder-Schrader"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 88"
+    quote: "里特维德在1924年至1925年与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅中继续发展他的线条平面美学"
+    paraphrase: null
+version: 1
+evidence_status: 二次

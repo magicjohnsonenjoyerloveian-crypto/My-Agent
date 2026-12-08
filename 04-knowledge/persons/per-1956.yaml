@@ -1,0 +1,13 @@
+unit_id: "per-1956"
+label: "斯蒂芬诺斯·艾尔玛利奥提斯"
+label_alt:
+  - value: "Stephanos Almaliotis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 720"
+    quote: "设计了希腊第一批海报的斯蒂芬诺斯·艾尔玛利奥提斯（Stephanos Almaliotis"
+    paraphrase: null
+version: 1
+evidence_status: 二次

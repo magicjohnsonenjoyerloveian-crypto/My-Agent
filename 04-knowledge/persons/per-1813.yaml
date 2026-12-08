@@ -1,0 +1,13 @@
+unit_id: "per-1813"
+label: "吉迪翁"
+label_alt:
+  - value: "Sigfried Giedion"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 393"
+    quote: "现代家居和其他家居产品实际生产的推动者是西格弗里德·吉迪翁(Sigfried Giedion"
+    paraphrase: null
+version: 1
+evidence_status: 二次

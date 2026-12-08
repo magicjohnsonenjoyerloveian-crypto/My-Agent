@@ -1,0 +1,15 @@
+unit_id: "wrk-1156"
+label: "《约翰·哈特菲尔德》"
+label_alt:
+  - value: "John Heartfield"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "和克劳斯(Klaus Honef)等人编写的《约翰·哈特菲尔德》(John Heartfield)中"
+    paraphrase: null
+work_kind: "图"
+summary: "Pachnicke 与 Honef 等编写（John Heartfield），记录其左翼政治设计工作。 依据：行 482"
+version: 1
+evidence_status: 二次

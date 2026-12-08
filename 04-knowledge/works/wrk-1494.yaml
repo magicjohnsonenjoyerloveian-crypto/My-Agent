@@ -1,0 +1,14 @@
+unit_id: "wrk-1494"
+label: "《裂缝》"
+label_alt:
+  - value: "Zlom"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 181"
+    quote: "和《裂缝》（Zlom）中"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

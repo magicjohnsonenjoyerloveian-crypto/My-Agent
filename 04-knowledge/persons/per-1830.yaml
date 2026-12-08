@@ -1,0 +1,13 @@
+unit_id: "per-1830"
+label: "奥古斯托·贾科梅蒂"
+label_alt:
+  - value: "Augusto Giacometti"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 418"
+    quote: "奥古斯托·贾科梅蒂(Augusto Giacometti, 1877—1947)以及埃米尔·卡蒂诺克斯（Émile Cardinaux"
+    paraphrase: null
+version: 1
+evidence_status: 二次

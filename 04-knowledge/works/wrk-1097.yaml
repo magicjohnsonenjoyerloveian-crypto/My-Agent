@@ -1,0 +1,15 @@
+unit_id: "wrk-1097"
+label: "西斯卡椅"
+label_alt:
+  - value: "Cesca chair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 332"
+    quote: "也就是“西斯卡椅”(the Cesca chair)"
+    paraphrase: null
+work_kind: "其他"
+summary: "布劳耶1928年设计的悬臂椅（Cesca chair），仅结构用钢管，靠背椅面以黑色木材与藤条制作。 依据：行 332"
+version: 1
+evidence_status: 二次

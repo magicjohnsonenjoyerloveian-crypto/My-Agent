@@ -1,0 +1,13 @@
+unit_id: "per-2103"
+label: "卡达热娜·卡波洛"
+label_alt:
+  - value: "Katarzyna Kobro"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "他的妻子卡达热娜·卡波洛(Katarzyna Kobro,1898—1951）是一名雕塑家"
+    paraphrase: null
+version: 1
+evidence_status: 二次

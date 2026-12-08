@@ -1,0 +1,13 @@
+unit_id: "per-2212"
+label: "普莱沃特-莱芙蒙特"
+label_alt:
+  - value: "Privat-Livemont"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 604"
+    quote: "让人想起慕恰或普莱沃特-莱芙蒙特（Privat-Livemont）的风格"
+    paraphrase: null
+version: 1
+evidence_status: 二次

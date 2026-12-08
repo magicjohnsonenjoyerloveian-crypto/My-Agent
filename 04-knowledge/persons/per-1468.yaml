@@ -1,0 +1,14 @@
+unit_id: "per-1468"
+label: "罗杰·帕瑞"
+label_alt:
+  - value: "Roger Parry"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 233"
+    quote: "特别是为在Vu这样的插图杂志上刊登广告的公司拍摄商业广告的摄影家还有罗杰·帕瑞（Roger Parry"
+    paraphrase: null
+summary: "广告摄影家。 依据：行 233"
+version: 1
+evidence_status: 二次

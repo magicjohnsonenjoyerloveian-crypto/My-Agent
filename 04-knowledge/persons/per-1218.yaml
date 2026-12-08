@@ -1,0 +1,14 @@
+unit_id: "per-1218"
+label: "凡·杜斯伯格"
+label_alt:
+  - value: "Theo van Doesburg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 70"
+    quote: "杂志的创办者凡·杜斯伯格（Teovan Doesburg"
+    paraphrase: null
+summary: "荷兰艺术家，风格派创始人、德国构成派核心成员；办《风格》《机械》。 依据：行 70"
+version: 1
+evidence_status: 二次

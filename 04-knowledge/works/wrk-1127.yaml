@@ -1,0 +1,15 @@
+unit_id: "wrk-1127"
+label: "《柏林190C—1933：建筑和设计》"
+label_alt:
+  - value: "Berlin 1900-1933: Architecture and Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "编辑的期刊《柏林190C—1933：建筑和设计》(Berlin 1900—1933: Architecture andDesign）有着较为集中的讨论焦点"
+    paraphrase: null
+work_kind: "文集"
+summary: "布登西格编辑的期刊（Berlin 1900—1933: Architecture and Design），讨论焦点集中。 依据：行 476"
+version: 1
+evidence_status: 二次

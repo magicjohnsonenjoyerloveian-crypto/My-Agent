@@ -1,0 +1,13 @@
+unit_id: "per-1885"
+label: "约瑟夫·尤伊斯·塞尔特"
+label_alt:
+  - value: "Josep Lluís Sert"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "短期共事过的约瑟夫·尤伊斯·塞尔特(Josep Lluís Sert, 1901—1983)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

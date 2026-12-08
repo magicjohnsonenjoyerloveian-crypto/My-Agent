@@ -1,0 +1,14 @@
+unit_id: "ins-0573"
+label: "波鸿联合公司"
+label_alt:
+  - value: "Bochumer Verein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 258"
+    quote: "为德国波鸿联合公司（Bochumer Verein）所做的工作一样"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

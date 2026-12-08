@@ -1,0 +1,15 @@
+unit_id: "wrk-1213"
+label: "地铁示意图"
+label_alt:
+  - value: "London Underground map"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 51"
+    quote: "贝克开始了地铁示意图新版本的设计工作"
+    paraphrase: null
+work_kind: "图"
+summary: "亨利·贝克1931—1933年设计的伦敦地铁示意图；淡化站点距离、以方位系统表达线路，1933年向公众引荐。 依据：行 51"
+version: 1
+evidence_status: 二次

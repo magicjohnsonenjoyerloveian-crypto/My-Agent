@@ -1,0 +1,15 @@
+unit_id: "plc-0126"
+label: "捷克斯洛伐克"
+label_alt:
+  - value: "Czechoslovakia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 462"
+    quote: "纳粹入侵了捷克斯洛伐克"
+    paraphrase: null
+place_kind: "区域"
+summary: "中欧国家；1939年纳粹入侵，AIZ 被迫停刊。 依据：行 462"
+version: 1
+evidence_status: 二次

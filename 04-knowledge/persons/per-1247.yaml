@@ -1,0 +1,14 @@
+unit_id: "per-1247"
+label: "巩特尔·旺·佩奇曼"
+label_alt:
+  - value: "Günther von Pechmann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "巩特尔·旺·佩奇曼(Günther von Pechmann"
+    paraphrase: null
+summary: "1929年起任柏林皇家瓷厂设计指导，战前制造联盟领军人物。 依据：行 179"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1974"
+label: "丹尼尔·巴罗尼"
+label_alt:
+  - value: "Daniele Baroni"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "其中最先研究他的设计作品的要数丹尼尔·巴罗尼(Daniele Baroni)的《格里特·托马斯·里特维尔德的家具》(TheFurniture of Gerrit Thomas Rietveld)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

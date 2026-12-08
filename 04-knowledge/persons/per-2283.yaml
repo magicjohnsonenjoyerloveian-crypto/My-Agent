@@ -1,0 +1,13 @@
+unit_id: "per-2283"
+label: "鲁德夫·托克斯"
+label_alt:
+  - value: "Rudolf Tökés"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "鲁德夫·托克斯(RudolfTökés)在《贝拉·库恩和匈牙利苏维埃共和国"
+    paraphrase: null
+version: 1
+evidence_status: 二次

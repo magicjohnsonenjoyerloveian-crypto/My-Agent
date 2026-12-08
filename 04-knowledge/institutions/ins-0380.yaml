@@ -1,0 +1,15 @@
+unit_id: "ins-0380"
+label: "金世博铸字厂"
+label_alt:
+  - value: "Gebr. Klingspor"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 390"
+    quote: "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫（Rudolf Koch"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国铸字厂；委托柯赫设计卡贝尔等字体。 依据：行 390"
+version: 1
+evidence_status: 二次

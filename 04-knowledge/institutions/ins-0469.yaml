@@ -1,0 +1,15 @@
+unit_id: "ins-0469"
+label: "史蒂文森&威廉姆斯"
+label_alt:
+  - value: "Stevens & Williams"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 121"
+    quote: "莫里还为史蒂文森&威廉姆斯(Stevens &Williams）工厂设计过玻璃水瓶和葡萄酒杯"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国玻璃工厂；莫里为其设计玻璃水瓶、葡萄酒杯与「爵士时代鸡尾酒系列」。 依据：行 121"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1915"
+label: "弗兰茨·史朱沃"
+label_alt:
+  - value: "Franz Schuwer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "塞斯聘请了来自法国阿尔萨斯的设计师弗兰茨·史朱沃（Franz Schuwer"
+    paraphrase: null
+version: 1
+evidence_status: 二次

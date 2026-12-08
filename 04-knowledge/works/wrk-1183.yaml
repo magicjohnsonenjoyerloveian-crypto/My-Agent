@@ -1,0 +1,15 @@
+unit_id: "wrk-1183"
+label: "《不妥协者》"
+label_alt:
+  - value: "L'Intransigeant"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 245"
+    quote: "卡桑德拉1925年为巴黎报纸《不妥协者》(L'Intransigeant）制作的海报体现了这种新方向(图22.16)"
+    paraphrase: null
+work_kind: "其他"
+summary: "巴黎报纸（L'Intransigeant），卡桑德拉1925年为其作海报（图22.16）。 依据：行 245"
+version: 1
+evidence_status: 二次

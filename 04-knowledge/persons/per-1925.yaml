@@ -1,0 +1,13 @@
+unit_id: "per-1925"
+label: "毛利西奥·阿姆斯特"
+label_alt:
+  - value: "Mauricio Amster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 630"
+    quote: "波兰设计师毛利西奥·阿姆斯特(Mauricio Amster,1907—1980)使得杂志在设计方面发生了很大的改变"
+    paraphrase: null
+version: 1
+evidence_status: 二次

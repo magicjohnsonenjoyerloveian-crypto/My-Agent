@@ -1,0 +1,15 @@
+unit_id: "wrk-1240"
+label: "毛利塔里亚"
+label_alt:
+  - value: "Mauretania"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "Aquitania)和毛利塔里亚（Mauretania)"
+    paraphrase: null
+work_kind: "其他"
+summary: "丘纳德公司一战前的客轮；被视为过时的旧船队之一。 依据：行 227"
+version: 1
+evidence_status: 二次

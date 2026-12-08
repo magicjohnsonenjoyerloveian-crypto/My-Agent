@@ -1,0 +1,14 @@
+unit_id: "per-1349"
+label: "夏洛特·乔森特-吉列尔"
+label_alt:
+  - value: "Charlotte Chaucet-Guillere"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "他任命自己的妻子夏洛特·乔森特-吉列尔(Charlotte Chaucet-Guillere, 1878—1964) 担任美术总监"
+    paraphrase: null
+summary: "普里马韦拉工作室美术总监；为巴黎春天设计餐厅与卧室用品。 依据：行 17"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "plc-0160"
+label: "伯尔尼"
+label_alt:
+  - value: "Bern"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 391"
+    quote: "瑞士国际展览会(Swiss National Exhibition)在伯尔尼(Bern)举办"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1778"
+label: "亨尼·卡恩"
+label_alt:
+  - value: "Henny Cahn"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 265"
+    quote: "1978)和亨尼·卡恩(Henny Cahn, 1908—"
+    paraphrase: null
+version: 1
+evidence_status: 二次

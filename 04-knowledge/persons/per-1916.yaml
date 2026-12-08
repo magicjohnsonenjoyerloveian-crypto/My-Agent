@@ -1,0 +1,13 @@
+unit_id: "per-1916"
+label: "米格尔·耐罗"
+label_alt:
+  - value: "Miguel Narro"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "这其中就包括米格尔·耐罗(Miguel Narro"
+    paraphrase: null
+version: 1
+evidence_status: 二次

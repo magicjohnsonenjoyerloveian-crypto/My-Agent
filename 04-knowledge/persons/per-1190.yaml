@@ -1,0 +1,14 @@
+unit_id: "per-1190"
+label: "吉加·维尔托夫"
+label_alt:
+  - value: "Dziga Vertov"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 175"
+    quote: "吉加·维尔托夫（Dziga Vertov,1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论家之一。"
+    paraphrase: null
+summary: "苏联电影导演与理论家，1896—1954；《电影真理》作者。 依据：行 175"
+version: 1
+evidence_status: 二次

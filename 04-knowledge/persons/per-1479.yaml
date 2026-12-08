@@ -1,0 +1,14 @@
+unit_id: "per-1479"
+label: "查尔斯·盖斯曼"
+label_alt:
+  - value: "Charles Gesmar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 264"
+    quote: "查尔斯·盖斯曼(Charles Gesmar,1900—1928)的许多海报中描绘了她的形象"
+    paraphrase: null
+summary: "海报设计师；为蜜丝婷瑰作海报，并设计其道具与礼服。 依据：行 264"
+version: 1
+evidence_status: 二次

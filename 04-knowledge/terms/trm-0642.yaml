@@ -1,0 +1,15 @@
+unit_id: "trm-0642"
+label: "雷克斯主义"
+label_alt:
+  - value: "Rexism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 379"
+    quote: "马格利特对于模糊图像的兴趣在反对雷克斯主义（Rexism）的一幅政治海报中可见一斑"
+    paraphrase: null
+term_kind: "概念"
+definition: "比利时20世纪30年代晚期的法西斯政治运动；马格利特为其设计过反制海报，镜中映出希特勒而非本人。 依据：行 379"
+version: 1
+evidence_status: 二次

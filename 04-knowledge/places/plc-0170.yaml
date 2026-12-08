@@ -1,0 +1,14 @@
+unit_id: "plc-0170"
+label: "白院聚落"
+label_alt:
+  - value: "Weissenhof Siedlung"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 70"
+    quote: "同时德国新型社会住宅发展中的极简设计白院聚落（Weissenhof Siedlung)"
+    paraphrase: null
+place_kind: "区域"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1524"
+label: "“广告机械师”"
+label_alt:
+  - value: "Reklama Mechano"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "名为“广告机械师”（ReklamaMechano）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

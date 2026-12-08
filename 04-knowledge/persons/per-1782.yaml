@@ -1,0 +1,13 @@
+unit_id: "per-1782"
+label: "保罗·雪铁龙"
+label_alt:
+  - value: "Paul Citroen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "创立人是包豪斯的毕业生德国人保罗·雪铁龙（PaulCitroen"
+    paraphrase: null
+version: 1
+evidence_status: 二次

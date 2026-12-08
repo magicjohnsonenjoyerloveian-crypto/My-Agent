@@ -1,0 +1,14 @@
+unit_id: "per-1263"
+label: "埃米尔·拉施"
+label_alt:
+  - value: "Emil Rasch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 264"
+    quote: "受墙纸生产商埃米尔·拉施（Emil Rasch）委托而设计的这些墙纸有着精细的质地和与众不同的花纹"
+    paraphrase: null
+summary: "墙纸生产商；委托包豪斯壁画工作室设计墙纸，首年售出450万卷。 依据：行 264"
+version: 1
+evidence_status: 二次

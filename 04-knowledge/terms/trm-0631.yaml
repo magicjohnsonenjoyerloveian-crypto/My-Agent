@@ -1,0 +1,15 @@
+unit_id: "trm-0631"
+label: "阿姆斯特丹学派"
+label_alt:
+  - value: "Amsterdam School"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "工艺美术传统对阿姆斯特丹学派(Amsterdam School）的建筑师和设计师们产生了强大的影响"
+    paraphrase: null
+term_kind: "概念"
+definition: "荷兰表现主义建筑与设计流派，反对贝尔拉格的理性主义，主张建筑与铁制品、彩色玻璃结合，反对大批量生产。 依据：行 29"
+version: 1
+evidence_status: 二次

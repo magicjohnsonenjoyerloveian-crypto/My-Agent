@@ -1,0 +1,14 @@
+unit_id: "wrk-1447"
+label: "《设计师汉斯·科赖》"
+label_alt:
+  - value: "Hans Coray: Künstler und Entwerfer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "Furniture and Interiors in the20th Century)以及展览目录《设计师汉斯·科赖》(Hans Coray: Künstler und Entwerfer);西马·恩格贝曼（Sima"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

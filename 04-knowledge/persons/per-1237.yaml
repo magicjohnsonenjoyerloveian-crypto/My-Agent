@@ -1,0 +1,14 @@
+unit_id: "per-1237"
+label: "马塞尔·布劳耶"
+label_alt:
+  - value: "Marcel Breuer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 141"
+    quote: "马塞尔·布劳耶设计的形式端庄的大厅家具令这座房屋有了一个雄浑大气的门厅"
+    paraphrase: null
+summary: "匈牙利籍包豪斯学生，家具工作室；1922年作樱桃木椅，后以钢管家具著称。 依据：行 141"
+version: 1
+evidence_status: 二次

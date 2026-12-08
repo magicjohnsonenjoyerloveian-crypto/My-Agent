@@ -1,0 +1,14 @@
+unit_id: "per-1362"
+label: "皮埃尔·帕图"
+label_alt:
+  - value: "Patout"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”"
+    paraphrase: null
+summary: "建筑师，设计博览会收藏家之家。 依据：行 37"
+version: 1
+evidence_status: 二次

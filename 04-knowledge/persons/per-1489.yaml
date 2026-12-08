@@ -1,0 +1,14 @@
+unit_id: "per-1489"
+label: "亚历山大·托尔梅"
+label_alt:
+  - value: "Alexander Tolmer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 293"
+    quote: "法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》"
+    paraphrase: null
+summary: "法国印刷商与设计批评家；1931年出版《布局的理论与实践》。 依据：行 293"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1600"
+label: "奥斯丁·库珀"
+label_alt:
+  - value: "Austin Cooper"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "奥斯丁·库珀（Austin Cooper, 18901964）也为南方铁路公司（Southern Railways）做过一些奇特的海报"
+    paraphrase: null
+summary: "英国招贴艺术家，1890—1964；为南方铁路公司作奇特海报，并发展强烈的图片招贴形式。 依据：行 223"
+version: 1
+evidence_status: 二次

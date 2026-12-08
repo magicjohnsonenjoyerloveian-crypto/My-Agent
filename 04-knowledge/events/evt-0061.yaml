@@ -1,0 +1,18 @@
+unit_id: "evt-0061"
+label: "血腥周日"
+label_alt:
+  - value: "Bloody Sunday"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 5"
+    quote: "1905年1月，抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射，这就是著名的“血腥周日”(Bloody Sunday)事件，由此一场大规模的反沙皇运动暴发了。"
+    paraphrase: null
+event_kind: 其他
+occurred_at:
+  from: 1905
+  to: null
+summary: "1905年1月彼得堡工人游行遭沙皇军队扫射，成为反沙皇运动的导火索。 依据：行 5"
+version: 1
+evidence_status: 二次

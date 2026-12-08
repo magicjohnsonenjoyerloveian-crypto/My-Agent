@@ -1,0 +1,14 @@
+unit_id: "wrk-1453"
+label: "《赫伯特·马特：光图形艺术家及其二三十年代的作品》"
+label_alt:
+  - value: "Herbert Matter: Foto-Grafiker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "1968), 《赫伯特·马特：光图形艺术家及其二三十年代的作品》(Herbert Matter: Foto-Grafiker, Sehformender Zeit:"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

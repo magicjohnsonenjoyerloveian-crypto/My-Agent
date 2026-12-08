@@ -1,0 +1,14 @@
+unit_id: "per-1319"
+label: "凯萨·多梅拉"
+label_alt:
+  - value: "Cesar Domela"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 411"
+    quote: "凯萨·多梅拉（César Domela"
+    paraphrase: null
+summary: "新版式拥护者之一。 依据：行 411"
+version: 1
+evidence_status: 二次

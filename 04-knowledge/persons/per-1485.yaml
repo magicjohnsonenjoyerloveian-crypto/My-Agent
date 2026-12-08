@@ -1,0 +1,14 @@
+unit_id: "per-1485"
+label: "查尔斯·佩尼奥"
+label_alt:
+  - value: "Charles Peignot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 281"
+    quote: "查尔斯·佩尼奥(Charles Peignot"
+    paraphrase: null
+summary: "乔治之子，合并后领导德贝尔尼和佩尼奥公司；委托设计毕弗、钢铁、佩尼奥等字体。 依据：行 281"
+version: 1
+evidence_status: 二次

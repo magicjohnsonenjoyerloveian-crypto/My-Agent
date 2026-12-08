@@ -1,0 +1,14 @@
+unit_id: "per-1340"
+label: "古斯塔夫-路易斯·乔米斯"
+label_alt:
+  - value: "Gustave-Louis Jaulmes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "挂毯和装饰纺织品的建筑师古斯塔夫-路易斯·乔米斯(Gustave-LouisJaulmes"
+    paraphrase: null
+summary: "建筑师，擅壁画、挂毯与装饰纺织品，法国艺术品公司成员。 依据：行 15"
+version: 1
+evidence_status: 二次

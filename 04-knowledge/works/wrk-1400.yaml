@@ -1,0 +1,10 @@
+unit_id: "wrk-1400"
+label: "La Cuadra"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 595"
+    quote: "西班牙的第一款汽车La Cuadra生产于1898年"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

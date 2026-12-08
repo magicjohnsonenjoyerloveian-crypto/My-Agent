@@ -1,0 +1,13 @@
+unit_id: "per-1804"
+label: "维克多·塞尔夫朗克"
+label_alt:
+  - value: "Victor Servranckx"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 329"
+    quote: "以及艺术家兼设计师维克多·塞尔夫朗克（VictorServranckx, 1897—1965)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

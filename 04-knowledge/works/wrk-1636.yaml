@@ -1,0 +1,14 @@
+unit_id: "wrk-1636"
+label: "《东方的达达：罗马尼亚歌剧院的歌舞表演》"
+label_alt:
+  - value: "Dada East: The Romanians of Cabaret Voltaire"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "对匈牙利达达主义的研究《东方的达达：罗马尼亚歌剧院的歌舞表演》（DadaEast: The Romanians of Cabaret Voltaire) ;《装修"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

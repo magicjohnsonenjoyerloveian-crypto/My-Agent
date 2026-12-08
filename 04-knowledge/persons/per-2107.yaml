@@ -1,0 +1,13 @@
+unit_id: "per-2107"
+label: "斯奇蒙·西库斯"
+label_alt:
+  - value: "Szymon Syrkus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "最开始由建筑师斯奇蒙·西库斯(Szymon Syrkus,1893—1964)发起"
+    paraphrase: null
+version: 1
+evidence_status: 二次

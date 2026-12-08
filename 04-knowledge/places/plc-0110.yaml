@@ -1,0 +1,15 @@
+unit_id: "plc-0110"
+label: "汉诺威"
+label_alt:
+  - value: "Hanover"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 84"
+    quote: "在汉诺威"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，施维特斯于此发起墨茨运动并经营广告中心，百利金设于此。 依据：行 84"
+version: 1
+evidence_status: 二次

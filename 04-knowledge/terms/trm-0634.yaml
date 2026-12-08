@@ -1,0 +1,15 @@
+unit_id: "trm-0634"
+label: "荷兰功能主义"
+label_alt:
+  - value: "Dutch Functionalism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 96"
+    quote: "荷兰功能主义派反对阿姆斯特丹学派的个人表现和反机械化"
+    paraphrase: null
+term_kind: "概念"
+definition: "反对阿姆斯特丹学派的个人表现与反机械化，以比风格派更灵活的方式阐述大规模生产潜力的荷兰取向。 依据：行 96"
+version: 1
+evidence_status: 二次

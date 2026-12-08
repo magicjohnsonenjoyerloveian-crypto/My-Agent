@@ -1,0 +1,15 @@
+unit_id: "wrk-1215"
+label: "戈雷尔报告"
+label_alt:
+  - value: "《优秀设计与日常用品的生产与展览》"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 79"
+    quote: "因而后来被称为“戈雷尔报告”"
+    paraphrase: null
+work_kind: "其他"
+summary: "英国商业部发布的报告《优秀设计与日常用品的生产与展览》，由洛德·戈雷尔主持；力推优秀设计并促成艺术与工业委员会。 依据：行 79"
+version: 1
+evidence_status: 二次

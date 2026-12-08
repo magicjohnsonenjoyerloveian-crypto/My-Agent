@@ -1,0 +1,13 @@
+unit_id: "per-1920"
+label: "理查德·格拉特·米拉克莱"
+label_alt:
+  - value: "Ricard Giralt Miracle"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "理查德·格拉特·米拉克莱(Ricard Giralt Miracle, 1911—1994）和尼克劳·米拉莱斯（Nicolau Miralles"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1238"
+label: "格里特·里特维尔德"
+label_alt:
+  - value: "Gerrit Rietveld"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 143"
+    quote: "他的兴趣点很快就转移到了荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）所倡导的简约型风格上"
+    paraphrase: null
+summary: "荷兰家具设计师，倡导简约线形结构；布劳耶早期椅作受其影响。 依据：行 143"
+version: 1
+evidence_status: 二次

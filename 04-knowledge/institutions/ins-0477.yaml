@@ -1,0 +1,15 @@
+unit_id: "ins-0477"
+label: "帕金森火炉厂"
+label_alt:
+  - value: "Parkinson Stove Company"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 148"
+    quote: "1935年也为帕金森火炉厂(Parkinson Stove Company)设计了煤气炉"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国炉具制造企业；1935年委托阿尔希·布莱德设计煤气炉。 依据：行 148"
+version: 1
+evidence_status: 二次

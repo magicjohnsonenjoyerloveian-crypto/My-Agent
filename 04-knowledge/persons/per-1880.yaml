@@ -1,0 +1,13 @@
+unit_id: "per-1880"
+label: "安东尼·高迪"
+label_alt:
+  - value: "Antoni Gaudí"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 560"
+    quote: "安东尼·高迪(AntonGaudi)、圣路易斯·多梅内克·多明尼克(LluisDomènechy Montene"
+    paraphrase: null
+version: 1
+evidence_status: 二次

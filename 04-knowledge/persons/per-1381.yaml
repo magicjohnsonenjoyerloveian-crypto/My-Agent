@@ -1,0 +1,14 @@
+unit_id: "per-1381"
+label: "费尔南达·雷格尔"
+label_alt:
+  - value: "Fernand Léger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 76"
+    quote: "墙壁上悬挂着他自己的纯粹主义绘画和费尔南达·雷格尔的画作"
+    paraphrase: null
+summary: "画家；其画作悬于新精神馆墙上，并参与电影道具设计。 依据：行 76"
+version: 1
+evidence_status: 二次

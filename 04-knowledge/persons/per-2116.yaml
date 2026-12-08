@@ -1,0 +1,13 @@
+unit_id: "per-2116"
+label: "瑟格蒙特·卡米斯基"
+label_alt:
+  - value: "Zygmunt Kamiński"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 333"
+    quote: "他们是瑟格蒙特·卡米斯基(Zygmunt Kaminski,1888—1969)和埃德蒙德·巴特洛米切克(EdmundBartłomiejczyk"
+    paraphrase: null
+version: 1
+evidence_status: 二次

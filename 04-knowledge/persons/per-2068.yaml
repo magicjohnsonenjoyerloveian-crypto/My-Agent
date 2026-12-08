@@ -1,0 +1,13 @@
+unit_id: "per-2068"
+label: "扬·弗洛米克"
+label_alt:
+  - value: "Jan Fromek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 183"
+    quote: "扬·弗洛米克（JanFromek）为其负责人"
+    paraphrase: null
+version: 1
+evidence_status: 二次

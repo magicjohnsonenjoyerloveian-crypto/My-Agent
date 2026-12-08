@@ -1,0 +1,14 @@
+unit_id: "per-1571"
+label: "诺埃尔·卡林顿"
+label_alt:
+  - value: "Noel Carrington"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 152"
+    quote: "另外一个评论家诺埃尔·卡林顿（NoelCarrington"
+    paraphrase: null
+summary: "英国评论家、装帧设计师与出版商，1895—1989；1934年出版《文明中的设计》。 依据：行 152"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1426"
+label: "朱尔斯·萨洛蒙"
+label_alt:
+  - value: "Jules Salomon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "工程师朱尔斯·萨洛蒙(JulesSalomon"
+    paraphrase: null
+summary: "工程师，负责雪铁龙C型车制造。 依据：行 161"
+version: 1
+evidence_status: 二次

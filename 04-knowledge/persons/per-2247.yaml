@@ -1,0 +1,13 @@
+unit_id: "per-2247"
+label: "罗斯·苏塔"
+label_alt:
+  - value: "Romans Suta"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 669"
+    quote: "三位艺术家罗斯·苏塔（RomansSuta"
+    paraphrase: null
+version: 1
+evidence_status: 二次

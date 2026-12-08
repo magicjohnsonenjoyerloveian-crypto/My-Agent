@@ -1,0 +1,14 @@
+unit_id: "per-1291"
+label: "奥托·欧特勒"
+label_alt:
+  - value: "Otto Ottler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 360"
+    quote: "和奥托·欧特勒（Otto Ottler, 1891—1965）"
+    paraphrase: null
+summary: "慕尼黑商业艺术家；有时模仿霍尔韦恩对上层社会男女的描绘。 依据：行 360"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1731"
+label: "吉斯本"
+label_alt:
+  - value: "W.H. Gispen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 96"
+    quote: "W. H. 吉斯本（W. H. Gispen,1890—1981）和马特·斯坦(Mart Stam"
+    paraphrase: null
+version: 1
+evidence_status: 二次

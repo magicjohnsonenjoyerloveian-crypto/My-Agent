@@ -1,0 +1,15 @@
+unit_id: "wrk-1307"
+label: "《30年代的钢管家具》"
+label_alt:
+  - value: "Pel and Tubular Steel Furniture of the Thirties"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "的《30年代的钢管家具》"
+    paraphrase: null
+work_kind: "其他"
+summary: "夏普、本顿与坎贝尔·科尔合著，1977年出版。 依据：行 363"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1660"
+label: "丹尼斯·夏普"
+label_alt:
+  - value: "Dennis Sharp"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 361"
+    quote: "该文收在丹尼斯·夏普（DennisSharp）主编的《理性主义"
+    paraphrase: null
+summary: "英国建筑学者；主编《理性主义：现代运动的设计与理论》。 依据：行 361"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1567"
+label: "克莉丝汀·弗雷德里克"
+label_alt:
+  - value: "Christine Frederick"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 148"
+    quote: "但根据诸如美国人克莉丝汀·弗雷德里克(Christine Frederick)之类的管理专家的理论指导"
+    paraphrase: null
+summary: "美国管理专家；1920年出版《家务工程》，其理论指导英国厨房与家电的合理化。 依据：行 148"
+version: 1
+evidence_status: 二次

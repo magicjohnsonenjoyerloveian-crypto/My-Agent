@@ -1,0 +1,13 @@
+unit_id: "per-2180"
+label: "桑德·波特尼克"
+label_alt:
+  - value: "Sándor Bortnyik"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "在魏玛待过而没有加入包豪斯的匈牙利人之一是桑德·波特尼克（Sándor Bortnyik"
+    paraphrase: null
+version: 1
+evidence_status: 二次

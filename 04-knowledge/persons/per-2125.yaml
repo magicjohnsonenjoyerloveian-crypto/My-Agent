@@ -1,0 +1,13 @@
+unit_id: "per-2125"
+label: "玛瑞恩·瓦伦诺维奇"
+label_alt:
+  - value: "Marian Walentynowicz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 341"
+    quote: "玛瑞恩·瓦伦诺维奇（Marian Walentynowicz,1896—1967）、叶瑟·赫涅维斯基（JerzyHryniewiecki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

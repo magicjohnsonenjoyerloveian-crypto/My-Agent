@@ -1,0 +1,21 @@
+unit_id: ins-0598
+label: “住宅需求”
+label_alt:
+- value: wohnbedarf
+  script: en
+  kind: 外文
+- value: 沃恩贝达夫
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 395
+  quote: 吉迪翁开了一家名为“住宅需求”（wohnbedarf）的公司
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 97
+  quote: 美丽家装可以与苏黎世的沃恩贝达夫（wohnbedarf)、哥本哈根的BO 和斯德哥尔摩的 Svenskt Tenn 相媲美
+  paraphrase: null
+institution_kind: 其他
+version: 2
+evidence_status: 二次

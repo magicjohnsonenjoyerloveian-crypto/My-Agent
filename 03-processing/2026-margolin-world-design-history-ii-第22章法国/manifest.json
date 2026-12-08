@@ -1,0 +1,70 @@
+{
+  "doc_id": "2026-margolin-world-design-history-ii-第22章法国",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md",
+      "original_path": "E:\\1.知识蒸馏系统\\My-Agent\\02-sources\\2026-margolin-world-design-history-ii\\第22章法国\\full22.md",
+      "sha256": "sha256:9ecec7691753e6307e1092bd9414ab069a96ec85683bcc05fc673ca86b368e41",
+      "raw_sha256": "sha256:9ecec7691753e6307e1092bd9414ab069a96ec85683bcc05fc673ca86b368e41",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 99090,
+      "line_count": 389,
+      "registration": "reused_existing"
+    }
+  ],
+  "processing_scope": {
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md"
+    ]
+  },
+  "input_fingerprint": "sha256:21968c1d2e6ec4e4e82fbcc968c400e1e4a5015896d704f744a16494f346055c",
+  "input_fingerprint_serialization": "sha256(text_crlf_to_lf_v1)",
+  "registration": {
+    "registered_at": "2026-12-07",
+    "files_total": 1,
+    "files_copied": 0,
+    "files_reused": 1,
+    "hash_verified": 1
+  },
+  "coverage": {
+    "source_blocks_total": 19,
+    "source_blocks_mapped": 19,
+    "source_blocks_reviewed": 19,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "source_lines_total": 389,
+    "source_lines_read": 389,
+    "source_lines_unread": 0,
+    "reading_line_coverage_percent": 100.0,
+    "files_read": 1,
+    "files_total": 1
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent-wdhi2",
+    "reviewed_at": "2026-12-07",
+    "source_version": "sha256:21968c1d2e6ec4e4e82fbcc968c400e1e4a5015896d704f744a16494f346055c",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent 逐块阅读源文、逐条裁决候选；仅 source_backed_only，未外部核验，图版未逐张核验。"
+  },
+  "candidate_counts": {
+    "total": 285,
+    "pending": 0,
+    "applied": 273,
+    "blocked": 0,
+    "deferred": 0,
+    "duplicate_skipped": 12
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e363896a7eb3626b40f71f5c333883be862836faac34553fe5ed9229219a4a0e",
+    "semantic-units.jsonl": "sha256:5b198ba3cd511f971f7bfc115d02d08af02ae9152209b80350c9cad0515be79b",
+    "candidate-ledger.jsonl": "sha256:c5bd035dce155a272f2bea309d54eb9bf9ddd8ad209bc638c1f70904a4846f12",
+    "summary.md": "sha256:0a2cd6d967b4494d7a3a0985a007791338b99d4c135f46f1147545168d3a276d"
+  },
+  "unresolved": []
+}

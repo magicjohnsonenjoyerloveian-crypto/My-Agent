@@ -1,0 +1,13 @@
+unit_id: "per-2097"
+label: "左菲亚·斯特列斯嘉"
+label_alt:
+  - value: "Zofia Stryjeńska"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 272"
+    quote: "左菲亚·斯特列斯嘉(Zofia Stryje n ska, 1891—1976）设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1352"
+label: "朱利叶斯·迈耶-格雷夫"
+label_alt:
+  - value: "Julius Meier-Graefe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "杜弗莱纳曾在19 世纪 90年代管理过朱利叶斯·迈耶-格雷夫的“拉麦森现代”(La Maison Moderne)工作室"
+    paraphrase: null
+summary: "拉麦森现代工作室经营者；福洛曾为其设计铜器与纺织品。 依据：行 17"
+version: 1
+evidence_status: 二次

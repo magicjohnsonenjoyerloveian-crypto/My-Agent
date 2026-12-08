@@ -1,0 +1,13 @@
+unit_id: "per-1755"
+label: "列奥·贝克兰"
+label_alt:
+  - value: "Leo Baekeland"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "酚醛树脂是由美国的列奥·贝克兰（Leo Baekeland）博士于1907年至1909年研发出来的"
+    paraphrase: null
+version: 1
+evidence_status: 二次

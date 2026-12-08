@@ -1,0 +1,13 @@
+unit_id: "per-2264"
+label: "苏珊妮·安娜"
+label_alt:
+  - value: "Susanne Anna"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "由苏珊妮·安娜(Susanne Anna)编辑的《东边的包豪斯》（DasBauhaus im Osten)和《斯洛"
+    paraphrase: null
+version: 1
+evidence_status: 二次

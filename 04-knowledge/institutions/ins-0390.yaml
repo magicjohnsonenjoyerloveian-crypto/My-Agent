@@ -1,0 +1,15 @@
+unit_id: "ins-0390"
+label: "乌尔斯坦因出版公司"
+label_alt:
+  - value: "Ullstein"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 426"
+    quote: "该杂志隶属于乌尔斯坦因出版公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "柏林出版公司；《柏林画报》所属，另出《友好》《女士》等刊。 依据：行 426"
+version: 1
+evidence_status: 二次

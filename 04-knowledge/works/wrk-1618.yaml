@@ -1,0 +1,14 @@
+unit_id: "wrk-1618"
+label: "《1892年至今的波兰海报，来自维拉诺海报博物馆的藏品》"
+label_alt:
+  - value: "Das Polnische Plakat von 1892 bis Heute aus dem Sammlungen des Plakatmuseums Wilanów"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "《1892年至今的波兰海报，来自维拉诺海报博物馆的藏品》(Das Polnische Plakat von 1892 bis Heute ausdem Sa"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,17 @@
+unit_id: "evt-0108"
+label: "特里亚农条约"
+label_alt:
+  - value: "Treaty of Trianon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 511"
+    quote: "由于在1920年与西方列强签署的特里亚农条约"
+    paraphrase: null
+event_kind: "制度变更"
+occurred_at:
+  from: 1920
+  to: 1920
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "plc-0119"
+label: "乌拉尔山脉"
+label_alt:
+  - value: "Ural Mountains"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 310"
+    quote: "在乌拉尔山脉（Ural Mountains）的马格尼托格尔斯克（Magnitogorsk）参加了一项有关新工业城市的建筑项目"
+    paraphrase: null
+place_kind: "山川"
+summary: "苏联山脉，马格尼托格尔斯克新工业城市规划所在地。 依据：行 310"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1613"
+label: "伯特霍尔德·沃尔普"
+label_alt:
+  - value: "Berthold Wolpe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 301"
+    quote: "1940),是由伯特霍尔德·沃尔普(BertholdWolpe"
+    paraphrase: null
+summary: "德国印刷工人与字体设计者，1905—1989；设计「艾伯塔斯」字体。 依据：行 301"
+version: 1
+evidence_status: 二次

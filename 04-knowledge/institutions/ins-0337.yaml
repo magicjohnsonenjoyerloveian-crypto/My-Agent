@@ -1,0 +1,22 @@
+unit_id: ins-0337
+label: 马利克出版社
+label_alt:
+- value: Malik Verlag
+  script: en
+  kind: 外文
+- value: 马立克出版社
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 35
+  quote: 1988)在马利克出版社开始了一项与胡尔森贝克无甚关联的商业冒险行为发行左翼出版物
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 487
+  quote: 正如约翰·哈特菲尔德为德国左翼马立克出版社(MalikVerlag）所设计的封面那样（图24.23）
+  paraphrase: null
+institution_kind: 其他
+summary: 柏林左翼出版社，发行《新青年》《人人足球》等政治出版物。 依据：行 35
+version: 2
+evidence_status: 二次

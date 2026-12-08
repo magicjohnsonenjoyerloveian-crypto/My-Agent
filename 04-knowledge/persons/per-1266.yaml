@@ -1,0 +1,14 @@
+unit_id: "per-1266"
+label: "阿尔弗雷德·阿恩特"
+label_alt:
+  - value: "Alfred Arndt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 272"
+    quote: "最早注意到这个问题的是曾经的学生阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+    paraphrase: null
+summary: "包豪斯出身建筑师；在室内设计研讨中关注独户住宅问题。 依据：行 272"
+version: 1
+evidence_status: 二次

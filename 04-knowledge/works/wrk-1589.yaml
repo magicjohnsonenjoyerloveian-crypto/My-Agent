@@ -1,0 +1,14 @@
+unit_id: "wrk-1589"
+label: "《捷克现代主义19001945》"
+label_alt:
+  - value: "Czech Modernism 1900-1945"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "《捷克现代主义19001945》(Czech Modernism 1900—1945)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

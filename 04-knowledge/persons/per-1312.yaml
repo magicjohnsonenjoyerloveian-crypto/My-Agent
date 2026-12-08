@@ -1,0 +1,14 @@
+unit_id: "per-1312"
+label: "F.H.恩斯特·施耐德勒"
+label_alt:
+  - value: "F. H. Ernst Schneidler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 397"
+    quote: "跟随斯图加特艺术学院的字体设计教师F.H.恩斯特·施耐德勒(F. H. Ernst Schneidler, 1882—1956)学习"
+    paraphrase: null
+summary: "斯图加特艺术学院字体设计教师；倡「斯图加特学校」版式。 依据：行 397"
+version: 1
+evidence_status: 二次

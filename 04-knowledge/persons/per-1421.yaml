@@ -1,0 +1,14 @@
+unit_id: "per-1421"
+label: "让·安捷尔"
+label_alt:
+  - value: "Jean Andreau"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 149"
+    quote: "20世纪30年代曾和许多汽车公司合作过的法国工程师让·安捷尔（Jean Andreau"
+    paraphrase: null
+summary: "法国工程师，精通空气动力学造型；推动空气动力学交通工具运动。 依据：行 149"
+version: 1
+evidence_status: 二次

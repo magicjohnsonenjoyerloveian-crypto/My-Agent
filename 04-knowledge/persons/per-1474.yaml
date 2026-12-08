@@ -1,0 +1,14 @@
+unit_id: "per-1474"
+label: "查尔斯·卢波"
+label_alt:
+  - value: "Charles Loupot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 243"
+    quote: "1985)和查尔斯·卢波（Charles Loupot, 1892—1962)明显偏离了这种风格"
+    paraphrase: null
+summary: "瑞士艺术家、海报设计师；以圣·拉斐尔奎宁水系列海报著称。 依据：行 243"
+version: 1
+evidence_status: 二次

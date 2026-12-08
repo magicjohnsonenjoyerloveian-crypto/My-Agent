@@ -1,0 +1,15 @@
+unit_id: "wrk-1185"
+label: "《时尚》"
+label_alt:
+  - value: "Vogue"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 225"
+    quote: "美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中"
+    paraphrase: null
+work_kind: "其他"
+summary: "法国版时尚杂志（Vogue），康泰纳仕1920年推出，勒帕普绘封面至1939年。 依据：行 225"
+version: 1
+evidence_status: 二次

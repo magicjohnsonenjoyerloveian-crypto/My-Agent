@@ -1,0 +1,14 @@
+unit_id: "per-1559"
+label: "艾希莉·哈文登"
+label_alt:
+  - value: "Ashley Havinden"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 127"
+    quote: "艾希莉·哈文登(Ashley Havinden"
+    paraphrase: null
+summary: "英国广告艺术总监与设计师，1903—1973；1922年入W.S.克洛福德，终生任职该公司。 依据：行 127"
+version: 1
+evidence_status: 二次

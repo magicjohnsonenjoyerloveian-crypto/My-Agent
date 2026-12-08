@@ -1,0 +1,15 @@
+unit_id: "wrk-1283"
+label: "《历史今天》"
+label_alt:
+  - value: "History Today"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 357"
+    quote: "该文刊于《历史今天》卷37第1期(1987年1月)"
+    paraphrase: null
+work_kind: "其他"
+summary: "英国历史杂志；刊载梅雷迪斯论帝国营销管理局一文。 依据：行 357"
+version: 1
+evidence_status: 二次

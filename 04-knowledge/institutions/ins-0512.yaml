@@ -1,0 +1,15 @@
+unit_id: "ins-0512"
+label: "克莱斯勒"
+label_alt:
+  - value: "Chrysler Motors"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "脱帽向新克莱斯勒65致敬》海报(德国版本)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "美国汽车企业；委托克劳福德公司策划其整个欧洲市场。 依据：行 309"
+version: 1
+evidence_status: 二次

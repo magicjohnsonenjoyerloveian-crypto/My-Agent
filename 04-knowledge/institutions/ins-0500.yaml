@@ -1,0 +1,15 @@
+unit_id: "ins-0500"
+label: "英国航空有限责任公司"
+label_alt:
+  - value: "British Airways Ltd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 246"
+    quote: "英国航空有限责任公司成立了"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1935年成立的英国航空企业；1939年与帝国航空合并成立英国海外航空公司。 依据：行 246"
+version: 1
+evidence_status: 二次

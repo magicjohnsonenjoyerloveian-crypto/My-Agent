@@ -1,0 +1,15 @@
+unit_id: "ins-0409"
+label: "斯塔迪"
+label_alt:
+  - value: "Studium"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "其他一些百货公司的工作室还有“斯塔迪”工作室（Studium）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "附属于卢浮尔百货商场的工作室（Studium），由科尔曼与玛泰特领导。 依据：行 17"
+version: 1
+evidence_status: 二次

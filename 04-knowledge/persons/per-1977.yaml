@@ -1,0 +1,13 @@
+unit_id: "per-1977"
+label: "阿尔斯通·珀维斯"
+label_alt:
+  - value: "Alston Purvis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "阿尔斯通·珀维斯(Alston Purvis）的《荷兰平面设计1918—1945》(Dutch GraphicDesign 1918—1945)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

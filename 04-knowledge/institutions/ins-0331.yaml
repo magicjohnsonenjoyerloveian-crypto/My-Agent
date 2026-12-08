@@ -1,0 +1,15 @@
+unit_id: "ins-0331"
+label: "斯巴达克斯联盟"
+label_alt:
+  - value: "Spartacus League"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "极端左翼组织斯巴达克斯联盟（Spartacus League）在柏林兴起的暴动"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国极端左翼组织，1918 年在柏林兴起暴动，被社会民主党政府镇压。 依据：行 7"
+version: 1
+evidence_status: 二次

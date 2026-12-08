@@ -1,0 +1,13 @@
+unit_id: "evt-0109"
+label: "米兰三年展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 545"
+    quote: "例如1933年的米兰三年展和1937年的巴黎世界博览会"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1933
+  to: 1933
+version: 1
+evidence_status: 二次

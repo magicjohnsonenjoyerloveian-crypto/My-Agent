@@ -1,0 +1,14 @@
+unit_id: "per-1533"
+label: "罗伯特·克罗米"
+label_alt:
+  - value: "Robert Cromie"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 65"
+    quote: "从那以后建筑设计师罗伯特·克罗米(Robert Cromie"
+    paraphrase: null
+summary: "英国建筑设计师，生卒不详；伦敦医院影院餐厅家具全部采用索耐特钢制家具。 依据：行 65"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1230"
+label: "奥斯丁20"
+label_alt:
+  - value: "Austin 20"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 176"
+    quote: "奥斯丁采纳了一体模型政策并设计了“奥斯丁20”"
+    paraphrase: null
+work_kind: "其他"
+summary: "一战后奥斯丁按一体模型政策设计的中等体量汽车；忽视大众对小体量与低价的需求，市场反应不佳。 依据：行 176"
+version: 1
+evidence_status: 二次

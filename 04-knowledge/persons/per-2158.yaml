@@ -1,0 +1,13 @@
+unit_id: "per-2158"
+label: "阿尔弗瑞德·罗拉"
+label_alt:
+  - value: "Alfred Roller"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 481"
+    quote: "科洛·莫泽(Kolo Moser)和阿尔弗瑞德·罗拉（AlfredRoller）为独立展览和艺术海报酒店创作了密集且错综复杂的字母海报图"
+    paraphrase: null
+version: 1
+evidence_status: 二次

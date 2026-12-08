@@ -1,0 +1,14 @@
+unit_id: "per-1346"
+label: "安德雷·多明"
+label_alt:
+  - value: "André Domin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "第三家同样承接多种设计业务的工作室是1922年安德雷·多明（AndréDomin"
+    paraphrase: null
+summary: "1922年与桧林创办多米尼克工作室。 依据：行 15"
+version: 1
+evidence_status: 二次

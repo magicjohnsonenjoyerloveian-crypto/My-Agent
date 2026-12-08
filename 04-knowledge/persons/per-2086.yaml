@@ -1,0 +1,13 @@
+unit_id: "per-2086"
+label: "阿德里安·巴拉涅茨基"
+label_alt:
+  - value: "Adrian Baraniecki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 246"
+    quote: "波兰人阿德里安·巴拉涅茨基（AdrjanBaraniecki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

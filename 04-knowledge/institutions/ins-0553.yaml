@@ -1,0 +1,14 @@
+unit_id: "ins-0553"
+label: "梅茨公司"
+label_alt:
+  - value: "Metz & Co."
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "约 1925 年后为梅茨公司（Metz & Co.）设计的许多产品中"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

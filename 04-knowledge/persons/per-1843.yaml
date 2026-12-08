@@ -1,0 +1,13 @@
+unit_id: "per-1843"
+label: "彼得·波克哈瑟"
+label_alt:
+  - value: "Peter Birkhäuser"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 441"
+    quote: "还有彼得·波克哈瑟（PeterBirkhauser,1911—1976)创作的海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

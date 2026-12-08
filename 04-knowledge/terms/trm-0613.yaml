@@ -1,0 +1,15 @@
+unit_id: "trm-0613"
+label: "诺伊兰"
+label_alt:
+  - value: "Neuland"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "创造了一款名为“诺伊兰”(Neuland)的薄型无衬线黑体字母表"
+    paraphrase: null
+term_kind: "器物名"
+definition: "柯赫1923年亲刻冲压机所作薄型无衬线黑体字母表（Neuland），外形粗糙如中世纪版画。 依据：行 395"
+version: 1
+evidence_status: 二次

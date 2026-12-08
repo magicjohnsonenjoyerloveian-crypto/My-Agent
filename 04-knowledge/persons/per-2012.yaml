@@ -1,0 +1,13 @@
+unit_id: "per-2012"
+label: "拉迪斯拉夫·扎克"
+label_alt:
+  - value: "Ladislav Žák"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 64"
+    quote: "这也促进了捷克斯洛伐克国内拉迪斯拉夫·扎克(LadislavŽak）和其他设计师对钢管家具的设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

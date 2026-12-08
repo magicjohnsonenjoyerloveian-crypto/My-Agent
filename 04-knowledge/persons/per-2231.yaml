@@ -1,0 +1,13 @@
+unit_id: "per-2231"
+label: "德拉甘·阿列克西奇"
+label_alt:
+  - value: "Dragan Aleksic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 636"
+    quote: "德拉甘·阿列克西奇（DraganAleksic"
+    paraphrase: null
+version: 1
+evidence_status: 二次

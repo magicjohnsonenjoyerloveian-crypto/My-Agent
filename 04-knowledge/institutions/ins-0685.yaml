@@ -1,0 +1,14 @@
+unit_id: "ins-0685"
+label: "布拉格出版社合作工坊"
+label_alt:
+  - value: "Družstevní práce"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 89"
+    quote: "应用艺术中的功能主义最突出地体现在个隶属于布拉格出版社合作工坊（Družstevnípráce）且专注于品质设计的零售商店美丽家装（Krásnajizba）上"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

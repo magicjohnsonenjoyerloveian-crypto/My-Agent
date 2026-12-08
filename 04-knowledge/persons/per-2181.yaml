@@ -1,0 +1,13 @@
+unit_id: "per-2181"
+label: "乔治·卡佩斯"
+label_alt:
+  - value: "Gyorgy Kepes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "在慕黑的学生是乔治·卡佩斯(Gyorgy Kepes,1906—2001）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0388"
+label: "新广告设计师环"
+label_alt:
+  - value: "circle of new advertising designers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 418"
+    quote: "库尔特·施维特斯创立了“新广告设计师环（circle of new advertisingdesigners）”"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1928年施维特斯创立的设计师团体，推崇新版式，出版《注视》。 依据：行 418"
+version: 1
+evidence_status: 二次

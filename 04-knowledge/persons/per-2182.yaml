@@ -1,0 +1,13 @@
+unit_id: "per-2182"
+label: "维克托·瓦萨雷里"
+label_alt:
+  - value: "Victor Vasarely"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "另一位杰出的校友是画家维克托·瓦萨雷里（Victor Vasarely）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

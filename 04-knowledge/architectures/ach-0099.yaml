@@ -1,0 +1,23 @@
+unit_id: "ach-0099"
+label: "施罗德住宅"
+label_alt:
+  - value: "Schröder House"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 88"
+    quote: "施罗德住宅位于乌德勒支一排传统住宅区的一端"
+    paraphrase: null
+function_primary: "居住"
+condition: "存"
+site_ref: "plc-0152"
+construction_phases:
+  - period:
+      from: 1924
+      to: 1925
+    change_kind: "新建"
+    sponsor_ref: "per-1729"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

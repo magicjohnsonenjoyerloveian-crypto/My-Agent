@@ -1,0 +1,15 @@
+unit_id: "wrk-1197"
+label: "《风格派》"
+label_alt:
+  - value: "De Stijl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "保罗·奥弗里的《风格派》收录了关于凡·杜斯伯格在巴黎的活动的资料"
+    paraphrase: null
+work_kind: "史书"
+summary: "奥弗里所著（De Stijl），收录凡·杜斯伯格在巴黎活动的资料。 依据：行 305"
+version: 1
+evidence_status: 二次

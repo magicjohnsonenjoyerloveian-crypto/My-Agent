@@ -1,0 +1,13 @@
+unit_id: "per-2213"
+label: "托米斯拉夫·克里兹曼"
+label_alt:
+  - value: "Tomislav Krizman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 604"
+    quote: "另一个例子是1961年由托米斯拉夫·克里兹曼(Tomislav Krizman"
+    paraphrase: null
+version: 1
+evidence_status: 二次

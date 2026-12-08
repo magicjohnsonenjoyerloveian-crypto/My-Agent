@@ -1,0 +1,13 @@
+unit_id: "per-1781"
+label: "乔·沃斯奎尔"
+label_alt:
+  - value: "Jo Voskuil"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 269"
+    quote: "奥修斯和艺术家乔·沃斯奎尔(Jo Voskui, 1897—1972)一同成立了一家设计事务所—0V20"
+    paraphrase: null
+version: 1
+evidence_status: 二次

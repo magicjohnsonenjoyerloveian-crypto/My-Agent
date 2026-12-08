@@ -1,0 +1,14 @@
+unit_id: "ins-0654"
+label: "青年土耳其党"
+label_alt:
+  - value: "Young Turks"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 667"
+    quote: "刚好在奥斯曼帝国青年土耳其党（Young Turks）反叛之后"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1733"
+label: "乔纳斯·布林克曼"
+label_alt:
+  - value: "Johannes Brinkman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 104"
+    quote: "建筑师乔纳斯·布林克曼(Johannes Brinkman"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1380"
+label: "夏布里埃·伏瓦辛"
+label_alt:
+  - value: "Gabriel Voisin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 71"
+    quote: "这座别墅得到了夏布里埃·伏瓦辛的资助"
+    paraphrase: null
+summary: "前卫飞机设计师与制造商，战后转做汽车设计；资助新精神馆。 依据：行 71"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1611"
+label: "《民族风格与民族国家：波兰设计从本土复兴到国际风格》"
+label_alt:
+  - value: "National Style and Nation-State: Design in Poland from the Vernacular Revival to the International Style"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "戴维德·克劳利(David Crowley)的《民族风格与民族国家：波兰设计从本土复兴到国际风格》(National Style and Nation- State: Designin Poland"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

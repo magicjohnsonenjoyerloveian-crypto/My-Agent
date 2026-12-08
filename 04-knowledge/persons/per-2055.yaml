@@ -1,0 +1,13 @@
+unit_id: "per-2055"
+label: "汉斯·杰克什"
+label_alt:
+  - value: "Hans Jakesch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 159"
+    quote: "如汉斯·杰克什(Hans Jakesch"
+    paraphrase: null
+version: 1
+evidence_status: 二次

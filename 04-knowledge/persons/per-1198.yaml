@@ -1,0 +1,14 @@
+unit_id: "per-1198"
+label: "阿道夫·希特勒"
+label_alt:
+  - value: "Adolf Hitler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 11"
+    quote: "由阿道夫·希特勒（Adolf Hitler）领导的德国国家社会主义工人党周围"
+    paraphrase: null
+summary: "德国国家社会主义工人党领袖，1933 年 1 月成为魏玛共和国首脑。 依据：行 11"
+version: 1
+evidence_status: 二次

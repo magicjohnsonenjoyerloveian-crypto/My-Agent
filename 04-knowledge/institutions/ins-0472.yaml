@@ -1,0 +1,15 @@
+unit_id: "ins-0472"
+label: "欧米茄工作坊"
+label_alt:
+  - value: "Omega Workshops"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 123"
+    quote: "他们都来自欧米茄工作坊"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国装饰艺术工作坊；格朗特与贝尔皆出自其中。 依据：行 123"
+version: 1
+evidence_status: 二次

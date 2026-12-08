@@ -1,0 +1,14 @@
+unit_id: "ins-0604"
+label: "奥托弗恩"
+label_alt:
+  - value: "Autophon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 402"
+    quote: "瑞士的收音机则是由奥托弗恩（Autophon）公司制造的"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

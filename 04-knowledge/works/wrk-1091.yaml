@@ -1,0 +1,15 @@
+unit_id: "wrk-1091"
+label: "梅赛德斯"
+label_alt:
+  - value: "Mercedes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 200"
+    quote: "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商"
+    paraphrase: null
+work_kind: "其他"
+summary: "戴姆勒20世纪初推出的轻小赛车（Mercedes），威廉·迈巴赫参与设计。 依据：行 200"
+version: 1
+evidence_status: 二次

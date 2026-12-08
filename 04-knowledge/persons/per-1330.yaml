@@ -1,0 +1,18 @@
+unit_id: per-1330
+label: 库尔特·图霍夫斯基
+label_alt:
+- value: Kurt Tucholsky
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 442
+  quote: 正如作家库尔特·图霍夫斯基（KurtTucholsky）宣称的
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 640
+  quote: 库尔特·图霍夫斯基（KurtTucholsky)和安娜·西格斯（Anna Seghers)
+  paraphrase: null
+summary: 作家；盛赞哈特菲尔德为马利克出版社所作蒙太奇封面。 依据：行 442
+version: 2
+evidence_status: 二次

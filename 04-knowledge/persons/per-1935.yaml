@@ -1,0 +1,13 @@
+unit_id: "per-1935"
+label: "何塞·布里奥内斯"
+label_alt:
+  - value: "José Briones"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 648"
+    quote: "何塞·布里奥内斯(José Briones"
+    paraphrase: null
+version: 1
+evidence_status: 二次

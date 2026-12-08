@@ -1,0 +1,15 @@
+unit_id: "wrk-1220"
+label: "安格泡灯"
+label_alt:
+  - value: "Anglepoise lamp"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 144"
+    quote: "所设计的安格泡灯（图23.08）"
+    paraphrase: null
+work_kind: "其他"
+summary: "卡沃丹1932年发明的弹簧结构工作灯；由弹簧制造商生产，广泛用于办公室、工厂与医院。 依据：行 144"
+version: 1
+evidence_status: 二次

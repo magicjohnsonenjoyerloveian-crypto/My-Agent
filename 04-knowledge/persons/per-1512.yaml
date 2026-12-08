@@ -1,0 +1,14 @@
+unit_id: "per-1512"
+label: "米尔纳·格雷"
+label_alt:
+  - value: "Milner Gray"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "协会发起人之一是米尔纳·格雷(Milner Gray,18991997)"
+    paraphrase: null
+summary: "英国工业设计师；工业艺术协会发起人之一，1921年合伙创立「巴西特-格雷」工作室。 依据：行 15"
+version: 1
+evidence_status: 二次

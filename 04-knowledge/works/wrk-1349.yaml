@@ -1,0 +1,14 @@
+unit_id: "wrk-1349"
+label: "“飞利浦剃须刀”"
+label_alt:
+  - value: "Philishave"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 137"
+    quote: "并将其定名为“飞利浦剃须刀”（Philishave)投放市场"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

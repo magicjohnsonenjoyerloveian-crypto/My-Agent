@@ -1,0 +1,14 @@
+unit_id: "ins-0557"
+label: "荷兰家庭主妇协会"
+label_alt:
+  - value: "Dutch Association of Housewives"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 122"
+    quote: "它被荷兰家庭主妇协会（Dutch Associationof Housewives）带到海牙"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

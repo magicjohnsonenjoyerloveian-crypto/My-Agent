@@ -1,0 +1,13 @@
+unit_id: "per-1957"
+label: "帕里克里斯·维赞提奥斯"
+label_alt:
+  - value: "Perikles Vyzantios"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 720"
+    quote: "以及为希腊国家彩票管理中心和其他机构工作过的帕里克里斯·维赞提奥斯(Perikles Vyzantios1893—1972)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

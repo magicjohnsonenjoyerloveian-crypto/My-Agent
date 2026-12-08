@@ -1,0 +1,15 @@
+unit_id: "wrk-1139"
+label: "《黎曼学校在柏林》"
+label_alt:
+  - value: "Die Reimann-Schule in Berlin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 478"
+    quote: "1933) 与Albert Reimann 的《黎曼学校在柏林》(Die Reimann-Schule inBerlin)"
+    paraphrase: null
+work_kind: "史书"
+summary: "Reimann 所著（Die Reimann-Schule in Berlin），研究柏林黎曼学校。 依据：行 478"
+version: 1
+evidence_status: 二次

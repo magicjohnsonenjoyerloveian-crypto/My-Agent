@@ -1,0 +1,14 @@
+unit_id: "per-1527"
+label: "保罗·纳什"
+label_alt:
+  - value: "Paul Nash"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 47"
+    quote: "保罗·纳什(Paul Nash"
+    paraphrase: null
+summary: "英国画家与设计师；为伦敦交通车辆设计内饰，并参与「第一单元」与壳牌招贴。 依据：行 47"
+version: 1
+evidence_status: 二次

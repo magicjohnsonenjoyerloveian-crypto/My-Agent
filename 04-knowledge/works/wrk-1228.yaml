@@ -1,0 +1,15 @@
+unit_id: "wrk-1228"
+label: "齐柏林硬式飞艇"
+label_alt:
+  - value: "the Zeppelin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 170"
+    quote: "齐柏林硬式飞艇(theZeppelin）——有着鱼雷一样的流线型"
+    paraphrase: null
+work_kind: "其他"
+summary: "燕子边车公司早期铝制双轮马车产品，造型取鱼雷式流线型。 依据：行 170"
+version: 1
+evidence_status: 二次

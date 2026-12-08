@@ -1,0 +1,14 @@
+unit_id: "per-1412"
+label: "拉乌尔·多特里"
+label_alt:
+  - value: "Raoul Dautry"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 138"
+    quote: "法国少有的复杂设计项目之一是拉乌尔·多特里(Raoul Dautry, 18801951）在20世纪20年代后期为法国国家铁路所做的火车设计"
+    paraphrase: null
+summary: "火车工程师；1926年主持法国国家铁路的火车与车站设计。 依据：行 138"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1882"
+label: "何塞普·普格·卡特费茨"
+label_alt:
+  - value: "Josep Puig i Cadafalch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 560"
+    quote: "和何塞普·普格·卡特费茨(Josep Puig y Catafalch)富有表现力的建筑、家具设计以及城市规划设计都是这场现代主义运动的一部分"
+    paraphrase: null
+version: 1
+evidence_status: 二次

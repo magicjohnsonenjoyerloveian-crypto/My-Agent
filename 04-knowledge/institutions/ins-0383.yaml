@@ -1,0 +1,15 @@
+unit_id: "ins-0383"
+label: "德国图书印刷大师学校"
+label_alt:
+  - value: "Master School for German Book Printers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 388"
+    quote: "他又成为当年开办的“德国图书印刷大师学校”的领头人"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1927年开办，伦纳主持，奇肖尔德在此任教。 依据：行 388"
+version: 1
+evidence_status: 二次

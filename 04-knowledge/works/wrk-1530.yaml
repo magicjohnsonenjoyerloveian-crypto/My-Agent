@@ -1,0 +1,14 @@
+unit_id: "wrk-1530"
+label: "《跨越世界》"
+label_alt:
+  - value: "Na Szerokim Świecie"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 387"
+    quote: "珀斯德奇主要为每日快讯的每周杂志《跨越世界》(Na SzerokimSwiecie)和《世界观察者》（Worldseer）工作"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

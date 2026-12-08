@@ -1,0 +1,14 @@
+unit_id: "per-1264"
+label: "米斯·凡·德·罗"
+label_alt:
+  - value: "Mies van der Rohe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 270"
+    quote: "建筑师米斯·凡·德·罗(Mies van derRohe,1886—1969）取代了迈耶的位置"
+    paraphrase: null
+summary: "建筑师；1930年接任包豪斯校长，将重心转向建筑与室内设计。 依据：行 270"
+version: 1
+evidence_status: 二次

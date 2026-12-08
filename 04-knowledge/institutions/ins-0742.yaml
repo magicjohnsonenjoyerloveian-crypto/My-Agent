@@ -1,0 +1,14 @@
+unit_id: "ins-0742"
+label: "每日快讯"
+label_alt:
+  - value: "Illustrowany Kurier Codzienny"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 385"
+    quote: "布鲁斯基在由新闻集团每日快讯(Illustrowany Kurier Codzienny)出版的商业周刊的照片插图中"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

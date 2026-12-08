@@ -1,0 +1,13 @@
+unit_id: "per-2289"
+label: "汤姆·桑德奎斯特"
+label_alt:
+  - value: "Tom Sandqvist"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "汤姆·桑德奎斯特(TomSandqvist）对匈牙利达达主义的研究《东方的达达"
+    paraphrase: null
+version: 1
+evidence_status: 二次

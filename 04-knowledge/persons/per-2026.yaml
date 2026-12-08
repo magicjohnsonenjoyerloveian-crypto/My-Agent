@@ -1,0 +1,13 @@
+unit_id: "per-2026"
+label: "弗兰迪塞克·利迪亚·加赫拉"
+label_alt:
+  - value: "František Lýdie Gahura"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 103"
+    quote: "杨·科特拉在他曾经的学生弗兰迪塞克·利迪亚·加赫拉(František Lydia Gahura,1891—1958）的协助下"
+    paraphrase: null
+version: 1
+evidence_status: 二次

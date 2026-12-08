@@ -1,0 +1,15 @@
+unit_id: "plc-0105"
+label: "巴伐利亚"
+label_alt:
+  - value: "Bavaria"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "同时压制巴伐利亚的新生苏维埃共和团体"
+    paraphrase: null
+place_kind: "区域"
+summary: "德国南部区域，一战后出现新生苏维埃共和团体。 依据：行 7"
+version: 1
+evidence_status: 二次

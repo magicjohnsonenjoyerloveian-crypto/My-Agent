@@ -1,0 +1,13 @@
+unit_id: "per-1819"
+label: "尼古拉斯"
+label_alt:
+  - value: "Nicolas Vadasz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 400"
+    quote: "这种微型唱机由匈牙利的两兄弟尼古拉斯(Nicolas"
+    paraphrase: null
+version: 1
+evidence_status: 二次

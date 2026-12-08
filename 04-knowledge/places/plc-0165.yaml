@@ -1,0 +1,14 @@
+unit_id: "plc-0165"
+label: "阿拉贡"
+label_alt:
+  - value: "Aragon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 642"
+    quote: "阿拉贡(Aragon)、瓦伦西亚和其他城市亦复如是"
+    paraphrase: null
+place_kind: "区域"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1355"
+label: "康斯坦丁·梅尔尼科夫"
+label_alt:
+  - value: "Konstantin Melnikov"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 23"
+    quote: "对这种景象主要的挑战来自康斯坦丁·梅尔尼科夫设计的苏联展厅"
+    paraphrase: null
+summary: "苏联建筑师，设计1925年博览会苏联展厅。 依据：行 23"
+version: 1
+evidence_status: 二次

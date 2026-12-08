@@ -1,0 +1,18 @@
+unit_id: "ins-0492"
+label: "伦敦、英格兰中部和苏格兰铁路公司"
+label_alt:
+  - value: "LMS"
+    script: "en"
+    kind: "外文"
+  - value: "LMS"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 199"
+    quote: "伦敦、英格兰中部和苏格兰铁路公司（LMS）、伦敦与东北地区铁路公司（LNER）、大西部铁路公司（GWR）和南部铁路公司（SR）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1921年铁路法后管理英国铁路的四公司之一；首席机械工程师为斯坦菲尔德。 依据：行 199"
+version: 1
+evidence_status: 二次

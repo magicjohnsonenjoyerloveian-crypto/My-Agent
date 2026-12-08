@@ -1,0 +1,22 @@
+unit_id: "ach-0080"
+label: "黎明宫"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "斯特拉斯堡的黎明宫咖啡舞蹈厅的室内设计"
+    paraphrase: null
+site_ref: "plc-0129"
+footprint_area: null
+storey_count: null
+function_primary: "商业"
+condition: "已改建"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "未载"
+    sponsor_ref: "unresolved: 源文未载营建主体"
+    evidence_ref: "unresolved: 源文未载具体年份"
+summary: "斯特拉斯堡的咖啡舞蹈厅，凡·杜斯伯格主持室内设计，阿尔普夫妇分担酒吧与茶室。 依据：行 59"
+version: 1
+evidence_status: 二次

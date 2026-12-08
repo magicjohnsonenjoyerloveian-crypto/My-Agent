@@ -1,0 +1,13 @@
+unit_id: "per-2082"
+label: "雅罗斯拉夫·罗斯勒"
+label_alt:
+  - value: "Jaroslav Rössler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 234"
+    quote: "雅罗斯拉夫·罗斯勒（Jaroslav Rossler"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1829"
+label: "库诺·艾米特"
+label_alt:
+  - value: "Cuno Amiet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 418"
+    quote: "这其中有库诺·艾米特（CunoAmiet,1868—1961)、奥古斯托·贾科梅蒂(Augusto Giacometti, 1877—1947)以及埃米尔·卡蒂诺克斯（Émile Cardinaux"
+    paraphrase: null
+version: 1
+evidence_status: 二次

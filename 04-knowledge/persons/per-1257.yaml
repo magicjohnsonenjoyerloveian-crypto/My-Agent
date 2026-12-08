@@ -1,0 +1,14 @@
+unit_id: "per-1257"
+label: "汉斯·迈耶"
+label_alt:
+  - value: "Hannes Meyer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 219"
+    quote: "格罗皮乌斯聘请了瑞士建筑师汉斯·迈耶(Hannes Meyer"
+    paraphrase: null
+summary: "瑞士建筑师；1927年主持包豪斯建筑学院，1928年接任校长。 依据：行 219"
+version: 1
+evidence_status: 二次

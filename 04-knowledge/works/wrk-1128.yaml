@@ -1,0 +1,15 @@
+unit_id: "wrk-1128"
+label: "《德国设计的历史：产品设计经验，20世纪家具设计》"
+label_alt:
+  - value: "Design-Geschichte in Deutschland"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "在《德国设计的历史：产品设计经验，20世纪家具设计》（Design-Geschichtein Deutschland: Produktkultur al"
+    paraphrase: null
+work_kind: "史书"
+summary: "塞勒所著德国设计史（Design-Geschichte in Deutschland），讨论产品设计的具体问题。 依据：行 476"
+version: 1
+evidence_status: 二次

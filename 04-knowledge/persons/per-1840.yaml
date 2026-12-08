@@ -1,0 +1,13 @@
+unit_id: "per-1840"
+label: "约翰·阿尔纳"
+label_alt:
+  - value: "Johann Arnhold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 441"
+    quote: "而澳大利亚设计师约翰·阿尔纳(JohannArnhold,1891—？ )和赫尔曼·布莱瑟尔(HermannBlaser"
+    paraphrase: null
+version: 1
+evidence_status: 二次

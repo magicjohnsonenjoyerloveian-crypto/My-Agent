@@ -1,0 +1,13 @@
+unit_id: "per-2194"
+label: "费伦斯·萨默尔"
+label_alt:
+  - value: "Ferenc Zámor"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 557"
+    quote: "费伦斯·萨默尔(Ferenc Zámor, 1877—1960),—个机械工程师"
+    paraphrase: null
+version: 1
+evidence_status: 二次

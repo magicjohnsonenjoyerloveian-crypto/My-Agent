@@ -1,0 +1,14 @@
+unit_id: "per-1496"
+label: "威廉·克洛福德"
+label_alt:
+  - value: "William Crawford"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 5"
+    quote: "营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 18401922）爵士"
+    paraphrase: null
+summary: "英国广告代理商行业领导者之一；主持公众委员会工作，任营销管理局顾问。 依据：行 5"
+version: 1
+evidence_status: 二次

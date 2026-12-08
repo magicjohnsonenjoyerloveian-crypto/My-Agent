@@ -1,0 +1,17 @@
+unit_id: "ins-0568"
+label: "阿姆斯特丹字体铸造公司"
+label_alt:
+  - value: "Type Foundry Amsterdam"
+    script: "en"
+    kind: "外文"
+  - value: "TFA"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 170"
+    quote: "德·鲁斯作为第一批设计师加入了阿姆斯特丹字体铸造公司(Type Foundry Amsterdam"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

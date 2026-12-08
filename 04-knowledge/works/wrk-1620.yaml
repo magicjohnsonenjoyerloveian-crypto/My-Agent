@@ -1,0 +1,14 @@
+unit_id: "wrk-1620"
+label: "《波兰剧院海报 1895—1999》"
+label_alt:
+  - value: "Polski Plakat Teatralny 1899-1999 / Polish Theater Poster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "1996);《波兰剧院海报 1895—1999》(Polski Plakat Teatralny1899—1999/Polish Theater Poster 1899—1999)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

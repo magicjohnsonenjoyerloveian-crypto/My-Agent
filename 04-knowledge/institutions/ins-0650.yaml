@@ -1,0 +1,14 @@
+unit_id: "ins-0650"
+label: "宣传委员会"
+label_alt:
+  - value: "Commissariat of Propaganda"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 642"
+    quote: "宣传委员会（Commissariatof Propaganda)积极为海报提供素材"
+    paraphrase: null
+institution_kind: "官署"
+version: 1
+evidence_status: 二次

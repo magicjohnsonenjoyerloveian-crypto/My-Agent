@@ -1,0 +1,14 @@
+unit_id: "wrk-1567"
+label: "《顶点》"
+label_alt:
+  - value: "Zenith"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 632"
+    quote: "埃尔·利西茨基设计了一个与伊利亚·埃伦堡(IlyaEhrenburg)一起编辑的关于俄罗斯前卫艺术的《顶点》（Zenith）特刊的封面"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

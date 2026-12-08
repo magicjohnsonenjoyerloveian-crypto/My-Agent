@@ -1,0 +1,15 @@
+unit_id: "wrk-1118"
+label: "《反对者》"
+label_alt:
+  - value: "Der Gegner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 436"
+    quote: "DiePleite)和《反对者》(Der Gegner)"
+    paraphrase: null
+work_kind: "其他"
+summary: "马利克出版社出版的文化政治期刊（Der Gegner）。 依据：行 436"
+version: 1
+evidence_status: 二次

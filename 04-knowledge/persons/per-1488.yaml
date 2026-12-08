@@ -1,0 +1,14 @@
+unit_id: "per-1488"
+label: "让·科克托"
+label_alt:
+  - value: "Jean Cocteau"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "还有让·科克托等著名作者的文本"
+    paraphrase: null
+summary: "法国作家，为「印刷娱乐」样本书撰文。 依据：行 291"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "plc-0138"
+label: "科兹沃尔德"
+label_alt:
+  - value: "Cotswold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "比如他一直崇拜科兹沃尔德（Cotswold）和设计师恩斯特·吉姆森（Ernst Gimson"
+    paraphrase: null
+place_kind: "区域"
+summary: "英格兰中部的乡村地区；戈登·拉塞尔早期家具形式的灵感来源。 依据：行 19"
+version: 1
+evidence_status: 二次

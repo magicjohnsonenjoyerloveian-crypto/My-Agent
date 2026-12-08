@@ -1,0 +1,14 @@
+unit_id: "per-1668"
+label: "尼古拉斯·贝克"
+label_alt:
+  - value: "Nicolas Barker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: "有尼古拉斯·贝克（Nicholas Barker）的里程碑式的传记著作《斯坦利·莫里森(Stanley Morison)》.另外非常有帮助的是马尔科姆·约克（MalcolmYorke)的《埃里克·吉尔"
+    paraphrase: null
+summary: "英国书目学者；著斯坦利·莫里森的传记。 依据：行 367"
+version: 1
+evidence_status: 二次

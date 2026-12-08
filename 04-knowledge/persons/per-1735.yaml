@@ -1,0 +1,13 @@
+unit_id: "per-1735"
+label: "库赤斯"
+label_alt:
+  - value: "P.M. Cochius"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "受到总经理P. M.库赤斯( P. M. Cochius )思想的启发—他相信精心设计的产品有助于促进人类精神进步"
+    paraphrase: null
+version: 1
+evidence_status: 二次

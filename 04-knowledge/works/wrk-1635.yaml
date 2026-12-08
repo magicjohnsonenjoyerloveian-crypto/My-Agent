@@ -1,0 +1,14 @@
+unit_id: "wrk-1635"
+label: "《乔泽·普尔克尼克：1872—1957》"
+label_alt:
+  - value: "Jože Plečnik: 1872-1957"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "可见丹贾·普瑞罗瑟克(Damjan Prelovšek)的权威传记《乔泽·普尔克尼克：1872—1957》(Jože Plečnik:1872—1957)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

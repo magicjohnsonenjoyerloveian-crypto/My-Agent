@@ -1,0 +1,15 @@
+unit_id: "wrk-1211"
+label: "墨菲收音机盒"
+label_alt:
+  - value: "Murphy radio cabinet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 32"
+    quote: "墨菲收音机盒"
+    paraphrase: null
+work_kind: "其他"
+summary: "R. D. 拉塞尔1930年为墨菲收音机公司设计的木质收音机盒；朴素外表与几何形表面。 依据：行 32"
+version: 1
+evidence_status: 二次

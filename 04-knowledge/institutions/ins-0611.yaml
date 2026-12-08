@@ -1,0 +1,14 @@
+unit_id: "ins-0611"
+label: "艺术广告局"
+label_alt:
+  - value: "Atelier für Künstlerische Reklame"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 465"
+    quote: "商人达兰以一种美国式的高效率在1916年创立了艺术广告局（Atelierfür Künstlerische Reklame)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

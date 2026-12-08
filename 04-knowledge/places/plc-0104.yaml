@@ -1,0 +1,15 @@
+unit_id: "plc-0104"
+label: "魏玛"
+label_alt:
+  - value: "Weimar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "议会在魏玛(Weimar)召开"
+    paraphrase: null
+place_kind: "城"
+summary: "德国小城，国民议会于此制定新宪法，包豪斯设于此。 依据：行 9"
+version: 1
+evidence_status: 二次

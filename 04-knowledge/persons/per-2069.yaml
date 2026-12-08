@@ -1,0 +1,13 @@
+unit_id: "per-2069"
+label: "托恩"
+label_alt:
+  - value: "Toyen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 185"
+    quote: "他的搭档托恩(又名玛丽亚·切米诺娃)(Toyen"
+    paraphrase: null
+version: 1
+evidence_status: 二次

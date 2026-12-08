@@ -1,0 +1,13 @@
+unit_id: "per-2144"
+label: "塔迪乌斯·派佩尔"
+label_alt:
+  - value: "Tadeusz Peiper"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 389"
+    quote: "由诗人塔迪乌斯·派佩尔（Tadeusz Peiper,1891一1969）创立"
+    paraphrase: null
+version: 1
+evidence_status: 二次

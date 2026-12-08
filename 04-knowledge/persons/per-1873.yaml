@@ -1,0 +1,13 @@
+unit_id: "per-1873"
+label: "亨利·斯坦纳"
+label_alt:
+  - value: "Heiri Steiner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "亨利·斯坦纳（Heiri Steiner, 1906—1983)和沃尔特·哈代格（Walter Herdeg"
+    paraphrase: null
+version: 1
+evidence_status: 二次

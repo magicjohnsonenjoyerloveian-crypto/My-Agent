@@ -1,0 +1,13 @@
+unit_id: "per-1909"
+label: "何塞普·阿卢马"
+label_alt:
+  - value: "Josep Alumà"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 616"
+    quote: "和何塞普·阿卢马（Josep Aluma,1897—1975)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

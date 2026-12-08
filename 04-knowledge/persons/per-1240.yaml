@@ -1,0 +1,14 @@
+unit_id: "per-1240"
+label: "埃里希·迪克曼"
+label_alt:
+  - value: "Erich Dieckmann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 152"
+    quote: "来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（ErichDieckmann"
+    paraphrase: null
+summary: "包豪斯家具工作室设计师；为霍恩街住宅设计现代风格家具，后主掌哈雷艺校家具工作室。 依据：行 152"
+version: 1
+evidence_status: 二次

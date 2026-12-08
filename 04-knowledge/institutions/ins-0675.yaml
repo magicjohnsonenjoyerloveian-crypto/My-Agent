@@ -1,0 +1,14 @@
+unit_id: "ins-0675"
+label: "艾泰尔"
+label_alt:
+  - value: "Artěl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "科特拉对历史主义的拒绝也可以体现在一个名叫艾泰尔（Artěl）的艺术家合作团体的作品中"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

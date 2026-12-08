@@ -1,0 +1,21 @@
+unit_id: per-1261
+label: 欣·布雷登迪克
+label_alt:
+- value: Hin Bredendieck
+  script: en
+  kind: 外文
+- value: 布雷登迪克
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 262
+  quote: 以及欣·布雷登迪克（Hin Bredendieck,1904—1995）运用钢管和胶合板设计的折叠椅
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 395
+  quote: 这款灯由吉迪翁和来自包豪斯的亨·布雷登迪克（HinBredendieck
+  paraphrase: null
+summary: 包豪斯学生；以钢管与胶合板设计折叠椅。 依据：行 262
+version: 2
+evidence_status: 二次

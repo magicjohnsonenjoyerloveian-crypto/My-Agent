@@ -1,0 +1,15 @@
+unit_id: "wrk-1221"
+label: "贝斯特莱特"
+label_alt:
+  - value: "Bestlite"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 144"
+    quote: "他所设计的贝斯特莱特（Bestlite）桌灯是德国 Typ K灯具的一种改良形式"
+    paraphrase: null
+work_kind: "其他"
+summary: "贝斯特1930年设计的桌灯；为德国Typ K灯具的改良形式。 依据：行 144"
+version: 1
+evidence_status: 二次

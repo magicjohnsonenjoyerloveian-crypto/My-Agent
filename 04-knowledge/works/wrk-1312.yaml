@@ -1,0 +1,15 @@
+unit_id: "wrk-1312"
+label: "《设计中的英国传统》"
+label_alt:
+  - value: "The English Tradition in Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "约翰·格劳克(John Gloag)主编的《设计中的英国传统》"
+    paraphrase: null
+work_kind: "其他"
+summary: "格劳克主编，1947年出版。 依据：行 365"
+version: 1
+evidence_status: 二次

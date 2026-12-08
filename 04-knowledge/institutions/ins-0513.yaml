@@ -1,0 +1,15 @@
+unit_id: "ins-0513"
+label: "杜瓦的威士忌酒业"
+label_alt:
+  - value: "Dewar's Whiskey"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 315"
+    quote: "杜瓦的威士忌酒业(Dewar's Whiskey)、辛普森—家(Simpsons)和恺撒丝袜（Kaiser Silk Stockings)组织过活动"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国威士忌企业；为哈文登团队服务的广告客户之一。 依据：行 315"
+version: 1
+evidence_status: 二次

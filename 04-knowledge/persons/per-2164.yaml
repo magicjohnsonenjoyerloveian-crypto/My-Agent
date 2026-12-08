@@ -1,0 +1,13 @@
+unit_id: "per-2164"
+label: "海因里希·布莱克纳"
+label_alt:
+  - value: "Heinrich Blechner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 499"
+    quote: "海因里希·布莱克纳（HeinrichBlechner,1895—1983) 为奥多尔漱口水(Odolmouthwash）设计的海报、阿列克桑德·耶克萨斯(Alexander Exax"
+    paraphrase: null
+version: 1
+evidence_status: 二次

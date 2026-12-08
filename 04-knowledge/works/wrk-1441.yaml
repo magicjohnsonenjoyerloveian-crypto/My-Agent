@@ -1,0 +1,14 @@
+unit_id: "wrk-1441"
+label: "《我的生活故事》"
+label_alt:
+  - value: "Geschichte meines Lebens"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "亨利·凡·德·威尔德(Henry van de Velde)的自传《我的生活故事》(Geschichte meinesLebens）是研究他从德国回比利时之后的设计活动最好的材料来源"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

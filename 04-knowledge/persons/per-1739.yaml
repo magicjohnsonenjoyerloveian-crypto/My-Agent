@@ -1,0 +1,13 @@
+unit_id: "per-1739"
+label: "安德里斯·德克·科皮尔"
+label_alt:
+  - value: "Andries Dirk Copier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "安德里斯·德克·科皮尔(Andries Dirk Copier, 1901—1991) 于 1927 年制作的 Peer器皿和他在 1930年左右推出的 Glide水晶玻璃器皿"
+    paraphrase: null
+version: 1
+evidence_status: 二次

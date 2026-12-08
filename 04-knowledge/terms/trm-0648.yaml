@@ -1,0 +1,15 @@
+unit_id: "trm-0648"
+label: "历史主义"
+label_alt:
+  - value: "Historicism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 21"
+    quote: "学会了拒绝用体现在维也纳环形大道上的历史主义（Historicism）风格进行创作"
+    paraphrase: null
+term_kind: "概念"
+definition: "以既有历史风格为范本的建筑与装饰取向，维也纳环形大道为其典型；捷克新一代建筑师与设计师以拒斥它作为现代转向的起点。 依据：行 21"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,17 @@
+unit_id: "wrk-1387"
+label: "《印刷月刊》"
+label_alt:
+  - value: "Typographische Monatsblätter"
+    script: "en"
+    kind: "外文"
+  - value: "TM"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 459"
+    quote: "他还协助发行了瑞士重要的平面设计杂志《印刷月刊》(Typographische Monatsblātter)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

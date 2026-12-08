@@ -1,0 +1,13 @@
+unit_id: "per-2292"
+label: "朱瑞·柯米克"
+label_alt:
+  - value: "Jüri Kermik"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "朱瑞·柯米克（Jüri Kermik）的《路德工厂"
+    paraphrase: null
+version: 1
+evidence_status: 二次

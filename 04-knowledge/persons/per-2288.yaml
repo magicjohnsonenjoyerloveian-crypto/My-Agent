@@ -1,0 +1,13 @@
+unit_id: "per-2288"
+label: "丹贾·普瑞罗瑟克"
+label_alt:
+  - value: "Damjan Prelovšek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "可见丹贾·普瑞罗瑟克(Damjan Prelovšek)的权威传记《乔泽·普尔克尼克"
+    paraphrase: null
+version: 1
+evidence_status: 二次

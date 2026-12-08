@@ -1,0 +1,17 @@
+unit_id: "evt-0092"
+label: "世界博览会"
+label_alt:
+  - value: "World’s Fair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 342"
+    quote: "比利时主办了自1900年巴黎世界博览会以来的第一个世界博览会"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1935
+  to: 1935
+version: 1
+evidence_status: 二次

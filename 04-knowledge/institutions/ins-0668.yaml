@@ -1,0 +1,17 @@
+unit_id: "ins-0668"
+label: "歌手"
+label_alt:
+  - value: "Singer"
+    script: "en"
+    kind: "外文"
+  - value: "胜家缝纫机公司"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 716"
+    quote: "电影和歌手（Singer）缝纫机公司"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

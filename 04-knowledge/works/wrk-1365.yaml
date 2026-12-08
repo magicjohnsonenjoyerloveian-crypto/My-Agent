@@ -1,0 +1,14 @@
+unit_id: "wrk-1365"
+label: "《热点》"
+label_alt:
+  - value: "Hot Spots"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 248"
+    quote: "在他其中的一个广告作品《热点》（Hot Spots）中"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

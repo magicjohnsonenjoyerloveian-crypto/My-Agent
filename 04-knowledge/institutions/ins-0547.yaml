@@ -1,0 +1,15 @@
+unit_id: "ins-0547"
+label: "潘德尔"
+label_alt:
+  - value: "Pander"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 55"
+    quote: "沃达于1917年加入潘德尔（Pander）公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "荷兰最大的室内设计公司之一，1911年起聘用现代风格设计师，生产单件与整套家具并出版企业杂志《居家》。 依据：行 55"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1828"
+label: "费迪南德·霍德勒"
+label_alt:
+  - value: "Ferdinand Hodler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 418"
+    quote: "瑞士艺术家费迪南德·霍德勒(Ferdinand Hodler,1853—1918)1904 年为其在维也纳分离派展览馆大厅举办的画展创作了一幅醒目的海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

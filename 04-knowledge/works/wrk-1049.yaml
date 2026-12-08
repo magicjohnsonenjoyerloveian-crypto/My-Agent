@@ -1,0 +1,15 @@
+unit_id: "wrk-1049"
+label: "《第三国际纪念塔》"
+label_alt:
+  - value: "Monument to the Third International"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 103"
+    quote: "比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林（VladimirTatlin，1885—1953）创作的《第三国际纪念塔》"
+    paraphrase: null
+work_kind: 其他
+summary: "1920年展出的塔特林纪念塔模型；以螺旋与旋转构件象征革命抱负。 依据：行 103"
+version: 1
+evidence_status: 二次

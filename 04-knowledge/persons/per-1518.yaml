@@ -1,0 +1,14 @@
+unit_id: "per-1518"
+label: "多萝西·伯勒斯"
+label_alt:
+  - value: "Dorothy Burroughes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 34"
+    quote: "多萝西·伯勒斯（DorothyBurroughes"
+    paraphrase: null
+summary: "英国艺术家；为伦敦地铁绘制目的地招贴。 依据：行 34"
+version: 1
+evidence_status: 二次

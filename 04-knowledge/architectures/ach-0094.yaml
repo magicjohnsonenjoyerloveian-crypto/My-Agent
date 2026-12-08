@@ -1,0 +1,24 @@
+unit_id: "ach-0094"
+label: "船屋"
+label_alt:
+  - value: "Scheepvarthuis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 31"
+    quote: "这两种原则在阿姆斯特丹学派的建筑与室内设计的首个案例船屋（Scheepvarthuis）中可见一斑"
+    paraphrase: null
+function_primary: "行政"
+condition: "存"
+site_ref: "plc-0151"
+construction_phases:
+  - period:
+      from: 1912
+      to: 1916
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文载六家航运公司，库内无对应 ins 卡"
+    evidence_ref: "unresolved: 源文未载"
+summary: "阿姆斯特丹学派首例建筑与室内作品，六家航运公司的办公总部，1912—1916年由德·克勒克、克雷莫与凡·德·梅合作，装饰极为丰富。 依据：行 31"
+version: 1
+evidence_status: 二次

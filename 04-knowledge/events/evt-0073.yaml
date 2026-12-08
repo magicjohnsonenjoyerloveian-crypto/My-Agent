@@ -1,0 +1,14 @@
+unit_id: "evt-0073"
+label: "魏森霍夫国际建筑展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 315"
+    quote: "魏森霍夫国际建筑展成为建筑设计中最先进思想的展示平台"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1927
+  to: 1927
+summary: "1927年斯图加特举办的住宅设计展，米斯主持，为现代建筑最先进思想的展示平台。 依据：行 315"
+version: 1
+evidence_status: 二次

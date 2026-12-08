@@ -1,0 +1,14 @@
+unit_id: "wrk-1460"
+label: "《调色板和火焰:西班牙内战时期的海报》"
+label_alt:
+  - value: "The Palette and the Flame"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 746"
+    quote: "na Forma Comunicativa Nueva), 以及约翰·提撒(JohnTisa)的著作《调色板和火焰:西班牙内战时期的海报》(The Palette and theFlame: Posters of the Spanish"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

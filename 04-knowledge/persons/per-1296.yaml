@@ -1,0 +1,14 @@
+unit_id: "per-1296"
+label: "尤里乌斯·克林格"
+label_alt:
+  - value: "Julius Klinger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "德国的其他主要海报及广告艺术家还有以创作幽默扭曲图像为特征的维也纳人尤里乌斯·克林格(Julius Klinger, 1876—1920)"
+    paraphrase: null
+summary: "维也纳海报艺术家；以幽默扭曲图像为特征。 依据：行 365"
+version: 1
+evidence_status: 二次

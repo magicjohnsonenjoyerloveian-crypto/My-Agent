@@ -1,0 +1,15 @@
+unit_id: "ins-0398"
+label: "艺术家-装饰家协会"
+label_alt:
+  - value: "SAD"
+    script: "en"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "1901年艺术家-装饰家协会（SAD）成立"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1901年成立的法国装饰艺术家组织（SAD），自办年度沙龙并筹办1925年装饰艺术博览会。 依据：行 9"
+version: 1
+evidence_status: 二次

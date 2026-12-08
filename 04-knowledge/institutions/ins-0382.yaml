@@ -1,0 +1,15 @@
+unit_id: "ins-0382"
+label: "国家图形艺术学院"
+label_alt:
+  - value: "State Academy for the Graphic Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 401"
+    quote: "奇肖尔德曾在莱比锡城的国家图形艺术学院(State Academy forthe Graphic Arts)学习书法与传统版式"
+    paraphrase: null
+institution_kind: "其他"
+summary: "莱比锡的图形艺术院校（State Academy for the Graphic Arts），奇肖尔德在此学习书法与版式。 依据：行 401"
+version: 1
+evidence_status: 二次

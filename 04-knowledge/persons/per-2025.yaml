@@ -1,0 +1,13 @@
+unit_id: "per-2025"
+label: "路德维克·凯斯拉"
+label_alt:
+  - value: "Ludvík Kysela"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 101"
+    quote: "后来他发现了建筑师路德维克·凯斯拉(Ludvik Kysela, 1893—1960）的设计天赋"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1383"
+label: "波勒·艾吕雅"
+label_alt:
+  - value: "Paul Éluard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡"
+    paraphrase: null
+summary: "作家，达达与超现实主义团体成员。 依据：行 82"
+version: 1
+evidence_status: 二次

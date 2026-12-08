@@ -1,0 +1,111 @@
+{
+  "doc_id": "2026-margolin-world-design-history-ii-batch-a",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ii/目录/full.md",
+      "original_path": "E:/文献库/02-识别结果/世界设计史II_章节切分/目录/full.md",
+      "original_relative_path": "目录/full.md",
+      "sha256": "sha256:2019bd47adb087921b3f6ef30a211da1b3013134ca458378f5627af8f011f14d",
+      "raw_sha256": "sha256:2019bd47adb087921b3f6ef30a211da1b3013134ca458378f5627af8f011f14d",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 2390,
+      "line_count": 55,
+      "registration": "reused_existing",
+      "semantic_status": "read",
+      "image_reference_count": 0,
+      "image_base_directory": null
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ii/导论/full.md",
+      "original_path": "E:/文献库/02-识别结果/世界设计史II_章节切分/导论/full.md",
+      "original_relative_path": "导论/full.md",
+      "sha256": "sha256:438b87b20a4741eb735782f2787a55a5aded0dd9368829db54d0acf8de70634a",
+      "raw_sha256": "sha256:438b87b20a4741eb735782f2787a55a5aded0dd9368829db54d0acf8de70634a",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 7145,
+      "line_count": 27,
+      "registration": "reused_existing",
+      "semantic_status": "read",
+      "image_reference_count": 0,
+      "image_base_directory": null
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ii/第20章苏联/full20.md",
+      "original_path": "E:/文献库/02-识别结果/世界设计史II_章节切分/第20章苏联/full20.md",
+      "original_relative_path": "第20章苏联/full20.md",
+      "sha256": "sha256:4f64120cd5b989da4eeb6669a87237ed7a40356939e34076658f2c7d991db832",
+      "raw_sha256": "sha256:4f64120cd5b989da4eeb6669a87237ed7a40356939e34076658f2c7d991db832",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 91727,
+      "line_count": 400,
+      "registration": "reused_existing",
+      "semantic_status": "read",
+      "image_reference_count": 0,
+      "image_base_directory": null
+    }
+  ],
+  "processing_scope": {
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-ii/目录/full.md",
+      "02-sources/2026-margolin-world-design-history-ii/导论/full.md",
+      "02-sources/2026-margolin-world-design-history-ii/第20章苏联/full20.md"
+    ]
+  },
+  "input_fingerprint": "sha256:ff919bc396b9a4c99b287e15308c8d95cd0729e3b2a9d9c1aa1175c3eb32d96d",
+  "input_fingerprint_serialization": "UTF-8 canonical JSON {fingerprint_mode,assets:[{path,sha256} sorted by path]}, ensure_ascii=false, sort_keys=true, separators=comma/colon",
+  "registration": {
+    "files_total": 3,
+    "files_copied": 0,
+    "files_reused": 3,
+    "hash_verified": 3
+  },
+  "coverage": {
+    "source_blocks_total": 17,
+    "source_blocks_mapped": 17,
+    "source_blocks_reviewed": 17,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "source_lines_total": 482,
+    "source_lines_read": 482,
+    "source_lines_unread": 0,
+    "reading_line_coverage_percent": 100.0,
+    "files_read": 3,
+    "files_total": 3,
+    "semantic_acceptance_complete": true,
+    "reading_count_boundary": "read表示已检查并记录限制；图版未逐张打开，未做外部核验。"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent-batch-a",
+    "reviewed_at": "2026-12-07",
+    "source_version": "sha256:ff919bc396b9a4c99b287e15308c8d95cd0729e3b2a9d9c1aa1175c3eb32d96d",
+    "omission_count": 2,
+    "acceptance_boundary": "同一 Agent 对目录、导论、第20章全文复读；发现目录OCR页码与参考文献跨行/错字两处限制。未打开彩图或原PDF，未做外部史实核验；此记录为补充审查，不等同独立语义验收。"
+  },
+  "candidate_counts": {
+    "total": 29,
+    "pending": 0,
+    "applied": 29,
+    "blocked": 0,
+    "deferred": 0,
+    "duplicate_skipped": 0
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:a00d219daa9e0cfad28b963682e1a74c79483a8e160436c57f3e7e3740a17f19",
+    "semantic-units.jsonl": "sha256:33458191fe2d2acc7fb1bf8f89f175cd45e9dbea51845ca18fd2612b14f15364",
+    "candidate-ledger.jsonl": "sha256:abef24a7ded731a6828f7b9a6852d4192e2a65296e4d4a63e645a3821389de0e",
+    "summary.md": "sha256:a4ec9e822937325635bc3ce8a11f92db5cf606716cf895b9c993d239b9acccc2"
+  },
+  "unresolved": [
+    "其余18份文件尚未阅读，仍在主包 2026-margolin-world-design-history-ii 中。",
+    "第20章参考文献未逐条建卡。",
+    "图版未逐张核验。"
+  ]
+}

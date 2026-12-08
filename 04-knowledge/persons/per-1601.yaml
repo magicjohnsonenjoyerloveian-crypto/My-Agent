@@ -1,0 +1,14 @@
+unit_id: "per-1601"
+label: "布莱恩·罗克"
+label_alt:
+  - value: "Brian O'Rorke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 234"
+    quote: "这两艘船的室内设计者是新西兰现代主义建筑师布莱恩·罗克(Brian O'Rorke,1901—1974）"
+    paraphrase: null
+summary: "新西兰现代主义建筑师，1901—1974；在伦敦建筑协会受训，为两艘客轮作现代室内设计。 依据：行 234"
+version: 1
+evidence_status: 二次

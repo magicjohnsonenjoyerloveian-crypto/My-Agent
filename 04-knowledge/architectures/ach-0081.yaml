@@ -1,0 +1,22 @@
+unit_id: "ach-0081"
+label: "萨伏耶别墅"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 78"
+    quote: "嘉尔西的斯坦别墅和巴黎外的萨伏耶别墅"
+    paraphrase: null
+site_ref: "unresolved: 源文载「巴黎外」，库内无具体 plc 卡"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "存"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: "unresolved: 源文未载营建主体"
+    evidence_ref: "unresolved: 源文未载具体年份"
+summary: "勒·柯布西耶在巴黎外设计的别墅，为其新精神馆之后的重要委托。 依据：行 78"
+version: 1
+evidence_status: 二次

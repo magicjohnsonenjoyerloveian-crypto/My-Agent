@@ -1,0 +1,14 @@
+unit_id: "ins-0549"
+label: "乌德勒支工艺美术博物馆"
+label_alt:
+  - value: "Utrecht Museum of Arts and Craft"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 77"
+    quote: "并且曾经在乌德勒支工艺美术博物馆（UtrechtMuseum of Arts and Craft)学习工业艺术课程"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

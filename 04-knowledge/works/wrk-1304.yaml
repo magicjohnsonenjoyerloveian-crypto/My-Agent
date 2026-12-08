@@ -1,0 +1,15 @@
+unit_id: "wrk-1304"
+label: "《新建筑与包豪斯》"
+label_alt:
+  - value: "The New Architecture and the Bauhaus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 361"
+    quote: "沃尔特·格罗皮乌斯的《新建筑与包豪斯》响英国读者介绍了包豪斯的原理和现代运动"
+    paraphrase: null
+work_kind: "其他"
+summary: "格罗皮乌斯著作；向英国读者介绍包豪斯原理与现代运动。 依据：行 361"
+version: 1
+evidence_status: 二次

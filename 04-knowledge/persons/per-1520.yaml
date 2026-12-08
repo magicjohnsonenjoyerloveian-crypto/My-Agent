@@ -1,0 +1,14 @@
+unit_id: "per-1520"
+label: "多萝西·佩顿"
+label_alt:
+  - value: "Dorothy Paton"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 34"
+    quote: "多萝西·佩顿（DorothyPaton"
+    paraphrase: null
+summary: "英国艺术家，生卒不详；为伦敦地铁绘制招贴。 依据：行 34"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1410"
+label: "《粉碎法西斯主义》"
+label_alt:
+  - value: "Aixafem el Feixisme"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 652"
+    quote: "题为《粉碎法西斯主义》(Aixafem el Feixisme)"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

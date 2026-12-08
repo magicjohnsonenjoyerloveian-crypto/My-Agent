@@ -1,0 +1,14 @@
+unit_id: "ins-0649"
+label: "马德里防卫委员会"
+label_alt:
+  - value: "Junta Delegada de Defensa de Madrid"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 642"
+    quote: "很少有官方组织像马德里防卫委员会(Junta Delegada de Defensa deMadrid）一样有一个部门专门致力于宣传和新闻工作"
+    paraphrase: null
+institution_kind: "官署"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,20 @@
+unit_id: "evt-0096"
+label: "瑞士国家展览会"
+label_alt:
+  - value: "Landi"
+    script: "en"
+    kind: "外文"
+  - value: "Landi"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 406"
+    quote: "瑞士政府举办了自1914年以来的第一次全国展览瑞士国家展览会（theSchweizerische Landesausstellung"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1939
+  to: 1939
+version: 1
+evidence_status: 二次

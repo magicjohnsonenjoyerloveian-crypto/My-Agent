@@ -1,0 +1,14 @@
+unit_id: "wrk-1472"
+label: "沃驱尔特"
+label_alt:
+  - value: "Voiturette"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 122"
+    quote: "由于劳林与克里门特公司于1905年推出的第款汽车沃驱尔特（Voiturette）获得成功"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

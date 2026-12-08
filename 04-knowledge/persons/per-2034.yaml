@@ -1,0 +1,13 @@
+unit_id: "per-2034"
+label: "鲁铎维特·弗拉"
+label_alt:
+  - value: "Ľudovít Fulla"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "如画家鲁铎维特·弗拉(Ludovit Fulla,"
+    paraphrase: null
+version: 1
+evidence_status: 二次

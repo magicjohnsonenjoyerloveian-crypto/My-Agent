@@ -1,0 +1,13 @@
+unit_id: "per-2058"
+label: "莱奥·埃尔布鲁恩"
+label_alt:
+  - value: "Leo Heilbrun"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "?)和莱奥·埃尔布鲁恩（Leo Heilhrun"
+    paraphrase: null
+version: 1
+evidence_status: 二次

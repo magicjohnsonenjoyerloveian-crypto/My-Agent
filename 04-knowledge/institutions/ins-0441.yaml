@@ -1,0 +1,15 @@
+unit_id: "ins-0441"
+label: "伦敦地铁系统"
+label_alt:
+  - value: "London Underground"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 5"
+    quote: "弗兰克·皮克发起了伦敦地铁系统"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国伦敦的城市轨道交通运输系统；弗兰克·皮克在此发起系统的广告与设计管理。 依据：行 5"
+version: 1
+evidence_status: 二次

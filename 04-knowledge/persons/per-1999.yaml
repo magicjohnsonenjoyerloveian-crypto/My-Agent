@@ -1,0 +1,13 @@
+unit_id: "per-1999"
+label: "约瑟夫·柯克尔"
+label_alt:
+  - value: "Josef Chochol"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "约瑟夫·柯克尔(Josef Chochol,1880—1956)和乌拉斯迪斯拉夫·霍夫曼(Vlastislav Hofman"
+    paraphrase: null
+version: 1
+evidence_status: 二次

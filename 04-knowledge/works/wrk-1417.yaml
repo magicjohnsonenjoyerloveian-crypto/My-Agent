@@ -1,0 +1,14 @@
+unit_id: "wrk-1417"
+label: "《欧美书籍版式设计：1815—1965》"
+label_alt:
+  - value: "Book Typography 1815—1965 in Europe and The United States of America"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "主编的《欧美书籍版式设计：1815—1965》( Book Typography 1815—1965 in Europe andThe Unite"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

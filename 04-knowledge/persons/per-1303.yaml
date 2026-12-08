@@ -1,0 +1,14 @@
+unit_id: "per-1303"
+label: "杰里米·安斯利"
+label_alt:
+  - value: "Jeremy Aynsley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "历史学家杰里米·安斯利认为埃姆克是“现代保守主义者”"
+    paraphrase: null
+summary: "历史学家；称埃姆克为「现代保守主义者」。 依据：行 369"
+version: 1
+evidence_status: 二次

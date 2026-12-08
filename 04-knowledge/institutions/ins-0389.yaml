@@ -1,0 +1,15 @@
+unit_id: "ins-0389"
+label: "慕尼黑画报社"
+label_alt:
+  - value: "Münchner Illustrierte Presse"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "其主要的竞争对手慕尼黑画报社(Münchner Illustrierte Presse)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1923年成立的画报出版社（Münchner Illustrierte Presse），《柏林画报》主要竞争对手。 依据：行 424"
+version: 1
+evidence_status: 二次

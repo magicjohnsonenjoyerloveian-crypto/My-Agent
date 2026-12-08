@@ -1,0 +1,13 @@
+unit_id: "per-1970"
+label: "卡斯滕-彼得·沃耐克"
+label_alt:
+  - value: "Carsten-Peter Warncke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "卡斯滕-彼得·沃耐克（Carsten-Peter Warneke)的《风格派1917—1931》(DeStijl 1917—1931）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

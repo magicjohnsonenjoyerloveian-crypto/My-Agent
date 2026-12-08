@@ -1,0 +1,15 @@
+unit_id: "ins-0473"
+label: "威尔顿皇家地毯厂"
+label_alt:
+  - value: "Wilton Royal Carpet Factory"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 131"
+    quote: "威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国地毯厂；可生产抽象设计的多节地毯。 依据：行 131"
+version: 1
+evidence_status: 二次

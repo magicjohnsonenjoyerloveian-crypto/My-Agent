@@ -1,0 +1,15 @@
+unit_id: "plc-0149"
+label: "加泰罗尼亚"
+label_alt:
+  - value: "Catalonia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "加泰罗尼亚的独立呼声愈演愈烈"
+    paraphrase: null
+place_kind: "区域"
+summary: "西班牙工业最发达的区域，也是本章西班牙设计叙事的中心；源文述及其独立呼声与工业地位。 依据：行 9"
+version: 1
+evidence_status: 二次

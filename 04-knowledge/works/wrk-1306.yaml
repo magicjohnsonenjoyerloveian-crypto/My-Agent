@@ -1,0 +1,15 @@
+unit_id: "wrk-1306"
+label: "《关于长椅的建议》"
+label_alt:
+  - value: "View from a Long Chair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "的《关于长椅的建议》"
+    paraphrase: null
+work_kind: "其他"
+summary: "普里查德的著作，1984年出版。 依据：行 363"
+version: 1
+evidence_status: 二次

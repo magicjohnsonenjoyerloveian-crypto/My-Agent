@@ -1,0 +1,13 @@
+unit_id: "per-2252"
+label: "梅斯菲尔德·帕里什"
+label_alt:
+  - value: "Maxfield Parrish"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 675"
+    quote: "如梅斯菲尔德·帕里什（Maxfield Parrish）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

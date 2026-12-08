@@ -1,0 +1,18 @@
+unit_id: "ins-0455"
+label: "英国广播公司"
+label_alt:
+  - value: "BBC"
+    script: "en"
+    kind: "外文"
+  - value: "BBC"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "P.E.L.早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国公共广播机构；1932年迁入广播大厦，室内家具大量购自P.E.L.。 依据：行 69"
+version: 1
+evidence_status: 二次

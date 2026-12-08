@@ -1,0 +1,14 @@
+unit_id: "per-1292"
+label: "J. V. 恩格尔哈德"
+label_alt:
+  - value: "J. V. Engehard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 360"
+    quote: "如同慕尼黑的另一位海报艺术家 J. V. 恩格尔哈德(J. V. Engehard"
+    paraphrase: null
+summary: "慕尼黑海报艺术家。 依据：行 360"
+version: 1
+evidence_status: 二次

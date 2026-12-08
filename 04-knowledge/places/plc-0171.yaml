@@ -1,0 +1,14 @@
+unit_id: "plc-0171"
+label: "帕萨迪纳"
+label_alt:
+  - value: "Pasadena"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "他后来在帕萨迪纳加利福尼亚理工学院成立了工业设计系"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

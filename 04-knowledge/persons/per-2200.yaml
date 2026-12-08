@@ -1,0 +1,13 @@
+unit_id: "per-2200"
+label: "亚诺斯·玛扎"
+label_alt:
+  - value: "János Mácza"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 570"
+    quote: "由实验剧作家和前卫集合设计理论家亚诺斯·玛扎（János Mácza）撰写（图25.22）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

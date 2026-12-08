@@ -1,0 +1,14 @@
+unit_id: "per-1604"
+label: "哈尔·伍尔夫"
+label_alt:
+  - value: "Hal Woolf"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 263"
+    quote: "正如插画家哈尔·伍尔夫(Hal Woolf, 1902—1962)在其招贴作品中描绘的"
+    paraphrase: null
+summary: "英国插画家，1902—1962；其招贴描绘微笑的非洲人迎接机上下来的游客，强化帝国主义愿景。 依据：行 263"
+version: 1
+evidence_status: 二次

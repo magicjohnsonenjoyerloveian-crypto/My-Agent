@@ -1,0 +1,14 @@
+unit_id: "per-1631"
+label: "H.H. 哈里斯"
+label_alt:
+  - value: "H. H. Harris"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 338"
+    quote: "而H.H. 哈里斯（生卒不详）曾为浓缩保卫尔牛肉汁(Bovril）设计过作品"
+    paraphrase: null
+summary: "广告插画家，生卒不详；为浓缩保卫尔牛肉汁设计广告（图23.20）。 依据：行 338"
+version: 1
+evidence_status: 二次

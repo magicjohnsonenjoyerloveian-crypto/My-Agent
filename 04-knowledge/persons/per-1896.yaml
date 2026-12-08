@@ -1,0 +1,13 @@
+unit_id: "per-1896"
+label: "琼·米罗"
+label_alt:
+  - value: "Joan Miró"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 601"
+    quote: "琼·米罗(Joan Miro)则像超现实主义(Surrealist)画家塞尔瓦多·达利（Salvador Dali)一样"
+    paraphrase: null
+version: 1
+evidence_status: 二次

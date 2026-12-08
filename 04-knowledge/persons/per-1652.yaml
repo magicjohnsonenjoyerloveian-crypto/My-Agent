@@ -1,0 +1,14 @@
+unit_id: "per-1652"
+label: "谢里尔·巴克利"
+label_alt:
+  - value: "Cheryl Buckley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "和谢里尔·巴克利(Cheryl Buckley)的《苏珊薇拉·库珀(Susan Vera Cooper)与米莉森特·简·泰普林（Millicent Jane Taplin）之比较研究》"
+    paraphrase: null
+summary: "英国设计史学者；撰库珀与泰普林比较研究及英国陶瓷工业设计论文。 依据：行 359"
+version: 1
+evidence_status: 二次

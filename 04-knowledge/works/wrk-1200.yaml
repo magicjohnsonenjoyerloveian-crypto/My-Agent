@@ -1,0 +1,15 @@
+unit_id: "wrk-1200"
+label: "《鲁尔曼：装饰艺术风格的天才》"
+label_alt:
+  - value: "Ruhlmann: Genius of Art Deco"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "对单个设计师研究的专著包括伊曼纽尔·布雷昂和罗瑟琳·佩波尔编的《鲁尔曼：装饰艺术风格的天才》雷纳托·德·福斯科"
+    paraphrase: null
+work_kind: "文集"
+summary: "布雷昂与佩波尔编（Ruhlmann: Genius of Art Deco）。 依据：行 305"
+version: 1
+evidence_status: 二次

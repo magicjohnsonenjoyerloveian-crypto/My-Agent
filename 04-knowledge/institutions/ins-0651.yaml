@@ -1,0 +1,14 @@
+unit_id: "ins-0651"
+label: "专业设计师联盟"
+label_alt:
+  - value: "Sindicat de Dibuixants Professionals"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 644"
+    quote: "他们于1936年创立了“专业设计师联盟”(Sindicat de DibuixantsProfesionals)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1764"
+label: "亨内特·罗兰·霍尔斯特-范·德·肖克"
+label_alt:
+  - value: "Henriëtte Roland Holst-Van der Schalk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 174"
+    quote: "比如亨内特·罗兰·霍尔斯特-范·德·肖克(HenriëtteRoland Holst-Van der Schalk)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

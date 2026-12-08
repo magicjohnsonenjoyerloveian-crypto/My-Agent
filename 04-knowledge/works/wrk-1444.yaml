@@ -1,0 +1,14 @@
+unit_id: "wrk-1444"
+label: "《“7艺术”布鲁塞尔1922—1929：青年艺术革命阵线》"
+label_alt:
+  - value: "7 Arts Bruxelles 1922—1929"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "SergeGoyens de Heusch)的《“7艺术”布鲁塞尔1922—1929：青年艺术革命阵线》（“7Arts”Bruxelles 1922—1929: Un Front de Jeunesse"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

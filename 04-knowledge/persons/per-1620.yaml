@@ -1,0 +1,14 @@
+unit_id: "per-1620"
+label: "艾伦·莱恩"
+label_alt:
+  - value: "Allen Lane"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 327"
+    quote: "让他随后接到伦德·汉弗莱斯与企鹅图书出版社出版商艾伦·莱恩（Allen Lane）的设计任务"
+    paraphrase: null
+summary: "企鹅图书出版社出版人；经奇肖尔德展览接到书籍封面设计任务。 依据：行 327"
+version: 1
+evidence_status: 二次

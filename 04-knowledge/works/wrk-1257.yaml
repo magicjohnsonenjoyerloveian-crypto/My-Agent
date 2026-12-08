@@ -1,0 +1,15 @@
+unit_id: "wrk-1257"
+label: "Ashley Script"
+label_alt:
+  - value: "Ashley Script"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 301"
+    quote: "也使用过“Ashley Script”字体（1955)"
+    paraphrase: null
+work_kind: "其他"
+summary: "1955年问世的字体，源自哈文登的擦体字母；用于牛奶市场营销局的广告招贴。 依据：行 301"
+version: 1
+evidence_status: 二次

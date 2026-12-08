@@ -1,0 +1,14 @@
+unit_id: "per-1271"
+label: "久洛·帕普"
+label_alt:
+  - value: "Gyula Pap"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 284"
+    quote: "其他的知名教师还包括曾在包豪斯跟随莫霍利·纳吉在金属工作室学习的久洛·帕普(Gyula Pap"
+    paraphrase: null
+summary: "曾在包豪斯随莫霍利学习金属工艺；后任教于伊顿学校。 依据：行 284"
+version: 1
+evidence_status: 二次

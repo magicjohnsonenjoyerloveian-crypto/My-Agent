@@ -1,0 +1,14 @@
+unit_id: "wrk-1406"
+label: "《反思》"
+label_alt:
+  - value: "Reflejos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 628"
+    quote: "《反思》(Reflejos)、《黑白》(Blancoy Negro)和《八方》（D'Acii d'Allà)的许多封面上都显而易见"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

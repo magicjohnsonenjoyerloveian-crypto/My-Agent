@@ -1,0 +1,13 @@
+unit_id: "per-2087"
+label: "塔迪厄斯·斯特里纳斯基"
+label_alt:
+  - value: "Tadeusz Stryjeński"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 248"
+    quote: "1907年建筑师塔迪厄斯·斯特里纳斯基(Tadeusz Stryjenski, 1849—1943)成为该博物馆的馆长"
+    paraphrase: null
+version: 1
+evidence_status: 二次

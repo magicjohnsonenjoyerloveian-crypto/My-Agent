@@ -1,0 +1,14 @@
+unit_id: "per-1702"
+label: "威廉·皮纳特"
+label_alt:
+  - value: "Willem Penaat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "家具设计师威廉·皮纳特（WillemPenaat, 18751957)是 VANK 的创始人之一"
+    paraphrase: null
+summary: "荷兰家具设计师，VANK 创始人之一，1913—1922年任主席，是提高荷兰产品美感的主要倡导者。 依据：行 13"
+version: 1
+evidence_status: 二次

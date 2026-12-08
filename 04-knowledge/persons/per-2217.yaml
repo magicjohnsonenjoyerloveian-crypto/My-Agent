@@ -1,0 +1,13 @@
+unit_id: "per-2217"
+label: "斯奇攀·里巴尔"
+label_alt:
+  - value: "Stjepn Hribar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 608"
+    quote: "由斯奇攀·里巴尔（Stjepn Hribar18891965）设计的展馆使不可避免的民间装饰从属于更古典的结构"
+    paraphrase: null
+version: 1
+evidence_status: 二次

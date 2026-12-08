@@ -1,0 +1,13 @@
+unit_id: "per-2184"
+label: "亚诺斯·林格尔"
+label_alt:
+  - value: "János Lingel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 537"
+    quote: "和亚诺斯·林格尔(János Lingel）经营的家具厂"
+    paraphrase: null
+version: 1
+evidence_status: 二次

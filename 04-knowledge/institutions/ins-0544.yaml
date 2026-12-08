@@ -1,0 +1,18 @@
+unit_id: "ins-0544"
+label: "工业艺术协会"
+label_alt:
+  - value: "Bond voor Kunst in Industrie"
+    script: "en"
+    kind: "外文"
+  - value: "BKI"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 23"
+    quote: "工业艺术协会（Bond voor Kunst in"
+    paraphrase: null
+institution_kind: "其他"
+summary: "即 BKI，1924年由理想主义艺术制造商创立，主张以机器生产实现工艺美术式的美感，但未能证明量产的经济与美学潜力。 依据：行 23"
+version: 1
+evidence_status: 二次

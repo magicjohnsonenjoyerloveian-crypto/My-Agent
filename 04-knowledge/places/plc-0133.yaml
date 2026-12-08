@@ -1,0 +1,15 @@
+unit_id: "plc-0133"
+label: "索肖"
+label_alt:
+  - value: "Sochaux"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 153"
+    quote: "标致402是标致公司的“索肖火箭”系列的第一款汽车"
+    paraphrase: null
+place_kind: "城"
+summary: "标致公司组装生产线所在，其空气动力学车系因之得名「索肖火箭」。 依据：行 153"
+version: 1
+evidence_status: 二次

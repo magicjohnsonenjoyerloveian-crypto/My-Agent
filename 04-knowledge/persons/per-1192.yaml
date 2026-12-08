@@ -1,0 +1,14 @@
+unit_id: "per-1192"
+label: "伊戈尔·西科斯基"
+label_alt:
+  - value: "Igor Sikorsky"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 200"
+    quote: "一名叫伊戈尔·西科斯基（Igor Sikorsky，1889—1972)的工程师是个例外，1909年他建造了第一架试验性的双叶旋翼直升机。"
+    paraphrase: null
+summary: "俄裔航空工程师，1889—1972；革命前在俄国设计多引擎飞机。 依据：行 200"
+version: 1
+evidence_status: 二次

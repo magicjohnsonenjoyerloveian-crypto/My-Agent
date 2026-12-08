@@ -1,0 +1,14 @@
+unit_id: "wrk-1520"
+label: "《广告》"
+label_alt:
+  - value: "Reklama"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 352"
+    quote: "一些KAGR成员还参与了一个月刊《广告》（Reklama）的创作"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

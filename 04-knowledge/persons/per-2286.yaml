@@ -1,0 +1,13 @@
+unit_id: "per-2286"
+label: "迪博·斯萨图"
+label_alt:
+  - value: "Tibor Szántó"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "可以参见迪博·斯萨图(Tibor Szántó)、玛格亚·普拉卡特（Magyar Plakát）的作品"
+    paraphrase: null
+version: 1
+evidence_status: 二次

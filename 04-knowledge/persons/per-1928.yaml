@@ -1,0 +1,13 @@
+unit_id: "per-1928"
+label: "弗朗西斯科·拉戈·卡瓦列罗"
+label_alt:
+  - value: "Francisco Largo Caballero"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 640"
+    quote: "位于马德里的共和党政府由弗朗西斯科·拉戈·卡瓦列罗（Francisco Largo Caballero)领导"
+    paraphrase: null
+version: 1
+evidence_status: 二次

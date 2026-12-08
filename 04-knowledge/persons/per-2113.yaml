@@ -1,0 +1,13 @@
+unit_id: "per-2113"
+label: "约瑟夫·墨赫夫尔"
+label_alt:
+  - value: "Józef Mehoffer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 331"
+    quote: "约瑟夫·墨赫夫尔(Józef Mehoffer, 18691946)、斯坦尼斯拉夫·维斯彼斯基和卡罗尔·弗雷兹（Karol Frycz, 1877—1963)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

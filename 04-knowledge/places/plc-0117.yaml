@@ -1,0 +1,15 @@
+unit_id: "plc-0117"
+label: "巴塞罗那"
+label_alt:
+  - value: "Barcelona"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 334"
+    quote: "当他在巴塞罗那国际博览会上设计德国馆时"
+    paraphrase: null
+place_kind: "城"
+summary: "西班牙城市，1929年国际博览会所在，米斯设计德国馆。 依据：行 334"
+version: 1
+evidence_status: 二次

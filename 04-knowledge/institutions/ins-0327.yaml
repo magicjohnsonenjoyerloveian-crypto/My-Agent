@@ -1,0 +1,15 @@
+unit_id: "ins-0327"
+label: "人民教育委员会"
+label_alt:
+  - value: "People's Commissariat of Enlightenment"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 23"
+    quote: "布尔什维克开始设立大量政府部门，包括人民教育委员会（People'sCommissariat of Enlightenment，即教育部)和国民经济最高委员会"
+    paraphrase: null
+institution_kind: 其他
+summary: "1918年初设立的布尔什维克政府部门，主管教育与艺术事务。 依据：行 23"
+version: 1
+evidence_status: 二次

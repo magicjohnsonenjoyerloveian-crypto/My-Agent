@@ -1,0 +1,13 @@
+unit_id: "per-2218"
+label: "斯勒克·萨布杰克"
+label_alt:
+  - value: "Srečko Sabljak"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 608"
+    quote: "由萨列布勒工艺学院教授斯勒克·萨布杰克(Srečko Sabljak"
+    paraphrase: null
+version: 1
+evidence_status: 二次

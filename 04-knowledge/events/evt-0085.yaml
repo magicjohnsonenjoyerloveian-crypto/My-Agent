@@ -1,0 +1,16 @@
+unit_id: "evt-0085"
+label: "英国大采购"
+label_alt:
+  - value: "Buy British"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 307"
+    quote: "还主持了1931年的英国大采购（BuyBritish）活动"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1931"
+summary: "1931年由威廉·克洛福德主持的英国国货推广活动。 依据：行 307"
+version: 1
+evidence_status: 二次

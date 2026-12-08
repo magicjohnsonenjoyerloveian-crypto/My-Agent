@@ -1,0 +1,14 @@
+unit_id: "wrk-1609"
+label: "《拉吉斯拉夫·苏特纳尔：布拉格 - 纽约 - 设计行动》"
+label_alt:
+  - value: "Ladislav Sutnar: Prague-New York-Design in Action"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "《拉吉斯拉夫·苏特纳尔：布拉格 - 纽约 - 设计行动》(Ladislav Sutnar:Prague—New York—Design in Action)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

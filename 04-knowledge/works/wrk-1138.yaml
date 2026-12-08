@@ -1,0 +1,15 @@
+unit_id: "wrk-1138"
+label: "《哈雷艺术和设计学院：德国艺术史，1915—1933》"
+label_alt:
+  - value: "Die Burg Giebichenstein: Geschichte einer Deutschen Kunstschule, 1915-1933"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 478"
+    quote: "的《哈雷艺术和设计学院：德国艺术史，1915—1933》（DieBurg Giebichenstein: Geschichte einerDeutschen"
+    paraphrase: null
+work_kind: "史书"
+summary: "Nauhaus 所著（Die Burg Giebichenstein），为哈雷艺校校史。 依据：行 478"
+version: 1
+evidence_status: 二次

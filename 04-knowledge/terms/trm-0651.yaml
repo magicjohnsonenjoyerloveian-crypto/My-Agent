@@ -1,0 +1,15 @@
+unit_id: "trm-0651"
+label: "象征主义"
+label_alt:
+  - value: "Symbolism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "捷克与欧洲其他国家一起受到了象征主义（Symbolism）、艺术与工艺运动(The Arts and Crafts movement) 以及新艺术运动（ArtNouveau）等文化思潮的影响"
+    paraphrase: null
+term_kind: "概念"
+definition: "19世纪后期的文化思潮，强调观念与情绪的暗示而非写实再现；与艺术与工艺运动、新艺术运动一同影响捷克装帧艺术与海报设计。 依据：行 135"
+version: 1
+evidence_status: 二次

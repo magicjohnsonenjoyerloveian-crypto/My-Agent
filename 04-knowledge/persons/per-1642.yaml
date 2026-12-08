@@ -1,0 +1,14 @@
+unit_id: "per-1642"
+label: "大卫·梅雷迪斯"
+label_alt:
+  - value: "David Meredith"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 357"
+    quote: "还有大卫·梅雷迪斯（David Meredith）的文章《帝国意象"
+    paraphrase: null
+summary: "英国历史学者；撰《帝国意象：帝国营销管理局（1926—1932）》。 依据：行 357"
+version: 1
+evidence_status: 二次

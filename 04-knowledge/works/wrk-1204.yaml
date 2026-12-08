@@ -1,0 +1,15 @@
+unit_id: "wrk-1204"
+label: "《装饰艺术风格海报和平面设计》"
+label_alt:
+  - value: "Art Deco Posters and Graphics"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 307"
+    quote: "和琼·德莱的《装饰艺术风格海报和平面设计》以及朱利安·鲁滨孙的《风格的黄金时代"
+    paraphrase: null
+work_kind: "图"
+summary: "德莱所著（Art Deco Posters and Graphics）。 依据：行 307"
+version: 1
+evidence_status: 二次

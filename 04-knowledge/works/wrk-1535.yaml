@@ -1,0 +1,14 @@
+unit_id: "wrk-1535"
+label: "《用双手》"
+label_alt:
+  - value: "Oburacz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 396"
+    quote: "以及普瑟博斯的诗集《用双手》(Oburacz)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

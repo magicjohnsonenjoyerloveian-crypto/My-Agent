@@ -1,0 +1,15 @@
+unit_id: "wrk-1288"
+label: "《威尔斯·科茨：专题文章》"
+label_alt:
+  - value: "Wells Coates: A Monograph"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "的《威尔斯·科茨：专题文章》"
+    paraphrase: null
+work_kind: "其他"
+summary: "卡特卡罗所著科茨专题研究。 依据：行 359"
+version: 1
+evidence_status: 二次

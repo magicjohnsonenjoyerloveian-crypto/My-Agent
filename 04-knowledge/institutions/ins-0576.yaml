@@ -1,0 +1,14 @@
+unit_id: "ins-0576"
+label: "皇家艺术学院"
+label_alt:
+  - value: "Royal Academy of Fine Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 265"
+    quote: "舒特马开始在海牙皇家艺术学院(Royal Academy of Fine Arts)教授广告设计"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

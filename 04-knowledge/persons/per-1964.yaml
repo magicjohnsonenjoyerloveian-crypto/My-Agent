@@ -1,0 +1,13 @@
+unit_id: "per-1964"
+label: "琼·坎贝尔"
+label_alt:
+  - value: "Joan Campbell"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "琼·坎贝尔(JoanCampbell）探讨了德国、奥地利和瑞士的工业同盟之间的联系"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1404"
+label: "《化身博士》"
+label_alt:
+  - value: "Dr Jekyll and Mr. Hyde"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 616"
+    quote: "在1932年上映的恐怖片《化身博士》（DrJekyll and Mr. Hyde)海报中"
+    paraphrase: null
+work_kind: "图"
+version: 1
+evidence_status: 二次

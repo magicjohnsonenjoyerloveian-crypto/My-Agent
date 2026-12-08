@@ -1,0 +1,15 @@
+unit_id: "trm-0654"
+label: "诗学主义"
+label_alt:
+  - value: "Poetism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 171"
+    quote: "泰格于1924年将这种理念融入他包含社会与审美两个维度的诗学主义（Poetism）理论中"
+    paraphrase: null
+term_kind: "概念"
+definition: "泰格1924年提出的捷克先锋理论，主张以革命斗争创造新社会，同时顾及个人对世界的情感体验；他把构成主义的政治严谨性与诗学主义的自由诗性并列，称后者为「生命之冠」。 依据：行 171"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1557"
+label: "《完整的舞台》"
+label_alt:
+  - value: "Total Stage"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 570"
+    quote: "发表的一本书的例子是《完整的舞台》(Total Stage)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

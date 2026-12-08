@@ -1,0 +1,14 @@
+unit_id: "wrk-1507"
+label: "《队列》"
+label_alt:
+  - value: "Fronta"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "之后他为分会1927年出版的文化选集《队列》（Fronta）设计了大胆的封面"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

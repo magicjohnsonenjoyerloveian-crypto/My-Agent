@@ -1,0 +1,14 @@
+unit_id: "per-1586"
+label: "约翰·休伊特"
+label_alt:
+  - value: "John Hewitt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 187"
+    quote: "设计史学家约翰·休伊特（John Hewitt）曾经认为"
+    paraphrase: null
+summary: "英国设计史学家；认为1930年代壳牌广告自兜售汽油转向建立品牌忠诚。 依据：行 187"
+version: 1
+evidence_status: 二次

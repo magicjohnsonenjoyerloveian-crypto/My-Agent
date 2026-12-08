@@ -1,0 +1,14 @@
+unit_id: "wrk-1607"
+label: "《卡雷尔·泰格1900—1951：捷克现代前卫主义可怕的产物》"
+label_alt:
+  - value: "Karel Teige 1900-1951: L'Enfant Terrible of the Czech Modernist Avant-Garde"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "RostislavSvácha)的《卡雷尔·泰格1900—1951：捷克现代前卫主义可怕的产物》(Karel Teige 19001951: L'Enfant Terribleof the Cze"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

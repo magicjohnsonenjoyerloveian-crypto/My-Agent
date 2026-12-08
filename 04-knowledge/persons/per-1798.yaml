@@ -1,0 +1,13 @@
+unit_id: "per-1798"
+label: "伊丽莎白·德·桑德里尔"
+label_alt:
+  - value: "Elizabeth De Saedeleer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 323"
+    quote: "纺织家伊丽莎白·德·桑德里尔(Elizabeth DeSaedeleer"
+    paraphrase: null
+version: 1
+evidence_status: 二次

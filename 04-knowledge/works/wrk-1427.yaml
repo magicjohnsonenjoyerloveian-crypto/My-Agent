@@ -1,0 +1,14 @@
+unit_id: "wrk-1427"
+label: "《风格派：形成期，1917—1922》"
+label_alt:
+  - value: "De Stijl: The Formative Years, 1917—1922"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "合编的《风格派：形成期，1917—1922》(De Stijl: The Formative Years,1917—1922）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

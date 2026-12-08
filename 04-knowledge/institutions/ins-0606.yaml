@@ -1,0 +1,14 @@
+unit_id: "ins-0606"
+label: "J.E.沃尔芬博格"
+label_alt:
+  - value: "J.E. Wolfensberger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "苏黎世的平版印刷商J.E.沃尔芬博格(J. E. Wolfensberger）在 20 世纪二三十年代期间发布了许多新颖的瑞士广告海报"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

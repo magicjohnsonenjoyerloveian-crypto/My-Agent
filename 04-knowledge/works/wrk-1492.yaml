@@ -1,0 +1,14 @@
+unit_id: "wrk-1492"
+label: "《字母表》"
+label_alt:
+  - value: "Abeceda"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "在勒斯瓦 1926年的诗集《字母表》（Abeceda）中"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

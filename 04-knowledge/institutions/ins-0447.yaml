@@ -1,0 +1,15 @@
+unit_id: "ins-0447"
+label: "戈登拉塞尔有限责任公司"
+label_alt:
+  - value: "Gordon Russell Ltd."
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "并在1929年成立了戈登拉塞尔有限责任公司(Gordon Russell Ltd.)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "戈登·拉塞尔1929年成立的英国家具企业；承接定制家具的设计与生产。 依据：行 19"
+version: 1
+evidence_status: 二次

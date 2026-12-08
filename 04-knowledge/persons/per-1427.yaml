@@ -1,0 +1,14 @@
+unit_id: "per-1427"
+label: "安德烈·勒费布尔"
+label_alt:
+  - value: "Andre Lefebvre"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 168"
+    quote: "雪铁龙任命安德烈·勒费布尔（AndreLefebvre"
+    paraphrase: null
+summary: "雪铁龙项目工程师，开发7型车；后参与2CV设计。 依据：行 168"
+version: 1
+evidence_status: 二次

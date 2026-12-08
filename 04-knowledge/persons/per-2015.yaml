@@ -1,0 +1,13 @@
+unit_id: "per-2015"
+label: "亨利·哈拉巴拉"
+label_alt:
+  - value: "Jindřich Halabala"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 77"
+    quote: "其他采用功能主义理念的家具设计师包括亨利·哈拉巴拉(Jindřich Halabala"
+    paraphrase: null
+version: 1
+evidence_status: 二次

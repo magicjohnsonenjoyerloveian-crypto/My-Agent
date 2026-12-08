@@ -1,0 +1,13 @@
+unit_id: "per-1817"
+label: "艾弗里"
+label_alt:
+  - value: "Max Ernst Haefeli"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "比如麦克斯·恩斯特·艾弗里（MaxErmstHaefeli,1901—1976）以及“住宅需求”的创立者之一维尔纳·莫泽"
+    paraphrase: null
+version: 1
+evidence_status: 二次

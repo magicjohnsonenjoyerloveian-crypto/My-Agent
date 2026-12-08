@@ -1,0 +1,14 @@
+unit_id: "ins-0624"
+label: "本诺·施瓦贝"
+label_alt:
+  - value: "Benno Schwabe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 515"
+    quote: "奇肖尔德最初为图书出版商本诺·施瓦贝（Benno Schwabe）工作"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

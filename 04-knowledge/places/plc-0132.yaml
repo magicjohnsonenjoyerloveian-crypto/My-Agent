@@ -1,0 +1,15 @@
+unit_id: "plc-0132"
+label: "荷兰"
+label_alt:
+  - value: "Netherlands"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 57"
+    quote: "提奥·凡·杜斯伯格在荷兰发起了风格派运动后"
+    paraphrase: null
+place_kind: "区域"
+summary: "风格派运动发源地；1925年博览会荷兰展厅由表现主义建筑师主导。 依据：行 57"
+version: 1
+evidence_status: 二次

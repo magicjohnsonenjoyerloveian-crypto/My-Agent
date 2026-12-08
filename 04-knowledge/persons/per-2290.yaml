@@ -1,0 +1,13 @@
+unit_id: "per-2290"
+label: "沃杰赫·杨·歇玛斯克维茨"
+label_alt:
+  - value: "Wojciech Jan Siemaszkiewicz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "与沃杰赫·杨·歇玛斯克维茨（Wojciech JanSiemaszkiewicz)的《平面现代主义"
+    paraphrase: null
+version: 1
+evidence_status: 二次

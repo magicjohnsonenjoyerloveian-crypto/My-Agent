@@ -1,0 +1,13 @@
+unit_id: "per-2006"
+label: "海琳娜·约诺娃"
+label_alt:
+  - value: "Helena Johnová"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 52"
+    quote: "1938)和艾泰尔创始人之一海琳娜·约诺娃担任"
+    paraphrase: null
+version: 1
+evidence_status: 二次

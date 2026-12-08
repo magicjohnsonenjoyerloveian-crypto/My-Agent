@@ -1,0 +1,14 @@
+unit_id: "ins-0605"
+label: "瑞士联邦铁路公司"
+label_alt:
+  - value: "SBB"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 404"
+    quote: "瑞士联邦铁路公司（SBB）仍选择流线型作为数列新火车的首选风格"
+    paraphrase: null
+institution_kind: "官署"
+version: 1
+evidence_status: 二次

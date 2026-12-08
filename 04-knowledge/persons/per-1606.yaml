@@ -1,0 +1,14 @@
+unit_id: "per-1606"
+label: "查尔斯·W.霍尔森"
+label_alt:
+  - value: "Charles W. Hobson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "“Cloister”出版社是由广告巨头查尔斯·W.霍尔森（Charles W. Hobson"
+    paraphrase: null
+summary: "英国广告巨头，生卒不详；建立曼彻斯特「Cloister」出版社，莫里森曾任其设计主任。 依据：行 271"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1256"
+label: "路西娅"
+label_alt:
+  - value: "Lucia Moholy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 254"
+    quote: "其中许多照片都由莫霍利的第一任妻子路西娅（Lucia）拍摄"
+    paraphrase: null
+summary: "莫霍利·纳吉第一任妻子；拍摄大量包豪斯照片，为丛书供图。 依据：行 254"
+version: 1
+evidence_status: 二次

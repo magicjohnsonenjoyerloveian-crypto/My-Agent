@@ -1,0 +1,13 @@
+unit_id: "per-1965"
+label: "米克·西蒙·托马斯"
+label_alt:
+  - value: "Mieke Simon Thomas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "米克·西蒙·托马斯(Mieke SimonThomas）的《荷兰设计史》（Dutch Design: AHistory）是一本很好的导论"
+    paraphrase: null
+version: 1
+evidence_status: 二次

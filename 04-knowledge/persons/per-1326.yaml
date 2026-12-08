@@ -1,0 +1,14 @@
+unit_id: "per-1326"
+label: "沃尔夫冈·韦伯"
+label_alt:
+  - value: "Wolfgang Weber"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 430"
+    quote: "以及沃尔夫冈·韦伯（WolfgangWeber"
+    paraphrase: null
+summary: "摄影记者。 依据：行 430"
+version: 1
+evidence_status: 二次

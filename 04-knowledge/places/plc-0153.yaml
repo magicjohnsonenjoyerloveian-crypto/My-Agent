@@ -1,0 +1,14 @@
+unit_id: "plc-0153"
+label: "巴达维亚"
+label_alt:
+  - value: "Batavia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 147"
+    quote: "这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

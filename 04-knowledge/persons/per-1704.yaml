@@ -1,0 +1,14 @@
+unit_id: "per-1704"
+label: "米歇尔·德·克勒克"
+label_alt:
+  - value: "Michel de Klerk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "这一学派主要的建筑师有米歇尔·德·克勒克（Michelde Klerk"
+    paraphrase: null
+summary: "阿姆斯特丹学派主要建筑师（1884—1923），作品以表现主义 brick 砌体与丰富装饰著称，1923年去世后学派迅速衰落。 依据：行 29"
+version: 1
+evidence_status: 二次

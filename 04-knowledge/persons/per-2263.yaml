@@ -1,0 +1,13 @@
+unit_id: "per-2263"
+label: "托马斯·弗瑟克"
+label_alt:
+  - value: "Tomás Vlcek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "1925); 吉瑞·斯维斯迪卡(Jiri Svestka)和托马斯·弗瑟克(Tomás Vlcek)的《1901—1925 布拉格的立体派"
+    paraphrase: null
+version: 1
+evidence_status: 二次

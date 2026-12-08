@@ -1,0 +1,14 @@
+unit_id: "per-1335"
+label: "路易斯·苏"
+label_alt:
+  - value: "Louis Süe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "其中就有路易斯·苏(Louis Süe"
+    paraphrase: null
+summary: "法国装饰艺术家，法国艺术品公司成员；与米尔设计低成本喷漆灰杨木家具。 依据：行 13"
+version: 1
+evidence_status: 二次

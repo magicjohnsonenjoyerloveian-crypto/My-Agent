@@ -1,0 +1,14 @@
+unit_id: "per-1236"
+label: "约瑟夫·亚伯斯"
+label_alt:
+  - value: "Josef Albers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 141"
+    quote: "有着细密图案的彩色玻璃画则由约瑟夫·亚伯斯(Josef Albers"
+    paraphrase: null
+summary: "包豪斯成员；设计萨默菲尔德别墅的彩色玻璃画。 依据：行 141"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1790"
+label: "沃克曼"
+label_alt:
+  - value: "Hendrik Nicolaas Werkman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 295"
+    quote: "昂德里克·尼古拉斯·沃克曼(HendrikNicolaas Werkman"
+    paraphrase: null
+version: 1
+evidence_status: 二次

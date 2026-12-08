@@ -1,0 +1,14 @@
+unit_id: "wrk-1488"
+label: "门哈特罗马"
+label_alt:
+  - value: "Menhart Roman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 167"
+    quote: "而这也为其后续设计的门哈特罗马（Menhart Roman）字体（图 25.08）、于1936年为蒙纳公司（Monotype Co"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

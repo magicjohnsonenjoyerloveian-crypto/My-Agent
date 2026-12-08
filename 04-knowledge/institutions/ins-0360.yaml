@@ -1,0 +1,15 @@
+unit_id: "ins-0360"
+label: "容克斯飞机厂"
+label_alt:
+  - value: "Junkers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 264"
+    quote: "他的部门不仅为德绍的容克斯飞机厂设计展览"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德绍飞机厂；施密特的部门为其设计展览。 依据：行 264"
+version: 1
+evidence_status: 二次

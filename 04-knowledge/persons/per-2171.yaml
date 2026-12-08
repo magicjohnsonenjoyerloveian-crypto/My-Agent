@@ -1,0 +1,13 @@
+unit_id: "per-2171"
+label: "米克洛什·霍尔蒂"
+label_alt:
+  - value: "Miklós Horthy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 511"
+    quote: "随而代之的是议会选举海军上将米克洛什·霍尔蒂（MiklósHorthy）作为摄政无限期的摄政王"
+    paraphrase: null
+version: 1
+evidence_status: 二次

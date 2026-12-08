@@ -1,0 +1,14 @@
+unit_id: "wrk-1587"
+label: "《捷克斯洛伐克先锋艺术 1918—1938》"
+label_alt:
+  - value: "El Arte de la Vanguardia en Checoslovaquia, 1918-1938 / The Art of the Avant-Garde in Czechoslovakia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "1938);《捷克斯洛伐克先锋艺术 1918—1938》(El Arte dela Vanguardia en Checoslovaquia, 1918—1"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

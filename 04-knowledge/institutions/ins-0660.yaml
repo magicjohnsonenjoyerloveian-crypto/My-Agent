@@ -1,0 +1,14 @@
+unit_id: "ins-0660"
+label: "斯维塔蒂斯工艺美术学校"
+label_alt:
+  - value: "Sivitanidios School of Arts and Crafts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "解决这个问题的一个尝试是1926年在雅典成立的斯维塔蒂斯工艺美术学校(SivitanidiosSchool of Arts and Crafts)"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1486"
+label: "马塞尔·贾诺"
+label_alt:
+  - value: "Marcel Jacno"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 287"
+    quote: "以平面设计师马塞尔·贾诺(Marcel Jacno, 1904—1989)设计的三维字母组成"
+    paraphrase: null
+summary: "平面设计师；以三维字母设计「电影」体。 依据：行 287"
+version: 1
+evidence_status: 二次

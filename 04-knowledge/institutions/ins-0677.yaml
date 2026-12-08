@@ -1,0 +1,14 @@
+unit_id: "ins-0677"
+label: "捷克工艺美术协会"
+label_alt:
+  - value: "Svaz Českého Díla"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "由杨·科特拉创建的捷克工艺美术协会（Svaz Českeho Dila）成为捷克现代室内装潢和设计国内或海外最有力的宣传者"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

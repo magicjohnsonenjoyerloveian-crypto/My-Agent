@@ -1,0 +1,15 @@
+unit_id: "ins-0328"
+label: "戈斯达特出版社"
+label_alt:
+  - value: "Gosizdat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 252"
+    quote: "1919年，政府建立了国营出版社——戈斯达特出版社，它最终接管了大部分之前由私人公司控制的出版业务。"
+    paraphrase: null
+institution_kind: 其他
+summary: "1919年成立的苏联国营出版社，承接多数原私营出版业务。 依据：行 252"
+version: 1
+evidence_status: 二次

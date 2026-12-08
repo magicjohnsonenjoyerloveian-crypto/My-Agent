@@ -1,0 +1,15 @@
+unit_id: "trm-0636"
+label: "悬臂椅"
+label_alt:
+  - value: "cantilever chair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "斯坦也是创造金属悬臂椅的第一人"
+    paraphrase: null
+term_kind: "器物名"
+definition: "以钢管弯曲成无后腿支撑的椅子类型；斯坦1926年以燃气管与肘关节做出原型，后以铬合金钢管升级，成为同行仿制的原型。 依据：行 108"
+version: 1
+evidence_status: 二次

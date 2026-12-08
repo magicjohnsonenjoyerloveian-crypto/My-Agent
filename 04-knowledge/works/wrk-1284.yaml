@@ -1,0 +1,15 @@
+unit_id: "wrk-1284"
+label: "《地铁的艺术》"
+label_alt:
+  - value: "Underground Art"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 357"
+    quote: "的《地铁的艺术》对伦敦地铁招贴进行了系统的研究"
+    paraphrase: null
+work_kind: "其他"
+summary: "格林所著伦敦地铁招贴研究，2001年第2版。 依据：行 357"
+version: 1
+evidence_status: 二次

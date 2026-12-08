@@ -1,0 +1,14 @@
+unit_id: "wrk-1446"
+label: "《20世纪瑞士家具和室内设计》"
+label_alt:
+  - value: "Swiss Furniture and Interiors in the 20th Century"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "尤其是亚瑟·鲁格(Arthur Rüegg)主编的《20世纪瑞士家具和室内设计》(Swiss Furniture and Interiors in the20th Century)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

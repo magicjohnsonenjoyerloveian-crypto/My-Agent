@@ -1,0 +1,13 @@
+unit_id: "per-2210"
+label: "嘉德维嘉·玛德福斯卡"
+label_alt:
+  - value: "Jadviga Matkovska"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 602"
+    quote: "由其兄长妻子嘉德维嘉·玛德福斯卡(JadvigaMatkovska）绘制（图25.23）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

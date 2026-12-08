@@ -1,0 +1,13 @@
+unit_id: "per-1881"
+label: "圣路易斯·多梅内克·多明尼克"
+label_alt:
+  - value: "Lluís Domènech i Montaner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 560"
+    quote: "圣路易斯·多梅内克·多明尼克(LluisDomènechy Montener）和何塞普·普格·卡特费茨(Josep Puig y"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,15 +1,18 @@
-unit_id: "wrk-0304"
-label: "Arts and CraftsEssays"
+unit_id: wrk-0304
+label: Arts and CraftsEssays
 label_alt:
-  - value: "印刷（Printing，Morris与Walker）"
-    script: "zh"
-    kind: "别名"
+- value: 印刷（Printing，Morris与Walker）
+  script: zh
+  kind: 别名
+- value: 艺术与手工艺论文集（Arts and Crafts Essays）
+  script: zh
+  kind: 别名
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md"
-  locator: "行 170"
-  quote: "19世纪后期澳大利亚艺术与设计之争的核心内容。这在早期的设计教育者和一些建筑师中非常显著，尤其在阿德莱德和珀斯。在1893年左右，一些墨尔本的建筑师、艺术家、手工艺者和画廊工作者成立了一个组织，讨论艺术与日常生活的关系的问题，而这正是拉斯金和威廉·莫里斯所关注的主题。在1895年，他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊，它一直持续到1898年。该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题。历史学家格雷斯·科克伦(Grace Cochrane)认为它对于拉斯金式和莫里斯式理想的散播在当时的澳大利亚是不切实际的。尽管如此，她还是认可了它对于三个重大改革的提倡：一是建立艺术教育体制，二是形成手工业行会，三是定期举办艺术和工艺展会。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md
+  locator: 行 170
+  quote: 19世纪后期澳大利亚艺术与设计之争的核心内容。这在早期的设计教育者和一些建筑师中非常显著，尤其在阿德莱德和珀斯。在1893年左右，一些墨尔本的建筑师、艺术家、手工艺者和画廊工作者成立了一个组织，讨论艺术与日常生活的关系的问题，而这正是拉斯金和威廉·莫里斯所关注的主题。在1895年，他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊，它一直持续到1898年。该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题。历史学家格雷斯·科克伦(Grace Cochrane)认为它对于拉斯金式和莫里斯式理想的散播在当时的澳大利亚是不切实际的。尽管如此，她还是认可了它对于三个重大改革的提倡：一是建立艺术教育体制，二是形成手工业行会，三是定期举办艺术和工艺展会。
   paraphrase: null
-work_kind: "文集"
-summary: "文献综述述及《Arts and CraftsEssays》，该处原文作：“该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题”。 依据：行 170"
-version: 1
+work_kind: 文集
+summary: 文献综述述及《Arts and CraftsEssays》，该处原文作：“该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题”。 依据：行 170
+version: 2
 evidence_status: 二次

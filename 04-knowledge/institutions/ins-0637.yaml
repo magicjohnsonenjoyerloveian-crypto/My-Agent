@@ -1,0 +1,14 @@
+unit_id: "ins-0637"
+label: "加耶哈"
+label_alt:
+  - value: "Calleja"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 610"
+    quote: "他成为加耶哈（Calleja）出版社的艺术总监"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

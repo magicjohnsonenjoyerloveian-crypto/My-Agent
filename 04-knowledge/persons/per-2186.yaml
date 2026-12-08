@@ -1,0 +1,13 @@
+unit_id: "per-2186"
+label: "法卡斯·莫奈尔"
+label_alt:
+  - value: "Farkas Molnár"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 543"
+    quote: "活跃于联盟成立的其他人包括建筑师法卡斯·莫奈尔（FarkasMolnár,1897—1945）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

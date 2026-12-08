@@ -1,0 +1,14 @@
+unit_id: "per-1475"
+label: "约瑟芬·贝克"
+label_alt:
+  - value: "Josephine Baker"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 264"
+    quote: "1925年巴黎音乐厅最流行的表演是黑人舞蹈家和歌手约瑟芬·贝克的表演"
+    paraphrase: null
+summary: "黑人舞蹈家与歌手，1925年巴黎音乐厅最流行的表演者，柯林为其作海报。 依据：行 264"
+version: 1
+evidence_status: 二次

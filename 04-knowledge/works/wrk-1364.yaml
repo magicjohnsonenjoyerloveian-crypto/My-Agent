@@ -1,0 +1,14 @@
+unit_id: "wrk-1364"
+label: "罗穆卢斯体"
+label_alt:
+  - value: "Romulus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 217"
+    quote: "他于1931年推出了自己最为成功的字体罗穆卢斯体（Romulus)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1202"
+label: "《艾琳·格雷：所有感觉的建筑师》"
+label_alt:
+  - value: "Eileen Gray: Architect/Designer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "《艾琳·格雷：所有感觉的建筑师》"
+    paraphrase: null
+work_kind: "史书"
+summary: "亚当所著（Eileen Gray: Architect/Designer）。 依据：行 305"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1619"
+label: "《波兰电影海报100周年诞辰1896—1996》"
+label_alt:
+  - value: "Polski Plakat Filmowy: 100-Lecie Kina w Polsce 1896-1996 / Polish Film Poster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "te ausdem Sammlungen des Plakatmuseums Wilanów ) ;《波兰电影海报100周年诞辰1896—1996》(PolskiPlakat Filmowy: 100-Lecie Kina w Polsce 189"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

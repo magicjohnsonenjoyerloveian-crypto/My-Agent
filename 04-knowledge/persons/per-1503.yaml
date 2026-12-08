@@ -1,0 +1,14 @@
+unit_id: "per-1503"
+label: "查尔斯·皮尔斯"
+label_alt:
+  - value: "Charles Pears"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "查尔斯·皮尔斯(Charles Pears"
+    paraphrase: null
+summary: "英国海报艺术家；为帝国营销管理局与伦敦地铁绘制招贴。 依据：行 7"
+version: 1
+evidence_status: 二次

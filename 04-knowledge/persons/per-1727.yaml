@@ -1,0 +1,13 @@
+unit_id: "per-1727"
+label: "皮特·克拉哈默尔"
+label_alt:
+  - value: "Piet Klaarhamer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 77"
+    quote: "他曾经上过建筑师皮特·克拉哈默尔(Piet Klaarhamer, 1874—1954)的家具设计夜课"
+    paraphrase: null
+version: 1
+evidence_status: 二次

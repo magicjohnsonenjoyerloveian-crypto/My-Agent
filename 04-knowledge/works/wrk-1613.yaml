@@ -1,0 +1,14 @@
+unit_id: "wrk-1613"
+label: "《与众不同：20世纪的波兰设计家》"
+label_alt:
+  - value: "Out of the Ordinary: Polish Designers of the 20th Century"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "编辑的《与众不同：20世纪的波兰设计家》(Out of the Ordinary: PolishDesigners of the 20th Century)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

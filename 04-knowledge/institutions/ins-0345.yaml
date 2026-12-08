@@ -1,0 +1,15 @@
+unit_id: "ins-0345"
+label: "西门子公司"
+label_alt:
+  - value: "Siemens & Halske"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 166"
+    quote: "这一设计缺陷也存在于西门子公司（Siemens & Halske)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国电器公司，以电话商业起家后扩展小家电，为通用电气竞争对手；有普罗多斯流水线。 依据：行 166"
+version: 1
+evidence_status: 二次

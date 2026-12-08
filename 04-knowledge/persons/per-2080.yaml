@@ -1,0 +1,13 @@
+unit_id: "per-2080"
+label: "伊曼纽尔·赫尔贝克"
+label_alt:
+  - value: "Emanuel Hrbek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 229"
+    quote: "伊曼纽尔·赫尔贝克（EmanuelHrbek"
+    paraphrase: null
+version: 1
+evidence_status: 二次

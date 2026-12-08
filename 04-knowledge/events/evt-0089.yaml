@@ -1,0 +1,17 @@
+unit_id: "evt-0089"
+label: "布鲁塞尔世博会"
+label_alt:
+  - value: "Brussels World’s Fair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 141"
+    quote: "例如1935年的布鲁塞尔世博会(Brussels World's Fair）和 1937 年的巴黎博览会（Paris Exposition）都有飞利浦公司的华丽展馆"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1935
+  to: 1935
+version: 1
+evidence_status: 二次

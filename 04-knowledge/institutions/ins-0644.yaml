@@ -1,0 +1,14 @@
+unit_id: "ins-0644"
+label: "塞斯·巴拉尔"
+label_alt:
+  - value: "Seix Barral"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 620"
+    quote: "“塞斯·巴拉尔”(SeixBarral）不是严格意义上的广告公司"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

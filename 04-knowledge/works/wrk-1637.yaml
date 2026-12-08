@@ -1,0 +1,14 @@
+unit_id: "wrk-1637"
+label: "《装修与宣传艺术》"
+label_alt:
+  - value: "The Journal of Decorative and Propaganda Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "DadaEast: The Romanians of Cabaret Voltaire) ;《装修与宣传艺术》(The Journal of Decorative andPropaganda Arts)(199"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1789"
+label: "德·古"
+label_alt:
+  - value: "Nicolaas P. de Koo"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "尼古拉斯·P.德·古（NicolaasP. de Koo, 1881—1960)开始是作为一名室内设计师为PTT工作"
+    paraphrase: null
+version: 1
+evidence_status: 二次

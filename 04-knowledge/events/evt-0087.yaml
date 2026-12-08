@@ -1,0 +1,18 @@
+unit_id: "evt-0087"
+label: "西班牙内战"
+label_alt:
+  - value: "Spanish Civil War"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "从那时起直到1936年西班牙内战开始"
+    paraphrase: null
+event_kind: "战争"
+occurred_at:
+  from: 1936
+  to: 1939
+summary: "1936年爆发、1939年以共和派失败告终的战争；源文将其视为西班牙现代设计断裂的直接原因。 依据：行 9"
+version: 1
+evidence_status: 二次

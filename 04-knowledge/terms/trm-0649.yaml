@@ -1,0 +1,15 @@
+unit_id: "trm-0649"
+label: "捷克立体主义"
+label_alt:
+  - value: "Czech Cubism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "团体也开始推出捷克立体主义(Czech Cubism)(Helmut Gruber"
+    paraphrase: null
+term_kind: "概念"
+definition: "捷克建筑与设计中的立体主义取向，主张物体不论陶瓷器皿还是建筑物，都由水平与垂直棱线切割成的多平面构成；以亚那科、戈恰尔、柯克尔、霍夫曼为代表。 依据：行 29"
+version: 1
+evidence_status: 二次

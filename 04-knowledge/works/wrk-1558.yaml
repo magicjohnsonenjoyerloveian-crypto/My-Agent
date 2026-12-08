@@ -1,0 +1,14 @@
+unit_id: "wrk-1558"
+label: "《文件》"
+label_alt:
+  - value: "Dokumentum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 572"
+    quote: "一本社会和政治杂志《文件》(Dokumentum)"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

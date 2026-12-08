@@ -1,0 +1,15 @@
+unit_id: "wrk-1148"
+label: "《达达余象：反抗的辩证法》"
+label_alt:
+  - value: "Dada Spectrum: The Dialectics of Revolt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "柏林达达和设计的研究成果可参见 Stephen Foster和 RudolfKuenzli等人合著的《达达余象：反抗的辩证法》(Dada Spectrum: The Dialectics of Revolt) , 以及 She"
+    paraphrase: null
+work_kind: "文集"
+summary: "Foster 与 Kuenzli 等合著（Dada Spectrum），研究柏林达达。 依据：行 480"
+version: 1
+evidence_status: 二次

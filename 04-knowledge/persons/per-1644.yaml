@@ -1,0 +1,14 @@
+unit_id: "per-1644"
+label: "凯特·贝恩斯"
+label_alt:
+  - value: "Kate Baynes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 359"
+    quote: "包括凯特·贝恩斯（KateBaynes)的《戈登·拉塞尔》"
+    paraphrase: null
+summary: "设计委员会出版的设计师小传作者之一；著《戈登·拉塞尔》。 依据：行 359"
+version: 1
+evidence_status: 二次

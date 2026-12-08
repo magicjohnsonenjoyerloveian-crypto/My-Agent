@@ -1,0 +1,15 @@
+unit_id: "trm-0655"
+label: "图片诗"
+label_alt:
+  - value: "obrazové básně"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 171"
+    quote: "他支持图片诗（obrazove básnē)的发展"
+    paraphrase: null
+term_kind: "概念"
+definition: "把摄影素材片段按一定方式重构而成的视觉叙事形式，泰格视之为可代替写作的表达媒介，德夫采勒成员大量使用。 依据：行 171"
+version: 1
+evidence_status: 二次

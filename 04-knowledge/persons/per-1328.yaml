@@ -1,0 +1,14 @@
+unit_id: "per-1328"
+label: "斯蒂凡·洛伦特"
+label_alt:
+  - value: "Stefan Lorant"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 432"
+    quote: "驻柏林办公室的主编斯蒂凡·洛伦特(StefanLorant,1901—1997)"
+    paraphrase: null
+summary: "《慕尼黑画报》驻柏林办公室主编，科尔夫主要竞争对手；擅照片叙事编排。 依据：行 432"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1462"
+label: "雷内·鲍奇"
+label_alt:
+  - value: "René Bouche"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "和雷内·鲍奇（René Bouche,1906—1963)等插画家的插图强调著名服装设计师的作品"
+    paraphrase: null
+summary: "插画家。 依据：行 227"
+version: 1
+evidence_status: 二次

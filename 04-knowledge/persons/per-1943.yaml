@@ -1,0 +1,13 @@
+unit_id: "per-1943"
+label: "弗基昂·迪米特里亚迪斯"
+label_alt:
+  - value: "Fokion Dimitriadis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 682"
+    quote: "图 24.32:弗基昂·迪米特里亚迪斯(Fokion Dimitriadis)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

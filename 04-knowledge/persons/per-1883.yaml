@@ -1,0 +1,13 @@
+unit_id: "per-1883"
+label: "欧塞比·桂尔"
+label_alt:
+  - value: "Eusebi Güell"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 560"
+    quote: "欧塞比·桂尔（Eusebi Güell）和其他开明的工业家以及具有优良品味的新兴中产阶级（见第12章）共同支持、赞助了这次复兴"
+    paraphrase: null
+version: 1
+evidence_status: 二次

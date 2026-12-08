@@ -1,0 +1,14 @@
+unit_id: "ins-0659"
+label: "“埃尔维拉”"
+label_alt:
+  - value: "Elvira"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "“埃尔维拉”（Elvira）就是一个例子"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0684"
+label: "雪城大学"
+label_alt:
+  - value: "Syracuse University"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "随后在雪城大学任教"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

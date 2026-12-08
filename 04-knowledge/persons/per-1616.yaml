@@ -1,0 +1,14 @@
+unit_id: "per-1616"
+label: "宾·米尔斯"
+label_alt:
+  - value: "Bingy Mills"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "有打字员宾·米尔斯（BingyMills）与业务代表玛格丽特·桑斯特(Margaret Sangster),后者是他的妻子"
+    paraphrase: null
+summary: "哈文登团队的打字员，参与W.S.克洛福德的广告设计工作。 依据：行 309"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1468"
+label: "《最小住宅》"
+label_alt:
+  - value: "Nejmenší byt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 64"
+    quote: "他将自己的许多想法写进在1932年出版的书籍《最小住宅》（Nejmenši byt）里"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

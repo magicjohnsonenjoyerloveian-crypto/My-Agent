@@ -1,0 +1,15 @@
+unit_id: "ins-0468"
+label: "芬玛有限责任公司"
+label_alt:
+  - value: "Finmar Ltd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 112"
+    quote: "因而在一定意义上“芬玛有限责任公司”也是成功的"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1934年成立，专销芬兰建筑师阿尔瓦·阿尔托设计的家具。 依据：行 112"
+version: 1
+evidence_status: 二次

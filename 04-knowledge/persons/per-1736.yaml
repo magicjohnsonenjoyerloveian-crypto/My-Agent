@@ -1,0 +1,13 @@
+unit_id: "per-1736"
+label: "德·巴泽尔"
+label_alt:
+  - value: "K.P.C. de Bazel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "如建筑师 K. P.C. 德·巴泽尔(K.P.C. de Bazel, 18691923）和图形艺术家雅克·琼戈特（Jac Jongert,1883—1942）为他们进行设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

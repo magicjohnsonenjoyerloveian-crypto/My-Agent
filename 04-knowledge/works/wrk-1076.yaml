@@ -1,0 +1,15 @@
+unit_id: "wrk-1076"
+label: "《写生教学》"
+label_alt:
+  - value: "Pedagogical Sketchbook"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 254"
+    quote: "其中包括保罗·克利的《写生教学》(PedagogicalSketchbook)、瓦西里·康定斯基的《点线面》(Point and L"
+    paraphrase: null
+work_kind: "其他"
+summary: "保罗·克利著作（Pedagogical Sketchbook），列入包豪斯丛书。 依据：行 254"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1426"
+label: "《风格派：1971—1931乌托邦的愿景》"
+label_alt:
+  - value: "De Stijl: 1917—1931 Visions of Utopia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "其他关于这次运动的文献还包括展览目录《风格派：1971—1931乌托邦的愿景》(De Stijl: 1917—1931 Visions of Utopia);夏洛特·I.勒布（C"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

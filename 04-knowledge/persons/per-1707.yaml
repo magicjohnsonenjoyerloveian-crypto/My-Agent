@@ -1,0 +1,14 @@
+unit_id: "per-1707"
+label: "扬·凡·德·梅"
+label_alt:
+  - value: "Jan van der Mey"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 31"
+    quote: "克雷莫和扬·凡·德·梅(Jan van der Mey, 1878—"
+    paraphrase: null
+summary: "荷兰建筑师（1878—1949），船屋设计的合作者之一，阿姆斯特丹学派早期成员。 依据：行 31"
+version: 1
+evidence_status: 二次

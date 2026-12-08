@@ -1,0 +1,14 @@
+unit_id: "per-1523"
+label: "汉斯·施莱格"
+label_alt:
+  - value: "Hans Schleger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 39"
+    quote: "德国设计师汉斯·施莱格（Hans Schleger"
+    paraphrase: null
+summary: "德国设计师，后移民英国；为伦敦地铁及多家客户作平面设计。 依据：行 39"
+version: 1
+evidence_status: 二次

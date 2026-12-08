@@ -1,10 +1,21 @@
-unit_id: "per-1014"
-label: "瓦尔特·蒂曼"
+unit_id: per-1014
+label: 瓦尔特·蒂曼
+label_alt:
+- value: 沃尔特·蒂曼
+  script: zh
+  kind: 异名
+- value: Walter Tiemann
+  script: en
+  kind: 外文
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
-  locator: "行 259"
-  quote: "其他从事图书和铅字样的设计者有以浪漫主义为理念进行设计的，其中包括恩斯特·F.H. 施奈德勒(Ermst F.H.Schneidler, 1882—1956年)、弗里茨·艾姆克（FritzEhmcke)、瓦尔特·蒂曼（Walter Tiemann，1876—1951年)和鲁道夫·库奇（Rudolf Koch，1876—1934 年）。尽管恩斯特·F.H.施奈德勒曾经在彼得·贝伦斯座下学习过，但1930年以前他并没有什么较知名的成就。在这之前，他在斯图加特科学院(Stuttgart Akademie)是一位十分重要的图书设计师，也是有高度影响力的排字印刷术老师，同时也为一种编排设计风格奠定了基础，即后来的“斯图加特学派”（Stuttgart School）。他的学生当中，继承其衣钵的有格奥尔格·特朗普(Georg Trump, 1896—1985 年)、尔·赖纳(ImreReiner，1900—1987年）和艾伯特·合尔（AlbertKapr,1918—1995年）。他们的作品特点在于对绘画、插图、排版和书法的广泛兴趣。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md
+  locator: 行 259
+  quote: 其他从事图书和铅字样的设计者有以浪漫主义为理念进行设计的，其中包括恩斯特·F.H. 施奈德勒(Ermst F.H.Schneidler, 1882—1956年)、弗里茨·艾姆克（FritzEhmcke)、瓦尔特·蒂曼（Walter Tiemann，1876—1951年)和鲁道夫·库奇（Rudolf Koch，1876—1934 年）。尽管恩斯特·F.H.施奈德勒曾经在彼得·贝伦斯座下学习过，但1930年以前他并没有什么较知名的成就。在这之前，他在斯图加特科学院(Stuttgart Akademie)是一位十分重要的图书设计师，也是有高度影响力的排字印刷术老师，同时也为一种编排设计风格奠定了基础，即后来的“斯图加特学派”（Stuttgart School）。他的学生当中，继承其衣钵的有格奥尔格·特朗普(Georg Trump, 1896—1985 年)、尔·赖纳(ImreReiner，1900—1987年）和艾伯特·合尔（AlbertKapr,1918—1995年）。他们的作品特点在于对绘画、插图、排版和书法的广泛兴趣。
   paraphrase: null
-summary: "本章记以浪漫主义为理念进行设计的字体设计师包括瓦尔特·蒂曼1876—1951年，与施奈德勒、艾姆克、库奇并列。 依据：行 259"
-version: 1
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 401
+  quote: 版式和书籍装帧设计师沃尔特·蒂曼（Walter Tiemann1876—1951）是这里的校长
+  paraphrase: null
+summary: 本章记以浪漫主义为理念进行设计的字体设计师包括瓦尔特·蒂曼1876—1951年，与施奈德勒、艾姆克、库奇并列。 依据：行 259
+version: 2
 evidence_status: 二次

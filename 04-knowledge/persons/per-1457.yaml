@@ -1,0 +1,14 @@
+unit_id: "per-1457"
+label: "盖伊·阿诺克斯"
+label_alt:
+  - value: "Guy Arnoux"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 225"
+    quote: "盖伊·阿诺克斯(Guy Armoux"
+    paraphrase: null
+summary: "法国插画家。 依据：行 225"
+version: 1
+evidence_status: 二次

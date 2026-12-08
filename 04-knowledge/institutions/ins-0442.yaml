@@ -1,0 +1,18 @@
+unit_id: "ins-0442"
+label: "工业艺术协会"
+label_alt:
+  - value: "Society of Industrial Artists"
+    script: "en"
+    kind: "外文"
+  - value: "SIA"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "八位设计师组建成立了工业艺术协会（SocietyofIndustrial Artists简称 SIA)"
+    paraphrase: null
+institution_kind: "行会"
+summary: "1930年由八位设计师组建的英国设计职业团体，以设计理念与职业化对抗制造商对设计的漠视。 依据：行 15"
+version: 1
+evidence_status: 二次

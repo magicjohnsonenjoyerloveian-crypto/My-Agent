@@ -1,0 +1,13 @@
+unit_id: "per-1905"
+label: "哈维尔·戈斯"
+label_alt:
+  - value: "Javier Gosé"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 612"
+    quote: "他的导师是哈维尔·戈斯(Javier Gosé, 18761915)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

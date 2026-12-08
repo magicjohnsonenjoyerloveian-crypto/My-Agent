@@ -1,0 +1,20 @@
+unit_id: per-1998
+label: 约瑟夫·戈恰尔
+label_alt:
+- value: Josef Gočár
+  script: en
+  kind: 外文
+- value: 约瑟夫·卡恰尔
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 29
+  quote: 约瑟夫·戈恰尔(Josef Gočár, 1880—1945)、约瑟夫·柯克尔(Josef Chochol,1880—1956)和乌拉斯迪斯拉夫·霍夫曼(Vlastislav Hofman
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 46
+  quote: 由约瑟夫·卡恰尔设计的展馆采用抽象的船型
+  paraphrase: null
+version: 2
+evidence_status: 二次

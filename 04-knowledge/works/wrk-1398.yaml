@@ -1,0 +1,14 @@
+unit_id: "wrk-1398"
+label: "《A.C.：当代活动文献》"
+label_alt:
+  - value: "A.C.: Documentos de Actividad Contemporánea"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 580"
+    quote: "《A.C.：当代活动文献》（A.C.:Documentos de Actividad Contemporânea)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

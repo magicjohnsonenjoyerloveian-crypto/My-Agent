@@ -1,0 +1,15 @@
+unit_id: "wrk-1332"
+label: "带扶手的餐椅"
+label_alt:
+  - value: "Armchair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 40"
+    quote: "带扶手的餐椅"
+    paraphrase: null
+work_kind: "其他"
+summary: "德·克勒克1916年设计的餐椅（图24.02），融合异域木材、鱼与青蛙头雕刻、表现主义图案，因工艺昂贵而不能量产。 依据：行 40"
+version: 1
+evidence_status: 二次

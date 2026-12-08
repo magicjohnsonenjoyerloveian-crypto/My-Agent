@@ -1,0 +1,14 @@
+unit_id: "per-1537"
+label: "布鲁诺·波洛克"
+label_alt:
+  - value: "Bruno Pollock"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 71"
+    quote: "也从奥地利设计师布鲁诺·波洛克（Bruno Pollock"
+    paraphrase: null
+summary: "奥地利设计师，生卒不详；其RP6椅版权售予BBC，供其独占使用。 依据：行 71"
+version: 1
+evidence_status: 二次

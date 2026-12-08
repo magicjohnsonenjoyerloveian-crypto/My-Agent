@@ -1,0 +1,15 @@
+unit_id: "ins-0384"
+label: "图形艺术职业学校"
+label_alt:
+  - value: "Graphische Berufsschule"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 388"
+    quote: "在那里他成为为印刷商业服务的图形艺术职业学校（Graphische Berufsschule）的校长"
+    paraphrase: null
+institution_kind: "其他"
+summary: "慕尼黑为印刷商业服务的学校（Graphische Berufsschule），伦纳任校长。 依据：行 388"
+version: 1
+evidence_status: 二次

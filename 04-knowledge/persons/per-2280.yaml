@@ -1,0 +1,13 @@
+unit_id: "per-2280"
+label: "克里斯托弗尔·隆"
+label_alt:
+  - value: "Christopher Long"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "而克里斯托弗尔·隆（ChristopherLong）的杰出专题著作《约瑟夫·弗兰克"
+    paraphrase: null
+version: 1
+evidence_status: 二次

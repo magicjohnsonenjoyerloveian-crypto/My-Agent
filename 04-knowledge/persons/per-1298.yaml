@@ -1,0 +1,14 @@
+unit_id: "per-1298"
+label: "奥托·阿尔佩克"
+label_alt:
+  - value: "Otto Arpke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "奥托·阿尔佩克（Otto Arpke,1886—1943）"
+    paraphrase: null
+summary: "海报艺术家；委托方包括北德意志劳埃德船运公司。 依据：行 365"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,19 @@
+unit_id: "ach-0110"
+label: "波兰展馆"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 270"
+    quote: "承建波兰展馆的任务落到了工作坊创始人约瑟夫·柴可夫斯基的身上"
+    paraphrase: null
+function_primary: "展示"
+condition: "毁"
+site_ref: "unresolved: 源文载巴黎，库内无对应 plc 卡"
+construction_phases:
+  - period:
+      from: 1925
+      to: 1925
+    change_kind: "新建"
+    sponsor_ref: "per-2094"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

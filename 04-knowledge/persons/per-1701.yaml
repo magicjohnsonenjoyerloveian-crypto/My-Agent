@@ -1,0 +1,14 @@
+unit_id: "per-1701"
+label: "普里莫·德·里维拉"
+label_alt:
+  - value: "Primo de Rivera"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "这场政变由普里莫·德·里维拉(Primo de Rivera)领导"
+    paraphrase: null
+summary: "西班牙将军，1923年发动军事政变并独裁至1930年；源文以此说明西班牙战后的政治动荡。 依据：行 9"
+version: 1
+evidence_status: 二次

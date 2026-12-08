@@ -1,0 +1,14 @@
+unit_id: "per-1599"
+label: "埃里克·吉尔"
+label_alt:
+  - value: "Eric Gill"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 216"
+    quote: "埃里克·吉尔(Eric Gill)的文字形式是蒙纳公司(MonotypeCorporation)1928年所发布的新形式"
+    paraphrase: null
+summary: "英国雕刻师与书法家；设计Gill Sans、Perpetua等字体，著《印刷术随笔》。 依据：行 216"
+version: 1
+evidence_status: 二次

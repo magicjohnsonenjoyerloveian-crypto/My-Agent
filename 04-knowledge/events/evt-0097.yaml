@@ -1,0 +1,17 @@
+unit_id: "evt-0097"
+label: "俄罗斯展"
+label_alt:
+  - value: "Russian Exhibition"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 457"
+    quote: "几年后他协助组织了一场大型的“俄罗斯展”(RussianExhibition）"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1929
+  to: 1929
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1236"
+label: "吉尔·桑斯"
+label_alt:
+  - value: "Gill Sans"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 216"
+    quote: "图上文本“东岸愉悦”被设置为吉尔·桑斯（Gill Sans）文字形式"
+    paraphrase: null
+work_kind: "其他"
+summary: "埃里克·吉尔设计的无衬线字体；1928年由蒙纳公司发布，用于LNER的「东岸愉悦」系列招贴文字。 依据：行 216"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: "evt-0071"
+label: "无装饰的形式"
+label_alt:
+  - value: "Form ohne Ornament"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 164"
+    quote: "德意志制造联盟组织了一场名为“无装饰的形式”（Form ohneOrnament）展"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1924
+  to: 1924
+summary: "1924年德意志制造联盟举办的展览（Form ohne Ornament），展品无论机器或手工生产均无装饰。 依据：行 164"
+version: 1
+evidence_status: 二次

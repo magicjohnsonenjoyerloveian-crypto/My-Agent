@@ -1,0 +1,14 @@
+unit_id: "per-1281"
+label: "恩斯特·梅"
+label_alt:
+  - value: "Ernst May"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 310"
+    quote: "恩斯特·梅（Ermst May）带领了一个设计队伍前往苏联"
+    paraphrase: null
+summary: "建筑师，新法兰克福规划主持者；1925至1930年率队赴苏联参与新工业城市规划。 依据：行 310"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1724"
+label: "巴特·范·德·列克"
+label_alt:
+  - value: "Bart van der Leck"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 71"
+    quote: "巴特·范·德·列克(Bart van der Leck"
+    paraphrase: null
+version: 1
+evidence_status: 二次

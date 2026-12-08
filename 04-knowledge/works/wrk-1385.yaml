@@ -1,0 +1,14 @@
+unit_id: "wrk-1385"
+label: "《艺术的价值》"
+label_alt:
+  - value: "Die Kunstismen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 453"
+    quote: "比ABC杂志更具影响力的是利西茨基与德裔法国艺术家汉斯·阿尔普合著的书《艺术的价值》（Die Kunstismen）"
+    paraphrase: null
+work_kind: "文集"
+version: 1
+evidence_status: 二次

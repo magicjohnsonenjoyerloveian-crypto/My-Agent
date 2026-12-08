@@ -1,0 +1,14 @@
+unit_id: "per-1360"
+label: "让·杜南"
+label_alt:
+  - value: "Jean Dunand"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 32"
+    quote: "立体主义的影响也可以在让·杜南（JeanDunand,1877—1942)设计的黑色漆艺吸烟室中看到"
+    paraphrase: null
+summary: "瑞士出生漆艺家；设计黑色漆艺吸烟室，创蛋壳嵌漆工艺。 依据：行 32"
+version: 1
+evidence_status: 二次

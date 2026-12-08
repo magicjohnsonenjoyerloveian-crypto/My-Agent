@@ -1,0 +1,14 @@
+unit_id: "per-1530"
+label: "安布罗斯·希尔"
+label_alt:
+  - value: "Ambrose Heal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "安布罗斯·希尔(Ambrose Heal"
+    paraphrase: null
+summary: "英国家具设计者与制造商，1872—1959；1925年巴黎博览会次年推出黑檀乌木家具系列。 依据：行 59"
+version: 1
+evidence_status: 二次

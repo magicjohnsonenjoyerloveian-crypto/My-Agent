@@ -1,0 +1,14 @@
+unit_id: "ins-0747"
+label: "奥地利社会党中央计划"
+label_alt:
+  - value: "SDAP"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 419"
+    quote: "奥地利社会党中央计划(SDAP)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

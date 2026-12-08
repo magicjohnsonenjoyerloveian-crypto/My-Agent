@@ -1,0 +1,14 @@
+unit_id: "ins-0572"
+label: "凡·贝克尔专利量表和切割机械厂"
+label_alt:
+  - value: "Van Berkel Patent Scale and Cutting Machine Factory"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 258"
+    quote: "特马最重要的两个客户是P.凡·贝克尔肉类公司(P Van Berkel Meat Company)和凡·贝克尔专利量表和切割机械厂(Van Berkel PatentScale and Cutting Machine Factor"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

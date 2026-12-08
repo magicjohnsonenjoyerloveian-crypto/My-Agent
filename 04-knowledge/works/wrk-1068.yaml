@@ -1,0 +1,15 @@
+unit_id: "wrk-1068"
+label: "《版式形貌》"
+label_alt:
+  - value: "Topography of Typography"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 86"
+    quote: "他刊出了埃尔·李西茨基名为《版式形貌》(Topography of Typography)的短篇宣言"
+    paraphrase: null
+work_kind: "其他"
+summary: "李西茨基的短篇宣言，刊于《墨茨》第四期，论印刷经济与版式表达。 依据：行 86"
+version: 1
+evidence_status: 二次

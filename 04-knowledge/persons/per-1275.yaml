@@ -1,0 +1,21 @@
+unit_id: per-1275
+label: 玛格丽特·许特·利霍茨基
+label_alt:
+- value: Grete Schütte-Lihotzky
+  script: en
+  kind: 外文
+- value: 格雷特
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 306
+  quote: 其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 122
+  quote: ine Beecher)和克里斯汀·弗雷德里克(Christine Frederick)的讨论高潮是格雷特(Grete Schütte-Lihotsky)的法兰克福厨房
+  paraphrase: null
+summary: 奥地利出身的女建筑师；设计法兰克福厨房，以效率与船上厨房形式为基础。 依据：行 306
+version: 2
+evidence_status: 二次

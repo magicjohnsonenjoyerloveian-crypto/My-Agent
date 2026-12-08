@@ -1,0 +1,14 @@
+unit_id: "ins-0634"
+label: "“艺术学校”"
+label_alt:
+  - value: "Escola d’Art"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 603"
+    quote: "名为“艺术学校”（Escolad'Art）"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

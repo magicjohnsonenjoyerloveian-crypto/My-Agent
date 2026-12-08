@@ -1,0 +1,13 @@
+unit_id: "per-1894"
+label: "马克·毕吉特"
+label_alt:
+  - value: "Marc Birkigt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 595"
+    quote: "它的引擎由瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1243"
+label: "扬·奇肖尔德"
+label_alt:
+  - value: "Jan Tschichold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 158"
+    quote: "这很快在年轻的版式设计师扬·奇肖尔德（JanTschichold）那里得到了回应"
+    paraphrase: null
+summary: "德国版式设计师；受包豪斯展览启发，倡导新版式。 依据：行 158"
+version: 1
+evidence_status: 二次

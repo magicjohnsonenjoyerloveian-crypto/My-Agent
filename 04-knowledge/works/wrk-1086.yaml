@@ -1,0 +1,15 @@
+unit_id: "wrk-1086"
+label: "泪滴车"
+label_alt:
+  - value: "Tropfen Auto"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 188"
+    quote: "1921年柏林汽车展上所展出的“泪滴车”(Tropfen Auto)就是他的研究成果"
+    paraphrase: null
+work_kind: "其他"
+summary: "仑普勒1921年柏林汽车展展出的空气动力学汽车（Tropfen Auto）。 依据：行 188"
+version: 1
+evidence_status: 二次

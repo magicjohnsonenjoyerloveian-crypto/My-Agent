@@ -1,0 +1,11 @@
+unit_id: "ins-0400"
+label: "法国艺术品公司"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "他们大批量制造了苏和米尔新成立的“法国艺术品公司”产品目录上可供订购的家具"
+    paraphrase: null
+institution_kind: "其他"
+summary: "苏与米尔成立的公司，其家具由博雷尔与萨瓦里公司批量制造。 依据：行 13"
+version: 1
+evidence_status: 二次

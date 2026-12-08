@@ -1,0 +1,15 @@
+unit_id: "ins-0520"
+label: "奥斯丁·雷德"
+label_alt:
+  - value: "Austin Reed"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 329"
+    quote: "也为伦敦男装呢绒商奥斯丁·雷德（Austin Reed）之类的客户做过设计.但是他一直对路德维希·霍尔维恩僵硬图形保持着一定兴趣"
+    paraphrase: null
+institution_kind: "其他"
+summary: "伦敦男装呢绒商；珀维斯为其作设计。 依据：行 329"
+version: 1
+evidence_status: 二次

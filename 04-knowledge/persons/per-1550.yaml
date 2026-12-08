@@ -1,0 +1,14 @@
+unit_id: "per-1550"
+label: "菲利普·莫顿·尚德"
+label_alt:
+  - value: "Philip Morton Shand"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "建筑师菲利普·莫顿·尚德（Philip Morton"
+    paraphrase: null
+summary: "英国建筑评论家，1895—1960；1934年与邦弗瑞成立芬玛公司销售阿尔托家具。 依据：行 110"
+version: 1
+evidence_status: 二次

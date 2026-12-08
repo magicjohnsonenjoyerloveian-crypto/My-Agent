@@ -1,0 +1,14 @@
+unit_id: "per-1336"
+label: "安德烈·米尔"
+label_alt:
+  - value: "Andre Mare"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "18751968)的团队和安德烈·米尔(AndreMare1885—1932）的团队"
+    paraphrase: null
+summary: "法国画家、装饰艺术家；与苏共创法国艺术品公司，后转向昂贵家具。 依据：行 13"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "trm-0652"
+label: "美丽图书运动"
+label_alt:
+  - value: "The Book Beautiful movement"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "美丽图书运动(The BookBeautiful movement)是对量产书籍设计的回应"
+    paraphrase: null
+term_kind: "概念"
+definition: "对量产书籍设计的回应，主张书籍作为整体艺术品；派西等捷克书籍设计师为其领导者之一。 依据：行 135"
+version: 1
+evidence_status: 二次

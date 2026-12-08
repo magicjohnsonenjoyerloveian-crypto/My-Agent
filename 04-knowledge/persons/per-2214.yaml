@@ -1,0 +1,13 @@
+unit_id: "per-2214"
+label: "蒙西·克勒蒙特·克里切特"
+label_alt:
+  - value: "Menci Klement Crnčić"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 604"
+    quote: "在此期间设计海报的其他艺术家还有克罗地亚画家蒙西·克勒蒙特·克里切特(Menci Klement Crnčić"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2038"
+label: "弗兰迪赛克·图斯塔"
+label_alt:
+  - value: "František Tröster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "建筑师弗兰迪赛克·图斯塔(František Tröster,1904—1968）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

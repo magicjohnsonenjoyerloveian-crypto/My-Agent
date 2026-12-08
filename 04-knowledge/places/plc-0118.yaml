@@ -1,0 +1,15 @@
+unit_id: "plc-0118"
+label: "布尔诺"
+label_alt:
+  - value: "Brno"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 334"
+    quote: "米斯重新使用悬臂的概念为捷克斯洛伐克布尔诺市的图根德哈特住宅（theTugendhat house in Brno)设计椅子"
+    paraphrase: null
+place_kind: "城"
+summary: "捷克斯洛伐克城市，图根德哈特住宅所在。 依据：行 334"
+version: 1
+evidence_status: 二次

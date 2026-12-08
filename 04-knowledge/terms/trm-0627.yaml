@@ -1,0 +1,15 @@
+unit_id: "trm-0627"
+label: "斯芬克斯"
+label_alt:
+  - value: "Sphinx"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 281"
+    quote: "他推出了自己的实验性的字体“斯芬克斯”(Sphinx)"
+    paraphrase: null
+term_kind: "器物名"
+definition: "查尔斯·佩尼奥推出的实验性字体（Sphinx），具19世纪罗马粗黑体特征并添花体装饰。 依据：行 281"
+version: 1
+evidence_status: 二次

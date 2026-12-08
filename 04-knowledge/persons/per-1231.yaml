@@ -1,0 +1,14 @@
+unit_id: "per-1231"
+label: "玛瑞安·布兰德"
+label_alt:
+  - value: "Marianne Brandt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 132"
+    quote: "玛瑞安·布兰德（Marianne Brandt, 1893—1983）与其他学生一起"
+    paraphrase: null
+summary: "包豪斯金属工作室唯一女性；以几何形体设计茶壶、水罐与果盘。 依据：行 132"
+version: 1
+evidence_status: 二次

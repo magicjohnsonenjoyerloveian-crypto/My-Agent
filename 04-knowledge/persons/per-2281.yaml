@@ -1,0 +1,13 @@
+unit_id: "per-2281"
+label: "纳德尔·沃斯吉安"
+label_alt:
+  - value: "Nader Vossoughian"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "纳德尔·沃斯吉安（Nader Vossoughian)的《奥托·纽拉特"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1799"
+label: "卢西恩·德·洛克"
+label_alt:
+  - value: "Lucien de Roeck"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 323"
+    quote: "印刷工人兼海报艺术家卢西恩·德·洛克(Lucien de Roeck, 1915—2002)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

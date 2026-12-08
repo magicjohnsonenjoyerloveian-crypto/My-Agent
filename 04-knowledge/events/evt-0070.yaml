@@ -1,0 +1,14 @@
+unit_id: "evt-0070"
+label: "包豪斯展会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 148"
+    quote: "儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn)"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1923
+  to: 1923
+summary: "1923年包豪斯办学成果展，霍恩街住宅为此设计建造。 依据：行 148"
+version: 1
+evidence_status: 二次

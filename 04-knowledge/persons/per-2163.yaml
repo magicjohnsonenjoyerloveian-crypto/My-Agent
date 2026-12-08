@@ -1,0 +1,13 @@
+unit_id: "per-2163"
+label: "卡尔·克劳斯"
+label_alt:
+  - value: "Karl Kraus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 489"
+    quote: "的法国时装插图以及他们自己的同胞卡尔·克劳斯(Kar1 Kraus)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

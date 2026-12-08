@@ -1,0 +1,14 @@
+unit_id: "ins-0756"
+label: "奥莱舍"
+label_alt:
+  - value: "Olleschau"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 487"
+    quote: "如奥莱舍（Olleschau）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

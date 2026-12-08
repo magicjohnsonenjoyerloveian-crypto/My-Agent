@@ -1,0 +1,13 @@
+unit_id: "per-2024"
+label: "托马斯·巴塔"
+label_alt:
+  - value: "Tomáš Baťa"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 99"
+    quote: "由托马斯·巴塔(Tomáš Bata)管理的巴塔鞋业（theBata Shoe Works）那里也得到显著的应用"
+    paraphrase: null
+version: 1
+evidence_status: 二次

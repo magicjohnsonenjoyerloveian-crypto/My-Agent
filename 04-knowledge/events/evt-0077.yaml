@@ -1,0 +1,14 @@
+unit_id: "evt-0077"
+label: "国际殖民地展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 182"
+    quote: "1931年“国际殖民地展”举办前"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1931
+  to: 1931
+summary: "1931年巴黎举办的殖民地展览，展出土著建筑与工艺品，宣扬法国教化使命。 依据：行 182"
+version: 1
+evidence_status: 二次

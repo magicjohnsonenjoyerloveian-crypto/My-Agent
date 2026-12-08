@@ -1,0 +1,13 @@
+unit_id: "per-2178"
+label: "阿帕德·巴西"
+label_alt:
+  - value: "Arpád Basch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 527"
+    quote: "阿帕德·巴西(ArpádBasch"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1338"
+label: "保罗·波切利"
+label_alt:
+  - value: "Paul Poiret"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "“法国艺术品公司”的成员学习了萨穆尔·宾的新艺术运动工作室和保罗·波切利的马丁工作室"
+    paraphrase: null
+summary: "新艺术运动时期的设计师，其工作室作品为法国艺术品公司参照。 依据：行 13"
+version: 1
+evidence_status: 二次

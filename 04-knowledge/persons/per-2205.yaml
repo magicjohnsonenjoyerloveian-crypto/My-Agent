@@ -1,0 +1,13 @@
+unit_id: "per-2205"
+label: "亚历山大一世"
+label_alt:
+  - value: "King Alexander I"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 585"
+    quote: "亚历山大一世（King AlexanderⅠ）停止议会宣布实行皇家专政"
+    paraphrase: null
+version: 1
+evidence_status: 二次

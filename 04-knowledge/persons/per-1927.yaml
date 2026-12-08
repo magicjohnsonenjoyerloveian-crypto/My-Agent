@@ -1,0 +1,13 @@
+unit_id: "per-1927"
+label: "吉尔勒莫·门多萨"
+label_alt:
+  - value: "Guillermo de Mendoza"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 632"
+    quote: "这一风格的另一个西班牙支持者是吉尔勒莫·门多萨(Guillermo de Mendoza"
+    paraphrase: null
+version: 1
+evidence_status: 二次

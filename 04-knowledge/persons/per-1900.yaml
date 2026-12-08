@@ -1,0 +1,13 @@
+unit_id: "per-1900"
+label: "塞尔瓦多·巴尔托洛齐"
+label_alt:
+  - value: "Salvador Bartolozzi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 605"
+    quote: "塞尔瓦多·巴尔托洛齐(Salvador Bartolozzi"
+    paraphrase: null
+version: 1
+evidence_status: 二次

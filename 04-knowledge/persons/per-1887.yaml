@@ -1,0 +1,13 @@
+unit_id: "per-1887"
+label: "莱蒙·杜兰·雷诺兹"
+label_alt:
+  - value: "Raimon Duran Reynals"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "莱蒙·杜兰·雷诺兹(Raimon DuranReynals,1895—1966)、赫尔曼·罗德里格斯·阿里亚 斯(Ge"
+    paraphrase: null
+version: 1
+evidence_status: 二次

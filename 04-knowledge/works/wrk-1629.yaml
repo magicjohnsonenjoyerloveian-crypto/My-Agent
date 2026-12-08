@@ -1,0 +1,14 @@
+unit_id: "wrk-1629"
+label: "《暴风雨中：匈牙利前卫的画家1908—1930》"
+label_alt:
+  - value: "Standing in the Tempest: Painters of the Hungarian Avant-Garde 1908-1930"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "la VanguardiaHúngara);S. A. 曼斯巴赫(S. A. Mansbach) 的《暴风雨中：匈牙利前卫的画家1908—1930》（Standingin the Tempest: Painters of the Hungarian"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

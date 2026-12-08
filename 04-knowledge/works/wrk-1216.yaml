@@ -1,0 +1,15 @@
+unit_id: "wrk-1216"
+label: "《每日邮报》"
+label_alt:
+  - value: "Daily Mail"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 83"
+    quote: "以及1908年由《每日邮报》发起的“理想家居展”"
+    paraphrase: null
+work_kind: "其他"
+summary: "英国报纸；1908年发起「理想家居展」。 依据：行 83"
+version: 1
+evidence_status: 二次

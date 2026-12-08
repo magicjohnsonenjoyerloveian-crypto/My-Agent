@@ -1,0 +1,13 @@
+unit_id: "per-2248"
+label: "亚历山大·贝尔科娃"
+label_alt:
+  - value: "Aleksandra Belcova"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 669"
+    quote: "他的妻子亚历山大·贝尔科娃(Aleksandra Belcova"
+    paraphrase: null
+version: 1
+evidence_status: 二次

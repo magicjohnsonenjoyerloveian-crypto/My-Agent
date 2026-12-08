@@ -1,0 +1,15 @@
+unit_id: "ins-0519"
+label: "企鹅图书出版社"
+label_alt:
+  - value: "Penguin Books"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 327"
+    quote: "让他随后接到伦德·汉弗莱斯与企鹅图书出版社出版商艾伦·莱恩（Allen Lane）的设计任务"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国出版社；其书籍封面于1940年代晚期重新设计。 依据：行 327"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0791"
+label: "鲁特马"
+label_alt:
+  - value: "Luterma"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 673"
+    quote: "路德公司以鲁特马（Luterma）的名义销售其家具和胶合板"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

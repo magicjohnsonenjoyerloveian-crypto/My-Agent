@@ -1,0 +1,14 @@
+unit_id: "per-1587"
+label: "杰克·贝丁顿"
+label_alt:
+  - value: "Jack Beddington"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 189"
+    quote: "壳牌公司聘用了杰克·贝丁顿（Jack Beddington, 18931959）"
+    paraphrase: null
+summary: "英国广告经理，1893—1959；1929年任壳牌公关经理，聘最好艺术家建立美学广告概念。 依据：行 189"
+version: 1
+evidence_status: 二次

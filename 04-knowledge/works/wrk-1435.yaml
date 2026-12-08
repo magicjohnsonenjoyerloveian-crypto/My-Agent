@@ -1,0 +1,14 @@
+unit_id: "wrk-1435"
+label: "《现代荷兰海报》"
+label_alt:
+  - value: "The Modern Dutch Poster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "史蒂芬·S.普洛克伯夫(Stephen S.Prokopoff)主编的《现代荷兰海报》(The Modern Dutch Poster)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

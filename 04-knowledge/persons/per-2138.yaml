@@ -1,0 +1,13 @@
+unit_id: "per-2138"
+label: "布鲁诺·杰西斯基"
+label_alt:
+  - value: "Bruno Jasieński"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "诗人布鲁诺·杰西斯基（BrunoJasienski"
+    paraphrase: null
+version: 1
+evidence_status: 二次

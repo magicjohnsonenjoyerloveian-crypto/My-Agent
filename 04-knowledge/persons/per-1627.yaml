@@ -1,0 +1,14 @@
+unit_id: "per-1627"
+label: "艾布拉姆·盖姆斯"
+label_alt:
+  - value: "Abram Games"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "另一个英国设计师是艾布拉姆·盖姆斯(Abram Games,1914—1996）"
+    paraphrase: null
+summary: "英国设计师，1914—1996；年轻时以喷枪实验，1930年代在招贴中发展概念式表现。 依据：行 336"
+version: 1
+evidence_status: 二次

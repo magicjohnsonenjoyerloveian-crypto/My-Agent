@@ -1,0 +1,13 @@
+unit_id: "per-1987"
+label: "理查德·霍利斯"
+label_alt:
+  - value: "Richard Hollis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "理查德·霍利斯（Richard Hollis）的《瑞士平面设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

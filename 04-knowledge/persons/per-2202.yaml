@@ -1,0 +1,13 @@
+unit_id: "per-2202"
+label: "依米尔·拉伊"
+label_alt:
+  - value: "Imre Lányi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 579"
+    quote: "以及依米尔·拉伊（ImreLányi）为公司设计了海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

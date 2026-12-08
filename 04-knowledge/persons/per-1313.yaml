@@ -1,0 +1,21 @@
+unit_id: per-1313
+label: 伊姆雷·赖纳
+label_alt:
+- value: Imre Reiner
+  script: en
+  kind: 外文
+- value: 伊姆雷·莱内尔
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 397
+  quote: 在这其中还包括版式设计师伊姆雷·赖纳（Imre Reiner,1900—1987)和沃尔特·布鲁迪（Walter Brudi,1907—1987）
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 544
+  quote: 匈牙利的伊姆雷·莱内尔(Imre Reiner
+  paraphrase: null
+summary: 版式与字体设计师，施耐德勒学生；设计柯文纳斯字体。 依据：行 397
+version: 2
+evidence_status: 二次

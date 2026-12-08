@@ -1,0 +1,13 @@
+unit_id: "per-1761"
+label: "德·鲁斯"
+label_alt:
+  - value: "Sjoerd Hendrik de Roos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 151"
+    quote: "舒尔德·亨德里克·德·鲁斯（SjoerdHendrik de Roos"
+    paraphrase: null
+version: 1
+evidence_status: 二次

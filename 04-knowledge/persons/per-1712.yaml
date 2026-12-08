@@ -1,0 +1,14 @@
+unit_id: "per-1712"
+label: "亨克·沃达"
+label_alt:
+  - value: "Henk Wouda"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 55"
+    quote: "如亨克·沃达（HenkWouda"
+    paraphrase: null
+summary: "荷兰室内与家具设计师（1885—1946），受贝尔拉格训练，1917年入潘德尔公司主持现代室内设计部，风格源于赖特。 依据：行 55"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2204"
+label: "依米尔·卡内尔"
+label_alt:
+  - value: "Imre Kner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 581"
+    quote: "最有趣的是依米尔·卡内尔(ImreKner"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2040"
+label: "登涅克·罗斯曼"
+label_alt:
+  - value: "Zdeněk Rossmann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "曾在位于德绍的包豪斯学院学习过的平面设计师登涅克·罗斯曼(Zdeně kRossman"
+    paraphrase: null
+version: 1
+evidence_status: 二次

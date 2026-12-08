@@ -1,0 +1,14 @@
+unit_id: "per-1182"
+label: "弗拉基米尔·伊里奇·列宁"
+label_alt:
+  - value: "Vladimir Ilyich Lenin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 21"
+    quote: "随后由弗拉基米尔·伊里奇·列宁(Vladimir Ilyich Lenin)领导的布尔什维克掌握了政权。"
+    paraphrase: null
+summary: "布尔什维克领袖；导论与第20章均记其领导十月革命。 依据：行 21"
+version: 1
+evidence_status: 二次

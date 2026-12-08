@@ -1,0 +1,14 @@
+unit_id: "wrk-1359"
+label: "富图拉字体"
+label_alt:
+  - value: "Futura"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "是TFA 对富图拉字体(Futura)的回应"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

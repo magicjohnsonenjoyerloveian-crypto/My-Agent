@@ -1,0 +1,18 @@
+unit_id: "evt-0062"
+label: "新经济政策"
+label_alt:
+  - value: "New Economic Policy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "为了促进经济复苏，列宁实行了新经济政策（NewEconomic Policy，简称 NEP），为了使经济再次流动，它允许资本主义的小幅度回归。"
+    paraphrase: null
+event_kind: 其他
+occurred_at:
+  from: 1921
+  to: null
+summary: "1921年后苏俄经济政策；允许有限市场与私人经营。 依据：行 114"
+version: 1
+evidence_status: 二次

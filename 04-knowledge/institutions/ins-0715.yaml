@@ -1,0 +1,14 @@
+unit_id: "ins-0715"
+label: "国家平面设计艺术学院"
+label_alt:
+  - value: "State School of Graphic Art"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 200"
+    quote: "苏特纳尔成为国家平面设计艺术学院(State School of Graphic Art)的院长"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

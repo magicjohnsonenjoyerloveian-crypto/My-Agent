@@ -1,0 +1,14 @@
+unit_id: "plc-0163"
+label: "蒙特伊克"
+label_alt:
+  - value: "Montjuïc"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 568"
+    quote: "从展览场地的最高点蒙特伊克（Montjuich）山山顶扩展到市中心的南部"
+    paraphrase: null
+place_kind: "山川"
+version: 1
+evidence_status: 二次

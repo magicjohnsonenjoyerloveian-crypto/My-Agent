@@ -1,0 +1,14 @@
+unit_id: "per-1372"
+label: "让娜·朗文"
+label_alt:
+  - value: "Jeanne Lanvin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 51"
+    quote: "女装和童装的女裁缝让娜·朗文(Jeanne Lanvin,1867—1946）装修了公寓"
+    paraphrase: null
+summary: "法国女裁缝，创立郎万时装屋；委托拉托装修公寓与店铺。 依据：行 51"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1273"
+label: "费迪南·克莱默"
+label_alt:
+  - value: "Ferdinand Kramer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 300"
+    quote: "他将建筑师费迪南·克莱默(Ferdinand Kramer"
+    paraphrase: null
+summary: "建筑师；入法兰克福市政建设部门，设计标准化廉价家具与克莱默加热器。 依据：行 300"
+version: 1
+evidence_status: 二次

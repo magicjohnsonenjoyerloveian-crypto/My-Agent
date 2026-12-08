@@ -1,0 +1,13 @@
+unit_id: "per-2130"
+label: "亚德维嘉·.华德奇"
+label_alt:
+  - value: "Jadwiga Hładki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 345"
+    quote: "和亚德维嘉·.华德奇(Jadwiga Hładki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1194"
+label: "《装饰的二十年代和三十年代》"
+label_alt:
+  - value: "The Decorative Twenties and Thirties"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "一本是马丁·巴特斯比的《装饰的二十年代和三十年代》"
+    paraphrase: null
+work_kind: "史书"
+summary: "巴特斯比所著（The Decorative Twenties and Thirties）。 依据：行 305"
+version: 1
+evidence_status: 二次

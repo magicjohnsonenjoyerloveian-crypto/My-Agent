@@ -1,0 +1,15 @@
+unit_id: "wrk-1078"
+label: "《抽象世界》"
+label_alt:
+  - value: "The Non-Objective World"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 254"
+    quote: "的《抽象世界》（TheNon-ObjectiveWorld)以及莫霍利·纳吉的《绘画摄影》(Painting Photography Film)"
+    paraphrase: null
+work_kind: "其他"
+summary: "卡西米尔·马列维奇著作（The Non-Objective World），列入包豪斯丛书。 依据：行 254"
+version: 1
+evidence_status: 二次

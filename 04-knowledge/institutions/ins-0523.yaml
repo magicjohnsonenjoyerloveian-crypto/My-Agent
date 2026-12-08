@@ -1,0 +1,15 @@
+unit_id: "ins-0523"
+label: "弗弄"
+label_alt:
+  - value: "Vermon's"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "他在一个名叫弗弄（Vermon's）的小广告公司里待了好多年"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国小型广告公司；费顿在此工作多年。 依据：行 336"
+version: 1
+evidence_status: 二次

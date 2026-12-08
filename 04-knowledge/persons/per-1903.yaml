@@ -1,0 +1,13 @@
+unit_id: "per-1903"
+label: "朱尔斯·谢雷特"
+label_alt:
+  - value: "Jules Chéret"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 605"
+    quote: "以及法国世纪之交的艺术家朱尔斯·谢雷特（Jules Chéret）设计的海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

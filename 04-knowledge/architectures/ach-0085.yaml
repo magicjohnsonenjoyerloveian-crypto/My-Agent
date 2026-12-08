@@ -1,0 +1,24 @@
+unit_id: "ach-0085"
+label: "广播大厦"
+label_alt:
+  - value: "Broadcasting House"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "P.E.L.早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计"
+    paraphrase: null
+function_primary: "其他"
+condition: "存"
+construction_phases:
+  - period:
+      from: null
+      to: 1932
+    change_kind: "新建"
+    sponsor_ref: "ins-0455"
+    evidence_ref: "unresolved: 源文未载"
+site_ref: "unresolved: 源文载伦敦，库内无 plc 卡"
+summary: "BBC新总部大楼，1932年完工；室内由瓦尔·迈尔统筹，希玛耶夫与科茨参与，钢管家具多购自P.E.L.。 依据：行 69"
+version: 1
+evidence_status: 二次

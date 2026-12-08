@@ -1,0 +1,15 @@
+unit_id: "ins-0386"
+label: "波鸿矿业和铸铁制造协会"
+label_alt:
+  - value: "Bochum Association for Mining and Cast Iron Manufacture"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 413"
+    quote: "尤以生产各类金属零部件的波鸿矿业和铸铁制造协会(Bochum Association for Mining and Cast IronManufacture）为最"
+    paraphrase: null
+institution_kind: "其他"
+summary: "鲁尔区重工业企业，广告构造的主要委托方。 依据：行 413"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1260"
+label: "古斯塔夫·哈森福鲁格"
+label_alt:
+  - value: "Gustav Hassenpflug"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 262"
+    quote: "此时的一些重要作品有古斯塔夫·哈森福鲁格(Gustav Hassenpfug"
+    paraphrase: null
+summary: "包豪斯学生；以亚伯斯模块单元制木制折叠桌椅。 依据：行 262"
+version: 1
+evidence_status: 二次

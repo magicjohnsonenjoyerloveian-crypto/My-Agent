@@ -1,0 +1,14 @@
+unit_id: "per-1403"
+label: "让·普鲁夫"
+label_alt:
+  - value: "Jean Prouvé"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 112"
+    quote: "其他设计金属家具的设计师还有让·普鲁夫（Jean Prouvé,1901—1984）和雷内·赫比斯特"
+    paraphrase: null
+summary: "法国金属家具设计师。 依据：行 112"
+version: 1
+evidence_status: 二次

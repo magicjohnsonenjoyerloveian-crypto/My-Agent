@@ -1,0 +1,14 @@
+unit_id: "per-1538"
+label: "洛德·戈雷尔"
+label_alt:
+  - value: "Lord Gorrell"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 79"
+    quote: "这项报告是洛德·戈雷尔（LordGorrell)主持的"
+    paraphrase: null
+summary: "英国商业部报告主持人；报告因他而得名「戈雷尔报告」。 依据：行 79"
+version: 1
+evidence_status: 二次

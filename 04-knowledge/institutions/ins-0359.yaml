@@ -1,0 +1,15 @@
+unit_id: "ins-0359"
+label: "雪铁龙公司"
+label_alt:
+  - value: "Citroen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 198"
+    quote: "作为法国雪铁龙公司的参考模型"
+    paraphrase: null
+institution_kind: "其他"
+summary: "法国汽车公司；以欧宝树蛙为参考模型。 依据：行 198"
+version: 1
+evidence_status: 二次

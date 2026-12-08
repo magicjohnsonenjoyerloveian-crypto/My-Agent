@@ -1,0 +1,17 @@
+unit_id: "evt-0088"
+label: "威森霍夫"
+label_alt:
+  - value: "Weissenhof"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "与范德罗合作进行威森霍夫展览计划时"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1927
+  to: 1927
+version: 1
+evidence_status: 二次

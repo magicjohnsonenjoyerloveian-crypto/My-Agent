@@ -1,0 +1,14 @@
+unit_id: "ins-0661"
+label: "法国国立工艺美术学院"
+label_alt:
+  - value: "École Nationale Supérieure d’Arts et Métiers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "他们设想建立一个与成立于1780年的法国国立工艺美术学院(France's École Nationale Supérieured'Arts et Metiers）相当的机构"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1205"
+label: "罗伯特·博世"
+label_alt:
+  - value: "Robert Bosch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 19"
+    quote: "主张优质设计的机械制造生产商罗伯特·博世（RobertBosch"
+    paraphrase: null
+summary: "德国工业家、机械制造商，主张优质设计；源文述其驳斥波尔兹格贬低机械生产之言。 依据：行 19"
+version: 1
+evidence_status: 二次

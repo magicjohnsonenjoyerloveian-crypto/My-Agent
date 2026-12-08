@@ -1,0 +1,14 @@
+unit_id: "per-1434"
+label: "雷内·多朗"
+label_alt:
+  - value: "René Dorand"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 178"
+    quote: "宝玑与工程师雷内·多朗(René Dorand"
+    paraphrase: null
+summary: "工程师，1934年前后与宝玑合作重设计旋翼机。 依据：行 178"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1109"
+label: "《斯图加特画报》"
+label_alt:
+  - value: "Die Stuttgarter Illustrierte"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 426"
+    quote: "《斯图加特画报》（DieStuttgarter Illustrierte)以及法兰克福的《布拉特画报》（Illustrierte Blatt）"
+    paraphrase: null
+work_kind: "其他"
+summary: "斯图加特画报杂志（Die Stuttgarter Illustrierte）。 依据：行 426"
+version: 1
+evidence_status: 二次

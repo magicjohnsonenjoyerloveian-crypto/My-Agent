@@ -1,0 +1,14 @@
+unit_id: "per-1295"
+label: "鲁西安·伯恩哈特"
+label_alt:
+  - value: "Lucian Bernhard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "1935)在1922年鲁西安·伯恩哈特（LucianBernhard）前往纽约后接手了他的工作室"
+    paraphrase: null
+summary: "柏林海报设计师；1922年赴纽约，仍与罗森合作。 依据：行 365"
+version: 1
+evidence_status: 二次

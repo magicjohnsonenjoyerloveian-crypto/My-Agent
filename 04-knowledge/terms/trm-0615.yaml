@@ -1,0 +1,15 @@
+unit_id: "trm-0615"
+label: "德国人"
+label_alt:
+  - value: "Deutsch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 397"
+    quote: "1935年特普朗从“城市”字体中排列组合出的一款名为“德国人”（Deutsch)的黑体字"
+    paraphrase: null
+term_kind: "器物名"
+definition: "特朗普1935年由「城市」字体组合而成的黑体字（Deutsch）。 依据：行 397"
+version: 1
+evidence_status: 二次

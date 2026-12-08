@@ -1,0 +1,13 @@
+unit_id: "per-2151"
+label: "玛尔德·福格"
+label_alt:
+  - value: "Mathilde Flögl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 449"
+    quote: "和玛尔德·福格（Mathilde Flögl"
+    paraphrase: null
+version: 1
+evidence_status: 二次

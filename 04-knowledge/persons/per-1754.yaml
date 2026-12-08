@@ -1,0 +1,13 @@
+unit_id: "per-1754"
+label: "杰拉德"
+label_alt:
+  - value: "Gerard Philips"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 133"
+    quote: "接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长"
+    paraphrase: null
+version: 1
+evidence_status: 二次

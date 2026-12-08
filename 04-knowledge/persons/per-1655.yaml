@@ -1,0 +1,14 @@
+unit_id: "per-1655"
+label: "吉莉安·内勒"
+label_alt:
+  - value: "Gillian Naylor"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 361"
+    quote: "还有吉莉安·内勒（Gillian Naylor）的《道德与消费"
+    paraphrase: null
+summary: "英国设计史学者；撰《道德与消费：英国的装饰艺术》。 依据：行 361"
+version: 1
+evidence_status: 二次

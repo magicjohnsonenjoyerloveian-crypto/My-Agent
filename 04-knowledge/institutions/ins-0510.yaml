@@ -1,0 +1,15 @@
+unit_id: "ins-0510"
+label: "W.S.克洛福德有限责任公司"
+label_alt:
+  - value: "W. S. Crawford Ltd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 307"
+    quote: "主要的广告代理有W.S.克洛福德有限责任公司、斯图尔特广告经销处和曼彻斯特的查尔斯·W.霍布森经销处"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国主要广告代理之一；克劳福德在柏林设办公室，熟悉德国广告与设计趋势。 依据：行 307"
+version: 1
+evidence_status: 二次

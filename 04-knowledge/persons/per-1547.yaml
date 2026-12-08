@@ -1,0 +1,14 @@
+unit_id: "per-1547"
+label: "赫伯特·里德"
+label_alt:
+  - value: "Herbert Read"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "批评家赫伯特·里德(1893—1968)以及艺术家与设计师保罗·纳什(Paul Nash)"
+    paraphrase: null
+summary: "英国批评家，1893—1968；「第一单元」成员，《艺术与工业》作者。 依据：行 93"
+version: 1
+evidence_status: 二次

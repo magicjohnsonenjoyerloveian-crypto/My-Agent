@@ -1,0 +1,15 @@
+unit_id: "ins-0542"
+label: "荷兰三方同盟"
+label_alt:
+  - value: "Dutch Triple Alliance"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "他为荷兰三方同盟（Dutch TripleAlliance）的成立提供了组织支持"
+    paraphrase: null
+institution_kind: "其他"
+summary: "仿德意志制造同盟、旨在集合艺术工业商业代表的组织；因一战爆发与同行联合失败而延迟成立。 依据：行 15"
+version: 1
+evidence_status: 二次

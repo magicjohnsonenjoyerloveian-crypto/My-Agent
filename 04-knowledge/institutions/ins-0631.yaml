@@ -1,0 +1,14 @@
+unit_id: "ins-0631"
+label: "首都电影院"
+label_alt:
+  - value: "Capitol Cinema"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 584"
+    quote: "一个美国酒吧以及著名的首都电影院（Capitol Cinema）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

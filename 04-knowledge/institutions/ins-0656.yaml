@@ -1,0 +1,14 @@
+unit_id: "ins-0656"
+label: "宇宙"
+label_alt:
+  - value: "Kosmos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 686"
+    quote: "的宇宙（Kosmos）冶金公司制作了希腊语和法语的双语目录"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

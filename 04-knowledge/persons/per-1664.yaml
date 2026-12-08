@@ -1,0 +1,14 @@
+unit_id: "per-1664"
+label: "肯尼思·理查森"
+label_alt:
+  - value: "Kenneth Richardson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "肯尼思·理查森(KennethRichardson）的《英国的汽车制造业（1896—1939）》是一本关于英国汽车设计的很有帮助的资料书"
+    paraphrase: null
+summary: "英国汽车史学者；著《英国的汽车制造业（1896—1939）》。 依据：行 363"
+version: 1
+evidence_status: 二次

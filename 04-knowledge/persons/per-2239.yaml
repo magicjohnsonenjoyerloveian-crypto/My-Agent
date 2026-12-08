@@ -1,0 +1,13 @@
+unit_id: "per-2239"
+label: "马克斯·高尔基"
+label_alt:
+  - value: "Maxim Gorky"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 640"
+    quote: "苏联的马克斯·高尔基"
+    paraphrase: null
+version: 1
+evidence_status: 二次

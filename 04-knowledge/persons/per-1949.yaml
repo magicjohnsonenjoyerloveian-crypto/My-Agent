@@ -1,0 +1,13 @@
+unit_id: "per-1949"
+label: "塞奥佐罗·塔桑蒂利斯"
+label_alt:
+  - value: "Theodoros Tsantilis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "同年由塞奥佐罗·塔桑蒂利斯(Theodoros Tsantilis）创办的“DITS”"
+    paraphrase: null
+version: 1
+evidence_status: 二次

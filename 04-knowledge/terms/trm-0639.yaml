@@ -1,0 +1,25 @@
+unit_id: trm-0639
+label: 新印刷派
+label_alt:
+- value: New Typography
+  script: en
+  kind: 外文
+- value: “新版面”
+  script: zh
+  kind: 异名
+- value: 新版面
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 151
+  quote: 他也反对来源于德国“新印刷派”(New Typography）的皮特·兹瓦特“建筑式”布局
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 238
+  quote: 发起了“新版面”运动
+  paraphrase: null
+term_kind: 概念
+definition: 源自德国的排版取向，主张客观、非对称、以摄影与无衬线字体为基础的版面；兹瓦特是其荷兰代表。 依据：行 151
+version: 2
+evidence_status: 二次

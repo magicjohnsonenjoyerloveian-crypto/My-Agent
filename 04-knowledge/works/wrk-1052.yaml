@@ -1,0 +1,15 @@
+unit_id: "wrk-1052"
+label: "《阿尔卑斯山的建筑》"
+label_alt:
+  - value: "Alpine Architecture"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "他在《阿尔卑斯山的建筑》(Alpine Architecture)（彩图 05)与《城市的解散》（The Dissolution of Cities）这两本著作中宣称"
+    paraphrase: null
+work_kind: "其他"
+summary: "布朗诺·陶特著作，主张重回手工业与农业生产的小型社会。 依据：行 25"
+version: 1
+evidence_status: 二次

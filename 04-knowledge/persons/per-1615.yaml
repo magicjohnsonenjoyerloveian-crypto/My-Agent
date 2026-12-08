@@ -1,0 +1,14 @@
+unit_id: "per-1615"
+label: "比阿特莉斯·沃德"
+label_alt:
+  - value: "Beatrice Warde"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 303"
+    quote: "这本杂志是由美国印刷学者比阿特莉斯·沃德（BeatriceWarde"
+    paraphrase: null
+summary: "美国印刷学者，1900—1969；1927年编辑《蒙纳纪事》，两年后任蒙纳外宣经理。 依据：行 303"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2216"
+label: "伊万·梅斯特罗维奇"
+label_alt:
+  - value: "Ivan Mestrović"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 604"
+    quote: "还有雕塑家伊万·梅斯特罗维奇（Ivan Mestrović,1883—1962)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

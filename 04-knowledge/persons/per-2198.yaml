@@ -1,0 +1,13 @@
+unit_id: "per-2198"
+label: "博塔尔兰·波"
+label_alt:
+  - value: "Bertalan Pór"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 565"
+    quote: "博塔尔兰·波（BertalanPór）的《世界无产者"
+    paraphrase: null
+version: 1
+evidence_status: 二次

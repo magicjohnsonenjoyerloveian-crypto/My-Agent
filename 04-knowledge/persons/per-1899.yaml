@@ -1,0 +1,13 @@
+unit_id: "per-1899"
+label: "费德里科·里巴斯"
+label_alt:
+  - value: "Federico Ribas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 605"
+    quote: "他们是费德里科·里巴斯(Federico Ribas"
+    paraphrase: null
+version: 1
+evidence_status: 二次

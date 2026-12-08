@@ -1,0 +1,14 @@
+unit_id: "wrk-1425"
+label: "《风格派环境》"
+label_alt:
+  - value: "The De Stijl Environment"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "的《风格派环境》(The De Stijl Environment)就是相当重要的一部作品"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

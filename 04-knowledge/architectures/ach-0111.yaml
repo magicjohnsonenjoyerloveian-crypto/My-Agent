@@ -1,0 +1,23 @@
+unit_id: "ach-0111"
+label: "卡尔·马克思大院"
+label_alt:
+  - value: "Karl Marx Hof"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 419"
+    quote: "是卡尔·马克思大院(KarlMarx Hof)"
+    paraphrase: null
+function_primary: "居住"
+condition: "存"
+site_ref: "plc-0088"
+construction_phases:
+  - period:
+      from: 1927
+      to: 1930
+    change_kind: "新建"
+    sponsor_ref: "ins-0747"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

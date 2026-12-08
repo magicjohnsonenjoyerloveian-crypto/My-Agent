@@ -1,0 +1,13 @@
+unit_id: "per-1953"
+label: "米诺斯·西米尼迪斯"
+label_alt:
+  - value: "Minos Symeonidis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "以及由米诺斯·西米尼迪斯（Minos Symeonidis）创立的“米诺斯”(Minos)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

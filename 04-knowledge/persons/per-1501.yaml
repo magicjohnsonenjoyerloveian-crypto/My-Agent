@@ -1,0 +1,17 @@
+unit_id: "per-1501"
+label: "胡瑞德·泰勒"
+label_alt:
+  - value: "Fred Taylor"
+    script: "en"
+    kind: "外文"
+  - value: "Fred Taylor"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "胡瑞德·泰勒(Fred Taylor, 1875—1963)、弗兰克·纽伯德(Frank Newbould"
+    paraphrase: null
+summary: "英国海报艺术家；帝国营销管理局及铁路、地铁招贴作者之一。 依据：行 7"
+version: 1
+evidence_status: 二次

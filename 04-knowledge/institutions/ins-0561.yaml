@@ -1,0 +1,14 @@
+unit_id: "ins-0561"
+label: "代尔夫特科技大学"
+label_alt:
+  - value: "Delft University of Technology"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 139"
+    quote: "1976)曾在代尔夫特科技大学受训"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

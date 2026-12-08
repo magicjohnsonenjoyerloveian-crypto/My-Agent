@@ -1,0 +1,14 @@
+unit_id: "per-1234"
+label: "阿道夫·萨默菲尔德"
+label_alt:
+  - value: "Adolf Sommerfield"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 136"
+    quote: "他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中就版权信息"
+    paraphrase: null
+summary: "柏林木材商；委托格罗皮乌斯设计别墅，以回收柚木为材。 依据：行 136"
+version: 1
+evidence_status: 二次

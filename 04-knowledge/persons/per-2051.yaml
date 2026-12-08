@@ -1,0 +1,13 @@
+unit_id: "per-2051"
+label: "吉米·德雷曼"
+label_alt:
+  - value: "Jirí Dréman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 157"
+    quote: "吉米·德雷曼(Jirí Dréman, 1892—1946)、吉日·克(JiriKroha"
+    paraphrase: null
+version: 1
+evidence_status: 二次

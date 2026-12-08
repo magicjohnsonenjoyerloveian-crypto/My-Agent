@@ -1,0 +1,15 @@
+unit_id: "wrk-1056"
+label: "《达达》"
+label_alt:
+  - value: "Der Dada"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 45"
+    quote: "1919年由豪斯曼设计的《达达》（DerDada）及其设计参考对象—约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco）"
+    paraphrase: null
+work_kind: "其他"
+summary: "1919年由豪斯曼设计的达达派刊物（Der Dada）。 依据：行 45"
+version: 1
+evidence_status: 二次

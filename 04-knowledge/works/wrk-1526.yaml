@@ -1,0 +1,14 @@
+unit_id: "wrk-1526"
+label: "《欧洲》"
+label_alt:
+  - value: "Europa"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 378"
+    quote: "斯杜卡为阿列克桑德·斯特恩的另一首诗《欧洲》（Europa）制作了图片插图"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

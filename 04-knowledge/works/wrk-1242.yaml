@@ -1,0 +1,15 @@
+unit_id: "wrk-1242"
+label: "俄里翁"
+label_alt:
+  - value: "Orion"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 234"
+    quote: "有着现代室内设计风格的两艘轮船是“俄里翁(Orion)”和“奥卡德斯（Orcades)”"
+    paraphrase: null
+work_kind: "其他"
+summary: "1935年完成的客轮；世界上第一艘装空调的轮船（限餐厅），行英国至澳大利亚航线。 依据：行 234"
+version: 1
+evidence_status: 二次

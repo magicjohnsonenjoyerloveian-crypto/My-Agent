@@ -1,0 +1,14 @@
+unit_id: "wrk-1626"
+label: "《匈牙利制造：工业设计150年来匈牙利最好的工业设计》"
+label_alt:
+  - value: "Made in Hungary: The Best of 150 Years in Industrial Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "古拉·厄尼耶(Gyula Ermyey)的《匈牙利制造：工业设计150年来匈牙利最好的工业设计》(Made in Hungary: The Best of 150 Years inIndustri"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

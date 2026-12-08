@@ -1,0 +1,14 @@
+unit_id: "per-1285"
+label: "马特·斯坦"
+label_alt:
+  - value: "Mart Stam"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 315"
+    quote: "尤其是荷兰建筑师马特·斯坦(Mart Stam, 1899—1986)和 J. J.P. 乌德琴(J.J.P.Oud,1890—1963）为低收入群体设计的联排住宅的存在"
+    paraphrase: null
+summary: "荷兰建筑师；第一把悬臂椅设计者，为低收入者设计联排住宅。 依据：行 315"
+version: 1
+evidence_status: 二次

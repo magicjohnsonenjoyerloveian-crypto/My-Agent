@@ -1,0 +1,15 @@
+unit_id: "wrk-1267"
+label: "《英国工业艺术调查》"
+label_alt:
+  - value: "A Survey of British Industrial Arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 351"
+    quote: "的《英国工业艺术调查》"
+    paraphrase: null
+work_kind: "其他"
+summary: "道林1935年出版的调查著作；源文列为该时期英国设计出版物中最早的一种。 依据：行 351"
+version: 1
+evidence_status: 二次

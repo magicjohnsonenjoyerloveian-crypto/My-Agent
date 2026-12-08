@@ -1,0 +1,13 @@
+unit_id: "per-1770"
+label: "海克斯"
+label_alt:
+  - value: "Raoul Hynckes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "和比利时人拉乌尔·海克斯(Raoul Hynckes)都是商业艺术广告艺术家"
+    paraphrase: null
+version: 1
+evidence_status: 二次

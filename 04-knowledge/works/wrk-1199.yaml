@@ -1,0 +1,15 @@
+unit_id: "wrk-1199"
+label: "《巴黎的达达主义》"
+label_alt:
+  - value: "Dada in Paris"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "米歇尔·赛诺里尔的《巴黎的达达主义》是这一主题的主要资料来源"
+    paraphrase: null
+work_kind: "史书"
+summary: "赛诺里尔所著（Dada in Paris），为该主题主要资料来源。 依据：行 305"
+version: 1
+evidence_status: 二次

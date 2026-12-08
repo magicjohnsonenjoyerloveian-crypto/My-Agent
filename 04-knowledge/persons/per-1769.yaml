@@ -1,0 +1,13 @@
+unit_id: "per-1769"
+label: "皮特·凡·德·赫姆"
+label_alt:
+  - value: "Piet van der Hem"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "皮特·凡·德·赫姆（Piet van derHem"
+    paraphrase: null
+version: 1
+evidence_status: 二次

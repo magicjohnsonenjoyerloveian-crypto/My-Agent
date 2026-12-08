@@ -1,0 +1,14 @@
+unit_id: "per-1534"
+label: "奥利弗·柏西·伯纳德"
+label_alt:
+  - value: "Oliver Percy Bernard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 67"
+    quote: "这个公司雇用剧场影院设计师奥利弗·柏西·伯纳德(Oliver Percy Bernard"
+    paraphrase: null
+summary: "英国剧场影院设计师，1881—1939；1931—1933年为P.E.L.设计钢管椅。 依据：行 67"
+version: 1
+evidence_status: 二次

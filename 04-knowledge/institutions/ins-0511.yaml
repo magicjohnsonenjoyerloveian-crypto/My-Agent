@@ -1,0 +1,15 @@
+unit_id: "ins-0511"
+label: "查尔斯·W.霍布森经销处"
+label_alt:
+  - value: "Charles W. Hobson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 307"
+    quote: "斯图尔特广告经销处和曼彻斯特的查尔斯·W.霍布森经销处"
+    paraphrase: null
+institution_kind: "其他"
+summary: "曼彻斯特的广告代理；兼重广告设计与小字印刷。 依据：行 307"
+version: 1
+evidence_status: 二次

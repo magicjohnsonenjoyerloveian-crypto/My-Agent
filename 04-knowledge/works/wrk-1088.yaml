@@ -1,0 +1,15 @@
+unit_id: "wrk-1088"
+label: "医生汽车"
+label_alt:
+  - value: "Doctor's Car"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 196"
+    quote: "欧宝在1909年设计的“医生汽车”（Doctor'sCar）标志着其在廉价汽车领域中所做的第一步探索"
+    paraphrase: null
+work_kind: "其他"
+summary: "欧宝1909年设计的廉价汽车（Doctor's Car），为其大众化探索第一步。 依据：行 196"
+version: 1
+evidence_status: 二次

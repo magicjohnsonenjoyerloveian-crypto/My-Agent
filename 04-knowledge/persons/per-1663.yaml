@@ -1,0 +1,14 @@
+unit_id: "per-1663"
+label: "凯文·戴维斯"
+label_alt:
+  - value: "Kevin Davies"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "以及凯文·戴维斯(Kevin Davies)的《Finmar与未来家具"
+    paraphrase: null
+summary: "英国设计史学者；撰芬玛与阿尔托家具在英销售之文。 依据：行 363"
+version: 1
+evidence_status: 二次

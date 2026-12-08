@@ -1,0 +1,14 @@
+unit_id: "wrk-1591"
+label: "《布拉格 1891—1941：建筑与设计》"
+label_alt:
+  - value: "Prague 1891-1941: Architecture and Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 688"
+    quote: "《布拉格 1891—1941：建筑与设计》(Prague 1891—1941: Architectureand Design)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

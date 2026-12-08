@@ -1,0 +1,14 @@
+unit_id: "per-1207"
+label: "保罗·史克尔巴特"
+label_alt:
+  - value: "Paul Scheerbart"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "陶特为这个社会构想了一座以保罗·史克尔巴特(Paul Scheerbart)诗歌小说为原型的神秘主义玻璃圣殿"
+    paraphrase: null
+summary: "德国诗人、作家；陶特所构想的玻璃圣殿以其诗歌小说为原型。 依据：行 25"
+version: 1
+evidence_status: 二次

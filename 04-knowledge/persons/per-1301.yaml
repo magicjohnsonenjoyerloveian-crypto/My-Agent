@@ -1,0 +1,14 @@
+unit_id: "per-1301"
+label: "朵拉·蒙克梅耶·科蒂"
+label_alt:
+  - value: "Dora Mönkmeyer Corty"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: "其中最重要的当属居住于德累斯顿的朵拉·蒙克梅耶·科蒂(DoraMönkmeyer Corty"
+    paraphrase: null
+summary: "德累斯顿海报艺术家，兼设计大量商标；作品常含狡猾机智。 依据：行 367"
+version: 1
+evidence_status: 二次

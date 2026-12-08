@@ -1,0 +1,14 @@
+unit_id: "per-1311"
+label: "乔治·特朗普"
+label_alt:
+  - value: "Georg Trump"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "以及1931年一款名为“乔治·特朗普"
+    paraphrase: null
+summary: "字体设计师，施耐德勒学生；设计德国人、阴影、符号等字体。 依据：行 395"
+version: 1
+evidence_status: 二次

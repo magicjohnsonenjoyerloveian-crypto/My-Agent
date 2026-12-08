@@ -1,0 +1,14 @@
+unit_id: "wrk-1518"
+label: "《神圣的春天》"
+label_alt:
+  - value: "Ver Sacrum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 329"
+    quote: "(Jugend)和维也纳的《神圣的春天》(Ver Sacrum）杂志相似"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

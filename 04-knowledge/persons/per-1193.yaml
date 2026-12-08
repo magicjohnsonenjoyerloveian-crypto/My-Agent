@@ -1,0 +1,14 @@
+unit_id: "per-1193"
+label: "安德烈·图波列夫"
+label_alt:
+  - value: "Andrei Tupolev"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "十月革命后，安德烈·图波列夫（AndreiTupolev,18891972）成为苏联主要的飞机设计师。"
+    paraphrase: null
+summary: "苏联飞机设计师，1889—1972；ANT系列设计者。 依据：行 202"
+version: 1
+evidence_status: 二次

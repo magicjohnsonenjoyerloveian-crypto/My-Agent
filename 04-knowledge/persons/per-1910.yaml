@@ -1,0 +1,13 @@
+unit_id: "per-1910"
+label: "安东尼·克拉夫"
+label_alt:
+  - value: "Antoni Clavé"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 616"
+    quote: "安东尼·克拉夫（Antoni Clavé1913—2005）研究绘画和雕塑"
+    paraphrase: null
+version: 1
+evidence_status: 二次

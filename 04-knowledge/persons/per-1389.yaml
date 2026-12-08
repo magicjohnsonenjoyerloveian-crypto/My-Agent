@@ -1,0 +1,14 @@
+unit_id: "per-1389"
+label: "罗伯特·马莱特-史提文斯"
+label_alt:
+  - value: "Robert Mallet-Stevens"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 96"
+    quote: "建筑师罗伯特·马莱特-史提文斯(Robert Mallet-Stevens, 1886—1945)出版了本建筑版画集"
+    paraphrase: null
+summary: "建筑师；出版建筑版画集，倡可接受的现代主义，参与《无情的女人》道具设计。 依据：行 96"
+version: 1
+evidence_status: 二次

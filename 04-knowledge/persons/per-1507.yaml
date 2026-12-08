@@ -1,0 +1,14 @@
+unit_id: "per-1507"
+label: "埃德加·安斯沃思"
+label_alt:
+  - value: "Edgar Ainsworth"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "埃德加·安斯沃思(EdgarAinsworth"
+    paraphrase: null
+summary: "英国画家与商业艺术家；为帝国营销管理局、壳牌与帝国航空绘制招贴。 依据：行 7"
+version: 1
+evidence_status: 二次

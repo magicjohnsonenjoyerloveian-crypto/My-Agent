@@ -1,0 +1,15 @@
+unit_id: "plc-0151"
+label: "阿姆斯特丹"
+label_alt:
+  - value: "Amsterdam"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "阿姆斯特丹学派建筑师们的工艺美术哲学也得到了阿姆斯特丹市议会社会民主党人的支持"
+    paraphrase: null
+place_kind: "城"
+summary: "荷兰首都，本章荷兰设计叙事的中心：阿姆斯特丹学派、风格派、功能主义与诸多机构均在此活动。 依据：行 35"
+version: 1
+evidence_status: 二次

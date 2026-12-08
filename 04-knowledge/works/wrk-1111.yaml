@@ -1,0 +1,11 @@
+unit_id: "wrk-1111"
+label: "《慕尼黑画报》"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 432"
+    quote: "科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特(StefanLorant,1901—1997)"
+    paraphrase: null
+work_kind: "其他"
+summary: "慕尼黑画报社所办画报，驻柏林办公室主编为洛伦特。 依据：行 432"
+version: 1
+evidence_status: 二次

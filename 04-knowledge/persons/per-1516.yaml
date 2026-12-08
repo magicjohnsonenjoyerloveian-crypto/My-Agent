@@ -1,0 +1,17 @@
+unit_id: "per-1516"
+label: "R. D. 拉塞尔"
+label_alt:
+  - value: "R. D. Russell"
+    script: "en"
+    kind: "外文"
+  - value: "R. D. Russell"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 27"
+    quote: "这是 1930 年戈登的哥哥 R. D. 拉塞尔（1903—1981）为墨菲收音机公司（MurphyRadioLtd）所做的设计"
+    paraphrase: null
+summary: "戈登·拉塞尔之兄，1903—1981；为墨菲收音机公司设计木质收音机盒。 依据：行 27"
+version: 1
+evidence_status: 二次

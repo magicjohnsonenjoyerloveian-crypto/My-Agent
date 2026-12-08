@@ -1,0 +1,14 @@
+unit_id: "wrk-1640"
+label: "《路德工厂：胶合板和家具，1877—1940》"
+label_alt:
+  - value: "Lutheri Vabrik: Vineer ja Möbel, 1877-1940 / The Luther Factory: Plywood and Furniture"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "的《路德工厂：胶合板和家具，1877—1940》（LutheriVabrik: Vineer ja Möbel, 1877—1940/ The Lu"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

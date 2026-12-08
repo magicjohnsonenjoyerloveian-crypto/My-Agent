@@ -1,0 +1,20 @@
+unit_id: per-1822
+label: 保罗·亚雷
+label_alt:
+- value: Paul Jaray
+  script: en
+  kind: 外文
+- value: 保罗·杰瑞
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 404
+  quote: 很可能借鉴了匈牙利工程师保罗·亚雷（Paul Jaray
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 129
+  quote: 塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计
+  paraphrase: null
+version: 2
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1526"
+label: "伊妮德·马克思"
+label_alt:
+  - value: "Enid Marx"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 47"
+    quote: "伊妮德·马克思（Enid Marx"
+    paraphrase: null
+summary: "英国纺织设计师；受皮克委托为伦敦交通全部车辆设计抽象装饰织物。 依据：行 47"
+version: 1
+evidence_status: 二次

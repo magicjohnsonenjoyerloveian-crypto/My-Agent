@@ -1,0 +1,13 @@
+unit_id: "per-2222"
+label: "帕瓦·嘉弗雷尼克"
+label_alt:
+  - value: "Pavao Gavranic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 620"
+    quote: "在20世纪30年代的插画师之一是帕瓦·嘉弗雷尼克(Pavao Gavranic, 1905—1973）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

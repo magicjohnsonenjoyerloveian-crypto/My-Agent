@@ -1,0 +1,14 @@
+unit_id: "per-1710"
+label: "韦德维尔德"
+label_alt:
+  - value: "H.T. Wijdeveld"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 46"
+    quote: "它由建筑师亨利迪克斯·西奥多勒斯·韦德维尔德(HendricusTheodorus Wijdeveld, 1885—1987) 创刊 于1918年"
+    paraphrase: null
+summary: "荷兰建筑师与图形艺术家（1885—1987），1918年创办《曲折》并长期主编；以铅字盘元素设计字体，形成「曲折风格」。 依据：行 46"
+version: 1
+evidence_status: 二次

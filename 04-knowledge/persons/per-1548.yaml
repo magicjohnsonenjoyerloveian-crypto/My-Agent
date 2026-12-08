@@ -1,0 +1,14 @@
+unit_id: "per-1548"
+label: "杰拉尔德·萨莫斯"
+label_alt:
+  - value: "Gerald Summers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 106"
+    quote: "杰拉尔德·萨莫斯(Gerald Summers, 1899—1967)成立了这家公司"
+    paraphrase: null
+summary: "英国家具设计师，1899—1967；1934年以单件弯曲胶合板制成曲线沙发椅。 依据：行 106"
+version: 1
+evidence_status: 二次

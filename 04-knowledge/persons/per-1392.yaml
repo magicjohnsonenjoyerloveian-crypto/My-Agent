@@ -1,0 +1,14 @@
+unit_id: "per-1392"
+label: "马切尔·赫比尔"
+label_alt:
+  - value: "Marcel L'Herbier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 96"
+    quote: "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+    paraphrase: null
+summary: "电影导演，执导《无情的女人》。 依据：行 96"
+version: 1
+evidence_status: 二次

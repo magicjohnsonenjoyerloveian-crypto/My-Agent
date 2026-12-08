@@ -1,0 +1,13 @@
+unit_id: "per-2211"
+label: "贝拉·希克斯-赛西亚"
+label_alt:
+  - value: "Bela Čikoš-Sesia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 604"
+    quote: "一个例子是1898年由艺术家贝拉·希克斯-赛西亚（Bela Čikoš-Sesia"
+    paraphrase: null
+version: 1
+evidence_status: 二次

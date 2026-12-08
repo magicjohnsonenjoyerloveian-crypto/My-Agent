@@ -1,0 +1,15 @@
+unit_id: "wrk-1232"
+label: "太平洋号"
+label_alt:
+  - value: "Pacific"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 201"
+    quote: "即我们熟知的“太平洋号”"
+    paraphrase: null
+work_kind: "其他"
+summary: "1922年发布的旅客机车系列；最初三台A1、A2、A3以机械动力提升创新，锅炉瘦长圆柱形。 依据：行 201"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2017"
+label: "海因特·戈特沃尔德"
+label_alt:
+  - value: "Hynek Gottwald"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "他采用柯布西耶风格为一些私人别墅及家具制造商海因特·戈特沃尔德（HynekGottwald）进行设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

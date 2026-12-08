@@ -1,0 +1,15 @@
+unit_id: "wrk-1255"
+label: "新罗马字体"
+label_alt:
+  - value: "Times New Roman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "即新罗马字体（图23.17）"
+    paraphrase: null
+work_kind: "其他"
+summary: "莫里森为《泰晤士报》设计的新字体；受早期「Plantin」印刷体影响，1932年启用并经蒙纳推广。 依据：行 291"
+version: 1
+evidence_status: 二次

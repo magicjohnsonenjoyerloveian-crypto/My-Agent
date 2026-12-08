@@ -1,0 +1,14 @@
+unit_id: "ins-0614"
+label: "Thécla"
+label_alt:
+  - value: "德克拉"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 475"
+    quote: "到了1930年他也为公司的工业客户如Injecta压铸厂和Thécla钢铁厂制作摄影广告"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

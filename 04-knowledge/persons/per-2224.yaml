@@ -1,0 +1,13 @@
+unit_id: "per-2224"
+label: "斯沃尼密·米诺萨维奇"
+label_alt:
+  - value: "Zvonimir Mirosavljević"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "斯沃尼密·米诺萨维奇（Zvonimir Mirosavljević）以及博奇达·科克莫特（Božidar Kocmut, 1899—1977）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

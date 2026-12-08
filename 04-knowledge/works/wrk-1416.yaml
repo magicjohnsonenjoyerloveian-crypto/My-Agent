@@ -1,0 +1,24 @@
+unit_id: wrk-1416
+label: 《装饰艺术：19101939》
+label_alt:
+- value: Art Deco 1910—1939
+  script: en
+  kind: 外文
+- value: 《装饰艺术品19101939》
+  script: zh
+  kind: 异名
+- value: Art Deco 1910-1939
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 734
+  quote: Ghislaine Wood)合编的《装饰艺术：19101939》（Art Decd1910—1939)
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 688
+  quote: 编辑了《装饰艺术品19101939》（ArtDeco19101939)
+  paraphrase: null
+work_kind: 其他
+version: 2
+evidence_status: 二次

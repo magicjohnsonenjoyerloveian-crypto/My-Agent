@@ -1,0 +1,15 @@
+unit_id: "wrk-1145"
+label: "《路德维希·霍尔维恩：1906—1940年的海报》"
+label_alt:
+  - value: "Ludwig Hohlwein: Plakate der Jahre 1906-1940"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "(Ludwig Hohlwein)与 ChristianSchneegass编辑的期刊《路德维希·霍尔维恩：1906—1940年的海报》（Ludwig Hohlwein:Plakate derJahre 19061940)翔实地展现了霍"
+    paraphrase: null
+work_kind: "图"
+summary: "Schneegass 编辑（Ludwig Hohlwein: Plakate der Jahre 1906-1940），海报档案。 依据：行 480"
+version: 1
+evidence_status: 二次

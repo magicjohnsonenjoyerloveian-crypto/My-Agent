@@ -1,0 +1,14 @@
+unit_id: "per-1253"
+label: "奥古斯特·霍希"
+label_alt:
+  - value: "August Horch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "公司的创建者奥古斯特·霍希（August Horch)还有另一家自主生产的汽车公司奥迪"
+    paraphrase: null
+summary: "霍希公司创办者，另创奥迪；1932年诸厂合并为奥迪公司。 依据：行 202"
+version: 1
+evidence_status: 二次

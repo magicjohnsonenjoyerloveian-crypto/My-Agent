@@ -1,0 +1,13 @@
+unit_id: "per-2054"
+label: "卡雷尔·恰佩克"
+label_alt:
+  - value: "Karel Čapek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 157"
+    quote: "他的兄弟卡雷尔·恰佩克（Karel Capek）是话剧《罗梭的万能工人》(R.U.R)的作者"
+    paraphrase: null
+version: 1
+evidence_status: 二次

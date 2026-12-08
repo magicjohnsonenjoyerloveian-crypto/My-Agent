@@ -1,0 +1,15 @@
+unit_id: "ins-0466"
+label: "普兰有限责任公司"
+label_alt:
+  - value: "Plan Ltd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 101"
+    quote: "塞吉·希玛耶夫成立了普兰有限责任公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1932年希玛耶夫成立的英国现代家具零售公司；以聚合多家厂商的销售方案为创新。 依据：行 101"
+version: 1
+evidence_status: 二次

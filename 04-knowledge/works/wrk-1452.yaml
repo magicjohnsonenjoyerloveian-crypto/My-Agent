@@ -1,0 +1,14 @@
+unit_id: "wrk-1452"
+label: "《构成主义设计师理查德·保罗·洛斯与平面设计师恩斯特·凯勒，1891—1968》"
+label_alt:
+  - value: "Konstruktive Gebrauchsgraphik"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "合编的《构成主义设计师理查德·保罗·洛斯与平面设计师恩斯特·凯勒，1891—1968》(Konstruktive Gebrauchsgraphik: Richard PaulLohse"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

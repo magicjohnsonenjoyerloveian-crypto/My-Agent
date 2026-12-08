@@ -1,0 +1,14 @@
+unit_id: "wrk-1575"
+label: "《现代》"
+label_alt:
+  - value: "Contimporanul"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 651"
+    quote: "他在1922年创立了先锋杂志《现代》(Contimporanul)"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

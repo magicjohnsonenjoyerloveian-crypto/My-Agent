@@ -1,0 +1,14 @@
+unit_id: "per-1549"
+label: "贝蒂·乔尔"
+label_alt:
+  - value: "Betty Joel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "贝蒂·乔尔(BettyJoel"
+    paraphrase: null
+summary: "英国家具设计师，1894—1985；以殖民地异国情调木材配铬合金与玻璃设计奢侈家具。 依据：行 108"
+version: 1
+evidence_status: 二次

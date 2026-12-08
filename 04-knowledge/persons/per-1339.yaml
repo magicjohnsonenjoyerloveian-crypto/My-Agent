@@ -1,0 +1,14 @@
+unit_id: "per-1339"
+label: "毛里斯·布泰·德·蒙韦尔"
+label_alt:
+  - value: "Maurice Boutet de Monvel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "公司成员包括画家和插画家毛里斯·布泰·德·蒙韦尔(Maurice Boutet de Monvel, 1851—1913）"
+    paraphrase: null
+summary: "画家、插画家，法国艺术品公司成员。 依据：行 15"
+version: 1
+evidence_status: 二次

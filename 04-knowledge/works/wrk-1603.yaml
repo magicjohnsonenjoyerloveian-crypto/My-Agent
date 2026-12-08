@@ -1,0 +1,14 @@
+unit_id: "wrk-1603"
+label: "《捷克前卫和书籍1900—1945》"
+label_alt:
+  - value: "The Czech Avant-Garde and the Book, 1900-1945"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "《捷克前卫和书籍1900—1945》（TheCzech Avant-Garde and the Book, 19001945) ;捷克斯洛伐克杂志《好的排印"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

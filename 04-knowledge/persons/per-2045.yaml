@@ -1,0 +1,13 @@
+unit_id: "per-2045"
+label: "费迪南德·保时捷"
+label_alt:
+  - value: "Ferdinand Porsche"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 129"
+    quote: "中费迪南德·保时捷（Ferdinand Porsche）的设计太过相似"
+    paraphrase: null
+version: 1
+evidence_status: 二次

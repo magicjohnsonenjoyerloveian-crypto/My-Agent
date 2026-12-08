@@ -1,0 +1,14 @@
+unit_id: "ins-0690"
+label: "Svenskt Tenn"
+label_alt:
+  - value: "Svenskt Tenn"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 97"
+    quote: "哥本哈根的BO 和斯德哥尔摩的 Svenskt Tenn 相媲美"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

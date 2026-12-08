@@ -1,0 +1,14 @@
+unit_id: "per-1280"
+label: "汉斯·莱斯蒂科"
+label_alt:
+  - value: "Hans Leistikow"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 310"
+    quote: "汉斯·莱斯蒂科（HansLeistikow"
+    paraphrase: null
+summary: "法兰克福城市图像设计师；监管从海报到书籍封面的设计。 依据：行 310"
+version: 1
+evidence_status: 二次

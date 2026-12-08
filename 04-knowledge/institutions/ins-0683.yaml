@@ -1,0 +1,14 @@
+unit_id: "ins-0683"
+label: "加利福尼亚理工学院"
+label_alt:
+  - value: "California Institute of Technology"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "他后来在帕萨迪纳加利福尼亚理工学院成立了工业设计系"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

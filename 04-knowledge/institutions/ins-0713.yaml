@@ -1,0 +1,14 @@
+unit_id: "ins-0713"
+label: "弗兰迪赛克·保罗韦"
+label_alt:
+  - value: "František Borový"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 183"
+    quote: "和弗兰迪赛克·保罗韦（František Borovy）愿意为德夫采勒圈内或其他作家和设计师出版现代书籍"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

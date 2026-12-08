@@ -1,0 +1,15 @@
+unit_id: "wrk-1077"
+label: "《点线面》"
+label_alt:
+  - value: "Point and Line to Plane"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 254"
+    quote: "瓦西里·康定斯基的《点线面》(Point and Line to Plane)、卡西米尔·马列维奇（KazimirMalevic"
+    paraphrase: null
+work_kind: "其他"
+summary: "瓦西里·康定斯基著作（Point and Line to Plane），列入包豪斯丛书。 依据：行 254"
+version: 1
+evidence_status: 二次

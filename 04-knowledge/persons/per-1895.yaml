@@ -1,0 +1,13 @@
+unit_id: "per-1895"
+label: "埃米利奥·巴萨高迪"
+label_alt:
+  - value: "Emilio Basagoiti"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 597"
+    quote: "许多高端车型都是由巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪（EmilioBasagoiti"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1137"
+label: "包豪斯现代社会主义"
+label_alt:
+  - value: "Bauhaus-Moderne im Nationalsozialismus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 478"
+    quote: "包豪斯现代社会主义: 追随与崇拜XBauhaus-Moderneim Nationalsozialismus: Zwischen Anbiederung undVerfolgung）一书"
+    paraphrase: null
+work_kind: "史书"
+summary: "奈丁格所著（Bauhaus-Moderne im Nationalsozialismus），讨论包豪斯与纳粹时期的关系；源文书名残缺（缺后书名号并有 OCR 衍字），此处取书名前半。 依据：行 478"
+version: 1
+evidence_status: 二次

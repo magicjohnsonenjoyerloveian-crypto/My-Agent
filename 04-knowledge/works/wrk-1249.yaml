@@ -1,0 +1,15 @@
+unit_id: "wrk-1249"
+label: "戈尔登可克瑞"
+label_alt:
+  - value: "Golden Cockerel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 287"
+    quote: "和“戈尔登可克瑞”(Golden Cockerel)（1929)"
+    paraphrase: null
+work_kind: "其他"
+summary: "吉尔1929年为哥尔登可克瑞出版社设计的字体，倾向罗马字母的直接联系。 依据：行 287"
+version: 1
+evidence_status: 二次

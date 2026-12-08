@@ -1,0 +1,14 @@
+unit_id: "per-1325"
+label: "菲利克斯·曼"
+label_alt:
+  - value: "Felix Man"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 430"
+    quote: "菲利克斯·曼（Felix Man"
+    paraphrase: null
+summary: "摄影记者。 依据：行 430"
+version: 1
+evidence_status: 二次

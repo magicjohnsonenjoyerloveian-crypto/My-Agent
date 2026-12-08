@@ -1,0 +1,14 @@
+unit_id: "per-1716"
+label: "弗里茨·史班嘉德"
+label_alt:
+  - value: "Frits Spanjaard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "并于1923年与弗里茨·史班嘉德（Frits Spanjaard"
+    paraphrase: null
+summary: "荷兰室内设计师（1889—1978），曾在 LOV 家具厂任设计师，1923年与艾伦斯合办公司，家具一律直角并喷漆。 依据：行 59"
+version: 1
+evidence_status: 二次

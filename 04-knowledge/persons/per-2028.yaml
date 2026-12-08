@@ -1,0 +1,13 @@
+unit_id: "per-2028"
+label: "杨·巴塔"
+label_alt:
+  - value: "Jan Baťa"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "他同父异母/同母异父的兄弟杨·巴塔（JanBata）接管了公司"
+    paraphrase: null
+version: 1
+evidence_status: 二次

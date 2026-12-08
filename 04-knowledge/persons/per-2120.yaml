@@ -1,0 +1,13 @@
+unit_id: "per-2120"
+label: "斯蒂芬·欧切斯基"
+label_alt:
+  - value: "Stefan Osiecki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 341"
+    quote: "包括斯蒂芬·欧切斯基（StefanOsiecki,1902—1939)、阿达姆·博贝斯基(AdamBowbelski,1903—1968)、马切·诺维斯基(MacieNowicki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

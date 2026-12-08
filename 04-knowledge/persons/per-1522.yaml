@@ -1,0 +1,17 @@
+unit_id: "per-1522"
+label: "玛格丽特·詹姆斯"
+label_alt:
+  - value: "Margaret Calkin James"
+    script: "en"
+    kind: "外文"
+  - value: "Margaret Calkin James"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 34"
+    quote: "1934)和玛格丽特·詹姆斯(MargaretCalkin James"
+    paraphrase: null
+summary: "英国艺术家；为伦敦地铁绘制招贴。 依据：行 34"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1392"
+label: "《彭罗斯年刊》"
+label_alt:
+  - value: "Penrose Annual"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 521"
+    quote: "这些守则在他1938年在英国出版的《彭罗斯年刊》（Penrose Annual）的设计中体现得也很明显"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

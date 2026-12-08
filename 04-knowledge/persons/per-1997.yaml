@@ -1,0 +1,13 @@
+unit_id: "per-1997"
+label: "帕维·亚那科"
+label_alt:
+  - value: "Pavel Janák"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "第18 章)创始人和主要参与者帕维·亚那科的棱形陶瓷"
+    paraphrase: null
+version: 1
+evidence_status: 二次

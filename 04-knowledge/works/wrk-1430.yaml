@@ -1,0 +1,14 @@
+unit_id: "wrk-1430"
+label: "《阿姆斯特丹学派：荷兰表现主义建筑，1915—1930》"
+label_alt:
+  - value: "The Amsterdam School"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "维姆·德维特(Wim de Wit)的《阿姆斯特丹学派：荷兰表现主义建筑，1915—1930》(The Amsterdam School: Dutch ExpressionistArchitec"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

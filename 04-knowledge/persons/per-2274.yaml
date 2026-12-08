@@ -1,0 +1,13 @@
+unit_id: "per-2274"
+label: "赫拉瑞·克里斯丁"
+label_alt:
+  - value: "Hilary Gresty"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "赫拉瑞·克里斯丁（Hilary Gresty）和吉米·路维森（JeremyLewison)的目录《建构主义在波兰19"
+    paraphrase: null
+version: 1
+evidence_status: 二次

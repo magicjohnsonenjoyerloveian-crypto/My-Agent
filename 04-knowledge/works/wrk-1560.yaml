@@ -1,0 +1,14 @@
+unit_id: "wrk-1560"
+label: "《匈牙利图形》"
+label_alt:
+  - value: "Magyar Grafika"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 574"
+    quote: "以及为一本印刷和平面设计的杂志《匈牙利图形》（Magyar Grafika）设计封面"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

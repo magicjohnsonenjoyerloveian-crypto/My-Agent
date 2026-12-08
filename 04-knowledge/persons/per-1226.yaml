@@ -1,0 +1,14 @@
+unit_id: "per-1226"
+label: "约翰内斯·伊顿"
+label_alt:
+  - value: "Johannes Itten"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "瑞士艺术家约翰内斯·伊顿(Johannes Itten,1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作"
+    paraphrase: null
+summary: "瑞士艺术家，包豪斯基础课首位主持者；信奉拜火教，后为莫霍利取代。 依据：行 114"
+version: 1
+evidence_status: 二次

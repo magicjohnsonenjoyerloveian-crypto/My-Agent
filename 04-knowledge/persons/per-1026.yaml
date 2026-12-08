@@ -1,10 +1,28 @@
-unit_id: "per-1026"
-label: "E. 麦克奈特·考夫"
+unit_id: per-1026
+label: E. 麦克奈特·考夫
+label_alt:
+- value: 麦克莱特·考福尔
+  script: zh
+  kind: 异名
+- value: E. McKnight Kauffer
+  script: en
+  kind: 外文
+- value: E.麦克纳特·考夫
+  script: zh
+  kind: 异名
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
-  locator: "行 354"
-  quote: "皮克把他的第一份海报委托给约翰·哈索尔，海报描绘了一位警察指导一对老年夫妇把地铁地图张贴在他们身后的一个铁架子上。海报下面写道“无须求助警察”意在将地图作为系统的向导来兜售。在1915年，皮克发现年轻的美国艺术家 E. 麦克奈特·考夫(E. McKnight Kauffer,18901954年）刚从巴黎抵达伦敦。考夫为地铁制作了四幅海报，使公司的广告更具程式化外观。在所有说明公司的火车或公交的目的地的海报插画中，考夫为沃特福德（Watford）设计的海报建议了日本印刷方式，采用对一列高度轮廓化、抽象化的树和穿过河流的拱桥的非对称性的描述。当考夫定居在英国，并且设计了地铁大部分风格独特的海报的那些年，皮克成为他的主要赞助者。"
+- citation: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md
+  locator: 行 354
+  quote: 皮克把他的第一份海报委托给约翰·哈索尔，海报描绘了一位警察指导一对老年夫妇把地铁地图张贴在他们身后的一个铁架子上。海报下面写道“无须求助警察”意在将地图作为系统的向导来兜售。在1915年，皮克发现年轻的美国艺术家 E. 麦克奈特·考夫(E. McKnight Kauffer,18901954年）刚从巴黎抵达伦敦。考夫为地铁制作了四幅海报，使公司的广告更具程式化外观。在所有说明公司的火车或公交的目的地的海报插画中，考夫为沃特福德（Watford）设计的海报建议了日本印刷方式，采用对一列高度轮廓化、抽象化的树和穿过河流的拱桥的非对称性的描述。当考夫定居在英国，并且设计了地铁大部分风格独特的海报的那些年，皮克成为他的主要赞助者。
   paraphrase: null
-summary: "本章记1915年皮克发现刚从巴黎抵达伦敦的年轻美国艺术家E. 麦克奈特·考夫1890—1954年，考夫为地铁制作四幅海报使公司广告更具程式化外观。 依据：行 354"
-version: 1
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 7
+  quote: 唯一有着现代主义嗜好的是麦克莱特·考福尔(E.McKnight Kauffer, 1890—1954)
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 521
+  quote: 海报设计师E.麦克纳特·考夫（E. McKnight Kauffer）曾组织了一个展览
+  paraphrase: null
+summary: 本章记1915年皮克发现刚从巴黎抵达伦敦的年轻美国艺术家E. 麦克奈特·考夫1890—1954年，考夫为地铁制作四幅海报使公司广告更具程式化外观。 依据：行 354
+version: 2
 evidence_status: 二次

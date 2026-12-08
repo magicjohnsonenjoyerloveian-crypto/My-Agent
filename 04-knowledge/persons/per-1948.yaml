@@ -1,0 +1,13 @@
+unit_id: "per-1948"
+label: "科斯塔斯·科加斯"
+label_alt:
+  - value: "Kostas Kotzias"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "在这段时期内出现的公司包括由科斯塔斯·科加斯（Kostas Kotzias"
+    paraphrase: null
+version: 1
+evidence_status: 二次

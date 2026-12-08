@@ -1,0 +1,14 @@
+unit_id: "per-1582"
+label: "赫伯特·奥斯丁"
+label_alt:
+  - value: "Herbert Austin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 176"
+    quote: "莫里斯的主要对手是赫伯特·奥斯丁(HerbertAustin"
+    paraphrase: null
+summary: "英国汽车企业家，1866—1941；1905年建厂，一战期间获市场优势，1922年推出「奥斯丁7」。 依据：行 176"
+version: 1
+evidence_status: 二次

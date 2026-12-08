@@ -1,0 +1,14 @@
+unit_id: "wrk-1542"
+label: "《阿特拉斯的社会与经济》"
+label_alt:
+  - value: "Society and Economy Atlas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 437"
+    quote: "1930年出版了《阿特拉斯的社会与经济》(Society and Economy Atlas)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

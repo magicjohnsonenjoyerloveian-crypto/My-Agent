@@ -1,0 +1,14 @@
+unit_id: "per-1432"
+label: "路易斯·科罗莱"
+label_alt:
+  - value: "Louis Coroller"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 174"
+    quote: "他们和路易斯·科罗莱（Louis Coroller,1893—1988）一起"
+    paraphrase: null
+summary: "航空工程师；与布洛克、波泰共创两座飞机SAE4。 依据：行 174"
+version: 1
+evidence_status: 二次

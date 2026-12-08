@@ -1,0 +1,14 @@
+unit_id: "wrk-1339"
+label: "Ovata"
+label_alt:
+  - value: "Ovata"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "建筑师贝尔拉格的透明紫色水晶材质的Ovata器Ⅲ、安德里斯·德克·科皮尔(Andries Dirk Copier, 1901—1991) 于 1"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

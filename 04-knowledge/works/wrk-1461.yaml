@@ -1,0 +1,14 @@
+unit_id: "wrk-1461"
+label: "《西班牙的政治实践与艺术，1927—1936》"
+label_alt:
+  - value: "Political Practice and the Arts in Spain"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 748"
+    quote: "Estrella de Diego)的文章《西班牙的政治实践与艺术，1927—1936》（PoliticalPractice and the Arts in Spain, 1927—193"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1792"
+label: "埃尔夫"
+label_alt:
+  - value: "Dick Elffers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "另一位因为对作品的开放态度而出名的设计师是迪克·埃尔夫(Dick Elffers, 19101990）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

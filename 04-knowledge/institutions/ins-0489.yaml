@@ -1,0 +1,15 @@
+unit_id: "ins-0489"
+label: "W.T. 艾弗里"
+label_alt:
+  - value: "W. T. Avery"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 178"
+    quote: "其中有伯明翰的W.T. 艾弗里"
+    paraphrase: null
+institution_kind: "其他"
+summary: "伯明翰衡器企业，原产精密线纹尺；一战后进入英国汽油泵市场。 依据：行 178"
+version: 1
+evidence_status: 二次

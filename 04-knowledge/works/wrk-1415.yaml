@@ -1,0 +1,14 @@
+unit_id: "wrk-1415"
+label: "《设计现代性：改革与说服的艺术，1885—1945》"
+label_alt:
+  - value: "Designing Modernity"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 734"
+    quote: "开幕展目录《设计现代性：改革与说服的艺术，1885—1945》(Designing Modernity: The Arts ofReform and Persuasion, 1885—1945)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

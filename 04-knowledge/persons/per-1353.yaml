@@ -1,0 +1,14 @@
+unit_id: "per-1353"
+label: "艾蒂尔·科尔曼"
+label_alt:
+  - value: "Étienne Kohlmann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "他们是艾蒂尔·科尔曼(Étienne Kohlmann, 1903—1988)和毛里斯·玛泰特（Maurice Matet,1903—1989)"
+    paraphrase: null
+summary: "年轻设计师，与玛泰特共同领导斯塔迪工作室。 依据：行 17"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0541"
+label: "英国工艺美术学会"
+label_alt:
+  - value: "Arts and Crafts Society"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "正如当时也很活跃的英国工艺美术学会（Arts and CraftsSociety）那样"
+    paraphrase: null
+institution_kind: "其他"
+summary: "源文以其与 VANK 并举，说明两者都靠年会与竞赛支持实用美术。 依据：行 13"
+version: 1
+evidence_status: 二次

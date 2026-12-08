@@ -1,0 +1,15 @@
+unit_id: "ins-0487"
+label: "燕子边车公司"
+label_alt:
+  - value: "Swallow Sidecar Company"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 170"
+    quote: "捷豹起源于燕子边车公司(Swallow SidecarCompany)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1922年由里昂斯与沃姆斯利创立，生产摩托车与双轮马车，后转产汽车。 依据：行 170"
+version: 1
+evidence_status: 二次

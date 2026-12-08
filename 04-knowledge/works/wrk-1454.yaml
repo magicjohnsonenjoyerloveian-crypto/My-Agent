@@ -1,0 +1,14 @@
+unit_id: "wrk-1454"
+label: "《马克斯·比尔：排版、广告、画册设计与尼克劳斯·施托克林1896—1982》"
+label_alt:
+  - value: "Max Bill: Typografie, Reklame, Buchgestaltung"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "《马克斯·比尔：排版、广告、画册设计与尼克劳斯·施托克林1896—1982》（MaxBill: Typografie, Reklame, Buchgestaltung; Nik"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

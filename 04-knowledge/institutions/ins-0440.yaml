@@ -1,0 +1,18 @@
+unit_id: "ins-0440"
+label: "营销管理局"
+label_alt:
+  - value: "Empire Marketing Board"
+    script: "en"
+    kind: "外文"
+  - value: "帝国营销管理局"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 3"
+    quote: "营销管理局参加一些关于提升食品、原材料和商品的消费活动"
+    paraphrase: null
+institution_kind: "官署"
+summary: "英国政府1926—1933年设立的殖民地商品推广机构；以报纸、橱窗、广播、展览、电影与户外海报宣传，海报逾600幅。 依据：行 3"
+version: 1
+evidence_status: 二次

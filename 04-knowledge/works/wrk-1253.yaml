@@ -1,0 +1,15 @@
+unit_id: "wrk-1253"
+label: "《印刷术基本原理》"
+label_alt:
+  - value: "First Principles of Typography"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "《印刷术基本原理》（FirstPrinciples of Typography)(1929)和《打字的类型》(A Tally of Types)(1953)"
+    paraphrase: null
+work_kind: "其他"
+summary: "莫里森1929年出版的印刷原理著作。 依据：行 291"
+version: 1
+evidence_status: 二次

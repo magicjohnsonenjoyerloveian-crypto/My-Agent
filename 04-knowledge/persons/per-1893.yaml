@@ -1,0 +1,13 @@
+unit_id: "per-1893"
+label: "路易斯·萨托"
+label_alt:
+  - value: "Luis Gutiérrez Soto"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 591"
+    quote: "这家酒吧由另一个马德里设计师路易斯·萨托(Luiz Gutierrez Soto"
+    paraphrase: null
+version: 1
+evidence_status: 二次

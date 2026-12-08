@@ -1,0 +1,14 @@
+unit_id: "wrk-1462"
+label: "《脆弱的创新：希腊设计史》"
+label_alt:
+  - value: "Fragile Innovation: Episodes in Greek Design History"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 748"
+    quote: "阿蒂米斯·亚戈(Artemis Yagou)的《脆弱的创新：希腊设计史》(Fragile Innovation: Episodes in Greek DesignHisto"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

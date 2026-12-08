@@ -1,0 +1,14 @@
+unit_id: "per-1619"
+label: "H.G. 威尔斯"
+label_alt:
+  - value: "H. G. Wells"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 321"
+    quote: "在他为H.G. 威尔斯的小说《即将到来之事的预兆形式》(The Shape of Things to Come)和赫伯特·里德的《当代艺术》所做的封面设计中就说明了这一点"
+    paraphrase: null
+summary: "英国小说家；其《即将到来之事的预兆形式》由考福尔设计封面。 依据：行 321"
+version: 1
+evidence_status: 二次

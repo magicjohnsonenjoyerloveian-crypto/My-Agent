@@ -1,0 +1,14 @@
+unit_id: "per-1229"
+label: "乔格·穆赫"
+label_alt:
+  - value: "Georg Muche"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 125"
+    quote: "1943)和乔格·穆赫(Georg Muche"
+    paraphrase: null
+summary: "德国艺术家，包豪斯编织工作室形式导师；曾协助伊顿教授基础课。 依据：行 125"
+version: 1
+evidence_status: 二次

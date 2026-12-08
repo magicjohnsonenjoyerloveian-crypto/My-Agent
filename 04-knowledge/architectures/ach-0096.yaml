@@ -1,0 +1,24 @@
+unit_id: "ach-0096"
+label: "花屋"
+label_alt:
+  - value: "Perrycroft"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 35"
+    quote: "的大的花屋（Perrycroft）以及格拉斯哥城外查尔斯·雷尼·马金托什(Charles Rennie Mackintosh）的山丘小屋（HilHouse）"
+    paraphrase: null
+function_primary: "居住"
+condition: "存"
+site_ref: "unresolved: 源文未载具体地点"
+construction_phases:
+  - period:
+      from: 1893
+      to: 1893
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文未载"
+    evidence_ref: "unresolved: 源文未载"
+summary: "沃伊齐设计的英国乡村住宅，源文将其与红房子、山丘小屋并举，作为阿姆斯特丹学派表现主义住宅群的美学先例。 依据：行 35"
+version: 1
+evidence_status: 二次

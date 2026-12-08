@@ -1,0 +1,14 @@
+unit_id: "per-1224"
+label: "里奥奈尔·法宁格"
+label_alt:
+  - value: "Lyonel Feininger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 106"
+    quote: "绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格(Lyonel Feininger,1871—1956）创作的木刻版画（图21.07）"
+    paraphrase: null
+summary: "德国艺术家，包豪斯教员；作包豪斯宣言封面木刻。 依据：行 106"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1950"
+label: "塔索斯·巴瑞利斯"
+label_alt:
+  - value: "Tassos Bryonis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "由塔索斯·巴瑞利斯（TassosBryonis）创办的“阿尔玛”（Alma）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

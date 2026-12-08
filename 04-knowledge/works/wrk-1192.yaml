@@ -1,0 +1,15 @@
+unit_id: "wrk-1192"
+label: "《风格与设计，19191929》"
+label_alt:
+  - value: "Style and Design, 1919-1929"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "《风格与设计，19191929》"
+    paraphrase: null
+work_kind: "史书"
+summary: "韦罗内西所著（Style and Design, 1919-1929）。 依据：行 305"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2148"
+label: "马里·瑞德麦斯特"
+label_alt:
+  - value: "Marie Reidemeister"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 431"
+    quote: "马里·瑞德麦斯特（MarieReidemeister,1898—1986）是一名数学家和物理学家"
+    paraphrase: null
+version: 1
+evidence_status: 二次

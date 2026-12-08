@@ -1,0 +1,14 @@
+unit_id: "per-1463"
+label: "霍斯特·P. 霍斯特"
+label_alt:
+  - value: "Horst P. Horst"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "和法国达达主义艺术家霍斯特·P. 霍斯特（Horst P. Horst, 1906—1999）、乔治·霍宁根- 霍恩（George Hoyningen-Heune,1900—1968）"
+    paraphrase: null
+summary: "时尚摄影师。 依据：行 227"
+version: 1
+evidence_status: 二次

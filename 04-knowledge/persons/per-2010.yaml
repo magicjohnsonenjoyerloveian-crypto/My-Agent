@@ -1,0 +1,13 @@
+unit_id: "per-2010"
+label: "卡尔·霍奇克"
+label_alt:
+  - value: "Karel Honzík"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 60"
+    quote: "卡尔·霍奇克（Karel Honzik, 19001966)和杨·科特拉以前的学生"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0552"
+label: "莱尔丹"
+label_alt:
+  - value: "Leerdam"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "功能主义在一群建筑师和设计师为莱尔丹(Leerdam）公司创造的玻璃器Ⅲ中也是显而易见的"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

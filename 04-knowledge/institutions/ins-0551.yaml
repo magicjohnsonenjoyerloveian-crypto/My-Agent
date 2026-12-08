@@ -1,0 +1,14 @@
+unit_id: "ins-0551"
+label: "范内尔"
+label_alt:
+  - value: "Van Nelle"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 98"
+    quote: "因为得到范内尔（VanNelle）烟草、咖啡和茶公司为其新工厂提供照明和钢管家具的委托"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

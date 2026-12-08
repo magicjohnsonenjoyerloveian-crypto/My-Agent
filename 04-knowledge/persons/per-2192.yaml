@@ -1,0 +1,13 @@
+unit_id: "per-2192"
+label: "耶鲁·费什"
+label_alt:
+  - value: "Jenö Fejes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 551"
+    quote: "耶鲁·费什（Jenö Fejes"
+    paraphrase: null
+version: 1
+evidence_status: 二次

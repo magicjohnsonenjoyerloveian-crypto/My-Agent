@@ -1,0 +1,18 @@
+unit_id: "trm-0637"
+label: "酚醛树脂"
+label_alt:
+  - value: "Bakelite"
+    script: "en"
+    kind: "外文"
+  - value: "胶木"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "公司使用的是木架和酚醛树脂"
+    paraphrase: null
+term_kind: "器物名"
+definition: "最早用合成材料制成的塑料，由贝克兰研发；飞利浦用它制作收音机木架与外壳，并自产自销。 依据：行 135"
+version: 1
+evidence_status: 二次

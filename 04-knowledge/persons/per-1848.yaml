@@ -1,0 +1,13 @@
+unit_id: "per-1848"
+label: "马克斯·比尔"
+label_alt:
+  - value: "Max Bill"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 449"
+    quote: "1965)和马克斯·比尔（Max Bill,1908—1994）为代表"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1352"
+label: "《古典主义、巴洛克风格、现代主义》"
+label_alt:
+  - value: "Klassiek Barok Modern"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 162"
+    quote: "但曾用于他的著作《古典主义、巴洛克风格、现代主义》（Klassiek Barok Modern)的封面设计"
+    paraphrase: null
+work_kind: "文集"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,18 @@
+unit_id: "ins-0453"
+label: "实用家具有限责任公司"
+label_alt:
+  - value: "Practical Equipment Ltd"
+    script: "en"
+    kind: "外文"
+  - value: "P.E.L."
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 67"
+    quote: "最成功的是实用家具有限责任公司（Practical EquipmentLtd）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国金属家具制造企业，以「P.E.L」之名著称；为BBC广播大厦供应钢管家具。 依据：行 67"
+version: 1
+evidence_status: 二次

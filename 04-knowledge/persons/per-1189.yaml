@@ -1,0 +1,14 @@
+unit_id: "per-1189"
+label: "柳博芙·波波娃"
+label_alt:
+  - value: "Liubov Popova"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 154"
+    quote: "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+    paraphrase: null
+summary: "俄国构成主义艺术家；织物、服装与舞台设计。 依据：行 154"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-1972"
+label: "维姆·德维特"
+label_alt:
+  - value: "Wim de Wit"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "维姆·德维特(Wim de Wit)的《阿姆斯特丹学派"
+    paraphrase: null
+version: 1
+evidence_status: 二次

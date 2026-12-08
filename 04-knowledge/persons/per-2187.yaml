@@ -1,0 +1,13 @@
+unit_id: "per-2187"
+label: "格萨·戈卡"
+label_alt:
+  - value: "Géza Gorka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 543"
+    quote: "陶瓷艺术家格萨·戈卡(GézaGorka,1894—1971)画家安娜·莱斯兹纳伊(AnnaLesznai"
+    paraphrase: null
+version: 1
+evidence_status: 二次

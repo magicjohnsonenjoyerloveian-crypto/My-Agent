@@ -1,0 +1,18 @@
+unit_id: "ins-0540"
+label: "工艺和工业艺术协会"
+label_alt:
+  - value: "Vereeniging van Ambachts-en Nijverheidskunst"
+    script: "en"
+    kind: "外文"
+  - value: "VANK"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 13"
+    quote: "工艺和工业艺术协会( Vereeniging van Ambachts-en Nijverheidskunst),也就是著名的 VANK"
+    paraphrase: null
+institution_kind: "其他"
+summary: "即 VANK，1904年成立，旨在促进艺术与工业更紧密联系；每年办展览、赞助实用美术竞赛并发布年刊。 依据：行 13"
+version: 1
+evidence_status: 二次

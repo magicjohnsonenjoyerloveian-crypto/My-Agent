@@ -1,0 +1,15 @@
+unit_id: "wrk-1098"
+label: "布尔诺椅"
+label_alt:
+  - value: "Brno chair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 334"
+    quote: "有着柔软皮革坐垫和靠背的布尔诺椅（the Brno chair）巧妙地悬浮在半空中"
+    paraphrase: null
+work_kind: "其他"
+summary: "米斯为布尔诺图根德哈特住宅设计的悬臂椅（Brno chair），以单根镀铬扁条为框架。 依据：行 334"
+version: 1
+evidence_status: 二次

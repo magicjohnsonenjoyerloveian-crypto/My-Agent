@@ -1,0 +1,13 @@
+unit_id: "per-2046"
+label: "沃杰克·派西"
+label_alt:
+  - value: "Vojtěch Preissig"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 135"
+    quote: "运动的领导者之一沃杰克·派西(Vojt ě ch Preissig"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2033"
+label: "约瑟夫·维德拉"
+label_alt:
+  - value: "Josef Vydra"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 112"
+    quote: "画家和艺术史学家约瑟夫·维德拉(Josef Vydra, 18841959年）创办了这所被一名记者称为“布拉迪斯拉发的包豪斯”的学校"
+    paraphrase: null
+version: 1
+evidence_status: 二次

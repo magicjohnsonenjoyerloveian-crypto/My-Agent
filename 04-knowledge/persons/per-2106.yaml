@@ -1,0 +1,13 @@
+unit_id: "per-2106"
+label: "特蕾莎·阿诺尔"
+label_alt:
+  - value: "Teresa Żarnower"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 292"
+    quote: "1988)和特蕾莎·阿诺尔(Teresa Žarnower, 1895—1950)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

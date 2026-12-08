@@ -1,0 +1,13 @@
+unit_id: "per-2063"
+label: "扬诺斯拉夫·赛伊冯特"
+label_alt:
+  - value: "Jaroslav Seifert"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 177"
+    quote: "扬诺斯拉夫·赛伊冯特(Jaroslav Seifert"
+    paraphrase: null
+version: 1
+evidence_status: 二次

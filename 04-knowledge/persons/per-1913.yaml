@@ -1,0 +1,13 @@
+unit_id: "per-1913"
+label: "文森特·布拉斯科·艾贝尼兹"
+label_alt:
+  - value: "Vicente Blasco Ibáñez"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 618"
+    quote: "这家出版社是由当地小说家文森特·布拉斯科·艾贝尼兹(VicenteBlascoIbañez）创立的"
+    paraphrase: null
+version: 1
+evidence_status: 二次

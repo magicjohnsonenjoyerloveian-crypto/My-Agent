@@ -1,0 +1,13 @@
+unit_id: "per-2196"
+label: "拉霍斯·卡萨克"
+label_alt:
+  - value: "Lajos Kassak"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 561"
+    quote: "拉霍斯·卡萨克(Lajos Kassak"
+    paraphrase: null
+version: 1
+evidence_status: 二次

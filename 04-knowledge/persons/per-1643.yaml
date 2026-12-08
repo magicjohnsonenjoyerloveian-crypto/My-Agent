@@ -1,0 +1,14 @@
+unit_id: "per-1643"
+label: "奥利弗·格林"
+label_alt:
+  - value: "Oliver Green"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 357"
+    quote: "奥利弗·格林（Oliver Green）的《地铁的艺术》对伦敦地铁招贴进行了系统的研究"
+    paraphrase: null
+summary: "英国交通史学者；著《地铁的艺术》，系统研究伦敦地铁招贴。 依据：行 357"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "trm-0647"
+label: "第三希腊文明"
+label_alt:
+  - value: "Third Hellenic Civilization"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 673"
+    quote: "并将其融入他称之为“第三希腊文明”(Third HellenicCivilization）的新的民族主义视野中去"
+    paraphrase: null
+term_kind: "概念"
+definition: "梅塔克萨斯提出的民族主义愿景，把古希腊（尤其斯巴达）的价值观与中世纪拜占庭帝国的价值观结合。 依据：行 673"
+version: 1
+evidence_status: 二次

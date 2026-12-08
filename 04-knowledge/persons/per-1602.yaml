@@ -1,0 +1,14 @@
+unit_id: "per-1602"
+label: "奥图·纽拉特"
+label_alt:
+  - value: "Otto Neurath"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 253"
+    quote: "画面形象利用奥图·纽拉特（OttoNeurath）类型的人物去表达帝国航空公司所提供的服务一服务员提供一日三餐和下午茶"
+    paraphrase: null
+summary: "奥地利哲学家与社会科学家；其「同形人」图式被安斯沃思借用于帝国航空招贴，表现舱内服务。 依据：行 253"
+version: 1
+evidence_status: 二次

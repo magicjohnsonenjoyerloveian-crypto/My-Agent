@@ -1,0 +1,14 @@
+unit_id: "wrk-1342"
+label: "仙人掌盆"
+label_alt:
+  - value: "cactus bowl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 112"
+    quote: "科皮尔在1929年设计的三原色不透明玻璃仙人掌盆显示其受到风格派的影响"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

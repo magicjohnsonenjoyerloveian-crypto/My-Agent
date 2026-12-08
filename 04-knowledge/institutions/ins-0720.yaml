@@ -1,0 +1,14 @@
+unit_id: "ins-0720"
+label: "克拉科夫工作坊"
+label_alt:
+  - value: "Warsztaty Krakowskie"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 262"
+    quote: "一些协会成员同他们的同事组成了克拉科夫工作坊(Warsztaty Krakówskie)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1155"
+label: "《版式设计师扬·奇肖尔德的生活与工作》"
+label_alt:
+  - value: "Leben und Werk des Typographen Jan Tschichold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 482"
+    quote: "JanTschichold: Typographer) 以 及 Werner Klemke编辑的期刊《版式设计师扬·奇肖尔德的生活与工作》(Leben und Werk des Typographen JanTschichold）都对他们"
+    paraphrase: null
+work_kind: "文集"
+summary: "Klemke 编辑（Leben und Werk des Typographen Jan Tschichold）。 依据：行 482"
+version: 1
+evidence_status: 二次

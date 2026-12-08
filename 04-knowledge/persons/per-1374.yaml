@@ -1,0 +1,14 @@
+unit_id: "per-1374"
+label: "莱昂斯·罗斯伯格"
+label_alt:
+  - value: "Léonce Rosenberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 57"
+    quote: "他参加了一场在法国艺术商人莱昂斯·罗斯伯格的巴黎画廊举办的风格派建筑"
+    paraphrase: null
+summary: "法国艺术商人，其巴黎画廊举办风格派建筑展。 依据：行 57"
+version: 1
+evidence_status: 二次

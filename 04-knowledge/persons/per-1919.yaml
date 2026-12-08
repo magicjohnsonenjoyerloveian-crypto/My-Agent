@@ -1,0 +1,13 @@
+unit_id: "per-1919"
+label: "埃瓦里斯特·莫拉"
+label_alt:
+  - value: "Evarist Mora"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "埃瓦里斯特·莫拉(Evarist Mora, 1904—1987)、理查德·格拉特·米拉克莱(Ricard Gira"
+    paraphrase: null
+version: 1
+evidence_status: 二次

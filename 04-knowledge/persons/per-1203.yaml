@@ -1,0 +1,14 @@
+unit_id: "per-1203"
+label: "歌德"
+label_alt:
+  - value: "Goethe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "这座小城曾经生活着伟大的文学巨擘歌德（Goethe）和席勒（Schiller）"
+    paraphrase: null
+summary: "德国文学家、思想家，魏玛古典主义代表；源文述魏玛曾居歌德与席勒。 依据：行 9"
+version: 1
+evidence_status: 二次

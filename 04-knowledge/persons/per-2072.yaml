@@ -1,0 +1,13 @@
+unit_id: "per-2072"
+label: "维特·欧博特"
+label_alt:
+  - value: "Vít Obrtel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 185"
+    quote: "和维特·欧博特（Vit Obrtel, 1901—1988）也为书籍设计前卫的封面和插图"
+    paraphrase: null
+version: 1
+evidence_status: 二次

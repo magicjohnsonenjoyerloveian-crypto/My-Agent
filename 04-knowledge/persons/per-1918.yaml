@@ -1,0 +1,13 @@
+unit_id: "per-1918"
+label: "洛伦佐·戈尼伊"
+label_alt:
+  - value: "Lorenzo Goñi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 622"
+    quote: "洛伦佐·戈尼伊(Lorenzo Goñi 1911—1992)、埃瓦里斯特·莫拉(Evarist Mora, 19"
+    paraphrase: null
+version: 1
+evidence_status: 二次

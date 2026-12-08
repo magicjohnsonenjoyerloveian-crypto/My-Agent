@@ -1,0 +1,11 @@
+unit_id: "evt-0102"
+label: "1939年纽约世博会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "并在1939年纽约世博会上负责捷克馆的展馆设施"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1939"
+version: 1
+evidence_status: 二次

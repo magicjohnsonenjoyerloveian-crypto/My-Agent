@@ -1,0 +1,14 @@
+unit_id: "per-1418"
+label: "马塞尔·普尔图"
+label_alt:
+  - value: "Marcel Pourtout"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 144"
+    quote: "“日食401”的车身由法国定制车厂普尔图公司的首席设计师马塞尔·普尔图(Marcel Pourtout, 1894—1979)设计"
+    paraphrase: null
+summary: "法国定制车厂普尔图公司首席设计师；设计标致「日食401」可伸缩硬顶。 依据：行 144"
+version: 1
+evidence_status: 二次

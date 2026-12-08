@@ -1,0 +1,14 @@
+unit_id: "per-1705"
+label: "皮特·克雷莫"
+label_alt:
+  - value: "Piet Kramer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "1923)和皮特·克雷莫(PietKramer"
+    paraphrase: null
+summary: "阿姆斯特丹学派建筑师（1881—1961），与德·克勒克合作保障性住房，并为阿姆斯特丹设计400多座桥梁。 依据：行 29"
+version: 1
+evidence_status: 二次

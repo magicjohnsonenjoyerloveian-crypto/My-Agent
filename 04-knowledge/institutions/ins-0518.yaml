@@ -1,0 +1,15 @@
+unit_id: "ins-0518"
+label: "伦德·汉弗莱斯"
+label_alt:
+  - value: "Lund Humphries"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 327"
+    quote: "考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系"
+    paraphrase: null
+institution_kind: "其他"
+summary: "源文所载机构，设有画廊；1935年起展出设计师作品，奇肖尔德在此首次展览。 依据：行 327"
+version: 1
+evidence_status: 二次

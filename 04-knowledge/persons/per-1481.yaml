@@ -1,0 +1,14 @@
+unit_id: "per-1481"
+label: "赫伯特·勒平"
+label_alt:
+  - value: "Herbert Leupin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 266"
+    quote: "和瑞士人赫伯特·勒平（Herbert Leupin"
+    paraphrase: null
+summary: "瑞士海报设计师，柯林学校出身。 依据：行 266"
+version: 1
+evidence_status: 二次

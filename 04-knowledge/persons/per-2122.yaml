@@ -1,0 +1,13 @@
+unit_id: "per-2122"
+label: "马切·诺维斯基"
+label_alt:
+  - value: "Maciej Nowicki"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 341"
+    quote: "马切·诺维斯基(MacieNowicki"
+    paraphrase: null
+version: 1
+evidence_status: 二次

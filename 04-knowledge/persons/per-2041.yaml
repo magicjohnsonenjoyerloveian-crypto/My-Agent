@@ -1,0 +1,13 @@
+unit_id: "per-2041"
+label: "卡罗尔·普利斯卡"
+label_alt:
+  - value: "Karol Plicka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 114"
+    quote: "在卡罗尔·普利斯卡（Karol Plicka,1894—1987）的指导下学校又成立了电影学院"
+    paraphrase: null
+version: 1
+evidence_status: 二次

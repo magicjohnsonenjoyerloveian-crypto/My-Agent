@@ -1,0 +1,13 @@
+unit_id: "per-1738"
+label: "科内利斯·德·罗姆"
+label_alt:
+  - value: "Cornelis de Lorm"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "之后陆陆续续推出科内利斯·德·罗姆（Cormelis deLorm"
+    paraphrase: null
+version: 1
+evidence_status: 二次

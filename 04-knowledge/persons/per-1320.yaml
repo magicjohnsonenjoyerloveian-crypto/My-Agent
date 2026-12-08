@@ -1,0 +1,14 @@
+unit_id: "per-1320"
+label: "安东·斯坦科夫斯基"
+label_alt:
+  - value: "Anton Stankowski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 413"
+    quote: "库尔特·施维特斯以及安东·斯坦科夫斯基(Anton Stankowski,1906—1998)"
+    paraphrase: null
+summary: "布肖茨的学生；1929年移居瑞士，成为瑞士构成派平面设计创始人。 依据：行 413"
+version: 1
+evidence_status: 二次

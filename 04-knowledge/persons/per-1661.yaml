@@ -1,0 +1,14 @@
+unit_id: "per-1661"
+label: "芭芭拉·蒂尔森"
+label_alt:
+  - value: "Barbara Tilson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 363"
+    quote: "芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938"
+    paraphrase: null
+summary: "英国设计史学者；撰《家具计划1932—1938：关联德国》。 依据：行 363"
+version: 1
+evidence_status: 二次

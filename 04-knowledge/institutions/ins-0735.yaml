@@ -1,0 +1,14 @@
+unit_id: "ins-0735"
+label: "克拉科夫艺术协会"
+label_alt:
+  - value: "Sztuka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 327"
+    quote: "18591938)为克拉科夫艺术协会（Sztuka）设计的海报所展示的那样"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

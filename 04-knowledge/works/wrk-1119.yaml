@@ -1,0 +1,15 @@
+unit_id: "wrk-1119"
+label: "《油》"
+label_alt:
+  - value: "Oil"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 440"
+    quote: "在1927年翻译出版的辛克莱小说《油》（Oil）上"
+    paraphrase: null
+work_kind: "其他"
+summary: "辛克莱小说（Oil），1927年译出，哈特菲尔德以蒙太奇作封面（图21.26）。 依据：行 440"
+version: 1
+evidence_status: 二次

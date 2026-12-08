@@ -1,0 +1,14 @@
+unit_id: "per-1404"
+label: "皮埃尔·夏罗"
+label_alt:
+  - value: "Pierre Chareau"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 117"
+    quote: "雷内·赫比斯特和皮埃尔·夏罗(Pierre Chareau"
+    paraphrase: null
+summary: "建筑师、家具设计师，现代艺术家联盟创始成员。 依据：行 117"
+version: 1
+evidence_status: 二次

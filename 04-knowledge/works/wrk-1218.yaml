@@ -1,0 +1,15 @@
+unit_id: "wrk-1218"
+label: "AD65"
+label_alt:
+  - value: "AD-65"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 140"
+    quote: "第一版AD65问世"
+    paraphrase: null
+work_kind: "其他"
+summary: "1934年问世的红犀牛收音机第一版，科茨设计圆形外壳；以胡桃木或黑色人造树胶制成，简化小部件以降成本。 依据：行 140"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0588"
+label: "维克多·德·康塞尔"
+label_alt:
+  - value: "Victor de Cunsel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 333"
+    quote: "床以及由布鲁塞尔维克多·德·康塞尔(Victor de Cunsel)家具工厂生产的木质展示柜"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0497"
+label: "白星"
+label_alt:
+  - value: "White Star"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "在1934年与其竞争对手白星（White Star）联合起来"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国航运企业；1934年与竞争对手丘纳德公司联合。 依据：行 227"
+version: 1
+evidence_status: 二次

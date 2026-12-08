@@ -1,0 +1,14 @@
+unit_id: "wrk-1345"
+label: "SZ3真空吸尘器"
+label_alt:
+  - value: "SZ3"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 126"
+    quote: "凡·图森布鲁克为该公司设计的SZ3真空吸尘器"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

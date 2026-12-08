@@ -1,0 +1,16 @@
+unit_id: "trm-0663"
+label: "顶点主义"
+label_alt:
+  - value: "Zenitism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 634"
+    quote: "第一个是一个辩论的顶点主义（Zenitism）宣言"
+    paraphrase: null
+term_kind: "概念"
+definition: "南斯拉夫前卫诗人密西奇所倡的主张，以其杂志《顶点》（Zenith）为名，混合表现主义、建构主义、达达与未来主义元素，主张以印刷方式改变文本以创造新的诗意。"
+definition: "南斯拉夫前卫诗人密西奇所倡的主张，以其杂志《顶点》（Zenith）为名，混合表现主义、建构主义、达达与未来主义元素，主张以印刷方式改变文本以创造新的诗意。 依据：行 634"
+version: 1
+evidence_status: 二次

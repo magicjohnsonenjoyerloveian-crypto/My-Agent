@@ -1,0 +1,22 @@
+unit_id: "ach-0079"
+label: "新精神馆"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 71"
+    quote: "这座住宅叫作“新精神馆”"
+    paraphrase: null
+site_ref: "plc-0128"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "毁"
+construction_phases:
+  - period:
+      from: 1925
+      to: 1925
+    change_kind: "始建"
+    sponsor_ref: "per-1380"
+    evidence_ref: "unresolved: 源文未载"
+summary: "勒·柯布西耶为1925年博览会设计的「每个人的住宅」，以标准元素制造，由伏瓦辛资助。 依据：行 71"
+version: 1
+evidence_status: 二次

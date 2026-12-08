@@ -1,0 +1,14 @@
+unit_id: "wrk-1571"
+label: "《达达爵士》"
+label_alt:
+  - value: "DadaJazz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 636"
+    quote: "这使他出版了第二版杂志《达达爵士》(DadaJazz）"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

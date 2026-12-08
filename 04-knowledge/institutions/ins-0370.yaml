@@ -1,0 +1,15 @@
+unit_id: "ins-0370"
+label: "包豪斯旅"
+label_alt:
+  - value: "Bauhaus Brigade"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 266"
+    quote: "这支被称作“包豪斯旅”(Bauhaus Brigade)的团队也以饱满的热情参加了“斯大林第一个五年计划”（Stalin's FirstFive-Year Plan）中一个充满野心的建筑项目"
+    paraphrase: null
+institution_kind: "其他"
+summary: "迈耶带往苏联的包豪斯学生团队，参加斯大林第一个五年计划的建筑项目。 依据：行 266"
+version: 1
+evidence_status: 二次

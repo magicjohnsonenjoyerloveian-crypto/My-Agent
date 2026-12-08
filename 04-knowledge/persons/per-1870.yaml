@@ -1,0 +1,13 @@
+unit_id: "per-1870"
+label: "赫尔曼·艾迪本"
+label_alt:
+  - value: "Hermann Eidenbenz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "赫尔曼·艾迪本（HermannEidenbenz,1902—1993)、杰拉尔·麦丁格(GerardMiedinger"
+    paraphrase: null
+version: 1
+evidence_status: 二次

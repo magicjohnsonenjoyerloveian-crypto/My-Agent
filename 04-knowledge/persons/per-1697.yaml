@@ -1,0 +1,24 @@
+unit_id: per-1697
+label: 贝尼托·墨索里尼
+label_alt:
+- value: Benito Mussolini
+  script: en
+  kind: 外文
+- value: 墨索里尼
+  script: zh
+  kind: 异名
+- value: Mussolini
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 5
+  quote: 起初是1922年意大利的贝尼托·墨索里尼(Benito Mussolini)
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 585
+  quote: 且遵从墨索里尼（Mussolini）的战术
+  paraphrase: null
+summary: 意大利法西斯领袖，1922年建立独裁统治；源文将其列为战后欧洲独裁者之首。 依据：行 5
+version: 2
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1233"
+label: "威廉·华根菲尔德"
+label_alt:
+  - value: "Wilhelm Wagenfeld"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 134"
+    quote: "他与威廉·华根菲尔德(Wilhelm Wagenfeld"
+    paraphrase: null
+summary: "包豪斯学生；与尤克尔合作设计几何形态台灯。 依据：行 134"
+version: 1
+evidence_status: 二次

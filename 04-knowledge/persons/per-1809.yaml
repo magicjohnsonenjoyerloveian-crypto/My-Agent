@@ -1,0 +1,13 @@
+unit_id: "per-1809"
+label: "乔斯·科恩"
+label_alt:
+  - value: "Jos Coene"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 366"
+    quote: "对字体设计有着浓厚的兴趣;以及乔斯·科恩(JosCoene"
+    paraphrase: null
+version: 1
+evidence_status: 二次

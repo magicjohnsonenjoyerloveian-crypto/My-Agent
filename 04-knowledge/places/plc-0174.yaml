@@ -1,0 +1,14 @@
+unit_id: "plc-0174"
+label: "乍科帕内"
+label_alt:
+  - value: "Zakopane"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 250"
+    quote: "他坚信居住在塔特拉山脚下乍科帕内（Zakopane）地区的高山族人（Górale）的文化便是他要寻找的东西"
+    paraphrase: null
+place_kind: "镇"
+version: 1
+evidence_status: 二次

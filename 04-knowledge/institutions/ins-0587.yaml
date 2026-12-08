@@ -1,0 +1,17 @@
+unit_id: "ins-0587"
+label: "高等装饰艺术学院"
+label_alt:
+  - value: "Institut Supérieur des Arts Décoratifs"
+    script: "en"
+    kind: "外文"
+  - value: "ISAD"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 323"
+    quote: "高等装饰艺术学院（Institut Supérieur des ArtsDécoratifs"
+    paraphrase: null
+institution_kind: "书院"
+version: 1
+evidence_status: 二次

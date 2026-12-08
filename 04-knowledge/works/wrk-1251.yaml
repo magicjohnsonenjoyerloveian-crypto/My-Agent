@@ -1,0 +1,15 @@
+unit_id: "wrk-1251"
+label: "《印刷术随笔》"
+label_alt:
+  - value: "An Essay on Typography"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 289"
+    quote: "在1946年的小册子《印刷术随笔》中"
+    paraphrase: null
+work_kind: "其他"
+summary: "吉尔阐述印刷设计哲学的小册子，1946年；区分「工业印刷」与「人工印刷」。 依据：行 289"
+version: 1
+evidence_status: 二次

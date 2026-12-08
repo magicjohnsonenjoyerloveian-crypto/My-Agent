@@ -1,0 +1,14 @@
+unit_id: "ins-0640"
+label: "普罗米修斯"
+label_alt:
+  - value: "Prometeo"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 618"
+    quote: "尤其是普罗米修斯（Prometeo）出版社"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

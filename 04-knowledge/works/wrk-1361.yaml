@@ -1,0 +1,14 @@
+unit_id: "wrk-1361"
+label: "天秤体"
+label_alt:
+  - value: "Libra"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 172"
+    quote: "以及天秤体(Libra)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

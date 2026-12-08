@@ -1,0 +1,15 @@
+unit_id: "plc-0106"
+label: "柯尼斯堡"
+label_alt:
+  - value: "Konigsberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 23"
+    quote: "并为柯尼斯堡（Konigsberg）铁路工厂设计过机车车身与卧铺车厢的内饰"
+    paraphrase: null
+place_kind: "城"
+summary: "东普鲁士城市，设有铁路工厂，格罗皮乌斯曾为其设计机车车身与车厢内饰。 依据：行 23"
+version: 1
+evidence_status: 二次

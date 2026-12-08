@@ -1,0 +1,15 @@
+unit_id: "wrk-1129"
+label: "《莉莉·赖希：设计师和建筑师》"
+label_alt:
+  - value: "Lilly Reich: Designer and Architect"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "Matilda McQuaid)的展览目录《莉莉·赖希：设计师和建筑师》（Lilly Reich: Designerand Architect）令原本有限的有关于魏玛时期德"
+    paraphrase: null
+work_kind: "其他"
+summary: "麦奎德所作展览目录（Lilly Reich: Designer and Architect），补充魏玛时期女性建筑师的史料。 依据：行 476"
+version: 1
+evidence_status: 二次

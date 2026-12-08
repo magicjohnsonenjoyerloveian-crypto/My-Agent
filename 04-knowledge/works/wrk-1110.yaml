@@ -1,0 +1,15 @@
+unit_id: "wrk-1110"
+label: "《布拉特画报》"
+label_alt:
+  - value: "Illustrierte Blatt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 426"
+    quote: "DieStuttgarter Illustrierte)以及法兰克福的《布拉特画报》（Illustrierte Blatt）"
+    paraphrase: null
+work_kind: "其他"
+summary: "法兰克福画报（Illustrierte Blatt）。 依据：行 426"
+version: 1
+evidence_status: 二次

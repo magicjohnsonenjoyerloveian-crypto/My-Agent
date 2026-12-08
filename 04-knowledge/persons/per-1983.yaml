@@ -1,0 +1,13 @@
+unit_id: "per-1983"
+label: "弥米·威尔姆"
+label_alt:
+  - value: "Mimi Wilms"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "同时也可以参考弥米·威尔姆（Mimi Wilm）的《两次世界大战之间亨利·凡·德·威尔德与比利时现代主义的斗争》(Henri"
+    paraphrase: null
+version: 1
+evidence_status: 二次

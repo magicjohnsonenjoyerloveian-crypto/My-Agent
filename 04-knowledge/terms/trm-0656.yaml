@@ -1,0 +1,15 @@
+unit_id: "trm-0656"
+label: "版饰图像"
+label_alt:
+  - value: "typofoto"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 179"
+    quote: "泰格将这种装饰字和摄影图片相结合的形式称为“版饰图像”（typofoto）"
+    paraphrase: null
+term_kind: "概念"
+definition: "泰格对装饰字与摄影图片相结合形式的称呼，是他现代版式设计的核心手法之一。 依据：行 179"
+version: 1
+evidence_status: 二次

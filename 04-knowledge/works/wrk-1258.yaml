@@ -1,0 +1,15 @@
+unit_id: "wrk-1258"
+label: "艾伯塔斯"
+label_alt:
+  - value: "Albertus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 301"
+    quote: "另外一种字体是“艾伯塔斯（Albertus）”(1932—1940),是由伯特霍尔德·沃尔普(BertholdWolpe"
+    paraphrase: null
+work_kind: "其他"
+summary: "沃尔普1932—1940年设计的字体；用意唤起对鲁道夫·科赫厚黑体的感觉与记忆。 依据：行 301"
+version: 1
+evidence_status: 二次

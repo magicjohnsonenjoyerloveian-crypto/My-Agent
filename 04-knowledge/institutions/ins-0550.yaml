@@ -1,0 +1,14 @@
+unit_id: "ins-0550"
+label: "“基建”"
+label_alt:
+  - value: "De Opbouw"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 96"
+    quote: "功能主义派的想法激发了1920年建筑俱乐部“基建”（De Opbouw）的建立"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

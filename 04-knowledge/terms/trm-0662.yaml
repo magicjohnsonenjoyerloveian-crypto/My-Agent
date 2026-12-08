@@ -1,0 +1,11 @@
+unit_id: "trm-0662"
+label: "图形统计"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 437"
+    quote: "在维也纳被称为图形统计的方法获得了广泛的认可（图25.19）"
+    paraphrase: null
+term_kind: "概念"
+definition: "纽拉特在维也纳建立的社会数据视觉显示方法：不用不同规模的数据代表不同质量，而是建立统一尺寸、把图像数量相加得到想要的质量；选用二维平面图形并以颜色区分类型。 依据：行 437"
+version: 1
+evidence_status: 二次

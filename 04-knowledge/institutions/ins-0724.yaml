@@ -1,0 +1,14 @@
+unit_id: "ins-0724"
+label: "卡拉德·亚努斯凯维奇公司"
+label_alt:
+  - value: "Konrad Jarnuszkiewicz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 282"
+    quote: "由生产了一些这样的家具的卡拉德·亚努斯凯维奇公司（Konrad Jarnuszkiewicz)定制"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

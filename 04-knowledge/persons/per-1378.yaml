@@ -1,0 +1,28 @@
+unit_id: per-1378
+label: 阿米蒂·奥泽方
+label_alt:
+- value: Amédée Ozenfant
+  script: en
+  kind: 外文
+- value: 奥则范特
+  script: zh
+  kind: 异名
+- value: 阿梅德·奥占芳
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 67
+  quote: 画家阿米蒂·奥泽方（AmédéeOzenfant,1886—1966）和一位诗人保罗·德尔梅(Paul Dermée, 1886—1951)创办了一本《新精神》杂志
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 463
+  quote: 和阿梅德·奥占芳（Amédée Ozenfant)一起学习
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 58
+  quote: 其出版对象包括像勒·柯布西耶和奥则范特(Ozenfant）这样的西方著名建筑师和艺术家的文章
+  paraphrase: null
+summary: 画家；与勒·柯布西耶、德尔梅创办《新精神》，倡纯粹主义。 依据：行 67
+version: 2
+evidence_status: 二次

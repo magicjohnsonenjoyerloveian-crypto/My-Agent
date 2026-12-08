@@ -1,0 +1,14 @@
+unit_id: "per-1415"
+label: "里昂·塞波莱"
+label_alt:
+  - value: "Léon Serpollet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 142"
+    quote: "早在标致公司在1889年世博会上推出了与早期法国汽车设计师里昂·塞波莱（Léon Serpollet, 1858—1907）相关的蒸汽三轮交通工具之前"
+    paraphrase: null
+summary: "早期法国汽车设计师；与标致1889年蒸汽三轮车相关。 依据：行 142"
+version: 1
+evidence_status: 二次

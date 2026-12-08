@@ -1,0 +1,14 @@
+unit_id: "per-1430"
+label: "马塞尔·布洛克"
+label_alt:
+  - value: "Marcel Bloch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 174"
+    quote: "法国政府要求航空工程师马塞尔·布洛克(Marcel Bloch, 1892—1986)监督制造“科德龙G3”飞机"
+    paraphrase: null
+summary: "航空工程师；监督制造科德龙G3，创「伊莱尔」螺旋桨，后建马塞尔·布洛克航空公司。 依据：行 174"
+version: 1
+evidence_status: 二次

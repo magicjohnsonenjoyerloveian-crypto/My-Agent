@@ -1,0 +1,14 @@
+unit_id: "per-1213"
+label: "汉娜·霍克"
+label_alt:
+  - value: "Hannah Hoch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "汉娜·霍克（Hannah Hoch,1889—1978）、约翰内斯·巴德（Johannes Baader, 1"
+    paraphrase: null
+summary: "德国达达派蒙太奇艺术家；作《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》。 依据：行 37"
+version: 1
+evidence_status: 二次

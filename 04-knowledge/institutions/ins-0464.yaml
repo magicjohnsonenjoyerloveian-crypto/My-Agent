@@ -1,0 +1,18 @@
+unit_id: "ins-0464"
+label: "火星"
+label_alt:
+  - value: "MARS"
+    script: "en"
+    kind: "外文"
+  - value: "MARS"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "即“火星”（MARS）与“第一单元”（Unit One）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "现代建筑研究协会，CIAM的英国分部；科茨活跃其中并参加其会议。 依据：行 93"
+version: 1
+evidence_status: 二次

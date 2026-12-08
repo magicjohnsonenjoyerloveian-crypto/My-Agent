@@ -1,0 +1,14 @@
+unit_id: "per-1300"
+label: "马克斯·比特福"
+label_alt:
+  - value: "Max Bittrof"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "还有马克斯·比特福（Max Bittrof18901972）"
+    paraphrase: null
+summary: "海报艺术家；风格受立体主义影响，常具抽象趋势。 依据：行 365"
+version: 1
+evidence_status: 二次

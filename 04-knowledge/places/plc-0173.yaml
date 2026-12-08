@@ -1,0 +1,14 @@
+unit_id: "plc-0173"
+label: "布拉迪斯拉发"
+label_alt:
+  - value: "Bratislava"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 112"
+    quote: "功能主义在布拉迪斯拉发的应用艺术学院拥有最雄厚的势力"
+    paraphrase: null
+place_kind: "城"
+version: 1
+evidence_status: 二次

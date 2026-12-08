@@ -1,0 +1,14 @@
+unit_id: "per-1659"
+label: "J. M.理查德"
+label_alt:
+  - value: "J. M. Richards"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 361"
+    quote: "还有J. M.理查德（J.M.Richards）的《走向理性美学》"
+    paraphrase: null
+summary: "英国建筑评论家；撰《走向理性美学》。 依据：行 361"
+version: 1
+evidence_status: 二次

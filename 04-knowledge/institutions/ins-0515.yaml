@@ -1,0 +1,15 @@
+unit_id: "ins-0515"
+label: "辛普森家族企业"
+label_alt:
+  - value: "Simpsons"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 317"
+    quote: "辛普森家族企业是男装呢绒商"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国男装呢绒商；计划以「辛普森·皮卡迪利」为名在伦敦开店。 依据：行 317"
+version: 1
+evidence_status: 二次

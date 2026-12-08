@@ -1,0 +1,14 @@
+unit_id: "per-1222"
+label: "特里斯唐·查拉"
+label_alt:
+  - value: "Tristan Tzara"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "同时还学习特里斯唐·查拉(TristanTzara)撰写那些署以达达笔名I.K. 彭思特(I.K.Bonset）的短篇诗作"
+    paraphrase: null
+summary: "达达主义诗人；凡·杜斯伯格曾仿其笔法作短诗。 依据：行 82"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0376"
+label: "北德意志劳埃德船运公司"
+label_alt:
+  - value: "Norddeutscher Lloyd"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "他的委托人包括北德意志劳埃德船运公司（Norddeutscher Lloyd)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "德国船运公司；阿尔佩克的委托方之一。 依据：行 365"
+version: 1
+evidence_status: 二次

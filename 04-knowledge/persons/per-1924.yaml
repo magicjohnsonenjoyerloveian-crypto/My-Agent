@@ -1,0 +1,13 @@
+unit_id: "per-1924"
+label: "威尔·法伯"
+label_alt:
+  - value: "Will Faber"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 628"
+    quote: "1932年从德国移民到西班牙的平面设计师威尔·法伯（WillFaber"
+    paraphrase: null
+version: 1
+evidence_status: 二次

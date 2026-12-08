@@ -1,0 +1,13 @@
+unit_id: "per-2022"
+label: "米洛斯拉夫·普罗科普"
+label_alt:
+  - value: "Miloslav Prokop"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 95"
+    quote: "如照明设计师米洛斯拉夫·普罗科普(Miloslav Prokop, 1896—1954)为玻璃公司因瓦乌德(Inwald）设计的“模具”（Modul）系列现代灯具"
+    paraphrase: null
+version: 1
+evidence_status: 二次

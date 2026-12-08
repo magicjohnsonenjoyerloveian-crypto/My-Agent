@@ -1,0 +1,13 @@
+unit_id: "per-1996"
+label: "亚诺斯拉夫·本达"
+label_alt:
+  - value: "Jaroslav Benda"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "亚诺斯拉夫·本达(Jaroslav Benda"
+    paraphrase: null
+version: 1
+evidence_status: 二次

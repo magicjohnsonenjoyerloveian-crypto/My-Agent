@@ -1,0 +1,18 @@
+unit_id: "evt-0063"
+label: "全联盟印刷展览"
+label_alt:
+  - value: "All-Union Polygraphic Exhibition"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 196"
+    quote: "最为成功的是埃尔·利西茨基(ElLissitzky）于1927年在莫斯科举办的全联盟印刷展览（Al1-Union Polygraphic Exhibition)中的设计。"
+    paraphrase: null
+event_kind: 其他
+occurred_at:
+  from: 1927
+  to: null
+summary: "1927年莫斯科举办的印刷展览；利西茨基负责展陈设计。 依据：行 196"
+version: 1
+evidence_status: 二次

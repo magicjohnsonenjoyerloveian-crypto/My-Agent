@@ -1,0 +1,13 @@
+unit_id: "per-2287"
+label: "吉乔治·海曼"
+label_alt:
+  - value: "György Haiman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "吉乔治·海曼(GyörgyHaiman)的文章《米尔·卡内尔和匈牙利印刷的复兴》(Imre Kner and the Revival ofHungarian Printing)(见《设计期刊》7"
+    paraphrase: null
+version: 1
+evidence_status: 二次

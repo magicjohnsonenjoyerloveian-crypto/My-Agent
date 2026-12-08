@@ -1,0 +1,14 @@
+unit_id: "per-1343"
+label: "安德烈·马蒂"
+label_alt:
+  - value: "Andre Marty"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "和安德烈·马蒂(Andre Marty"
+    paraphrase: null
+summary: "画家，法国艺术品公司成员；亦设计花瓶、碗碟与珠宝。 依据：行 15"
+version: 1
+evidence_status: 二次

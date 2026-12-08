@@ -1,0 +1,13 @@
+unit_id: "per-1890"
+label: "汉斯·珀尔茨希"
+label_alt:
+  - value: "Hans Poelzig"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "他是德国建筑师汉斯·珀尔茨希（Hans Poelzig）的门徒"
+    paraphrase: null
+version: 1
+evidence_status: 二次

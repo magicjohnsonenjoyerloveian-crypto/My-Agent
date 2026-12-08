@@ -1,0 +1,15 @@
+unit_id: "ins-0381"
+label: "蒙纳公司"
+label_alt:
+  - value: "Monotype"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "英国蒙纳公司便以“奥赛罗”来命名自己的这种黑体文字"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国铸字公司；以「奥赛罗」命名其黑体字。 依据：行 395"
+version: 1
+evidence_status: 二次

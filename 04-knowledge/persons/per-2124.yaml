@@ -1,0 +1,13 @@
+unit_id: "per-2124"
+label: "亚努斯·阿奇诺维奇"
+label_alt:
+  - value: "Janusz Alchimowicz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 341"
+    quote: "亚努斯·阿奇诺维奇(Janusz Alchimowicz"
+    paraphrase: null
+version: 1
+evidence_status: 二次

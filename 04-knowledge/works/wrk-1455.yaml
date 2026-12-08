@@ -1,0 +1,17 @@
+unit_id: "wrk-1455"
+label: "《奥托·班贝格，1889—1961》"
+label_alt:
+  - value: "Otto Baumberger, 1889—1961"
+    script: "en"
+    kind: "外文"
+  - value: "《奥托·鲍姆贝格尔》"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "《奥托·班贝格，1889—1961》(Otto Baumberger, 1889—1961)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

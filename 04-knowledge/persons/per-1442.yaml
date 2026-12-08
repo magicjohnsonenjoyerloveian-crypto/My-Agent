@@ -1,0 +1,14 @@
+unit_id: "per-1442"
+label: "弗拉迪米尔·亚克维奇"
+label_alt:
+  - value: "Vladimir Yourkevitch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 201"
+    quote: "特别是俄国移民船舶建筑师弗拉迪米尔·亚克维奇(Vladimir Yourkevitch"
+    paraphrase: null
+summary: "俄国移民船舶建筑师；为「诺曼底」号设计两端狭窄的船体与水下球首。 依据：行 201"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1484"
+label: "乔治·佩尼奥"
+label_alt:
+  - value: "Georges Peignot"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 281"
+    quote: "佩尼奥造字厂在乔治·佩尼奥（Georges Peignot,1872—1915）的领导下"
+    paraphrase: null
+summary: "佩尼奥造字厂领导者；生产格拉塞、奥里奥尔等新艺术风格字体。 依据：行 281"
+version: 1
+evidence_status: 二次

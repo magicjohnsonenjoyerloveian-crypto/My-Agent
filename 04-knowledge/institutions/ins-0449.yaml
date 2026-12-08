@@ -1,0 +1,18 @@
+unit_id: "ins-0449"
+label: "伦敦旅客委员会"
+label_alt:
+  - value: "London Passenger Transport Board"
+    script: "en"
+    kind: "外文"
+  - value: "伦敦客运委员会"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 29"
+    quote: "并成为伦敦旅客委员会的常务总经理"
+    paraphrase: null
+institution_kind: "官署"
+summary: "1933年成立，负责合并伦敦各交通系统的企业铁路、电轨与公交集团。 依据：行 29"
+version: 1
+evidence_status: 二次

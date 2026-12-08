@@ -1,0 +1,14 @@
+unit_id: "per-1564"
+label: "乔治·卡沃丹"
+label_alt:
+  - value: "George Carwardine"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 144"
+    quote: "其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）"
+    paraphrase: null
+summary: "英国汽车工程师，1887—1947；1932年发明「安格泡灯」，其弹簧结构可自由定位。 依据：行 144"
+version: 1
+evidence_status: 二次

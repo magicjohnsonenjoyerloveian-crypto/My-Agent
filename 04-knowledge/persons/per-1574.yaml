@@ -1,0 +1,14 @@
+unit_id: "per-1574"
+label: "奥托·林迪希"
+label_alt:
+  - value: "Otto Lindig"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 154"
+    quote: "所设计的悬臂椅和包豪斯陶瓷工作室的奥托·林迪希（OttoLindig）设计的陶瓷"
+    paraphrase: null
+summary: "包豪斯陶瓷工作室设计师；其陶瓷作品被收入里德《艺术与工业》插图。 依据：行 154"
+version: 1
+evidence_status: 二次

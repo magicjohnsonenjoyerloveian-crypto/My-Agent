@@ -1,0 +1,14 @@
+unit_id: "ins-0706"
+label: "霍夫鲍尔 - 帕克尼"
+label_alt:
+  - value: "Hofbauer-Pokorny"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "霍夫鲍尔 - 帕克尼(Hofbauer-Pokorny）、埃尔布伦（Heilbrun）和沃迪卡工作室(The Vodiaka Studios)等广告公司完成"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

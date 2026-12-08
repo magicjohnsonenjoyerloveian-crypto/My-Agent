@@ -1,0 +1,14 @@
+unit_id: "per-1290"
+label: "瓦伦汀·兹特拉"
+label_alt:
+  - value: "Valentin Zietara"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 360"
+    quote: "慕尼黑的其他商业艺术家还包括瓦伦汀·兹特拉（Valentin Zietara"
+    paraphrase: null
+summary: "慕尼黑商业艺术家。 依据：行 360"
+version: 1
+evidence_status: 二次

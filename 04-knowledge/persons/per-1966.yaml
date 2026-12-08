@@ -1,0 +1,13 @@
+unit_id: "per-1966"
+label: "提图斯·M.艾伦斯"
+label_alt:
+  - value: "Titus M. Eliëns"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 736"
+    quote: "提图斯·M.艾伦斯（Titus M. Eliëns)、马里安·格鲁特(Marjan Groot)和弗兰斯·雷德梅杰（FransLeidelmeijer）合编的《先锋设计"
+    paraphrase: null
+version: 1
+evidence_status: 二次

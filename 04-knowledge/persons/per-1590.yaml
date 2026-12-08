@@ -1,0 +1,14 @@
+unit_id: "per-1590"
+label: "奈吉尔格·雷斯利"
+label_alt:
+  - value: "Nigel Gresley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 199"
+    quote: "奈吉尔格·雷斯利(Nigel Gresley, 1876—1941）是伦敦与东北地区铁路公司的首席机械工程师"
+    paraphrase: null
+summary: "英国机械工程师，1876—1941；伦敦与东北地区铁路公司首席机械工程师，设计「太平洋号」与A4机车。 依据：行 199"
+version: 1
+evidence_status: 二次

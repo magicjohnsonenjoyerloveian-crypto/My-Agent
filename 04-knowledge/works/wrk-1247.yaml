@@ -1,0 +1,15 @@
+unit_id: "wrk-1247"
+label: "《装饰》"
+label_alt:
+  - value: "The Fleuron"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 273"
+    quote: "即发行杂志《装饰》(The Fleuron)"
+    paraphrase: null
+work_kind: "其他"
+summary: "莫里森与西蒙1923年起发行的印刷杂志；刊载诸多学者文章，1930年停刊。 依据：行 273"
+version: 1
+evidence_status: 二次

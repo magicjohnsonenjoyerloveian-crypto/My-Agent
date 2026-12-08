@@ -1,0 +1,14 @@
+unit_id: "per-1363"
+label: "雅克-埃米尔·鲁尔曼"
+label_alt:
+  - value: "Ruhlmann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”"
+    paraphrase: null
+summary: "法国最著名的装饰艺术风格家具工艺家；设计收藏家之家大沙龙，坚持18世纪古典主义。 依据：行 37"
+version: 1
+evidence_status: 二次

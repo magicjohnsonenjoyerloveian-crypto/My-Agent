@@ -1,0 +1,13 @@
+unit_id: "per-1945"
+label: "尼可斯·卡赞扎基斯"
+label_alt:
+  - value: "Nikos Kastanakis"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 712"
+    quote: "其主要成员有尼可斯·卡赞扎基斯（NikosKastanakis"
+    paraphrase: null
+version: 1
+evidence_status: 二次

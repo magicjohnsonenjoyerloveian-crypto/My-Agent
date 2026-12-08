@@ -1,0 +1,19 @@
+unit_id: "ach-0109"
+label: "圣弗朗西斯教堂"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 260"
+    quote: "位于克拉科夫的圣弗朗西斯教堂内部的戏剧化布置是他的一个重要项目"
+    paraphrase: null
+function_primary: "祭祀"
+condition: "存"
+site_ref: "plc-0090"
+construction_phases:
+  - period:
+      from: 1895
+      to: 1905
+    change_kind: "改建"
+    sponsor_ref: "unresolved: 源文未载"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,22 @@
+unit_id: wrk-1048
+label: 《两个正方形的故事》
+label_alt:
+- value: About Two Squares
+  script: en
+  kind: 外文
+- value: 《关于两个正方形》
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第20章苏联/full20.md
+  locator: 行 81
+  quote: 利西茨基也设计了一本儿童读物《两个正方形的故事》(About Two Squares)，画中的红黑色正方形源自马列维奇的作画形式（彩图02）。
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 401
+  quote: 俄罗斯艺术家艾尔·李西茨基出版于柏林的革新性专著《关于两个正方形》(About Two Squares)和《为了声音》（FortheVoice）也对奇肖尔德产生了影响
+  paraphrase: null
+work_kind: 其他
+summary: 利西茨基1920年作、1922年由戈斯达特在柏林出版的儿童读物。 依据：行 81
+version: 2
+evidence_status: 二次

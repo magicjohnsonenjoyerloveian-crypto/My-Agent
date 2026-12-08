@@ -1,0 +1,23 @@
+unit_id: "ach-0102"
+label: "德国馆"
+label_alt:
+  - value: "German Pavilion"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 574"
+    quote: "优雅简约的德国馆是由密斯·凡·德·罗设计的(图24.28)"
+    paraphrase: null
+function_primary: "展示"
+condition: "已改建"
+site_ref: "plc-0117"
+construction_phases:
+  - period:
+      from: 1928
+      to: 1929
+    change_kind: "新建"
+    sponsor_ref: "unresolved: 源文载德国参展，库内无对应 ins 卡"
+    evidence_ref: "unresolved: 源文未载"
+version: 1
+evidence_status: 二次

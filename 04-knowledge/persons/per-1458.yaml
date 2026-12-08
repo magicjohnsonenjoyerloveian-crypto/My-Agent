@@ -1,0 +1,14 @@
+unit_id: "per-1458"
+label: "爱德华·加西亚·贝尼托"
+label_alt:
+  - value: "Edouard Garcia Benito"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 225"
+    quote: "1951)和西班牙人爱德华·加西亚·贝尼托（EdouardGarcia Benito, 1891—1981)"
+    paraphrase: null
+summary: "西班牙插画家，活跃于法国时尚插画界。 依据：行 225"
+version: 1
+evidence_status: 二次

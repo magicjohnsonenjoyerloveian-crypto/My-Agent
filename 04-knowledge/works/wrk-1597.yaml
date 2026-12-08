@@ -1,0 +1,14 @@
+unit_id: "wrk-1597"
+label: "《波西米亚艺术装饰1918—1938》"
+label_alt:
+  - value: "Art Deco Boemia, 1918-1938"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "《波西米亚艺术装饰1918—1938》（ArtDeco Boemia, 1918—1938)"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

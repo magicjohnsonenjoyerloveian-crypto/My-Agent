@@ -1,0 +1,13 @@
+unit_id: "pol-0042"
+label: "魏玛共和国"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 11"
+    quote: "在魏玛共和国内部还是充满了包括左翼和右翼在内的极端组织"
+    paraphrase: null
+authority_bearer_refs:
+  - ['unresolved: 源文未载具体统治主体']
+legitimation: "未载"
+summary: "1919至1933年德国共和政体；源文述其内部充斥左右翼极端组织，1933年希特勒上台告终。 依据：行 11"
+version: 1
+evidence_status: 二次

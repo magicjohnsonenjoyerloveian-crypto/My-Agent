@@ -1,0 +1,13 @@
+unit_id: "per-2109"
+label: "芭芭拉·布鲁卡尔斯卡"
+label_alt:
+  - value: "Barbara Brukalska"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "1967)和他的妻子芭芭拉·布鲁卡尔斯卡(Barbara Brukalska"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "evt-0103"
+label: "巴巴安居展"
+label_alt:
+  - value: "Baba"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 210"
+    quote: "巴巴安居展是艺术和工艺协会一个雄心勃勃的项目"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1932"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0467"
+label: "迈克简易家具股份有限公司"
+label_alt:
+  - value: "Makers of Simple Furniture Ltd."
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 106"
+    quote: "另外一个短期存活的公司是迈克简易家具股份有限公司(Makers of Simple Furniture Ltd.)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1929年萨莫斯成立的英国公司；生产限量版胶合板家具。 依据：行 106"
+version: 1
+evidence_status: 二次

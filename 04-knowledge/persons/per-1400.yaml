@@ -1,0 +1,14 @@
+unit_id: "per-1400"
+label: "雷内·赫比斯特"
+label_alt:
+  - value: "René Herbst"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 110"
+    quote: "建筑师雷内·赫比斯特（RenéHerbst"
+    paraphrase: null
+summary: "建筑师、设计师；设计钢管家具，镀镍钢管椅以绳索作座面。 依据：行 110"
+version: 1
+evidence_status: 二次

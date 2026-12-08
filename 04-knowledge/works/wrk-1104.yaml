@@ -1,0 +1,15 @@
+unit_id: "wrk-1104"
+label: "《注视》"
+label_alt:
+  - value: "Gefesselter Blick"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 418"
+    quote: "成员们组织出版的《注视》（GefesselterBlick）也成为魏玛时代最为重要的新广告设计研究平台（图21.25）"
+    paraphrase: null
+work_kind: "其他"
+summary: "新广告设计师环出版的刊物（Gefesselter Blick），为魏玛时代重要的新广告设计研究平台（图21.25）。 依据：行 418"
+version: 1
+evidence_status: 二次

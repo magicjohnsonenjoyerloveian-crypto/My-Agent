@@ -1,0 +1,14 @@
+unit_id: "wrk-1615"
+label: "《建构主义在波兰19231936》"
+label_alt:
+  - value: "Constructivism in Poland, 1923-1936"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "JeremyLewison)的目录《建构主义在波兰19231936》(Constructivism in Poland, 1923—1936)提供了波兰前卫派的材料"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

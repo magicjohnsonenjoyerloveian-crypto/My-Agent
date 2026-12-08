@@ -1,0 +1,14 @@
+unit_id: "per-1251"
+label: "爱德蒙·仑普勒"
+label_alt:
+  - value: "Edmund Rumpler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 188"
+    quote: "流线型的设计概念是由维也纳航空工程师爱德蒙·仑普勒（Edmund Rumpler,1872—1940)提出的"
+    paraphrase: null
+summary: "维也纳航空工程师；提出流线型车身概念，1921年展出泪滴车。 依据：行 188"
+version: 1
+evidence_status: 二次

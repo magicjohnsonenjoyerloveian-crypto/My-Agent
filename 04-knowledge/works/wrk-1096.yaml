@@ -1,0 +1,15 @@
+unit_id: "wrk-1096"
+label: "MR10型悬臂钢管椅"
+label_alt:
+  - value: "MR10"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 323"
+    quote: "MR10型悬臂钢管椅"
+    paraphrase: null
+work_kind: "其他"
+summary: "米斯·凡·德·罗1927年设计的镀铬钢管悬臂椅，椅面与靠背用黑色皮革或柳条（图21.21）。 依据：行 323"
+version: 1
+evidence_status: 二次

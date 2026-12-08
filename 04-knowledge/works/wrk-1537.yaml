@@ -1,0 +1,14 @@
+unit_id: "wrk-1537"
+label: "《波兰图形》"
+label_alt:
+  - value: "Grafika Polska"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 402"
+    quote: "他在一本设计杂志《波兰图形》(Grafika Polska)中发表了一篇关于印刷术的重大理论文章"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

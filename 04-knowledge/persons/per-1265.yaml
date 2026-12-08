@@ -1,0 +1,14 @@
+unit_id: "per-1265"
+label: "丽丽·莱许"
+label_alt:
+  - value: "Lilly Reich"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 270"
+    quote: "室内建筑师丽丽·莱许（Lilly Reich"
+    paraphrase: null
+summary: "室内建筑师；1932年起掌管包豪斯室内设计学院兼纺织工作室。 依据：行 270"
+version: 1
+evidence_status: 二次

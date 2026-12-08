@@ -1,0 +1,14 @@
+unit_id: "per-1239"
+label: "鲁道夫·施力希特"
+label_alt:
+  - value: "Rudolf Schlichter"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 66"
+    quote: "悬挂在天花板上的是鲁道夫·施力希特（Rudolf Schlichter）创作的作品"
+    paraphrase: null
+summary: "德国达达派艺术家；第一国际达达展悬挂其以猪头与军服并置的作品。 依据：行 66"
+version: 1
+evidence_status: 二次

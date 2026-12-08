@@ -1,0 +1,13 @@
+unit_id: "per-2277"
+label: "简·卡里尔"
+label_alt:
+  - value: "Jane Kallir"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 692"
+    quote: "简·卡里尔（JaneKallir）的《维也纳设计师和维纳·维克斯特》(Viennese Design and the Wiener Werkstätte)提供了维克斯塔特在初期之后的相关信息"
+    paraphrase: null
+version: 1
+evidence_status: 二次

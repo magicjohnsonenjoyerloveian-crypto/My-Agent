@@ -1,0 +1,14 @@
+unit_id: "ins-0567"
+label: "维多利亚埃及香烟公司"
+label_alt:
+  - value: "Vittoria Egyptian Cigarette Company"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 166"
+    quote: "他为维多利亚埃及香烟公司（Vittoria EgyptianCigarette Company）设计了一系列广告"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

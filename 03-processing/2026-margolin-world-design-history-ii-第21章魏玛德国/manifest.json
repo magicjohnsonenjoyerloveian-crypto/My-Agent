@@ -1,0 +1,70 @@
+{
+  "doc_id": "2026-margolin-world-design-history-ii-第21章魏玛德国",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md",
+      "original_path": "E:\\1.知识蒸馏系统\\My-Agent\\02-sources\\2026-margolin-world-design-history-ii\\第21章魏玛德国\\full21.md",
+      "sha256": "sha256:fe279bde9690ddeb74be6ae16cba46d3bde718de2831c36dcac33e1a956f93b0",
+      "raw_sha256": "sha256:fe279bde9690ddeb74be6ae16cba46d3bde718de2831c36dcac33e1a956f93b0",
+      "role": "primary_text",
+      "language": "zh",
+      "bytes": 126908,
+      "line_count": 576,
+      "registration": "reused_existing"
+    }
+  ],
+  "processing_scope": {
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md"
+    ]
+  },
+  "input_fingerprint": "sha256:9743acb3d5dfdbfeef68c9a86b527e5428bdfc931d4b1ceccdd6fa13eeb5031d",
+  "input_fingerprint_serialization": "sha256(text_crlf_to_lf_v1)",
+  "registration": {
+    "registered_at": "2026-12-07",
+    "files_total": 1,
+    "files_copied": 0,
+    "files_reused": 1,
+    "hash_verified": 1
+  },
+  "coverage": {
+    "source_blocks_total": 23,
+    "source_blocks_mapped": 23,
+    "source_blocks_reviewed": 23,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "source_lines_total": 576,
+    "source_lines_read": 576,
+    "source_lines_unread": 0,
+    "reading_line_coverage_percent": 100.0,
+    "files_read": 1,
+    "files_total": 1
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent-wdhi2",
+    "reviewed_at": "2026-12-07",
+    "source_version": "sha256:9743acb3d5dfdbfeef68c9a86b527e5428bdfc931d4b1ceccdd6fa13eeb5031d",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent 逐块阅读源文、逐条裁决候选；仅 source_backed_only，未外部核验，图版未逐张核验。"
+  },
+  "candidate_counts": {
+    "total": 405,
+    "pending": 0,
+    "applied": 376,
+    "blocked": 0,
+    "deferred": 1,
+    "duplicate_skipped": 28
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:c1e8412badcb8368f38da6f67942628bd54ebd7a1ec90af685d730b6d639d904",
+    "semantic-units.jsonl": "sha256:0075fb8cc5f6970972c802d3bd73eced85bae21b71aadef3ce84fccfe7f93b09",
+    "candidate-ledger.jsonl": "sha256:7f694bf4cb8dc683d275b88bacee6a7d2b47052c79b3877694e0dfdde51b20a7",
+    "summary.md": "sha256:219c1b2a50b4c310fccb7b8c01c425fc081f89dda8446e19f3c781724d9dc3c2"
+  },
+  "unresolved": []
+}

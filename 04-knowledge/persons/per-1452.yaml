@@ -1,0 +1,14 @@
+unit_id: "per-1452"
+label: "吕西安·沃格尔"
+label_alt:
+  - value: "Lucien Vogel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "他的风格可以在吕西安·沃格尔委托他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图上（彩图13）看到"
+    paraphrase: null
+summary: "法国出版人；创办 Gazette du Bon Ton 与新闻周刊 Vu。 依据：行 223"
+version: 1
+evidence_status: 二次

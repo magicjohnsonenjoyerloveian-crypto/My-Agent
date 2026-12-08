@@ -1,0 +1,17 @@
+unit_id: "evt-0094"
+label: "瑞士工业同盟展览会"
+label_alt:
+  - value: "Werkbund exhibition"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 391"
+    quote: "1918年还举办了一次瑞士工业同盟展览会"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1918
+  to: 1918
+version: 1
+evidence_status: 二次

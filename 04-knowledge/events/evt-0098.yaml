@@ -1,0 +1,13 @@
+unit_id: "evt-0098"
+label: "南非史前岩石艺术展"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 507"
+    quote: "他早期的一个委托是为苏黎世应用艺术博物馆内的南非史前岩石艺术展设计海报和目录册"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1931
+  to: 1931
+version: 1
+evidence_status: 二次

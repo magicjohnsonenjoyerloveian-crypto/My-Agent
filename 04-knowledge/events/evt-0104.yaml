@@ -1,0 +1,11 @@
+unit_id: "evt-0104"
+label: "波兹南举行的国际博览会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 286"
+    quote: "“和谐”被邀请在波兰主要工业中心之一的波兹南举行的国际博览会设计十个房间"
+    paraphrase: null
+event_kind: "其他"
+occurred_at: "1929"
+version: 1
+evidence_status: 二次

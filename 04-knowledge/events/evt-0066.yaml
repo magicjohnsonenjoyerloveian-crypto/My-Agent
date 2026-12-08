@@ -1,0 +1,14 @@
+unit_id: "evt-0066"
+label: "科隆博览会"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 17"
+    quote: "在1914年的科隆博览会上"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1914
+  to: 1914
+summary: "1914年科隆博览会，制造联盟内穆特休斯与凡·德·威尔德就标准化展开争论。 依据：行 17"
+version: 1
+evidence_status: 二次

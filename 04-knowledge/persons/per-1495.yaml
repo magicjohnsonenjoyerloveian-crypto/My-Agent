@@ -1,0 +1,14 @@
+unit_id: "per-1495"
+label: "约翰·格里尔逊"
+label_alt:
+  - value: "John Grierson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 3"
+    quote: "影视部由约翰·格里尔逊(John Grierson)负责"
+    paraphrase: null
+summary: "帝国营销管理局影视部负责人；开创纪录电影的某种新形式。 依据：行 3"
+version: 1
+evidence_status: 二次

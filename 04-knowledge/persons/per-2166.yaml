@@ -1,0 +1,13 @@
+unit_id: "per-2166"
+label: "汉斯·瓦古拉"
+label_alt:
+  - value: "Hans Wagula"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 499"
+    quote: "汉斯·瓦古拉(Hans Wagula, 18941964）也进行类似的工作"
+    paraphrase: null
+version: 1
+evidence_status: 二次

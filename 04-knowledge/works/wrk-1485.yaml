@@ -1,0 +1,14 @@
+unit_id: "wrk-1485"
+label: "少年沃尔特"
+label_alt:
+  - value: "Walter Junior"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 163"
+    quote: "少年沃尔特（Walter Junior）汽车进行设计"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

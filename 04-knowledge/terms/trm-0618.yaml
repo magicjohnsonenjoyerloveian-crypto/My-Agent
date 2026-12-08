@@ -1,0 +1,15 @@
+unit_id: "trm-0618"
+label: "柯文纳斯"
+label_alt:
+  - value: "Corvinus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 397"
+    quote: "已于1931年移居至瑞士的伊姆雷·赖纳设计出了“柯文纳斯”（Corvinus）"
+    paraphrase: null
+term_kind: "器物名"
+definition: "赖纳1929至1934年设计的字体（Corvinus），源自19世纪现代风，以手写文字为基础。 依据：行 397"
+version: 1
+evidence_status: 二次

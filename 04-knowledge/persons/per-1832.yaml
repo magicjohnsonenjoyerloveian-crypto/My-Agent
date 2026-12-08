@@ -1,0 +1,13 @@
+unit_id: "per-1832"
+label: "伯克哈特·曼戈尔德"
+label_alt:
+  - value: "Burkhard Mangold"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 422"
+    quote: "伯克哈特·曼戈尔德(Burkhard Mangold, 1873—1950)是瑞士第一批现代海报艺术家之一"
+    paraphrase: null
+version: 1
+evidence_status: 二次

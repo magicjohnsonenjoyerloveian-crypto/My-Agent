@@ -1,0 +1,21 @@
+unit_id: per-1657
+label: 蒂姆·本顿
+label_alt:
+- value: Tim Benton
+  script: en
+  kind: 外文
+- value: 蒂姆·本登
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 361
+  quote: 蒂姆·本顿（TimBenton）与吉莱纳·伍德（Ghislaine Wood）所主编的《装饰艺术（1910—1939）》
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 688
+  quote: 蒂姆·本登（Tim Benton)和吉斯兰·伍德（GhislaineWood）编辑了《装饰艺术品19101939》（ArtDeco19101939)
+  paraphrase: null
+summary: 英国建筑史学者；合编《装饰艺术（1910—1939）》与《30年代的钢管家具》。 依据：行 361
+version: 2
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1294"
+label: "弗里茨·罗森"
+label_alt:
+  - value: "Fritz Rosen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "弗里茨·罗森（Fritz Rosen,1856—1935)在1922年鲁西安·伯恩哈特（LucianBernhard）前往纽约后接手了他的工作室"
+    paraphrase: null
+summary: "柏林商业艺术家；1922年接手伯恩哈特的工作室。 依据：行 365"
+version: 1
+evidence_status: 二次

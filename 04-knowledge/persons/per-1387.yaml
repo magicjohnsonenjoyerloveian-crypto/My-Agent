@@ -1,0 +1,14 @@
+unit_id: "per-1387"
+label: "伊利亚·扎达尼维奇"
+label_alt:
+  - value: "Ilia Zdanevich"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 90"
+    quote: "俄国人伊利亚·扎达尼维奇(Ilia Zdanevich"
+    paraphrase: null
+summary: "俄国艺术家；为「带刺的心灵之夜」设计海报。 依据：行 90"
+version: 1
+evidence_status: 二次

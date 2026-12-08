@@ -1,0 +1,14 @@
+unit_id: "per-1539"
+label: "奥利弗·希尔"
+label_alt:
+  - value: "Oliver Hill"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 81"
+    quote: "包括从奥利弗·希尔（OliverHill,1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff)和威尔斯·科茨（Wells Coates）之类坚定的大陆现代主义者的作品"
+    paraphrase: null
+summary: "英国建筑师与设计师，1887—1968；为皮尔金顿兄弟公司设计法国现代风格玻璃家具。 依据：行 81"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1624"
+label: "汤姆·埃克斯利"
+label_alt:
+  - value: "Tom Eckersley"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 331"
+    quote: "汤姆·埃克斯利（Tom Eckersley）是一名英国设计师"
+    paraphrase: null
+summary: "英国设计师；与隆贝尔建立合作，为壳牌、伦敦交通与邮政总局采用现代设计风格。 依据：行 331"
+version: 1
+evidence_status: 二次

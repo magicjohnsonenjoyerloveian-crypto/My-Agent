@@ -1,0 +1,15 @@
+unit_id: "wrk-1057"
+label: "《达达派》"
+label_alt:
+  - value: "Dadaco"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 45"
+    quote: "约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco）"
+    paraphrase: null
+work_kind: "其他"
+summary: "哈特菲尔德与格罗兹设计的刊物（Dadaco），为《达达》的设计参考对象。 依据：行 45"
+version: 1
+evidence_status: 二次

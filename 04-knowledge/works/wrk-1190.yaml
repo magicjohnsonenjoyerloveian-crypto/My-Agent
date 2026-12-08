@@ -1,0 +1,28 @@
+unit_id: wrk-1190
+label: 《工业设计史，19191990：设计的疆域》
+label_alt:
+- value: History of Industrial Design, 1919-1990
+  script: en
+  kind: 外文
+- value: 《丁业设计史19191990：设计至上》
+  script: zh
+  kind: 异名
+- value: History of Industrial Design 1919—1990
+  script: en
+  kind: 外文
+- value: 《工业设计史19191990：设计至上》
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 305
+  quote: 《工业设计史，19191990：设计的疆域》
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 734
+  quote: '《丁业设计史19191990：设计至上》(History of IndustrialDesign 1919—1990: The Domini'
+  paraphrase: null
+work_kind: 史书
+summary: 法国现代设计通史文献之一（History of Industrial Design, 1919-1990）。 依据：行 305
+version: 2
+evidence_status: 二次

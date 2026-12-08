@@ -1,0 +1,14 @@
+unit_id: "per-1628"
+label: "詹姆斯·费顿"
+label_alt:
+  - value: "James Fitton"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "有詹姆斯·费顿(James Fitton"
+    paraphrase: null
+summary: "英国设计师，1899—1982；长期在弗弄小广告公司任职。 依据：行 336"
+version: 1
+evidence_status: 二次

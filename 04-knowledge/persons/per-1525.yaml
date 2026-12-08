@@ -1,0 +1,14 @@
+unit_id: "per-1525"
+label: "马里恩·多恩"
+label_alt:
+  - value: "Marion Dorn"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 47"
+    quote: "比如马里恩·多恩（Marion Dorn,1896—1964)、伊妮德·马克思（Enid Marx"
+    paraphrase: null
+summary: "美国纺织与地毯设计师，与丈夫考福尔在巴黎首推抽象豪华地毯；为伦敦交通车辆设计内饰织物。 依据：行 47"
+version: 1
+evidence_status: 二次

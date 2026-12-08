@@ -1,0 +1,15 @@
+unit_id: "wrk-1093"
+label: "《法兰克福记录者》"
+label_alt:
+  - value: "Frankfurt Register"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 302"
+    quote: "人们还可以在《法兰克福记录者》(Frankfurt"
+    paraphrase: null
+work_kind: "其他"
+summary: "法兰克福市政府定期出版的家具目录（Frankfurt Register），载录电灯、灯具配件与桌椅床等产品。 依据：行 302"
+version: 1
+evidence_status: 二次

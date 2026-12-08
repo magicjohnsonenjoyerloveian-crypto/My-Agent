@@ -1,0 +1,18 @@
+unit_id: "evt-0068"
+label: "第一国际达达展"
+label_alt:
+  - value: "First International Dada Fair"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 66"
+    quote: "一场名为“第一国际达达展”(the FirstInternational Dada Fair)的展览成为他们运动的高潮"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1920
+  to: 1920
+summary: "1920年柏林达达派的顶点展览，展出画作、物品与标识。 依据：行 66"
+version: 1
+evidence_status: 二次

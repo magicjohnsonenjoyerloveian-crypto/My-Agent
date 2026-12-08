@@ -1,0 +1,14 @@
+unit_id: "per-1508"
+label: "F. C. 赫里克"
+label_alt:
+  - value: "F. C. Herrick"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "F. C. 赫里克(F. C.Herrick"
+    paraphrase: null
+summary: "英国海报艺术家；亦为展览设计正式字体。 依据：行 7"
+version: 1
+evidence_status: 二次

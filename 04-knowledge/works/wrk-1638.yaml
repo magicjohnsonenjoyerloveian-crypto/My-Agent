@@ -1,0 +1,14 @@
+unit_id: "wrk-1638"
+label: "《平面现代主义，从波罗的海到巴尔干地区，1910—1935》"
+label_alt:
+  - value: "Graphic Modernism From the Baltic to the Balkans 1910-1935"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 696"
+    quote: "Wojciech JanSiemaszkiewicz)的《平面现代主义，从波罗的海到巴尔干地区，1910—1935》（GraphicModernism From the Baltic to the Balkans19"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

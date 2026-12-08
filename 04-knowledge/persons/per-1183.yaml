@@ -1,0 +1,28 @@
+unit_id: per-1183
+label: 亚历山大·罗德琴科
+label_alt:
+- value: Alexander Rodchenko
+  script: en
+  kind: 外文
+- value: 亚历山大·罗德钦科
+  script: zh
+  kind: 异名
+- value: 亚历山大·罗钦可
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第20章苏联/full20.md
+  locator: 行 87
+  quote: 后来成为构成主义运动中心人物的亚历山大·罗德琴科(Alexander Rodchenko，1891—1956)曾协助她的工作。
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 23
+  quote: 这里有亚历山大·罗德钦科设计的工人俱乐部(见第20章)
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 256
+  quote: 尽管俄国构成主义尤其是亚历山大·罗钦可（Alexander Rodchenko）对他的影响在设计中更明显
+  paraphrase: null
+summary: 俄国构成主义设计师；参与艺术部、Vkhutemas、广告与出版设计。 依据：行 87
+version: 2
+evidence_status: 二次

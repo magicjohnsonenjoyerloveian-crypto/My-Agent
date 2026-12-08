@@ -1,0 +1,13 @@
+unit_id: "per-1889"
+label: "费尔南达·加西亚"
+label_alt:
+  - value: "Fernando García Mercadal"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "费尔南达·加西亚(Fernandal García Mercadal, 18961986)是马德里理性主义建筑师中的领军人物"
+    paraphrase: null
+version: 1
+evidence_status: 二次

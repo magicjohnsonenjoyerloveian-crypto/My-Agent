@@ -1,0 +1,14 @@
+unit_id: "per-1494"
+label: "史蒂芬·塔伦茨"
+label_alt:
+  - value: "Stephen Tallents"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 3"
+    quote: "所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents"
+    paraphrase: null
+summary: "帝国营销管理局局长，被视为英国公共关系创始人；主持逾600幅海报的多媒介宣传活动并设立影视部。 依据：行 3"
+version: 1
+evidence_status: 二次

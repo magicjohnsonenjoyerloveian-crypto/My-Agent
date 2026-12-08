@@ -1,0 +1,15 @@
+unit_id: "ins-0509"
+label: "牛奶市场营销局"
+label_alt:
+  - value: "Milk Marketing Board"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 301"
+    quote: "曾在牛奶市场营销局(Milk Marketing Board)的广告招贴中使用过的"
+    paraphrase: null
+institution_kind: "官署"
+summary: "英国乳品推广机构；其广告招贴使用「Ashley Script」字体。 依据：行 301"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1307"
+label: "雅各布·艾尔巴尔"
+label_alt:
+  - value: "Jacob Erbar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 384"
+    quote: "这种字体是雅各布·艾尔巴尔(JacobErbar"
+    paraphrase: null
+summary: "字体设计师；1926年设计几何体（Erbar）无衬线字体。 依据：行 384"
+version: 1
+evidence_status: 二次

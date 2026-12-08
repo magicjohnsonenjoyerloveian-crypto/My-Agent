@@ -1,0 +1,14 @@
+unit_id: "per-1654"
+label: "朱利安·侯德"
+label_alt:
+  - value: "Julian Holder"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 361"
+    quote: "有朱利安·侯德(Julian Holder）的《“日常生活的设计”"
+    paraphrase: null
+summary: "英国设计史学者；撰《“日常生活的设计”：英国现代主义的提升》。 依据：行 361"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1241"
+label: "玛丽女王"
+label_alt:
+  - value: "Queen Mary"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "于是就建立了一艘新船“玛丽女王”（QueenMary）"
+    paraphrase: null
+work_kind: "其他"
+summary: "丘纳德公司1936年首航的客轮；装饰艺术风格内饰，用逾30种木材，头等舱浴室镶福米卡贴面。 依据：行 227"
+version: 1
+evidence_status: 二次

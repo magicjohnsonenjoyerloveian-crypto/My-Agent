@@ -1,0 +1,14 @@
+unit_id: "ins-0560"
+label: "“发现”"
+label_alt:
+  - value: "Inventum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 126"
+    quote: "1970)为“发现”(Inventum)公司设计的矿物燃料的现代替代品"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

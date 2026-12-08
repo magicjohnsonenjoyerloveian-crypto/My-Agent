@@ -1,0 +1,14 @@
+unit_id: "per-1552"
+label: "基思·莫里"
+label_alt:
+  - value: "Keith Murray"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 116"
+    quote: "基思·莫里（Keith Murray,1892一1981）是“流畅设计形式”的最有力的支持者"
+    paraphrase: null
+summary: "英国建筑师转设计师，1892—1981；为玻璃、金属与陶瓷设计「流畅设计形式」。 依据：行 116"
+version: 1
+evidence_status: 二次

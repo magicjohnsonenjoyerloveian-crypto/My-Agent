@@ -1,0 +1,14 @@
+unit_id: "ins-0669"
+label: "“格瑞克”"
+label_alt:
+  - value: "Greka"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 718"
+    quote: "创办于1927年的“格瑞克”（Greka）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

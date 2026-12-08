@@ -1,0 +1,13 @@
+unit_id: "per-2238"
+label: "安娜·西格斯"
+label_alt:
+  - value: "Anna Seghers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 640"
+    quote: "KurtTucholsky)和安娜·西格斯（Anna Seghers)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

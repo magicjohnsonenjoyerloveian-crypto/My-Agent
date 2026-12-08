@@ -1,0 +1,15 @@
+unit_id: "ins-0496"
+label: "丘纳德公司"
+label_alt:
+  - value: "Cunard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 227"
+    quote: "拥有英国最古老船队之一的丘纳德公司（Cunard）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国最古老船队之一的航运企业；1934年与白星联合，建「玛丽女王」号。 依据：行 227"
+version: 1
+evidence_status: 二次

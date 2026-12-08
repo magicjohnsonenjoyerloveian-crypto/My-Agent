@@ -1,0 +1,13 @@
+unit_id: "per-2132"
+label: "耶瑟·赫姆"
+label_alt:
+  - value: "Jerzy Him"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 347"
+    quote: "扬·莱维特(Jan Lewitt)和耶瑟·赫姆(Jerzy Him"
+    paraphrase: null
+version: 1
+evidence_status: 二次

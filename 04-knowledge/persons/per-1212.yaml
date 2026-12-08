@@ -1,0 +1,14 @@
+unit_id: "per-1212"
+label: "劳尔·豪斯曼"
+label_alt:
+  - value: "Raoul Hausmann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 37"
+    quote: "这里还包括劳尔·豪斯曼（Raoul Hausmann"
+    paraphrase: null
+summary: "德国达达派艺术家；设计达达俱乐部标志与《达达》刊头，作《塔特林在家中》。 依据：行 37"
+version: 1
+evidence_status: 二次

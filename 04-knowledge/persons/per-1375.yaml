@@ -1,0 +1,14 @@
+unit_id: "per-1375"
+label: "考·范·伊斯特伦"
+label_alt:
+  - value: "Cor van Eesteren"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 57"
+    quote: "在展览的模型中就有凡·杜斯伯格与丹麦建筑师考·范·伊斯特伦(Cor van Eesteren"
+    paraphrase: null
+summary: "丹麦建筑师；与凡·杜斯伯格合作设计「艺术家之家」。 依据：行 57"
+version: 1
+evidence_status: 二次

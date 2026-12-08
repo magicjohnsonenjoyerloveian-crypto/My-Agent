@@ -1,0 +1,15 @@
+unit_id: "ins-0377"
+label: "豪斯诺伊尔堡"
+label_alt:
+  - value: "Haus Neuerburg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 373"
+    quote: "与他保持长期合作关系的厂商包括有香烟生产商豪斯诺伊尔堡(Haus Neuerburg)以及出产冷霜的卡洛德玛（Kaloderma）公司"
+    paraphrase: null
+institution_kind: "其他"
+summary: "香烟生产商；哈丹克的长期合作厂商。 依据：行 373"
+version: 1
+evidence_status: 二次

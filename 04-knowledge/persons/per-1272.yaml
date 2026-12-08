@@ -1,0 +1,17 @@
+unit_id: "per-1272"
+label: "奥托·恩贝尔"
+label_alt:
+  - value: "Otto Umbehr"
+    script: "en"
+    kind: "外文"
+  - value: "Umbo"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 284"
+    quote: "又名奥托·恩贝尔"
+    paraphrase: null
+summary: "又名恩波，摄影记者；曾在伊顿学校任教。 依据：行 284"
+version: 1
+evidence_status: 二次

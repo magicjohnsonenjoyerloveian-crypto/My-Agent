@@ -1,0 +1,15 @@
+unit_id: "plc-0128"
+label: "巴黎"
+label_alt:
+  - value: "Paris"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "要在巴黎举办国际装饰艺术展"
+    paraphrase: null
+place_kind: "城"
+summary: "法国首都，国际装饰艺术展、各设计工作室与百货公司的中心。 依据：行 9"
+version: 1
+evidence_status: 二次

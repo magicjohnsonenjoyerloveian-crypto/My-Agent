@@ -1,0 +1,15 @@
+unit_id: "wrk-1317"
+label: "《埃里克·吉尔：肉体与精神》"
+label_alt:
+  - value: "Eric Gill: Man of Flesh and Spirit"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 367"
+    quote: "MalcolmYorke)的《埃里克·吉尔：肉体与精神》"
+    paraphrase: null
+work_kind: "其他"
+summary: "约克所著吉尔传记。 依据：行 367"
+version: 1
+evidence_status: 二次

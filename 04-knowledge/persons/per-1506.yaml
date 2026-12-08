@@ -1,0 +1,14 @@
+unit_id: "per-1506"
+label: "艾德里安·阿林森"
+label_alt:
+  - value: "Adrian Allinson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "艾德里安·阿林森(AdrianAllinson"
+    paraphrase: null
+summary: "英国海报艺术家；帝国营销管理局海报作者之一。 依据：行 7"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0719"
+label: "M.杰瑞工厂"
+label_alt:
+  - value: "M. Jarry"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 258"
+    quote: "由M.杰瑞工厂（MJarry）生产、斯特普克斯基制造的台灯之一具有有标志性的青铜鸟基座和双层流苏灯罩"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

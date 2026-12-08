@@ -1,0 +1,13 @@
+unit_id: "per-2119"
+label: "耶日·格尔巴德"
+label_alt:
+  - value: "Jerzy Gelbard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 335"
+    quote: "他与耶日·格尔巴德（JerzyGelbard,1894—1944）等人共同创立了波兰第一个广告工作室“海报”（Plakat）c"
+    paraphrase: null
+version: 1
+evidence_status: 二次

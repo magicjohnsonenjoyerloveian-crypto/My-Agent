@@ -1,0 +1,13 @@
+unit_id: "per-2209"
+label: "爱德华·潘卡拉"
+label_alt:
+  - value: "Eduard Penkala"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 595"
+    quote: "但萨格勒布仍然是爱德华·潘卡拉(Eduard Penkala"
+    paraphrase: null
+version: 1
+evidence_status: 二次

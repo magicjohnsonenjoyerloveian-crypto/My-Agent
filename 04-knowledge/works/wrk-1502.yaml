@@ -1,0 +1,14 @@
+unit_id: "wrk-1502"
+label: "《艺术尝试》"
+label_alt:
+  - value: "Výtvarné snahy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 206"
+    quote: "该组织将其杂志的名称改为《艺术尝试》(Vytvarnesnahy)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

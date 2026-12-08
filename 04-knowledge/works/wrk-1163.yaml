@@ -1,0 +1,15 @@
+unit_id: "wrk-1163"
+label: "《曲折》"
+label_alt:
+  - value: "Wendingen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 57"
+    quote: "荷兰展厅主导的是一些围绕在《曲折》（Wendingen)杂志周围的更偏向表现主义的建筑师和设计师"
+    paraphrase: null
+work_kind: "其他"
+summary: "荷兰表现主义建筑师与设计师围绕的杂志（Wendingen）。 依据：行 57"
+version: 1
+evidence_status: 二次

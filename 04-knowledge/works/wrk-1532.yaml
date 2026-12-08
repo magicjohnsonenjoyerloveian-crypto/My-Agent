@@ -1,0 +1,14 @@
+unit_id: "wrk-1532"
+label: "《准确》"
+label_alt:
+  - value: "Beton"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 387"
+    quote: "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

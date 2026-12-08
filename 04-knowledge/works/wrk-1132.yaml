@@ -1,0 +1,15 @@
+unit_id: "wrk-1132"
+label: "《管理与意识：国际科学管理运动的遗产》"
+label_alt:
+  - value: "Management and Ideology: The Legacy of the International Scientific Management Movement"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "的著作《管理与意识：国际科学管理运动的遗产》（Managementand Ideology:TheLegacy of the Internati"
+    paraphrase: null
+work_kind: "史书"
+summary: "梅寇所著（Management and Ideology），讨论德国科学管理与效率控制。 依据：行 476"
+version: 1
+evidence_status: 二次

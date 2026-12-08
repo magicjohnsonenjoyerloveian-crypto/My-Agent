@@ -1,0 +1,14 @@
+unit_id: "wrk-1471"
+label: "“模具”"
+label_alt:
+  - value: "Modul"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 95"
+    quote: "设计的“模具”（Modul）系列现代灯具"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

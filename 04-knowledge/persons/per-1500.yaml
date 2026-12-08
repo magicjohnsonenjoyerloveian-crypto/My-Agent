@@ -1,0 +1,14 @@
+unit_id: "per-1500"
+label: "杰拉尔德·普赖斯"
+label_alt:
+  - value: "Gerald Spencer Pryse"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "主要有杰拉尔德·普赖斯(Gerald Spencer Pryse)、胡瑞德·泰勒(Fred Taylor, 1875—1963)、弗兰克·纽伯德(Frank Newbould"
+    paraphrase: null
+summary: "英国海报艺术家；帝国营销管理局海报创作的主要作者之一。 依据：行 7"
+version: 1
+evidence_status: 二次

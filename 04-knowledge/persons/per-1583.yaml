@@ -1,0 +1,14 @@
+unit_id: "per-1583"
+label: "斯坦利·埃奇"
+label_alt:
+  - value: "Stanley Edge"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 176"
+    quote: "这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇（StanleyEdge"
+    paraphrase: null
+summary: "英国汽车设计师，1903—1990；与奥斯丁共同设计「奥斯丁7」。 依据：行 176"
+version: 1
+evidence_status: 二次

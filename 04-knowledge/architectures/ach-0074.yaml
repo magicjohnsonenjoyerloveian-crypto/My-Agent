@@ -1,0 +1,22 @@
+unit_id: "ach-0074"
+label: "包豪斯校舍"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 224"
+    quote: "格罗皮乌斯将所有的工作室都整合在了由德绍市政府出资兴建的包豪斯校舍中"
+    paraphrase: null
+site_ref: "plc-0109"
+footprint_area: null
+storey_count: null
+function_primary: "教育"
+condition: "存"
+construction_phases:
+  - period:
+      from: 1926
+      to: 1926
+    change_kind: "始建"
+    sponsor_ref: "ins-0367"
+    evidence_ref: "unresolved: 源文未载"
+summary: "格罗皮乌斯设计、德绍市政府出资，1926年完工；功能分区以走廊通道划分，工作室翼面覆玻璃幕墙（图21.16）。 依据：行 224"
+version: 1
+evidence_status: 二次

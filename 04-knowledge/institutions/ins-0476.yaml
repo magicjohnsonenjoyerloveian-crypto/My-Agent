@@ -1,0 +1,18 @@
+unit_id: "ins-0476"
+label: "红犀牛收音机厂"
+label_alt:
+  - value: "Ecko Radio Company"
+    script: "en"
+    kind: "外文"
+  - value: "Ecko"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 133"
+    quote: "成立的红犀牛收音机厂（Ecko图 23.07"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1921年科尔成立的英国收音机厂；委托希玛耶夫与科茨设计人造树胶外壳。 依据：行 133"
+version: 1
+evidence_status: 二次

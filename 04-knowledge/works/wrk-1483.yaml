@@ -1,0 +1,14 @@
+unit_id: "wrk-1483"
+label: "《罗梭的万能工人》"
+label_alt:
+  - value: "R.U.R"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 157"
+    quote: "是话剧《罗梭的万能工人》(R.U.R)的作者"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

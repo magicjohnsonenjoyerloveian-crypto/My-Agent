@@ -1,0 +1,15 @@
+unit_id: "ins-0354"
+label: "霍希公司"
+label_alt:
+  - value: "Horch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "创办于1899年的霍希公司是一家专门生产豪华型汽车的厂家"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1899年创办的豪华汽车厂；1928年委托哈丹克设计汽车样式。 依据：行 202"
+version: 1
+evidence_status: 二次

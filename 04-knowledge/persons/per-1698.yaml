@@ -1,0 +1,14 @@
+unit_id: "per-1698"
+label: "安东尼奥·萨拉萨尔"
+label_alt:
+  - value: "Antonio Salazar"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 5"
+    quote: "接着是1926年葡萄牙的安东尼奥·萨拉萨尔(AntonioSalazar)"
+    paraphrase: null
+summary: "葡萄牙独裁者，1926年掌权；源文列为欧洲独裁统治兴起的第二例。 依据：行 5"
+version: 1
+evidence_status: 二次

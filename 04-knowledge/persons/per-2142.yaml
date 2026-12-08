@@ -1,0 +1,13 @@
+unit_id: "per-2142"
+label: "亚努斯·玛瑞安·布鲁斯基"
+label_alt:
+  - value: "Janusz Maria Brzeski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 383"
+    quote: "亚努斯·玛瑞安·布鲁斯基"
+    paraphrase: null
+version: 1
+evidence_status: 二次

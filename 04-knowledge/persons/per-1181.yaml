@@ -1,0 +1,14 @@
+unit_id: "per-1181"
+label: "伊利娅·列平"
+label_alt:
+  - value: "Ilya Repin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 9"
+    quote: "师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin，1844—1930）和莫斯科的瓦伦汀·谢罗夫(Valentin Serov，1865—1911）。"
+    paraphrase: null
+summary: "俄国画家，1844—1930；曾指导讽刺期刊漫画家。 依据：行 9"
+version: 1
+evidence_status: 二次

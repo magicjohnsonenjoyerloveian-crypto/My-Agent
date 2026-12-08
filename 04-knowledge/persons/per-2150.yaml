@@ -1,0 +1,13 @@
+unit_id: "per-2150"
+label: "玛丽亚·利卡斯"
+label_alt:
+  - value: "Maria Likarz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 449"
+    quote: "时尚和纺织设计师艺术家玛丽亚·利卡斯（Maria Likarz"
+    paraphrase: null
+version: 1
+evidence_status: 二次

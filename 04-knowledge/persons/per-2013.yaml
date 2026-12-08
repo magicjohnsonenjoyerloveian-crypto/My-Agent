@@ -1,0 +1,13 @@
+unit_id: "per-2013"
+label: "杨·瓦涅克"
+label_alt:
+  - value: "Jan Vaněk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 75"
+    quote: "杨·瓦涅克(Jan Vaněk"
+    paraphrase: null
+version: 1
+evidence_status: 二次

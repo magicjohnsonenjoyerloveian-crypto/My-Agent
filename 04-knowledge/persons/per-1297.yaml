@@ -1,0 +1,14 @@
+unit_id: "per-1297"
+label: "威利·维尔伯"
+label_alt:
+  - value: "Willy Willrab"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 365"
+    quote: "以及他的学生威利·维尔伯（Willy Willrab.生卒不详）"
+    paraphrase: null
+summary: "海报艺术家；常绘建筑结构并以巨大三维字母书写产品名。 依据：行 365"
+version: 1
+evidence_status: 二次

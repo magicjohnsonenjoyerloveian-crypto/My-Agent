@@ -1,0 +1,14 @@
+unit_id: "per-1473"
+label: "亨利·勒·莫尼耶"
+label_alt:
+  - value: "Henri Le Monnier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 243"
+    quote: "和亨利·勒·莫尼耶(Henri Le Monnier, 1893—1978)只是延续了卡皮耶罗的风格"
+    paraphrase: null
+summary: "法国海报设计师，延续卡皮耶罗风格。 依据：行 243"
+version: 1
+evidence_status: 二次

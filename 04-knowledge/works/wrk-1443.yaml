@@ -1,0 +1,14 @@
+unit_id: "wrk-1443"
+label: "《20世纪 30年代的比利时设计》"
+label_alt:
+  - value: "Belgian Design in the 1930s"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "以及她写的文章《20世纪 30年代的比利时设计》(Belgian Design in the 1930s)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

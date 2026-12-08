@@ -1,0 +1,14 @@
+unit_id: "per-1333"
+label: "威利·明岑贝格"
+label_alt:
+  - value: "Willi Münzenberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 456"
+    quote: "苏联最重要的宣传员是威利·明岑贝格（Willi Münzenberg"
+    paraphrase: null
+summary: "德国共产党宣传员；创国际工人救济组织与新德国出版社，主办《工人画报》。 依据：行 456"
+version: 1
+evidence_status: 二次

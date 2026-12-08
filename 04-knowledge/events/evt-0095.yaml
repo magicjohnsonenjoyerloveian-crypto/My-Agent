@@ -1,0 +1,17 @@
+unit_id: "evt-0095"
+label: "国家应用艺术展览会"
+label_alt:
+  - value: "Swiss exhibition of applied arts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 391"
+    quote: "之后就是1922年的第一次国家应用艺术展览会"
+    paraphrase: null
+event_kind: "其他"
+occurred_at:
+  from: 1922
+  to: 1922
+version: 1
+evidence_status: 二次

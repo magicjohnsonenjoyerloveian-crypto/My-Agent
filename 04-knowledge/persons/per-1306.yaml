@@ -1,0 +1,14 @@
+unit_id: "per-1306"
+label: "H. K. 弗伦策尔"
+label_alt:
+  - value: "H. K. Frenzel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 375"
+    quote: "编辑 H. K. 弗伦策尔（H. K.Frenzel）是活跃的德国商业艺术家"
+    paraphrase: null
+summary: "德国商业艺术家，《国际广告艺术》杂志编辑。 依据：行 375"
+version: 1
+evidence_status: 二次

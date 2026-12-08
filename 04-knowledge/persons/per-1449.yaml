@@ -1,0 +1,14 @@
+unit_id: "per-1449"
+label: "乔治·巴比尔"
+label_alt:
+  - value: "George Barbier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "Jardin desModes 和其他战前巴黎顶级时尚杂志继续成为乔治·巴比尔(George Barbier, 1882—1932)、乔治·勒帕普（GeorgeLepape"
+    paraphrase: null
+summary: "法国插画家，战前巴黎时尚杂志的主要插图作者。 依据：行 223"
+version: 1
+evidence_status: 二次

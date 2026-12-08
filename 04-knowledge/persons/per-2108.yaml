@@ -1,0 +1,13 @@
+unit_id: "per-2108"
+label: "斯坦尼斯洛·布鲁卡尔斯基"
+label_alt:
+  - value: "Stanisław Brukalski"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "即建筑师斯坦尼斯洛·布鲁卡尔斯基（StanisrabrBrukalski"
+    paraphrase: null
+version: 1
+evidence_status: 二次

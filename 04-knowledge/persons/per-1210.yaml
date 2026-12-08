@@ -1,0 +1,24 @@
+unit_id: per-1210
+label: 约翰·哈特菲尔德
+label_alt:
+- value: John Heartfield
+  script: en
+  kind: 外文
+- value: Helmut Herzfelde
+  script: en
+  kind: 外文
+- value: 约翰·赫特菲尔德
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 35
+  quote: 赫尔穆特将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德（John Heartfeld）
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 220
+  quote: 与约翰·赫特菲尔德（JohnHeartfield）在德国为马利克出版社(Malik Verlag）设计的封面类似
+  paraphrase: null
+summary: 原名赫尔穆特·赫兹菲尔德，德国达达派蒙太奇艺术家；以摄影蒙太奇作政治鼓动，自称「技术员」。 依据：行 35
+version: 2
+evidence_status: 二次

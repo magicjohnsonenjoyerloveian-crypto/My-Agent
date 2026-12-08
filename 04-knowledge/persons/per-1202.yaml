@@ -1,0 +1,18 @@
+unit_id: per-1202
+label: 阿道夫·迈耶
+label_alt:
+- value: Adolf Meyer
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 23
+  quote: 他还与阿道夫·迈耶（Adolf Meyer）一起设计了德国最早的玻璃幕墙建筑—法格斯鞋楦厂
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 156
+  quote: 再由阿道夫·迈耶（Adolf Meyer）在德国的阿尔费尔德开办法古斯工厂(Fagus Factory）
+  paraphrase: null
+summary: 建筑师，与格罗皮乌斯合作设计德国最早的玻璃幕墙建筑法格斯鞋楦厂。 依据：行 23
+version: 2
+evidence_status: 二次

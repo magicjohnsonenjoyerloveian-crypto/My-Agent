@@ -1,0 +1,14 @@
+unit_id: "per-1563"
+label: "克里斯汀·巴曼"
+label_alt:
+  - value: "Christian Barman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 142"
+    quote: "包括由克里斯汀·巴曼（Christian Barman"
+    paraphrase: null
+summary: "英国设计师与作家，1898—1980；设计流线型HMV电熨斗，并著《建设伦敦地铁的人》。 依据：行 142"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0681"
+label: "左翼文化工作者和知识分子阵营"
+label_alt:
+  - value: "Left Front of Cultural Workers and Intellectuals"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 62"
+    quote: "作家和建筑师在内的左翼文化工作者和知识分子阵营(the Left Front of Cultural Workers andIntellectual）的主要组织者"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "trm-0628"
+label: "毕弗"
+label_alt:
+  - value: "Bifur"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 283"
+    quote: "卡桑德拉设计了“德贝尔尼和佩尼奥”公司最激进的一种字体“毕弗”体（Bifur）"
+    paraphrase: null
+term_kind: "器物名"
+definition: "卡桑德拉为德贝尔尼和佩尼奥设计的字体（Bifur），1929年发布，为装饰艺术风格代表字体。 依据：行 283"
+version: 1
+evidence_status: 二次

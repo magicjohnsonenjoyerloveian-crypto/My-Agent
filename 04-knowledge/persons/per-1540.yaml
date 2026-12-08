@@ -1,0 +1,14 @@
+unit_id: "per-1540"
+label: "雷蒙德·麦格拉斯"
+label_alt:
+  - value: "Raymond McGrath"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 89"
+    quote: "雷蒙德·麦格拉斯（Raymond McGrath)后来主要聚焦在建筑方面的设计"
+    paraphrase: null
+summary: "参与BBC室内设计的建筑师之一；后主要转向建筑设计。 依据：行 89"
+version: 1
+evidence_status: 二次

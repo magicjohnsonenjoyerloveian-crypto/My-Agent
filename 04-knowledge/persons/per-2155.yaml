@@ -1,0 +1,13 @@
+unit_id: "per-2155"
+label: "胡戈·哈林"
+label_alt:
+  - value: "Hugo Häring"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 471"
+    quote: "来自德国的胡戈·哈林（Hugo Häring, 1882—1958)以及来自法国的安德·卢卡特（André Lurçat, 1894—1970)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

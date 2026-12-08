@@ -1,0 +1,13 @@
+unit_id: "per-1805"
+label: "威利·凯塞尔斯"
+label_alt:
+  - value: "Willy Kessels"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 333"
+    quote: "休·何斯德以及室内设计师及摄影师威利·凯塞尔斯（WillyKessels"
+    paraphrase: null
+version: 1
+evidence_status: 二次

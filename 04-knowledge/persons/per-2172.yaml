@@ -1,0 +1,13 @@
+unit_id: "per-2172"
+label: "奥多·莱克纳"
+label_alt:
+  - value: "Odon Lechner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 517"
+    quote: "如匈牙利领导新艺术运动的建筑师奥多·莱克纳(Odon Lechner, 1845—1945)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

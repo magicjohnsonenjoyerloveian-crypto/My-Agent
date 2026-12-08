@@ -1,0 +1,13 @@
+unit_id: "per-2251"
+label: "皮特·阿伦"
+label_alt:
+  - value: "Peet Aren"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 675"
+    quote: "爱沙尼亚杰出的绘画艺术家之一是皮特·阿伦（Peet Aren"
+    paraphrase: null
+version: 1
+evidence_status: 二次

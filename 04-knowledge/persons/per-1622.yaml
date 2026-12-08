@@ -1,0 +1,14 @@
+unit_id: "per-1622"
+label: "乔治·黑姆"
+label_alt:
+  - value: "George Him"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 327"
+    quote: "1991)和乔治·黑姆（George Him"
+    paraphrase: null
+summary: "波兰艺术家，1900—1982；与乐·维特组成设计团队。 依据：行 327"
+version: 1
+evidence_status: 二次

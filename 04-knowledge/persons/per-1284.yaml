@@ -1,0 +1,21 @@
+unit_id: per-1284
+label: 维克托·布儒瓦
+label_alt:
+- value: Victor Bourgeois
+  script: en
+  kind: 外文
+- value: 维克多·布尔热瓦
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 315
+  quote: 以及维克托·布儒瓦（VictorBourgeois,1897—1972)
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 323
+  quote: 其中有建筑师维克多·布尔热瓦（Victor Bourgeois
+  paraphrase: null
+summary: 建筑师；参与魏森霍夫国际建筑展住宅设计。 依据：行 315
+version: 2
+evidence_status: 二次

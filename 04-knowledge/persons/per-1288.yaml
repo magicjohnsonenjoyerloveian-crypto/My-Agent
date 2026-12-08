@@ -1,0 +1,14 @@
+unit_id: "per-1288"
+label: "安德烈·吕尔萨"
+label_alt:
+  - value: "Andre Lurcat"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 336"
+    quote: "法国的安德烈·吕尔萨(Andre Lurçat, 1894—1970)"
+    paraphrase: null
+summary: "法国设计师；其钢管椅设计由托尼特公司生产。 依据：行 336"
+version: 1
+evidence_status: 二次

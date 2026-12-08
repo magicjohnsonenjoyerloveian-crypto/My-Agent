@@ -1,0 +1,13 @@
+unit_id: "per-2073"
+label: "奥古斯丁·西克尔"
+label_alt:
+  - value: "Augustin Tschinkel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "他与绘画教授奥古斯丁·西克尔(Augustin Tschinkel, 1905—1983)—起成立了服务大众读者的教育部"
+    paraphrase: null
+version: 1
+evidence_status: 二次

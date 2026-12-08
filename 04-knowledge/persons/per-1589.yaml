@@ -1,0 +1,14 @@
+unit_id: "per-1589"
+label: "约翰·康斯特布尔"
+label_alt:
+  - value: "John Constable"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 195"
+    quote: "像19世纪约翰·康斯特布尔（JohnConstable）对英格兰乡村的描绘一样"
+    paraphrase: null
+summary: "英国19世纪画家；其对英格兰乡村的描绘成为壳牌招贴的视觉参照。 依据：行 195"
+version: 1
+evidence_status: 二次

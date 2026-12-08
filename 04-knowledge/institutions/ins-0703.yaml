@@ -1,0 +1,14 @@
+unit_id: "ins-0703"
+label: "笛卡尔"
+label_alt:
+  - value: "Decart"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "笛卡尔（Decart）、魏格特（Weigelt）、树根工作室（Studio Rötter)、霍夫鲍尔 -"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

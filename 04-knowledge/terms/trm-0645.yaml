@@ -1,0 +1,15 @@
+unit_id: "trm-0645"
+label: "第二共和国"
+label_alt:
+  - value: "Second Spanish Republic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 558"
+    quote: "第二共和国开始"
+    paraphrase: null
+term_kind: "概念"
+definition: "1931年成立、1936年内战爆发后终结的西班牙共和政权；其短暂的开放期是本章西班牙现代设计与平面设计的制度背景。 依据：行 558"
+version: 1
+evidence_status: 二次

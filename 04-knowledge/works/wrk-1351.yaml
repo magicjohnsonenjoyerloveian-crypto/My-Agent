@@ -1,0 +1,14 @@
+unit_id: "wrk-1351"
+label: "铁皮鹅"
+label_alt:
+  - value: "Tin Goose"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 143"
+    quote: "但仍然被他的竞争对手“铁皮鹅”（Tin Goose）抢占了大量市场份额"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

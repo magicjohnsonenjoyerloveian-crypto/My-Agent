@@ -1,0 +1,13 @@
+unit_id: "per-2023"
+label: "约瑟夫·萨德克"
+label_alt:
+  - value: "Josef Sudek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 97"
+    quote: "苏特奈尔与实验摄影师约瑟夫·萨德克（JosefSudek"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1191"
+label: "《设计的现代性：革命和说服的艺术，1885—1945》"
+label_alt:
+  - value: "Designing Modernity: The Arts of Reform and Persuasion, 1885-1945"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "《设计的现代性：革命和说服的艺术，1885—1945》"
+    paraphrase: null
+work_kind: "文集"
+summary: "卡普兰编（Designing Modernity），论改革与说服的艺术。 依据：行 305"
+version: 1
+evidence_status: 二次

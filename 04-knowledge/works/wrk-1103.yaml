@@ -1,0 +1,15 @@
+unit_id: "wrk-1103"
+label: "《为了声音》"
+label_alt:
+  - value: "For the Voice"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 401"
+    quote: "(About Two Squares)和《为了声音》（FortheVoice）也对奇肖尔德产生了影响"
+    paraphrase: null
+work_kind: "其他"
+summary: "李西茨基出版于柏林的专著（For the Voice），与《关于两个正方形》同影响奇肖尔德。 依据：行 401"
+version: 1
+evidence_status: 二次

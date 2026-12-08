@@ -1,0 +1,14 @@
+unit_id: "wrk-1473"
+label: "斯柯达大众"
+label_alt:
+  - value: "Škoda Popular"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 122"
+    quote: "通过于1934年推出的两款汽车斯柯达大众（ŠkodaPopular)和斯柯达迅捷(Škoda Rapid)"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

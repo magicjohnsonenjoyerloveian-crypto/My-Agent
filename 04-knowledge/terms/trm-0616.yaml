@@ -1,0 +1,15 @@
+unit_id: "trm-0616"
+label: "阴影"
+label_alt:
+  - value: "Shadow"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 397"
+    quote: "1937年到1945年间名为“阴影”(Shadow）的立体埃及字体"
+    paraphrase: null
+term_kind: "器物名"
+definition: "特朗普1937至1945年间所作立体埃及字体（Shadow）。 依据：行 397"
+version: 1
+evidence_status: 二次

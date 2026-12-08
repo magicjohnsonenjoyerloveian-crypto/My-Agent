@@ -1,0 +1,14 @@
+unit_id: "per-1287"
+label: "阿道夫·施内克"
+label_alt:
+  - value: "Adolf Schneck"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 317"
+    quote: "如斯图加特工艺美术学校的阿道夫·施内克(Adolf Schneck,1883—1971）"
+    paraphrase: null
+summary: "斯图加特工艺美术学校设计师；为廉价家具设计批量化生产流水线。 依据：行 317"
+version: 1
+evidence_status: 二次

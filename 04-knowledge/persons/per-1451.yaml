@@ -1,0 +1,14 @@
+unit_id: "per-1451"
+label: "查尔斯·马丁"
+label_alt:
+  - value: "Charles Martin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "18861956)和查尔斯·马丁(Charles Martin"
+    paraphrase: null
+summary: "法国插画家；细曲线与斜角线混合，参考毕加索与莫迪利亚尼。 依据：行 223"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1422"
+label: "乔治·哈默尔"
+label_alt:
+  - value: "George Hamel"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 153"
+    quote: "托马斯灵感的另一个来源可能是乔治·哈默尔(（George Hamel, 19001972）的画"
+    paraphrase: null
+summary: "画家，人称乔·哈默；其动感交通工具画作长期用于汽车与摩托车竞赛海报。 依据：行 153"
+version: 1
+evidence_status: 二次

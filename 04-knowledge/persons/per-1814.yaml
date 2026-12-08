@@ -1,0 +1,13 @@
+unit_id: "per-1814"
+label: "沃尔夫林"
+label_alt:
+  - value: "Heinrich Wölfflin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 393"
+    quote: "但在德国时曾跟随瑞士艺术史家海因里希·沃尔夫林（Heinrich Wölfin）学习艺术史"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0391"
+label: "古腾堡读书俱乐部"
+label_alt:
+  - value: "Büchergilde Gutenberg"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 444"
+    quote: "古腾堡读书俱乐部(BüchergildeGutenberg）和图书行会（Bücherkreis）都成立于1924年"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1924年成立，为大众提供廉价书籍。 依据：行 444"
+version: 1
+evidence_status: 二次

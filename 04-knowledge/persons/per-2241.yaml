@@ -1,0 +1,13 @@
+unit_id: "per-2241"
+label: "弗兰乔·布鲁克"
+label_alt:
+  - value: "Franjo Bruck"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 645"
+    quote: "也通过委托弗兰乔·布鲁克（Franjo Bruck）为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面"
+    paraphrase: null
+version: 1
+evidence_status: 二次

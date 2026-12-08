@@ -1,0 +1,15 @@
+unit_id: "trm-0598"
+label: "宣传列车"
+label_alt:
+  - value: "agit-train"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 52"
+    quote: "第一列鼓动列车或“宣传列车”是列宁号（V.I.Lenin），它去过很多偏远地区的小镇。"
+    paraphrase: null
+definition: "布尔什维克内战期间以列车搭载印刷机与电影放映机进行流动宣传的形式。 依据：行 52"
+term_kind: 概念
+version: 1
+evidence_status: 二次

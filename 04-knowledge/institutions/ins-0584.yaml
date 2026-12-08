@@ -1,0 +1,14 @@
+unit_id: "ins-0584"
+label: "阿姆斯特丹市立博物馆"
+label_alt:
+  - value: "Stedelijk Museum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "他为阿姆斯特丹市立博物馆(Stedelijk Museum)关于残疾人就业的展览会设计了一张图表"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

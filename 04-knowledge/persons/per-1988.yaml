@@ -1,0 +1,13 @@
+unit_id: "per-1988"
+label: "克里斯托弗·比格恩斯"
+label_alt:
+  - value: "Christoph Bignens"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "克里斯托弗·比格恩斯(Christoph Bignens)的《“瑞士风格”"
+    paraphrase: null
+version: 1
+evidence_status: 二次

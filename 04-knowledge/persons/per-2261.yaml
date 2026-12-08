@@ -1,0 +1,13 @@
+unit_id: "per-2261"
+label: "阿列克桑德·凡·维戈萨克"
+label_alt:
+  - value: "Alexander von Vegesack"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "关于特定捷克运动的书籍和目录是阿列克桑德·凡·维戈萨克（Alexander von Vegesack）编辑的《捷克立体主义"
+    paraphrase: null
+version: 1
+evidence_status: 二次

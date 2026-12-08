@@ -1,0 +1,13 @@
+unit_id: "per-1898"
+label: "弗朗西斯·阿西斯·加里"
+label_alt:
+  - value: "Francesc d’Assís Galí"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 603"
+    quote: "弗朗西斯·阿西斯·加里（Francescd'Assís Galí, 1880—1956)在巴塞罗那成立了所重要的艺术学院—名为“艺术学校”（Escolad'Art）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

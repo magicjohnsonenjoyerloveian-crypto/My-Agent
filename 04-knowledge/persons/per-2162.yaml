@@ -1,0 +1,13 @@
+unit_id: "per-2162"
+label: "查理·卓别林"
+label_alt:
+  - value: "Charlie Chaplin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 489"
+    quote: "而且非常欣赏查理·卓别林(Charlie Chaplin)、查尔斯·马丁(CharlesMartin）的法国时装插图以及他们自己的同胞卡尔·克劳斯(Kar1 Kraus)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

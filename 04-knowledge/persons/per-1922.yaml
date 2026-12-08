@@ -1,0 +1,13 @@
+unit_id: "per-1922"
+label: "普雷·卡塔拉·匹克"
+label_alt:
+  - value: "Pere Català Pic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 626"
+    quote: "普雷·卡塔拉·匹克（Pere CatalàPic"
+    paraphrase: null
+version: 1
+evidence_status: 二次

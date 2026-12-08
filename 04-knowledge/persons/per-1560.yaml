@@ -1,0 +1,14 @@
+unit_id: "per-1560"
+label: "弗朗西斯·培根"
+label_alt:
+  - value: "Francis Bacon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 127"
+    quote: "画家弗朗西斯·培根（Francis Bacon,"
+    paraphrase: null
+summary: "英国画家，1909—1992；亦设计现代地毯。 依据：行 127"
+version: 1
+evidence_status: 二次

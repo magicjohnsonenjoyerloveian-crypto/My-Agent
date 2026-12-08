@@ -1,0 +1,14 @@
+unit_id: "per-1674"
+label: "帕特·施莱格"
+label_alt:
+  - value: "Pat Schleger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "帕特·施莱格（Pat Schleger)的《汉斯·施莱格"
+    paraphrase: null
+summary: "《汉斯·施莱格：设计人生》作者。 依据：行 369"
+version: 1
+evidence_status: 二次

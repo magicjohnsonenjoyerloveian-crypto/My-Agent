@@ -1,0 +1,15 @@
+unit_id: "ins-0479"
+label: "福特汽车公司"
+label_alt:
+  - value: "Ford Motor Company"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 164"
+    quote: "于是福特汽车公司也开始制造轿车和卡车"
+    paraphrase: null
+institution_kind: "其他"
+summary: "美国汽车制造企业；1911年在英国建装配厂，制造轿车与卡车。 依据：行 164"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1140"
+label: "《20世纪的功能性图像设计》"
+label_alt:
+  - value: "Functional Graphic Design in the 20's"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "最具前沿性的著作当属 Eckhard Neumann的《20世纪的功能性图像设计》（FunctionalGraphic Design in the 20's), Jeremy Ayn"
+    paraphrase: null
+work_kind: "史书"
+summary: "Neumann 所著（Functional Graphic Design in the 20s），魏玛图像设计专题研究中最具前沿性者。 依据：行 480"
+version: 1
+evidence_status: 二次

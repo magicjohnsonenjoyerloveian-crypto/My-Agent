@@ -1,0 +1,14 @@
+unit_id: "ins-0600"
+label: "“豪尔根-格拉鲁斯”"
+label_alt:
+  - value: "Horgen-Glarus"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 395"
+    quote: "和欧洲最古老的家具公司之一的“豪尔根-格拉鲁斯”（Horgen-Glarus）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

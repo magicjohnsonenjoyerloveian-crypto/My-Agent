@@ -1,0 +1,13 @@
+unit_id: "per-2074"
+label: "杰德·安茨"
+label_alt:
+  - value: "Gerd Arntz"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 202"
+    quote: "受到德国艺术家杰德·安茨(GerdArntz)图形风格的强烈影响"
+    paraphrase: null
+version: 1
+evidence_status: 二次

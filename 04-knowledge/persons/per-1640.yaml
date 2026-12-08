@@ -1,0 +1,14 @@
+unit_id: "per-1640"
+label: "弗雷德里克·维德哈根"
+label_alt:
+  - value: "Frederick Wildhagen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 355"
+    quote: "安蒂·潘塞拉(Anty Pansera)和弗雷德里克·维德哈根(Frederick Wildhagen)所主编的《传统的现代"
+    paraphrase: null
+summary: "与马格林、潘塞拉共同主编《传统的现代》。 依据：行 355"
+version: 1
+evidence_status: 二次

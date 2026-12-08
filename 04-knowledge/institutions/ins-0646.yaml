@@ -1,0 +1,14 @@
+unit_id: "ins-0646"
+label: "百迅达"
+label_alt:
+  - value: "Publicitas"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 624"
+    quote: "在马德里开设办事处的外国广告公司还有瑞士的“百迅达”（Publicitas）"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

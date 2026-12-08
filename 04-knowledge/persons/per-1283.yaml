@@ -1,0 +1,14 @@
+unit_id: "per-1283"
+label: "汉斯·夏隆"
+label_alt:
+  - value: "Hans Scharoun"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 315"
+    quote: "汉斯·夏隆(Hans Scharoun"
+    paraphrase: null
+summary: "德国建筑师；参与魏森霍夫国际建筑展住宅设计。 依据：行 315"
+version: 1
+evidence_status: 二次

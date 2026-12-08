@@ -1,0 +1,22 @@
+unit_id: wrk-1074
+label: 《印刷信息》
+label_alt:
+- value: Typographische Mitteilungen
+  script: en
+  kind: 外文
+- value: 《版式设计中的交流》
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 244
+  quote: 以及由扬·奇肖尔德在德国专业杂志《印刷信息》(Typographische Mitteilungen)1925年 10 月特刊上调整过的“新版式”
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第25章中欧和东欧/full25.md
+  locator: 行 196
+  quote: 奇肖尔德在于1925年出版的《版式设计中的交流》(Typographische Mitteilungen) 和 1928 年出版的《新版式设计》(D
+  paraphrase: null
+work_kind: 其他
+summary: 德国专业杂志（Typographische Mitteilungen），1925年10月特刊载奇肖尔德调整的新版式。 依据：行 244
+version: 2
+evidence_status: 二次

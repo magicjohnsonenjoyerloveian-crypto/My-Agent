@@ -1,0 +1,14 @@
+unit_id: "per-1225"
+label: "奥斯卡·施莱默"
+label_alt:
+  - value: "Oskar Schlemmer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 108"
+    quote: "由奥斯卡·施莱默（OskarSchlemmer）创作的环绕着学校名称的人物侧面头像成为包豪斯的校徽"
+    paraphrase: null
+summary: "德国艺术家，包豪斯教员；1922年作包豪斯校徽，后主持剧场工作室。 依据：行 108"
+version: 1
+evidence_status: 二次

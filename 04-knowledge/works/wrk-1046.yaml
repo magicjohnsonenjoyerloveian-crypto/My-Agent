@@ -1,0 +1,15 @@
+unit_id: "wrk-1046"
+label: "《牛虻》"
+label_alt:
+  - value: "Gadfly"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun)、《弓箭》(Arrow)、《圈套》(Sting)、《鞭子》(Whip)、《地狱邮局》（Hell-Post)以及《牛虻》（Gadfly，图20.01）。"
+    paraphrase: null
+work_kind: 其他
+summary: "1905年俄国讽刺期刊之一；图20.01为该刊封面。 依据：行 7"
+version: 1
+evidence_status: 二次

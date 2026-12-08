@@ -1,0 +1,14 @@
+unit_id: "per-1490"
+label: "穆罕默德·费迈·阿迦博士"
+label_alt:
+  - value: "Mehemed Fehmy Agha"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 295"
+    quote: "一名是在乌克兰出生的土耳其人穆罕默德·费迈·阿迦博士(Mehemed Fehmy Agha, 18961978)"
+    paraphrase: null
+summary: "乌克兰出生的土耳其设计师（Mehemed Fehmy Agha）；将《时尚》法国版广告改为现代风格。 依据：行 295"
+version: 1
+evidence_status: 二次

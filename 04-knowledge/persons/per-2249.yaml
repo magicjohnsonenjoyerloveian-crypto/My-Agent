@@ -1,0 +1,13 @@
+unit_id: "per-2249"
+label: "西吉斯蒙德·维贝格斯"
+label_alt:
+  - value: "Sigismunds Vidbergs"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 669"
+    quote: "1981)和西吉斯蒙德·维贝格斯(Sigismunds Vidbergs"
+    paraphrase: null
+version: 1
+evidence_status: 二次

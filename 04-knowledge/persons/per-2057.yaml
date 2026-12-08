@@ -1,0 +1,13 @@
+unit_id: "per-2057"
+label: "瓦萨夫·克里马涅"
+label_alt:
+  - value: "Václav Klimánek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "如瓦萨夫·克里马涅(Vaclav Klimánek"
+    paraphrase: null
+version: 1
+evidence_status: 二次

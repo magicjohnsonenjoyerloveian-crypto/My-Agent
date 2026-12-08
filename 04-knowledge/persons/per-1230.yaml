@@ -1,0 +1,14 @@
+unit_id: "per-1230"
+label: "保罗·克利"
+label_alt:
+  - value: "Paul Klee"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 125"
+    quote: "瑞士画家保罗·克利（Paul Klee, 18791940）"
+    paraphrase: null
+summary: "瑞士画家，包豪斯教员；其基础设计课程补充伊顿的基础课。 依据：行 125"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1603"
+label: "李-艾略特"
+label_alt:
+  - value: "Theyre Lee-Elliott"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 259"
+    quote: "李-艾略特"
+    paraphrase: null
+summary: "英国艺术家，1903—1988；为帝国航空设计飞鸟符号，用于各种场合的企业形象。 依据：行 259"
+version: 1
+evidence_status: 二次

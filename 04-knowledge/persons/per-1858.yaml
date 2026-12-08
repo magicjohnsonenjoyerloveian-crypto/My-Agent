@@ -1,0 +1,13 @@
+unit_id: "per-1858"
+label: "阿洛伊斯·卡瑞吉"
+label_alt:
+  - value: "Alois Carigiet"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 471"
+    quote: "画家兼图形艺术家阿洛伊斯·卡瑞吉（Alois Carigiet,1902—1985）的说明性广告和海报"
+    paraphrase: null
+version: 1
+evidence_status: 二次

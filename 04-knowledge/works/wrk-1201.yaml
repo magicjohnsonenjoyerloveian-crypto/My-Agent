@@ -1,0 +1,15 @@
+unit_id: "wrk-1201"
+label: "《勒·柯布西耶，设计师：家具，1929》"
+label_alt:
+  - value: "Le Corbusier, Designer: Furniture, 1929"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 305"
+    quote: "《勒·柯布西耶，设计师：家具，1929》"
+    paraphrase: null
+work_kind: "史书"
+summary: "德·福斯科所著（Le Corbusier, Designer: Furniture, 1929）。 依据：行 305"
+version: 1
+evidence_status: 二次

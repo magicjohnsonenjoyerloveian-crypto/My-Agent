@@ -1,0 +1,14 @@
+unit_id: "per-1713"
+label: "爱德华·菲佛"
+label_alt:
+  - value: "Eduard Pfeiffer"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 55"
+    quote: "工作室的负责人爱德华·菲佛（Eduard Pfeiffer"
+    paraphrase: null
+summary: "慕尼黑博森巴切尔工作室负责人，沃达曾在其处工作；该工作室主要采用奥地利与德国分离派风格。 依据：行 55"
+version: 1
+evidence_status: 二次

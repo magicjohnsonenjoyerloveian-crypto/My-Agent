@@ -1,0 +1,13 @@
+unit_id: "per-1989"
+label: "威利·罗兹勒"
+label_alt:
+  - value: "Willy Rotzler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 744"
+    quote: "威利·罗兹勒（Willy Rotzler）的《构成主义概念"
+    paraphrase: null
+version: 1
+evidence_status: 二次

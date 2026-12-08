@@ -1,0 +1,15 @@
+unit_id: "wrk-1322"
+label: "《汉斯·施莱格：设计人生》"
+label_alt:
+  - value: "Hans Schleger: A Life in Design"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 369"
+    quote: "Pat Schleger)的《汉斯·施莱格：设计人生》"
+    paraphrase: null
+work_kind: "其他"
+summary: "施莱格所著汉斯·施莱格传记，2001年出版。 依据：行 369"
+version: 1
+evidence_status: 二次

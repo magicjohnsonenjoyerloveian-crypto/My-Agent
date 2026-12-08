@@ -1,0 +1,15 @@
+unit_id: "plc-0142"
+label: "康沃尔"
+label_alt:
+  - value: "Cornwall"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 223"
+    quote: "而康沃尔(Cornwall)为大西部（Great Western）做过一些设计"
+    paraphrase: null
+place_kind: "区域"
+summary: "英格兰西南端郡；大西部铁路招贴的题材地。 依据：行 223"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2059"
+label: "埃米尔·韦斯"
+label_alt:
+  - value: "Emil Weiss"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 161"
+    quote: "埃米尔·韦斯(Emil Weiss"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1066"
+label: "《物象》"
+label_alt:
+  - value: "Veshch"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 72"
+    quote: "合作编辑了两期文化杂志《物象》（Veshch）"
+    paraphrase: null
+work_kind: "其他"
+summary: "李西茨基与爱伦堡合编的文化杂志（Veshch），旨在沟通欧洲与苏俄艺术家。 依据：行 72"
+version: 1
+evidence_status: 二次

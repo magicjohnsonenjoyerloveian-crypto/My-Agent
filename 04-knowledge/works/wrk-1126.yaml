@@ -1,0 +1,15 @@
+unit_id: "wrk-1126"
+label: "《魏玛时代的艺术和政治：新的清醒，1917—1933》"
+label_alt:
+  - value: "Art and Politics in the Weimar Period: The New Sobriety, 1917-1933"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 476"
+    quote: "撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》(Art and Politics in the Weimar Period:The NewSobriety"
+    paraphrase: null
+work_kind: "史书"
+summary: "约翰·威利所著魏玛文化综述，涉艺术、建筑、设计、文学、戏剧与音乐。 依据：行 476"
+version: 1
+evidence_status: 二次

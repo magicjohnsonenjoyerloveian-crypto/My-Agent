@@ -1,0 +1,15 @@
+unit_id: "ins-0491"
+label: "英国石油"
+label_alt:
+  - value: "British Petroleum"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 187"
+    quote: "它加入“英国石油”（British Petroleum）并在其领导下销售汽油"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国石油企业；壳牌公司加入其旗下销售汽油。 依据：行 187"
+version: 1
+evidence_status: 二次

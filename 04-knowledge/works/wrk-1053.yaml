@@ -1,0 +1,15 @@
+unit_id: "wrk-1053"
+label: "《城市的解散》"
+label_alt:
+  - value: "The Dissolution of Cities"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "彩图 05)与《城市的解散》（The Dissolution of Cities）这两本著作中宣称"
+    paraphrase: null
+work_kind: "其他"
+summary: "布朗诺·陶特著作，与《阿尔卑斯山的建筑》同为反城市、重归小型社会的构想。 依据：行 25"
+version: 1
+evidence_status: 二次

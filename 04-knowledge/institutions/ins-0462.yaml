@@ -1,0 +1,15 @@
+unit_id: "ins-0462"
+label: "Isokon股份有限公司"
+label_alt:
+  - value: "Isokon"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 91"
+    quote: "很快这个公司改名为“Isokon股份有限公司”"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1933年由普里查德与科茨创办的建筑公司；目标为设计标准化房间原型。 依据：行 91"
+version: 1
+evidence_status: 二次

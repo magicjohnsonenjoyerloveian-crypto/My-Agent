@@ -1,0 +1,14 @@
+unit_id: "ins-0607"
+label: "鲍曼"
+label_alt:
+  - value: "Baumann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 424"
+    quote: "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼(Baumann）设计的海报"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

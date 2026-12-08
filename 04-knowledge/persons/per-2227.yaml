@@ -1,0 +1,13 @@
+unit_id: "per-2227"
+label: "安卡·科里玛尼克"
+label_alt:
+  - value: "Anka Krizmanic"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 624"
+    quote: "以及画家和图形艺术家安卡·科里玛尼克（AnkaKrizmanic"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1171"
+label: "《文学》"
+label_alt:
+  - value: "Littérature"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 82"
+    quote: "布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面"
+    paraphrase: null
+work_kind: "其他"
+summary: "阿拉贡、布莱顿与苏波特编辑的杂志（Littérature），毕卡比亚为其设计封面。 依据：行 82"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2047"
+label: "乌拉基斯拉夫·胡戈·布鲁南"
+label_alt:
+  - value: "Vratislav Hugo Brunner"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 143"
+    quote: "亚诺斯拉夫·本达(Jaroslav Benda)和乌拉基斯拉夫·胡戈·布鲁南(Vratislav Hugo Brunner)等阿泰尔团体的原始成员"
+    paraphrase: null
+version: 1
+evidence_status: 二次

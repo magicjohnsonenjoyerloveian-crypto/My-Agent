@@ -1,0 +1,13 @@
+unit_id: "per-2233"
+label: "奥古斯特·切尔尼格杰"
+label_alt:
+  - value: "August Cerigoj"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 638"
+    quote: "该集团的中心人物是奥古斯特·切尔尼格杰(August Cerigoj"
+    paraphrase: null
+version: 1
+evidence_status: 二次

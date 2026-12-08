@@ -1,0 +1,13 @@
+unit_id: "per-1954"
+label: "帕诺思·艾拉凡提诺斯"
+label_alt:
+  - value: "Panos Aravantinos"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 720"
+    quote: "其中包括知名的画家兼布景师帕诺思·艾拉凡提诺斯(Panos Aravantinos"
+    paraphrase: null
+version: 1
+evidence_status: 二次

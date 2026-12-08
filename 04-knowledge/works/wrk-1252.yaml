@@ -1,0 +1,15 @@
+unit_id: "wrk-1252"
+label: "《艺术印刷四百年》"
+label_alt:
+  - value: "Four Centuries of Fine Printing"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 291"
+    quote: "其中就包括《艺术印刷四百年》（Four Centuries of FinePrinting）（1924）、《印刷术基本原理》（F"
+    paraphrase: null
+work_kind: "其他"
+summary: "莫里森1924年出版的历史出版物研究著作。 依据：行 291"
+version: 1
+evidence_status: 二次

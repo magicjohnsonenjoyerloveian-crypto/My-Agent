@@ -1,0 +1,14 @@
+unit_id: "per-1588"
+label: "格雷厄姆·萨瑟兰"
+label_alt:
+  - value: "Graham Sutherland"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 195"
+    quote: "这些艺术家包括格雷厄姆·萨瑟兰(Graham Sutherland"
+    paraphrase: null
+summary: "英国艺术家，1903—1980；为壳牌「看英国」系列描绘旅游地标。 依据：行 195"
+version: 1
+evidence_status: 二次

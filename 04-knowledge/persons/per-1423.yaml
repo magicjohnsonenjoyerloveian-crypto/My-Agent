@@ -1,0 +1,14 @@
+unit_id: "per-1423"
+label: "路易斯·雷诺"
+label_alt:
+  - value: "Louis Renault"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 155"
+    quote: "路易斯·雷诺在巴黎车展上推出了他的两款新车"
+    paraphrase: null
+summary: "雷诺公司创办人；1899年推出两款新车，一战期间以「马恩」出租车支援战争。 依据：行 155"
+version: 1
+evidence_status: 二次

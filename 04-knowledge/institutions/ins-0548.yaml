@@ -1,0 +1,15 @@
+unit_id: "ins-0548"
+label: "LOV家具厂"
+label_alt:
+  - value: "LOV"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 61"
+    quote: "史班嘉德在海牙附近富有理想主义的LOV家具厂担任设计师"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1910年由佩尔特创立的海牙附近家具厂，试图以机器与工坊结合改善工人生活；1935年在大萧条中倒闭。 依据：行 61"
+version: 1
+evidence_status: 二次

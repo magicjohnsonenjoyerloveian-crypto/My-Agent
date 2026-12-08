@@ -1,0 +1,14 @@
+unit_id: "wrk-1551"
+label: "《死亡》"
+label_alt:
+  - value: "A Tett"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 561"
+    quote: "他创立了一本杂志《死亡》（ATett）来发表他自己的作品"
+    paraphrase: null
+work_kind: "期刊"
+version: 1
+evidence_status: 二次

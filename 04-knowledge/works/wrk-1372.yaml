@@ -1,0 +1,14 @@
+unit_id: "wrk-1372"
+label: "独立体"
+label_alt:
+  - value: "Indépendent"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 352"
+    quote: "重量的独立体（Indépendent）—一种"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,17 @@
+unit_id: "per-1497"
+label: "巴格斯大夫·布拉泽斯"
+label_alt:
+  - value: "Beggarstaff Brothers"
+    script: "en"
+    kind: "外文"
+  - value: "Beggarstaff Brothers"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 7"
+    quote: "尽管他们也曾经受过巴格斯大夫·布拉泽斯（Beggarstaff Brothers）的平淡色谱的影响〔巴格斯大夫·布拉泽斯就是招贴艺术家、插"
+    paraphrase: null
+summary: "威廉·尼科尔森与詹姆斯·普瑞德1894—1899年合作从事平面与招贴设计时共用的笔名。 依据：行 7"
+version: 1
+evidence_status: 二次

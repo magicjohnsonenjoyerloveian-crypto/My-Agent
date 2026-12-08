@@ -1,0 +1,14 @@
+unit_id: "per-1250"
+label: "约瑟夫·奥布里奇"
+label_alt:
+  - value: "Joseph Olbrich"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 186"
+    quote: "还在1907年邀请奥地利分离派建筑家约瑟夫·奥布里奇（Joseph Olbrich）绘制新式的车身"
+    paraphrase: null
+summary: "奥地利分离派建筑师；1907年为欧宝绘制新式车身，未付诸生产。 依据：行 186"
+version: 1
+evidence_status: 二次

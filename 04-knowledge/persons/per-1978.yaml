@@ -1,0 +1,13 @@
+unit_id: "per-1978"
+label: "史蒂芬·S.普洛克伯夫"
+label_alt:
+  - value: "Stephen S. Prokopoff"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 738"
+    quote: "史蒂芬·S.普洛克伯夫(Stephen S.Prokopoff)主编的《现代荷兰海报》(The Modern Dutch Poster)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "wrk-1113"
+label: "《女士》"
+label_alt:
+  - value: "Die Dame"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 426"
+    quote: "以及女性时尚月刊《女士》(Die Dame)"
+    paraphrase: null
+work_kind: "其他"
+summary: "女性时尚月刊（Die Dame），乌尔斯坦因出版公司出版。 依据：行 426"
+version: 1
+evidence_status: 二次

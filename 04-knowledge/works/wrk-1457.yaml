@@ -1,0 +1,14 @@
+unit_id: "wrk-1457"
+label: "《西班牙工业设计公司》"
+label_alt:
+  - value: "Diseño Industrial en España"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 746"
+    quote: "大型的展览目录《西班牙工业设计公司》里包含了研究西班牙产品设计的基本材料"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

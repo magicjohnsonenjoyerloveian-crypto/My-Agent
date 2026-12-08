@@ -1,0 +1,15 @@
+unit_id: "plc-0135"
+label: "佩鲁贾"
+label_alt:
+  - value: "Perugia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 241"
+    quote: "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果"
+    paraphrase: null
+place_kind: "城"
+summary: "意大利城市，其鞋类为维哥诺广告摄影的题材。 依据：行 241"
+version: 1
+evidence_status: 二次

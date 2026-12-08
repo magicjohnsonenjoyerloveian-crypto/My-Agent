@@ -1,0 +1,13 @@
+unit_id: "per-2077"
+label: "安东尼·佩尔克"
+label_alt:
+  - value: "Antonín Pelc"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 220"
+    quote: "包括卡雷尔·泰格和艺术家安东尼·佩尔克（AntoninPelc1895—1967）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

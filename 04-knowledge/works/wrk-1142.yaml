@@ -1,0 +1,15 @@
+unit_id: "wrk-1142"
+label: "《进步的德国图像1900—1937》"
+label_alt:
+  - value: "Progressive German Graphics 1900-1937"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 480"
+    quote: "Leslie Cabarga的《进步的德国图像1900—1937》（ProgressiveGermanGraphics 1900—1937)及 Steven Hell"
+    paraphrase: null
+work_kind: "图"
+summary: "Cabarga 所著（Progressive German Graphics 1900-1937），德国广告图像视觉汇编。 依据：行 480"
+version: 1
+evidence_status: 二次

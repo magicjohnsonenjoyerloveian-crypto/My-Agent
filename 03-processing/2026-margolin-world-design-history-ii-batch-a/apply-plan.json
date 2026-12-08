@@ -1,0 +1,147 @@
+{
+  "cand-wdhi2-0001": {
+    "uid": "evt-0061",
+    "target": "04-knowledge/events/evt-0061.yaml",
+    "type": "event"
+  },
+  "cand-wdhi2-0002": {
+    "uid": "wrk-1046",
+    "target": "04-knowledge/works/wrk-1046.yaml",
+    "type": "work"
+  },
+  "cand-wdhi2-0003": {
+    "uid": "per-1181",
+    "target": "04-knowledge/persons/per-1181.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0004": {
+    "uid": "ins-0326",
+    "target": "04-knowledge/institutions/ins-0326.yaml",
+    "type": "institution"
+  },
+  "cand-wdhi2-0005": {
+    "uid": "per-1182",
+    "target": "04-knowledge/persons/per-1182.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0006": {
+    "uid": "ins-0327",
+    "target": "04-knowledge/institutions/ins-0327.yaml",
+    "type": "institution"
+  },
+  "cand-wdhi2-0007": {
+    "uid": "per-1183",
+    "target": "04-knowledge/persons/per-1183.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0008": {
+    "uid": "per-1184",
+    "target": "04-knowledge/persons/per-1184.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0009": {
+    "uid": "per-1185",
+    "target": "04-knowledge/persons/per-1185.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0010": {
+    "uid": "trm-0598",
+    "target": "04-knowledge/terms/trm-0598.yaml",
+    "type": "term"
+  },
+  "cand-wdhi2-0011": {
+    "uid": "ins-0328",
+    "target": "04-knowledge/institutions/ins-0328.yaml",
+    "type": "institution"
+  },
+  "cand-wdhi2-0012": {
+    "uid": "per-1186",
+    "target": "04-knowledge/persons/per-1186.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0013": {
+    "uid": "per-1187",
+    "target": "04-knowledge/persons/per-1187.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0014": {
+    "uid": "wrk-1047",
+    "target": "04-knowledge/works/wrk-1047.yaml",
+    "type": "work"
+  },
+  "cand-wdhi2-0015": {
+    "uid": "wrk-1048",
+    "target": "04-knowledge/works/wrk-1048.yaml",
+    "type": "work"
+  },
+  "cand-wdhi2-0016": {
+    "uid": "ins-0329",
+    "target": "04-knowledge/institutions/ins-0329.yaml",
+    "type": "institution"
+  },
+  "cand-wdhi2-0017": {
+    "uid": "trm-0599",
+    "target": "04-knowledge/terms/trm-0599.yaml",
+    "type": "term"
+  },
+  "cand-wdhi2-0018": {
+    "uid": "per-1188",
+    "target": "04-knowledge/persons/per-1188.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0019": {
+    "uid": "wrk-1049",
+    "target": "04-knowledge/works/wrk-1049.yaml",
+    "type": "work"
+  },
+  "cand-wdhi2-0020": {
+    "uid": "evt-0062",
+    "target": "04-knowledge/events/evt-0062.yaml",
+    "type": "event"
+  },
+  "cand-wdhi2-0021": {
+    "uid": "ins-0330",
+    "target": "04-knowledge/institutions/ins-0330.yaml",
+    "type": "institution"
+  },
+  "cand-wdhi2-0022": {
+    "uid": "per-1189",
+    "target": "04-knowledge/persons/per-1189.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0023": {
+    "uid": "per-1190",
+    "target": "04-knowledge/persons/per-1190.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0024": {
+    "uid": "per-1191",
+    "target": "04-knowledge/persons/per-1191.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0025": {
+    "uid": "evt-0063",
+    "target": "04-knowledge/events/evt-0063.yaml",
+    "type": "event"
+  },
+  "cand-wdhi2-0026": {
+    "uid": "per-1192",
+    "target": "04-knowledge/persons/per-1192.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0027": {
+    "uid": "per-1193",
+    "target": "04-knowledge/persons/per-1193.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0028": {
+    "uid": "per-1194",
+    "target": "04-knowledge/persons/per-1194.yaml",
+    "type": "person"
+  },
+  "cand-wdhi2-0029": {
+    "uid": "wrk-1050",
+    "target": "04-knowledge/works/wrk-1050.yaml",
+    "type": "work"
+  }
+}

@@ -1,0 +1,15 @@
+unit_id: "ins-0485"
+label: "阿斯顿·马丁"
+label_alt:
+  - value: "Aston Martin"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 168"
+    quote: "曾成为英国阿斯顿·马丁和捷豹先驱性的奢侈汽车的另外一种样式"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国跑车制造企业；聘请贝尔泰利兄弟管理公司并设计汽车，1927年以T型车为基础设计跑车。 依据：行 168"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "per-1617"
+label: "玛格丽特·桑斯特"
+label_alt:
+  - value: "Margaret Sangster"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 309"
+    quote: "与业务代表玛格丽特·桑斯特(Margaret Sangster),后者是他的妻子"
+    paraphrase: null
+summary: "哈文登之妻，生卒不详；负责W.S.克洛福德公司的妇女部门。 依据：行 309"
+version: 1
+evidence_status: 二次

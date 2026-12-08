@@ -1,0 +1,14 @@
+unit_id: "per-1410"
+label: "弗朗西斯·伯纳德"
+label_alt:
+  - value: "Francis Bernard"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 132"
+    quote: "如弗朗西斯·伯纳德(Francis Bernard"
+    paraphrase: null
+summary: "平面设计师；作第七届家居艺术沙龙海报与「机械玛丽」标志。 依据：行 132"
+version: 1
+evidence_status: 二次

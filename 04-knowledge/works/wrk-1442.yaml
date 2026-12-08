@@ -1,0 +1,14 @@
+unit_id: "wrk-1442"
+label: "《两次世界大战之间亨利·凡·德·威尔德与比利时现代主义的斗争》"
+label_alt:
+  - value: "Henri Van de Velde and the Struggle of Belgian Modernism Between the Wars"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 740"
+    quote: "的《两次世界大战之间亨利·凡·德·威尔德与比利时现代主义的斗争》(Henri Van de Velde and the Struggle of BelgianMod"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

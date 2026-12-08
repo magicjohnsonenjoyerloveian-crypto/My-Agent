@@ -1,0 +1,13 @@
+unit_id: "per-1803"
+label: "约瑟夫·佩特斯"
+label_alt:
+  - value: "Jozef Peeters"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 329"
+    quote: "画家兼设计师约瑟夫·佩特斯（Jozef Peeters"
+    paraphrase: null
+version: 1
+evidence_status: 二次

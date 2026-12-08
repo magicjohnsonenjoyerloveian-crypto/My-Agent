@@ -1,0 +1,15 @@
+unit_id: "trm-0603"
+label: "拜火教"
+label_alt:
+  - value: "Mazdaznan"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 130"
+    quote: "他对拜火教(Mazdaznan）的精神信仰极为崇拜"
+    paraphrase: null
+term_kind: "其他"
+definition: "伊顿所信奉的宗教（Mazdaznan），其教义影响包豪斯师生生活。 依据：行 130"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "ins-0589"
+label: "比利时国家铁路公司"
+label_alt:
+  - value: "Belgian National Railways"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 337"
+    quote: "他为比利时国家铁路公司设计了铁路车辆内饰"
+    paraphrase: null
+institution_kind: "官署"
+version: 1
+evidence_status: 二次

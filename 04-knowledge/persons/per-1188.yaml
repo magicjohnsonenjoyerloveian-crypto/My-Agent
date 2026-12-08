@@ -1,0 +1,24 @@
+unit_id: per-1188
+label: 弗拉基米尔·塔特林
+label_alt:
+- value: Vladimir Tatlin
+  script: en
+  kind: 外文
+- value: 塔特林
+  script: zh
+  kind: 异名
+- value: Tatlin
+  script: en
+  kind: 外文
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第20章苏联/full20.md
+  locator: 行 103
+  quote: 艺术部画家——弗拉基米尔·塔特林（VladimirTatlin，1885—1953）创作的《第三国际纪念塔》
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第21章魏玛德国/full21.md
+  locator: 行 59
+  quote: 塔特林在家中》（Tatlin atHome）描绘了一个有着机械大脑的男子
+  paraphrase: null
+summary: 俄国艺术家，1885—1953；《第三国际纪念塔》作者。 依据：行 103
+version: 2
+evidence_status: 二次

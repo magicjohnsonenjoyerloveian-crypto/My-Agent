@@ -1,0 +1,14 @@
+unit_id: "ins-0643"
+label: "公共盛会"
+label_alt:
+  - value: "Publicidad Gala"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 620"
+    quote: "而“公共盛会”（Publicidad Gala）则是一家位于巴塞罗那的公司"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

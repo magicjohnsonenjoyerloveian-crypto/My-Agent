@@ -1,0 +1,24 @@
+unit_id: "ach-0083"
+label: "萨德伯里镇"
+label_alt:
+  - value: "Sudbury Town station"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 45"
+    quote: "地铁站中的萨德伯里镇（SudburyTown）这一站对公众开放"
+    paraphrase: null
+function_primary: "交通"
+condition: "存"
+construction_phases:
+  - period:
+      from: 1931
+      to: 1931
+    change_kind: "新建"
+    sponsor_ref: "ins-0441"
+    evidence_ref: "unresolved: 源文未载"
+site_ref: "unresolved: 源文载「萨德伯里镇」，库内无 plc 卡"
+summary: "1931年开放的伦敦地铁车站；学习北欧现代风格的砖瓦界面与玻璃片，为霍顿代表作。 依据：行 45"
+version: 1
+evidence_status: 二次

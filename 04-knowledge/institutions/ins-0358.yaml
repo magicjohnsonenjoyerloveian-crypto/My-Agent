@@ -1,0 +1,15 @@
+unit_id: "ins-0358"
+label: "通用汽车公司"
+label_alt:
+  - value: "General Motors"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 198"
+    quote: "在被通用汽车公司收购之后"
+    paraphrase: null
+institution_kind: "其他"
+summary: "美国汽车公司，1929年收购欧宝；其普利茅斯车型影响欧宝士官型。 依据：行 198"
+version: 1
+evidence_status: 二次

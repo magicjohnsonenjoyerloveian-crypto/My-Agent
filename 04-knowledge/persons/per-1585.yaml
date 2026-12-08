@@ -1,0 +1,14 @@
+unit_id: "per-1585"
+label: "H. M. 贝特曼"
+label_alt:
+  - value: "H. M. Bateman"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 185"
+    quote: "还有漫画师 H. M. 贝特曼（1887—1970)"
+    paraphrase: null
+summary: "英国漫画家，1887—1970；以漫画将壳牌产品与上层中产阶级相联结。 依据：行 185"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1633"
+label: "《与纳吉相遇》"
+label_alt:
+  - value: "Encounter with Moholy-Nagy"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 694"
+    quote: "在《与纳吉相遇》(Encounter with Moholy-Nagy)(见《STA日报》1"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

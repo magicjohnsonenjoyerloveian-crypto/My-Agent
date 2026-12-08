@@ -1,0 +1,14 @@
+unit_id: "per-1357"
+label: "瓦德玛·乔治"
+label_alt:
+  - value: "Waldemar George"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 25"
+    quote: "批评家瓦德玛·乔治对协会展厅和其他奢侈的展品做出了严厉地批评"
+    paraphrase: null
+summary: "批评家，严厉批评艺术家-装饰家协会展厅的奢侈取向。 依据：行 25"
+version: 1
+evidence_status: 二次

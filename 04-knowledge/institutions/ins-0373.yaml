@@ -1,0 +1,15 @@
+unit_id: "ins-0373"
+label: "海勒劳德国艺术与手工工坊"
+label_alt:
+  - value: "German Workshops for Arts and Crafts"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 319"
+    quote: "”他为之设计廉价家具流水线的海勒劳德国艺术与手工工坊(German Workshops for Arts and Crafts)始自新"
+    paraphrase: null
+institution_kind: "其他"
+summary: "始自新艺术时期的手工工坊，1927年采用机器生产，成为标准化家具生产领军者。 依据：行 319"
+version: 1
+evidence_status: 二次

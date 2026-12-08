@@ -1,0 +1,13 @@
+unit_id: "per-2159"
+label: "贝尔德·洛夫勒"
+label_alt:
+  - value: "Berthold Löffler"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 481"
+    quote: "贝尔德·洛夫勒(Berthold Lōffler, 1874—1960)定义了战争前维也纳的视觉风格（见第12章）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

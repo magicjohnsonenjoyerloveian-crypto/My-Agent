@@ -1,0 +1,21 @@
+unit_id: per-1377
+label: 索菲·陶伯-阿尔普
+label_alt:
+- value: Sophie Taeuber-Arp
+  script: en
+  kind: 外文
+- value: 苏菲·陶柏·阿尔普
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 59
+  quote: 阿尔普还邀请凡·杜斯伯格与自己的妻子索菲·陶伯-阿尔普共同合作
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第24章西欧与南欧/full24.md
+  locator: 行 447
+  quote: 嫁给德裔法国达达派艺术家汉斯·阿尔普(Hans Arp)的苏菲·陶柏·阿尔普(SophieTaeuber-Arp
+  paraphrase: null
+summary: 艺术家，阿尔普之妻；设计黎明宫点心店、茶室与酒吧。 依据：行 59
+version: 2
+evidence_status: 二次

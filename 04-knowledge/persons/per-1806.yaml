@@ -1,0 +1,13 @@
+unit_id: "per-1806"
+label: "米歇尔·瑟福尔"
+label_alt:
+  - value: "Michel Seuphor"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 362"
+    quote: "他和米歇尔·瑟福尔(Michel Seuphor"
+    paraphrase: null
+version: 1
+evidence_status: 二次

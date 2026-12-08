@@ -1,0 +1,15 @@
+unit_id: "plc-0112"
+label: "法兰克福"
+label_alt:
+  - value: "Frankfurt"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 276"
+    quote: "在法兰克福"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，新法兰克福规划与标准化住宅项目的所在地。 依据：行 276"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2145"
+label: "尤利安·普瑟博斯"
+label_alt:
+  - value: "Julian Przyboś"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 396"
+    quote: "以及他为诗人塔迪乌斯·派佩尔的剧作和尤利安·普瑟博斯（JulianPrzybos）的诗集设计的图形中有着明显的体现"
+    paraphrase: null
+version: 1
+evidence_status: 二次

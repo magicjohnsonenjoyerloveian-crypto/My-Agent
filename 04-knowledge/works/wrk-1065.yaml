@@ -1,0 +1,15 @@
+unit_id: "wrk-1065"
+label: "《风格》"
+label_alt:
+  - value: "De Stijl"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 70"
+    quote: "《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg"
+    paraphrase: null
+work_kind: "其他"
+summary: "凡·杜斯伯格创办的风格派杂志（De Stijl）。 依据：行 70"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "trm-0658"
+label: "超现实主义"
+label_alt:
+  - value: "Surrealism"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 190"
+    quote: "许多捷克艺术家对超现实主义（Surrealism）产生了兴趣"
+    paraphrase: null
+term_kind: "概念"
+definition: "两次大战间的先锋运动，借无意识、梦境与偶然解放想象；30年代初捷克艺术家普遍产生兴趣，1934年成立布拉格超现实主义团体并与法国团体联展。 依据：行 190"
+version: 1
+evidence_status: 二次

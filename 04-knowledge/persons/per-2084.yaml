@@ -1,0 +1,13 @@
+unit_id: "per-2084"
+label: "瓦克拉维·吉鲁"
+label_alt:
+  - value: "Václav Jírů"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 234"
+    quote: "如瓦克拉维·吉鲁(Václav Jíru,1910—1980）"
+    paraphrase: null
+version: 1
+evidence_status: 二次

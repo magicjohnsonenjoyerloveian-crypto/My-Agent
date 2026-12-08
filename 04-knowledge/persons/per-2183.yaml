@@ -1,0 +1,13 @@
+unit_id: "per-2183"
+label: "凯托·鲁凯茨"
+label_alt:
+  - value: "Kató Lukats"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 535"
+    quote: "这种理念通过凯托·鲁凯茨（KatóLukats,19001990）的设计获得了广泛传播"
+    paraphrase: null
+version: 1
+evidence_status: 二次

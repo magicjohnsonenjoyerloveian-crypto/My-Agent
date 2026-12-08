@@ -1,0 +1,14 @@
+unit_id: "wrk-1375"
+label: "贝尔加香烟"
+label_alt:
+  - value: "Belga"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 364"
+    quote: "贝尔加香烟的海报融入了德国“真实 sachplakat”风格（单一物品和大写字母）"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

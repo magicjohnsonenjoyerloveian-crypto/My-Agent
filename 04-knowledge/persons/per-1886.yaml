@@ -1,0 +1,13 @@
+unit_id: "per-1886"
+label: "何塞普·托雷斯·格拉夫"
+label_alt:
+  - value: "Josep Torres Clavé"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 578"
+    quote: "以及何塞普·托雷斯·格拉夫(Josep Torres Clave, 1906—1939)、莱蒙·杜兰·雷诺兹(Raimon D"
+    paraphrase: null
+version: 1
+evidence_status: 二次

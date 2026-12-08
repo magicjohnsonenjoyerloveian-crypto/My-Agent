@@ -1,0 +1,15 @@
+unit_id: "plc-0108"
+label: "卡尔斯鲁厄"
+label_alt:
+  - value: "Karlsruhe"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 94"
+    quote: "他还为汉诺威市及卡尔斯鲁厄(Karlsruhe)的丹默斯托克住宅展览会(theDammerstock housing exhibition）设计了所有的宣传材料"
+    paraphrase: null
+place_kind: "城"
+summary: "德国城市，丹默斯托克住宅展览会所在地。 依据：行 94"
+version: 1
+evidence_status: 二次

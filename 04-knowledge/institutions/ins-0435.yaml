@@ -1,0 +1,15 @@
+unit_id: "ins-0435"
+label: "阿瑟利亚"
+label_alt:
+  - value: "Athélia"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 297"
+    quote: "Aux Trois Quartiers)聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作"
+    paraphrase: null
+institution_kind: "其他"
+summary: "奥克斯第三区的设计工作室（Athélia），涉室内、展示、印刷与广告。 依据：行 297"
+version: 1
+evidence_status: 二次

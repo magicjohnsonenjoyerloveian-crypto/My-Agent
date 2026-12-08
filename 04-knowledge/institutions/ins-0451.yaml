@@ -1,0 +1,15 @@
+unit_id: "ins-0451"
+label: "华林&吉洛公司"
+label_alt:
+  - value: "Waring & Gillow"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 61"
+    quote: "关于法国现代设计介绍到英国的更可靠证据与华林&吉洛公司（Waring&Gillow）有关"
+    paraphrase: null
+institution_kind: "其他"
+summary: "伦敦家具制造商；专为轮船、酒店、使馆与私人供应昂贵家具。 依据：行 61"
+version: 1
+evidence_status: 二次

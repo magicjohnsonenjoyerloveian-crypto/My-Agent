@@ -1,0 +1,14 @@
+unit_id: "per-1608"
+label: "弗朗西斯·梅内尔"
+label_alt:
+  - value: "Francis Meynell"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 271"
+    quote: "弗朗西斯·梅内尔(FrancisMeynell"
+    paraphrase: null
+summary: "英国出版者，1891—1975；装饰协会成员，成立农萨奇出版社。 依据：行 271"
+version: 1
+evidence_status: 二次

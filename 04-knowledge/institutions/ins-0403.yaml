@@ -1,0 +1,15 @@
+unit_id: "ins-0403"
+label: "现代室内装饰"
+label_alt:
+  - value: "D.I.M."
+    script: "en"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "现代室内装饰）工作室"
+    paraphrase: null
+institution_kind: "其他"
+summary: "D.I.M. 工作室，总监为朱伯特与佩蒂特；承接家具、灯具、纺织品与地毯设计。 依据：行 15"
+version: 1
+evidence_status: 二次

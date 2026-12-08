@@ -1,0 +1,13 @@
+unit_id: "per-1838"
+label: "卡尔·伯克利"
+label_alt:
+  - value: "Carl Böckli"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 429"
+    quote: "卡尔·伯克利(CarBōckli"
+    paraphrase: null
+version: 1
+evidence_status: 二次

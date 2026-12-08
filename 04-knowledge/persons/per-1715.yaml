@@ -1,0 +1,14 @@
+unit_id: "per-1715"
+label: "布鲁诺特"
+label_alt:
+  - value: "J. Brunott"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 59"
+    quote: "1967)和布鲁诺特(J.Brunott"
+    paraphrase: null
+summary: "荷兰设计师（1889—1951），在沃达领导的潘德尔现代室内设计部工作，1923年离开后独立承接家具委托。 依据：行 59"
+version: 1
+evidence_status: 二次

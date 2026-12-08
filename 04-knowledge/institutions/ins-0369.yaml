@@ -1,0 +1,15 @@
+unit_id: "ins-0369"
+label: "康汀·马修"
+label_alt:
+  - value: "Körting & Matthiesen"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 232"
+    quote: "莱比锡城的康汀·马修（Körting& Matthiesen）公司生产了布兰德的知名设计—床头灯“康登”（Kandem）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "莱比锡灯具制造公司（Körting & Matthiesen），生产布兰德设计的康登台灯。 依据：行 232"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1478"
+label: "塔特拉V570"
+label_alt:
+  - value: "Tatra V570"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 129"
+    quote: "那是一张小型汽车塔特拉V570的平面图"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

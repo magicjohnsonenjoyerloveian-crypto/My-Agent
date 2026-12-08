@@ -1,0 +1,15 @@
+unit_id: "wrk-1115"
+label: "《图片邮报》"
+label_alt:
+  - value: "Picture Post"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 432"
+    quote: "英国的《图片邮报》(PicturePost)以及美国的《生活》(Life)"
+    paraphrase: null
+work_kind: "其他"
+summary: "英国画报（Picture Post），依德国模式创办。 依据：行 432"
+version: 1
+evidence_status: 二次

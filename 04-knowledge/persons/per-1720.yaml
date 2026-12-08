@@ -1,0 +1,13 @@
+unit_id: "per-1720"
+label: "维尔莫什·哈查尔"
+label_alt:
+  - value: "Vilmos Huszár"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 69"
+    quote: "维尔莫什·哈查尔(Vilmos Huszár, 1884—1960)、建筑师罗伯特·范特霍夫(Robert van"
+    paraphrase: null
+version: 1
+evidence_status: 二次

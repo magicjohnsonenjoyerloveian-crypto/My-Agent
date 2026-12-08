@@ -1,0 +1,14 @@
+unit_id: "plc-0166"
+label: "格尔尼卡"
+label_alt:
+  - value: "Guernica"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 659"
+    quote: "他还委托毕加索创作了大型壁画来描绘德国轰炸西班牙小镇格尔尼卡（Guermica）的场景"
+    paraphrase: null
+place_kind: "镇"
+version: 1
+evidence_status: 二次

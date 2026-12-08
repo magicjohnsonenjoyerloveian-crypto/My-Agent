@@ -1,0 +1,14 @@
+unit_id: "per-1466"
+label: "皮埃尔·布歇"
+label_alt:
+  - value: "Pierre Boucher"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 231"
+    quote: "他与皮埃尔·布歇(Pierre Boucher, 1908—2000)成为搭档"
+    paraphrase: null
+summary: "法国摄影家；关注构成主义摄影与「新视角」，为《工艺美术图形》作摄影封面。 依据：行 231"
+version: 1
+evidence_status: 二次

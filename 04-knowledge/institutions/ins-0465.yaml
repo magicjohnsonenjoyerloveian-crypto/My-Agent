@@ -1,0 +1,15 @@
+unit_id: "ins-0465"
+label: "第一单元"
+label_alt:
+  - value: "Unit One"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 93"
+    quote: "与“第一单元”（Unit One）"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国画家、雕刻家与建筑师的共同组织；以出版物与展览推广现代主义。 依据：行 93"
+version: 1
+evidence_status: 二次

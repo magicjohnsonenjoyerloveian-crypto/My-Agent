@@ -1,0 +1,20 @@
+unit_id: "per-1596"
+label: "A. M.卡桑尔德"
+label_alt:
+  - value: "A. M. Cassandre"
+    script: "en"
+    kind: "外文"
+  - value: "A. M. Cassandre"
+    script: "zh"
+    kind: "异名"
+  - value: "卡桑德尔"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 214"
+    quote: "还有来自法国的 A. M.卡桑尔德和瑞士海报画家利奥·马弗特（LeoMarfurt"
+    paraphrase: null
+summary: "法国招贴艺术家；为伦敦与东北地区铁路公司及LMS设计少量现代招贴，属公司设计哲学的例外。 依据：行 214"
+version: 1
+evidence_status: 二次

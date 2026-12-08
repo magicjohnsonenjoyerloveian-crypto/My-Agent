@@ -1,0 +1,14 @@
+unit_id: "ins-0617"
+label: "让·克里斯托弗出版社"
+label_alt:
+  - value: "Jean Christophe-Verlag"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 487"
+    quote: "例如让·克里斯托弗出版社（Jean Christophe-Verlag)、欧罗巴出版社（Europa Verlag)和古腾堡图书协会(Gutenberg Book Guild)"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

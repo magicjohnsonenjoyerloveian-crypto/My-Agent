@@ -1,0 +1,13 @@
+unit_id: "per-1785"
+label: "P. G. 德·佩特"
+label_alt:
+  - value: "P.G. de Pater"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 285"
+    quote: "该部门由 P. G. 德·佩特(P. G. de Pater"
+    paraphrase: null
+version: 1
+evidence_status: 二次

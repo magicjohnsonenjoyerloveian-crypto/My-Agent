@@ -1,0 +1,15 @@
+unit_id: "ins-0499"
+label: "肖特兄弟公司"
+label_alt:
+  - value: "Short Brothers"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 242"
+    quote: "其机型是由肖特兄弟公司（Short Brothers）生产的三个引擎的双翼飞机"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国飞机制造企业；为帝国航空生产三引擎双翼「飞船」S8，后改进为四引擎S23。 依据：行 242"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,13 @@
+unit_id: "per-2117"
+label: "埃德蒙德·巴特洛米切克"
+label_alt:
+  - value: "Edmund Bartłomiejczyk"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 333"
+    quote: "1969)和埃德蒙德·巴特洛米切克(EdmundBartłomiejczyk"
+    paraphrase: null
+version: 1
+evidence_status: 二次

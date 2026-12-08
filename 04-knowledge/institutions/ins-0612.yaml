@@ -1,0 +1,14 @@
+unit_id: "ins-0612"
+label: "J.沃尔特·汤普森"
+label_alt:
+  - value: "J. Walter Thompson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 465"
+    quote: "达兰对纽约广告领袖J.沃尔特·汤普森（J. WalterThompson）的理念和心理学家雨果·闵斯特伯格（Hugo Münsterbe"
+    paraphrase: null
+institution_kind: "其他"
+version: 1
+evidence_status: 二次

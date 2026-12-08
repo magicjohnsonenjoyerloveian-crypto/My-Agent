@@ -1,0 +1,13 @@
+unit_id: "per-2167"
+label: "奥托·厄克辛尔"
+label_alt:
+  - value: "Otto Exinger"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 503"
+    quote: "奥托·厄克辛尔(Otto Exinger, 1897—1957)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

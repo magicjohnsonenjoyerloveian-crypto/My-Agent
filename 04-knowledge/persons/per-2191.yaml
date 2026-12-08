@@ -1,0 +1,13 @@
+unit_id: "per-2191"
+label: "笛兹索·博扎"
+label_alt:
+  - value: "Dezsö Bozzay"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 549"
+    quote: "飞利浦在匈牙利的首席设计师是笛兹索·博扎(Dezsö Bozzay,1912—1974)"
+    paraphrase: null
+version: 1
+evidence_status: 二次

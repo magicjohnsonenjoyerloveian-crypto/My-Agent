@@ -1,0 +1,22 @@
+unit_id: "ach-0075"
+label: "布里茨住宅"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 294"
+    quote: "布朗诺·陶特将自己对大众表现主义的期望展现在了“布里茨住宅”这个大型项目中"
+    paraphrase: null
+site_ref: "plc-0111"
+footprint_area: null
+storey_count: null
+function_primary: "居住"
+condition: "存"
+construction_phases:
+  - period:
+      from: null
+      to: null
+    change_kind: "始建"
+    sponsor_ref: "ins-0362"
+    evidence_ref: "unresolved: 源文未载具体年份"
+summary: "陶特设计的大型马蹄形环状住宅群，柏林，由开放式公共绿地围绕，为工薪阶层提供廉价都市住宅。 依据：行 294"
+version: 1
+evidence_status: 二次

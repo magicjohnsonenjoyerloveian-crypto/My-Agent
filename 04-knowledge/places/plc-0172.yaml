@@ -1,0 +1,14 @@
+unit_id: "plc-0172"
+label: "兹林"
+label_alt:
+  - value: "Zlín"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 103"
+    quote: "开始与巴塔公司合作推进关于建设巴塔自己的小镇兹林(Zlin)的计划"
+    paraphrase: null
+place_kind: "镇"
+version: 1
+evidence_status: 二次

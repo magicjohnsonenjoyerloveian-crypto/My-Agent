@@ -1,0 +1,14 @@
+unit_id: "per-1358"
+label: "安德烈·格鲁特"
+label_alt:
+  - value: "André Groult"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 27"
+    quote: "一边安德烈·格鲁特（André Groult,1884—1967）为大使夫人设计的卧室反映了传统法式的奢侈品位"
+    paraphrase: null
+summary: "法国家具设计师；为大使夫人设计卧室，五斗橱覆鲨鱼皮、饰象牙。 依据：行 27"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,14 @@
+unit_id: "wrk-1529"
+label: "《私人观点》"
+label_alt:
+  - value: "Tajny Detektyw"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 385"
+    quote: "布鲁斯基是集团具有轰动性的犯罪杂志《私人观点》(TajnyDetektyw)的平面设计师"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

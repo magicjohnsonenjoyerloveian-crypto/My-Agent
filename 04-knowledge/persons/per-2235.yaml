@@ -1,0 +1,13 @@
+unit_id: "per-2235"
+label: "帕维勒·比哈耶"
+label_alt:
+  - value: "Pavle Bihalji"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 640"
+    quote: "该出版社由帕维勒·比哈耶（(Pavle Bihalji,1898—1941）和他的兄弟奥托（Oto）创立"
+    paraphrase: null
+version: 1
+evidence_status: 二次

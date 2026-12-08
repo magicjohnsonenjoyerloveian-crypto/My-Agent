@@ -1,0 +1,13 @@
+unit_id: "per-2169"
+label: "米哈伊·卡罗伊"
+label_alt:
+  - value: "Mihály Károlyi"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 511"
+    quote: "1918年米哈伊·卡罗伊成为总理"
+    paraphrase: null
+version: 1
+evidence_status: 二次

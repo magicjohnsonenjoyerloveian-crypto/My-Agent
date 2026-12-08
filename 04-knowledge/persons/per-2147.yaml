@@ -1,0 +1,13 @@
+unit_id: "per-2147"
+label: "西格蒙德·弗洛伊德"
+label_alt:
+  - value: "Sigmund Freud"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 419"
+    quote: "Adolf Loos)和西格蒙德·弗洛伊德（Sigmund Freud）为代表的资产阶级文化主导维也纳期间"
+    paraphrase: null
+version: 1
+evidence_status: 二次

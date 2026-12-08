@@ -1,0 +1,14 @@
+unit_id: "wrk-1476"
+label: "塔特拉77"
+label_alt:
+  - value: "Tatra 77"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 129"
+    quote: "莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

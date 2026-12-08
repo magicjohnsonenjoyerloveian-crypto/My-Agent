@@ -1,0 +1,13 @@
+unit_id: "per-1802"
+label: "卡尔·梅斯"
+label_alt:
+  - value: "Karl Maes"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 329"
+    quote: "画家兼设计师卡尔·梅斯（Kar1 Maes"
+    paraphrase: null
+version: 1
+evidence_status: 二次

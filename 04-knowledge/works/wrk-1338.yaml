@@ -1,0 +1,14 @@
+unit_id: "wrk-1338"
+label: "Giso灯"
+label_alt:
+  - value: "Giso lamp"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 98"
+    quote: "这家公司能够生产大量不同类型的Giso灯"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

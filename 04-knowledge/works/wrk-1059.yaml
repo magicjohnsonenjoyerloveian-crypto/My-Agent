@@ -1,0 +1,15 @@
+unit_id: "wrk-1059"
+label: "《柏林画报》"
+label_alt:
+  - value: "Berliner Illustrirte Zeitung"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 47"
+    quote: "及以《柏林画报》(Berliner IllustrirteZeitung）为代表的周刊"
+    paraphrase: null
+work_kind: "其他"
+summary: "德国画报周刊（Berliner Illustrirte Zeitung），达达派蒙太奇图像来源。 依据：行 47"
+version: 1
+evidence_status: 二次

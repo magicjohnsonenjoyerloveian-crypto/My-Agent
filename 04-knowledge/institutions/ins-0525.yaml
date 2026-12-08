@@ -1,0 +1,15 @@
+unit_id: "ins-0525"
+label: "S. H. 班森"
+label_alt:
+  - value: "S. H. Benson"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 340"
+    quote: "罗伊当时是广告代理商S. H. 班森所聘用的艺术家"
+    paraphrase: null
+institution_kind: "其他"
+summary: "英国广告代理公司；聘用罗伊为艺术家。 依据：行 340"
+version: 1
+evidence_status: 二次

@@ -1,0 +1,15 @@
+unit_id: "ins-0443"
+label: "巴西特-格雷"
+label_alt:
+  - value: "Bassett-Gray"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 15"
+    quote: "米尔纳·格雷也是伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1921年成立的伦敦第一个多功能设计工作室；业务自书籍装帧、广告扩展至包装与陶瓷。 依据：行 15"
+version: 1
+evidence_status: 二次

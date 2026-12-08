@@ -1,15 +1,25 @@
-unit_id: "ins-0288"
-label: "米其林"
+unit_id: ins-0288
+label: 米其林
 label_alt:
-  - value: "米其林（Michelin）"
-    script: "zh"
-    kind: "别名"
+- value: 米其林（Michelin）
+  script: zh
+  kind: 别名
+- value: 米其林公司
+  script: zh
+  kind: 异名
+- value: Michelin
+  script: en
+  kind: 外文
 provenance:
-- citation: "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md"
-  locator: "行 38"
-  quote: "在随后一年的另一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）。米其林兄弟是首批在汽车上使用充气轮胎的人，在1895年这场比赛之后，勒瓦所公司以及法国其他的汽车公司都开始用充气轮胎取代之前的实心橡胶轮胎。数年之后，充气轮胎成为法国汽车的标准配置。在1898年，安德烈·米其林制作了米其林的经典标识：米其林橡胶人。此创意源自他兄弟所做的堆积成人形的轮胎展示。这个标识委托艺术家马吕斯·罗西永(Marius Rossillon,"
+- citation: 02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md
+  locator: 行 38
+  quote: 在随后一年的另一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）。米其林兄弟是首批在汽车上使用充气轮胎的人，在1895年这场比赛之后，勒瓦所公司以及法国其他的汽车公司都开始用充气轮胎取代之前的实心橡胶轮胎。数年之后，充气轮胎成为法国汽车的标准配置。在1898年，安德烈·米其林制作了米其林的经典标识：米其林橡胶人。此创意源自他兄弟所做的堆积成人形的轮胎展示。这个标识委托艺术家马吕斯·罗西永(Marius Rossillon,
   paraphrase: null
-institution_kind: "其他"
-summary: "源文述及米其林，该处原文作：“一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）”。 依据：行 38"
-version: 1
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 170
+  quote: 雪铁龙公司被轮胎制造商米其林公司收购
+  paraphrase: null
+institution_kind: 其他
+summary: 源文述及米其林，该处原文作：“一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）”。 依据：行 38
+version: 2
 evidence_status: 二次

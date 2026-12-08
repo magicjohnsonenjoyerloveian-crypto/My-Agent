@@ -1,0 +1,22 @@
+unit_id: ins-0415
+label: 国际现代建筑协会
+label_alt:
+- value: CIAM
+  script: en
+  kind: 异名
+- value: 现代建筑国际会议
+  script: zh
+  kind: 异名
+provenance:
+- citation: 02-sources/2026-margolin-world-design-history-ii/第22章法国/full22.md
+  locator: 行 117
+  quote: 因此他们无法像“国际现代建筑协会”（CIAM）在年会上所做的那样
+  paraphrase: null
+- citation: 02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md
+  locator: 行 91
+  quote: 就像人们在1929年现代建筑国际会议上所强调的特征那样
+  paraphrase: null
+institution_kind: 其他
+summary: CIAM，在年会上讨论大众住宅与大批量生产议题。 依据：行 117
+version: 2
+evidence_status: 二次

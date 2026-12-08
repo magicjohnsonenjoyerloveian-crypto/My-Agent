@@ -1,0 +1,14 @@
+unit_id: "wrk-1490"
+label: "《哑剧》"
+label_alt:
+  - value: "Pantomima"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 177"
+    quote: "第二年茵迪奇·德勒斯基(Jindřich Styrsky)为勒斯瓦的诗和散文《哑剧》(Pantomima)设计的封面产生了更为强烈的影响"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

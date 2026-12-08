@@ -1,0 +1,13 @@
+unit_id: "per-2226"
+label: "米罗斯拉夫·费勒"
+label_alt:
+  - value: "Miroslav Feller"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 624"
+    quote: "在20世纪30年代初哲学家作家米罗斯拉夫·费勒（Miroslav Feller"
+    paraphrase: null
+version: 1
+evidence_status: 二次

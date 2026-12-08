@@ -1,0 +1,13 @@
+unit_id: "per-1872"
+label: "阿尔佛雷德·威廉姆"
+label_alt:
+  - value: "Alfred Willimann"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 533"
+    quote: "阿尔佛雷德·威廉姆（Alfred Willimann"
+    paraphrase: null
+version: 1
+evidence_status: 二次

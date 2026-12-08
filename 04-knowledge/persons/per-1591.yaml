@@ -1,0 +1,14 @@
+unit_id: "per-1591"
+label: "威廉·斯坦菲尔德"
+label_alt:
+  - value: "William Stanfield"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 210"
+    quote: "苏格兰铁路公司的首席机械工程师威廉·斯坦菲尔德（William Stanfield,1876—1965）设计了当时的加冕礼（CoronationScot）"
+    paraphrase: null
+summary: "英国机械工程师，1876—1965；LMS首席机械工程师，设计「加冕礼」流线型机车。 依据：行 210"
+version: 1
+evidence_status: 二次

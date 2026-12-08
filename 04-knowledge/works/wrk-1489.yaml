@@ -1,0 +1,14 @@
+unit_id: "wrk-1489"
+label: "《纯爱》"
+label_alt:
+  - value: "Sama Láska"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 177"
+    quote: "1957)在1923年为赛伊冯特的诗集《纯爱》(SamaLáska）创作的照片"
+    paraphrase: null
+work_kind: "其他"
+version: 1
+evidence_status: 二次

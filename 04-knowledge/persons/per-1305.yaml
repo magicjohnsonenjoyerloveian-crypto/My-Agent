@@ -1,0 +1,14 @@
+unit_id: "per-1305"
+label: "威廉·德夫克"
+label_alt:
+  - value: "Wilhelm Defke"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 371"
+    quote: "另一位商标设计师威廉·德夫克（WilhelmDefke）对商标设计进行了深入地分析"
+    paraphrase: null
+summary: "商标设计师；设计多结合字母或创建抽象形式。 依据：行 371"
+version: 1
+evidence_status: 二次

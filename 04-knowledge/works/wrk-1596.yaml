@@ -1,0 +1,14 @@
+unit_id: "wrk-1596"
+label: "《德夫采勒：20世纪20年代和30年代的捷克前卫艺术，建筑和设计》"
+label_alt:
+  - value: "Czech Avant-Garde Art, Architecture, and Design of the 1920s and 1930s"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 690"
+    quote: "牛津另一个展览的目录《德夫采勒：20世纪20年代和30年代的捷克前卫艺术，建筑和设计》（Czech Avant-GardeArt, Architecture, and Design of"
+    paraphrase: null
+work_kind: "图书"
+version: 1
+evidence_status: 二次

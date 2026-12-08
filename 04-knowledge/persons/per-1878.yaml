@@ -1,0 +1,13 @@
+unit_id: "per-1878"
+label: "弗里达·阿伦巴赫·梅尔"
+label_alt:
+  - value: "Frida Allenbach-Meier"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 552"
+    quote: "在伯尔尼工作的弗里达·阿伦巴赫·梅尔(FridaAllenbach-Meier,1907—2002)是巴塞尔和苏黎世这两个中心地区之外少数几个采用新设计取向的设计师之一"
+    paraphrase: null
+version: 1
+evidence_status: 二次

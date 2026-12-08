@@ -1,0 +1,13 @@
+unit_id: "per-2095"
+label: "约瑟夫·莫劳扎科"
+label_alt:
+  - value: "Józef Mrozek"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 260"
+    quote: "正如历史学家约瑟夫·莫劳扎科（Józef Mrozek）所指出的"
+    paraphrase: null
+version: 1
+evidence_status: 二次

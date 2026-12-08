@@ -1,0 +1,18 @@
+unit_id: "ins-0501"
+label: "英国海外航空公司"
+label_alt:
+  - value: "BOAC"
+    script: "en"
+    kind: "外文"
+  - value: "BOAC"
+    script: "zh"
+    kind: "异名"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 246"
+    quote: "并一起成立了由政府管理下的英国海外航空公司（BritishOverseas Airways Corporation)(BOAC)"
+    paraphrase: null
+institution_kind: "其他"
+summary: "1939年由英国航空与帝国航空合并、政府管理下成立的航空公司。 依据：行 246"
+version: 1
+evidence_status: 二次

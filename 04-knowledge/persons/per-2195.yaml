@@ -1,0 +1,13 @@
+unit_id: "per-2195"
+label: "费伦斯·萨布里亚·费舍夫"
+label_alt:
+  - value: "Ferenc Szablya Frischauf"
+    script: "en"
+    kind: "外文"
+provenance:
+  - citation: "2026-margolin-world-design-history-ii"
+    locator: "行 557"
+    quote: "他的内部团队设计的引擎是同艺术家和室内设计师费伦斯·萨布里亚·费舍夫（Ferenc SzablyaFrischauf, 1867—1962）进行合作"
+    paraphrase: null
+version: 1
+evidence_status: 二次
