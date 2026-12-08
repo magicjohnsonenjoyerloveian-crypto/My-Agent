@@ -81,7 +81,7 @@
   #side::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:3px}
   #side>*{pointer-events:auto}
   #side>.card{flex:0 0 auto}
-  #side>.card[data-grow]{flex:1 1 auto}
+  #side>.card[data-grow]{flex:1 1 auto;min-height:480px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;
     backdrop-filter:blur(14px);overflow:hidden}
   .card h3{margin:0;padding:10px 13px 8px;font-size:10.5px;font-weight:600;color:var(--dim);
@@ -102,22 +102,22 @@
     font-family:ui-monospace,monospace;flex:0 0 auto}
   /* 章节筛选：更大的可点块面 */
   #chList{padding:2px 10px 12px;min-height:150px}
-  #chList .row{padding:18px 12px;font-size:13.5px;line-height:1.5;border-radius:10px;gap:9px;
-    background:rgba(255,255,255,.032);border:1px solid rgba(255,255,255,.065);margin-bottom:9px;
-    align-items:center;min-height:72px}
+  #chList .row{padding:12px;font-size:13px;line-height:1.5;border-radius:9px;gap:9px;
+    background:rgba(255,255,255,.032);border:1px solid rgba(255,255,255,.065);margin-bottom:7px;
+    align-items:center;min-height:52px}
   #chList .row:last-child{margin-bottom:0}
   #chList .row:hover{background:rgba(94,234,212,.075);border-color:rgba(94,234,212,.28)}
   #chList .row b{white-space:normal;word-break:break-word}
   /* 章节搜索 + 展开 */
   /* 类型：紧凑标签，10 类一屏放下，把高度留给章节 */
-  .typegrid{display:flex;flex-wrap:wrap;gap:5px;padding:0 9px 10px}
-  .tchip{display:flex;align-items:center;gap:5px;font-size:11.5px;padding:4px 8px;
-    border-radius:7px;background:rgba(255,255,255,.028);border:1px solid rgba(255,255,255,.055);
-    cursor:pointer;color:#c3cddb;transition:.13s;user-select:none}
+  .typegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:0 9px 9px}
+  .tchip{display:flex;align-items:center;gap:4px;font-size:11px;padding:4px 5px;min-width:0;
+    border-radius:6px;background:rgba(255,255,255,.028);border:1px solid rgba(255,255,255,.055);
+    cursor:pointer;color:#c3cddb;transition:.13s;user-select:none;justify-content:center}
   .tchip:hover{background:rgba(255,255,255,.075);border-color:rgba(255,255,255,.1)}
   .tchip.off{opacity:.34}
   .tchip i{width:6px;height:6px;border-radius:50%;flex:0 0 auto;box-shadow:0 0 7px currentColor}
-  .tchip span{font:10px ui-monospace,monospace;color:var(--dim-2)}
+  .tchip span{font:9.5px ui-monospace,monospace;color:var(--dim-2);flex:0 0 auto}
   .chsearch{padding:0 10px 9px}
   .chsearch input{width:100%;box-sizing:border-box;padding:6px 9px;border-radius:7px;
     background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.075);
@@ -128,6 +128,11 @@
   .hact .fold{font-size:12px;line-height:1;padding:2px 4px;border-radius:4px;cursor:pointer}
   .hact .fold:hover{background:rgba(255,255,255,.08);color:var(--accent)}
   .chempty{padding:14px 10px;font-size:12px;color:var(--dim-2);text-align:center}
+  .card h3.foldable{cursor:pointer;user-select:none}
+  .card h3.foldable:hover{color:#c3cddb}
+  .card h3 .chv{display:inline-block;font-size:9px;color:var(--dim-2);margin-left:5px;transition:.16s}
+  .card.folded > *:not(h3){display:none}
+  .card.folded h3 .chv{transform:rotate(-90deg)}
   @media (max-height:880px){
     #side{gap:8px}
     .typegrid{gap:4px;padding-bottom:7px}
@@ -265,8 +270,10 @@
 </header>
 
 <aside id="side">
-  <div class="card">
-    <h3>类型 <em id="typeAll">全部</em></h3>
+  <div class="card folded">
+    <h3 class="foldable"><span>类型</span>
+      <span class="hact"><em id="typeAll">全部</em><span class="chv">▾</span></span>
+    </h3>
     <div class="typegrid" id="typeList"></div>
   </div>
   <div class="card" data-grow="1" style="min-height:0;display:flex;flex-direction:column">
@@ -280,7 +287,7 @@
     <div class="scroll" id="chList" style="flex:1;min-height:0"></div>
   </div>
   <div class="card">
-    <h3>连线</h3>
+    <h3 class="foldable"><span>连线</span><span class="chv">▾</span></h3>
     <div class="chips">
       <div class="chip on" data-kind="co" title="同一张卡的证据原文里提到了另一个知识元（可回原文核对）">共现</div>
       <div class="chip on k2" data-kind="ref" title="卡片字段里明确写出的引用关系（related_unit_refs / participants 等）">明示</div>
@@ -1209,6 +1216,12 @@ $('chAll').onclick = () => {
   buildFilters(); S.dirty = true; updateStats();
 };
 $('chSearch').oninput = e => { S.chQuery = e.target.value; buildFilters(); };
+document.querySelectorAll('.card h3.foldable').forEach(h => {
+  h.onclick = e => {
+    if (e.target.tagName === 'EM') return;          // 「全部」按钮不触发折叠
+    h.parentElement.classList.toggle('folded');
+  };
+});
 $('chFold').onclick = e => {
   const on = document.body.classList.toggle('ch-full');
   e.currentTarget.textContent = on ? '⤡' : '⤢';
