@@ -81,10 +81,11 @@
   #side::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:3px}
   #side>*{pointer-events:auto}
   #side>.card{flex:0 0 auto}
-  #side>.card[data-grow]{flex:1 1 auto}
+  #side>.card[data-grow]{flex:1 1 auto;min-height:330px;
+    display:flex;flex-direction:column}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;
     backdrop-filter:blur(14px);overflow:hidden}
-  .card h3{margin:0;padding:10px 13px 8px;font-size:10.5px;font-weight:600;color:var(--dim);
+  .card h3{margin:0;padding:8px 13px 6px;font-size:10.5px;font-weight:600;color:var(--dim);
     letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;
     justify-content:space-between}
   .card h3 em{font-style:normal;color:var(--dim-2);letter-spacing:0;font-size:10px;cursor:pointer}
@@ -104,14 +105,14 @@
   #chList{padding:0 8px 10px;min-height:132px}
   #chList .row{padding:9px 10px;font-size:13px;line-height:1.4;border-radius:9px;gap:9px;
     background:rgba(255,255,255,.024);border:1px solid rgba(255,255,255,.05);margin-bottom:6px;
-    align-items:flex-start}
+    align-items:center;min-height:48px}
   #chList .row:last-child{margin-bottom:0}
   #chList .row:hover{background:rgba(255,255,255,.065);border-color:rgba(255,255,255,.11)}
-  #chList .row b{white-space:normal;word-break:break-word;padding-top:1px}
+  #chList .row b{white-space:normal;word-break:break-word}
   /* 章节搜索 + 展开 */
   /* 类型：紧凑标签，10 类一屏放下，把高度留给章节 */
-  .typegrid{display:flex;flex-wrap:wrap;gap:5px;padding:0 9px 10px}
-  .tchip{display:flex;align-items:center;gap:5px;font-size:11.5px;padding:4px 8px;
+  .typegrid{display:flex;flex-wrap:wrap;gap:3px;padding:0 9px 4px}
+  .tchip{display:flex;align-items:center;gap:5px;font-size:11.5px;padding:3px 8px;
     border-radius:7px;background:rgba(255,255,255,.028);border:1px solid rgba(255,255,255,.055);
     cursor:pointer;color:#c3cddb;transition:.13s;user-select:none}
   .tchip:hover{background:rgba(255,255,255,.075);border-color:rgba(255,255,255,.1)}
@@ -128,28 +129,14 @@
   .hact .fold{font-size:12px;line-height:1;padding:2px 4px;border-radius:4px;cursor:pointer}
   .hact .fold:hover{background:rgba(255,255,255,.08);color:var(--accent)}
   .chempty{padding:14px 10px;font-size:12px;color:var(--dim-2);text-align:center}
-  /* 尚未摄入卡片的章：列出来但不可点，避免以为漏了 */
-  #chList .row.empty{opacity:.42;cursor:default;background:transparent;
-    border-color:rgba(255,255,255,.032)}
-  #chList .row.empty:hover{background:transparent;border-color:rgba(255,255,255,.032)}
-  #chList .row.empty span{background:transparent;padding:1px 0;font-size:9.5px;letter-spacing:.04em}
-  .chseg{display:flex;gap:6px;padding:0 8px 8px}
-  .chseg span{flex:1;text-align:center;font-size:11px;padding:4px 0;border-radius:6px;
-    cursor:pointer;border:1px solid rgba(255,255,255,.065);color:var(--dim-2);
-    transition:.14s;user-select:none}
-  .chseg span:hover{color:#c9d4e4}
-  .chseg span.on{color:#08100f;background:rgba(94,234,212,.82);border-color:transparent;font-weight:600}
-  .chseg i{font-style:normal;opacity:.7;margin-left:2px}
   @media (max-height:880px){
     #side{gap:8px}
     .typegrid{gap:4px;padding-bottom:7px}
     .tchip{padding:3px 7px;font-size:11px}
-    .chsearch{padding-bottom:5px}
-    .chsearch input{padding:5px 8px;font-size:11.5px}
-    .chseg{padding-bottom:6px}
-    .chseg span{padding:3px 0;font-size:10.5px}
-    #chList .row{padding:6px 9px;font-size:12px;margin-bottom:4px;line-height:1.35}
-    #chList {min-height:110px}
+    .chsearch{padding-bottom:6px}
+    .chsearch input{padding:6px 9px;font-size:12px}
+    #chList .row{padding:8px 9px;font-size:12.5px;margin-bottom:5px;line-height:1.4;min-height:44px}
+    #chList{min-height:110px}
     .chips{padding-bottom:8px}
     .slider{padding-bottom:9px}
     .toggles{padding-bottom:8px;gap:6px}
@@ -283,7 +270,7 @@
     <h3>类型 <em id="typeAll">全部</em></h3>
     <div class="typegrid" id="typeList"></div>
   </div>
-  <div class="card" data-grow="1" style="min-height:0;display:flex;flex-direction:column">
+  <div class="card" data-grow="1">
     <h3><span>章节</span>
       <span class="hact">
         <em id="chAll">全部</em>
@@ -291,10 +278,6 @@
       </span>
     </h3>
     <div class="chsearch"><input id="chSearch" type="search" placeholder="搜索章节名或编号"></div>
-    <div class="chseg">
-      <span data-seg="all">全部章 <i id="segAll">0</i></span>
-      <span data-seg="carded">有卡 <i id="segCarded">0</i></span>
-    </div>
     <div class="scroll" id="chList" style="flex:1;min-height:0"></div>
   </div>
   <div class="card">
@@ -349,7 +332,7 @@ const S = {
   byId: new Map(),
   adj: new Map(),
   types: [], chapters: [],
-  hiddenTypes: new Set(), hiddenChapters: new Set(), chQuery: '', showEmptyCh: false,
+  hiddenTypes: new Set(), hiddenChapters: new Set(), chQuery: '',
   kinds: { co: true, ref: true, dup: true },
   minW: 1, hideIso: false, showLabels: true,
   sel: null, hover: null,
@@ -1179,42 +1162,31 @@ function buildFilters() {
   const cnts = S.data.meta.by_chapter || {};
   const all = S.data.meta.chapters || Object.keys(cnts);
   const carded = all.filter(c => cnts[c]);
-  $('segAll').textContent = all.length;
-  $('segCarded').textContent = carded.length;
-  document.querySelectorAll('.chseg span').forEach(el => {
-    el.classList.toggle('on', (el.dataset.seg === 'all') === !!S.showEmptyCh);
-  });
 
   const q = (S.chQuery || '').replace(/\s+/g, '').toLowerCase();
-  const list = (S.showEmptyCh ? all : carded)
+  const list = carded
     .filter(c => !q || c.replace(/\s+/g, '').toLowerCase().includes(q));
   let shown = 0;
   for (const c of list) {
-    const cnt = cnts[c] || 0;
+    const cnt = cnts[c];
     const row = document.createElement('div');
-    row.className = 'row' + (cnt ? (S.hiddenChapters.has(c) ? ' off' : '') : ' empty');
-    row.title = cnt
-      ? c + ' · ' + cnt + ' 张卡 · 点击切换显示；Shift+点击＝只看这一章'
-      : c + ' · 尚未摄入卡片（蒸馏该章后自动出现）';
-    row.innerHTML = `<b>${esc(c)}</b><span>${cnt || '待摄入'}</span>`;
-    if (!cnt) {
-      row.onclick = () => toast(c + ' 还没有卡片 · 该章尚未蒸馏');
-    } else {
-      row.onclick = ev => {
-        // Shift+点击：只看这一章（其余全部隐藏），再按一次恢复
-        if (ev.shiftKey) {
-          const solo = S.hiddenChapters.size === carded.length - 1 && !S.hiddenChapters.has(c);
-          S.hiddenChapters.clear();
-          if (!solo) carded.forEach(x => { if (x !== c) S.hiddenChapters.add(x); });
-          buildFilters(); S.dirty = true; updateStats();
-          toast(solo ? '已恢复全部章节' : '只看 ' + c + ' · ' + cnt + ' 张卡');
-          return;
-        }
-        if (S.hiddenChapters.has(c)) S.hiddenChapters.delete(c); else S.hiddenChapters.add(c);
-        row.classList.toggle('off');
-        S.dirty = true; updateStats();
-      };
-    }
+    row.className = 'row' + (S.hiddenChapters.has(c) ? ' off' : '');
+    row.title = c + ' · ' + cnt + ' 张卡 · 点击切换显示；Shift+点击＝只看这一章';
+    row.innerHTML = `<b>${esc(c)}</b><span>${cnt}</span>`;
+    row.onclick = ev => {
+      // Shift+点击：只看这一章（其余全部隐藏），再按一次恢复
+      if (ev.shiftKey) {
+        const solo = S.hiddenChapters.size === carded.length - 1 && !S.hiddenChapters.has(c);
+        S.hiddenChapters.clear();
+        if (!solo) carded.forEach(x => { if (x !== c) S.hiddenChapters.add(x); });
+        buildFilters(); S.dirty = true; updateStats();
+        toast(solo ? '已恢复全部章节' : '只看 ' + c + ' · ' + cnt + ' 张卡');
+        return;
+      }
+      if (S.hiddenChapters.has(c)) S.hiddenChapters.delete(c); else S.hiddenChapters.add(c);
+      row.classList.toggle('off');
+      S.dirty = true; updateStats();
+    };
     cl.appendChild(row);
     shown++;
   }
@@ -1237,9 +1209,6 @@ $('chAll').onclick = () => {
   buildFilters(); S.dirty = true; updateStats();
 };
 $('chSearch').oninput = e => { S.chQuery = e.target.value; buildFilters(); };
-document.querySelectorAll('.chseg span').forEach(el => {
-  el.onclick = () => { S.showEmptyCh = el.dataset.seg === 'all'; buildFilters(); };
-});
 $('chFold').onclick = e => {
   const on = document.body.classList.toggle('ch-full');
   e.currentTarget.textContent = on ? '⤡' : '⤢';
@@ -1436,7 +1405,6 @@ function boot() {
     setTimeout(() => $('hint').classList.add('hide'), 9000);
     const qs = new URLSearchParams(location.search);
     if (qs.get('labels') === '0') { S.showLabels = false; $('tglLabels').checked = false; }
-    if (qs.get('ch') === 'all') { S.showEmptyCh = true; buildFilters(); }
     if (qs.get('chfull') === '1') { document.body.classList.add('ch-full'); $('chFold').textContent = '⤡'; }
     const pre = qs.get('sel');
     if (pre && S.byId.has(pre)) setTimeout(() => go(pre), 300);
