@@ -73,7 +73,7 @@
   button.tb.on{border-color:rgba(94,234,212,.4);color:var(--accent)}
 
   /* ---------- 左侧筛选 ---------- */
-  #side{position:fixed;left:22px;top:78px;bottom:64px;width:238px;z-index:15;
+  #side{position:fixed;left:22px;top:78px;bottom:64px;width:322px;z-index:15;
     display:flex;flex-direction:column;gap:10px;
     overflow-y:auto;overflow-x:hidden;padding-right:3px;pointer-events:auto;
     scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.14) transparent}
@@ -102,9 +102,9 @@
     font-family:ui-monospace,monospace;flex:0 0 auto}
   /* 章节筛选：更大的可点块面 */
   #chList{padding:2px 10px 12px;min-height:150px}
-  #chList .row{padding:12px 13px;font-size:13.5px;line-height:1.45;border-radius:10px;gap:10px;
+  #chList .row{padding:13px 14px;font-size:13px;line-height:1.5;border-radius:10px;gap:10px;
     background:rgba(255,255,255,.032);border:1px solid rgba(255,255,255,.065);margin-bottom:8px;
-    align-items:center;min-height:46px}
+    align-items:center;min-height:52px}
   #chList .row:last-child{margin-bottom:0}
   #chList .row:hover{background:rgba(94,234,212,.075);border-color:rgba(94,234,212,.28)}
   #chList .row b{white-space:normal;word-break:break-word}
@@ -119,27 +119,22 @@
   .tchip i{width:6px;height:6px;border-radius:50%;flex:0 0 auto;box-shadow:0 0 7px currentColor}
   .tchip span{font:10px ui-monospace,monospace;color:var(--dim-2)}
   .chsearch{padding:0 10px 9px}
-  .chsearch input{width:100%;box-sizing:border-box;padding:9px 11px;border-radius:8px;
+  .chsearch input{width:100%;box-sizing:border-box;padding:6px 9px;border-radius:7px;
     background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.075);
-    color:#c9d4e4;font-size:12.5px;outline:none;transition:.15s}
+    color:#c9d4e4;font-size:12px;outline:none;transition:.15s}
   .chsearch input:focus{border-color:rgba(94,234,212,.45);background:rgba(94,234,212,.055)}
   .chsearch input::placeholder{color:var(--dim-2)}
   .hact{display:flex;align-items:center;gap:9px}
   .hact .fold{font-size:12px;line-height:1;padding:2px 4px;border-radius:4px;cursor:pointer}
   .hact .fold:hover{background:rgba(255,255,255,.08);color:var(--accent)}
   .chempty{padding:14px 10px;font-size:12px;color:var(--dim-2);text-align:center}
-  /* 尚未摄入卡片的章：列出来但不可点，避免以为漏了 */
-  #chList .row.empty{opacity:.42;cursor:default;background:transparent;
-    border-color:rgba(255,255,255,.032)}
-  #chList .row.empty:hover{background:transparent;border-color:rgba(255,255,255,.032)}
-  #chList .row.empty span{background:transparent;padding:1px 0;font-size:10px;letter-spacing:.04em}
   @media (max-height:880px){
     #side{gap:8px}
     .typegrid{gap:4px;padding-bottom:7px}
     .tchip{padding:3px 7px;font-size:11px}
     .chsearch{padding-bottom:7px}
-    .chsearch input{padding:7px 10px;font-size:12px}
-    #chList .row{padding:9px 11px;font-size:12.5px;margin-bottom:6px;line-height:1.4;min-height:40px}
+    .chsearch input{padding:6px 9px;font-size:12px}
+    #chList .row{padding:10px 12px;font-size:13px;margin-bottom:6px;line-height:1.4;min-height:46px}
     #chList {min-height:120px}
     .chips{padding-bottom:8px}
     .slider{padding-bottom:9px}
@@ -1166,38 +1161,32 @@ function buildFilters() {
   const cnts = S.data.meta.by_chapter || {};
   const all = S.data.meta.chapters || Object.keys(cnts);
   const carded = all.filter(c => cnts[c]);
-  $('chNum').textContent = carded.length + ' / ' + all.length + ' 章有卡';
+  $('chNum').textContent = carded.length;
 
   const q = (S.chQuery || '').replace(/\s+/g, '').toLowerCase();
-  const list = all
+  const list = carded
     .filter(c => !q || c.replace(/\s+/g, '').toLowerCase().includes(q));
   let shown = 0;
   for (const c of list) {
-    const cnt = cnts[c] || 0;
+    const cnt = cnts[c];
     const row = document.createElement('div');
-    row.className = 'row' + (cnt ? (S.hiddenChapters.has(c) ? ' off' : '') : ' empty');
-    row.title = cnt
-      ? c + ' · ' + cnt + ' 张卡 · 点击切换显示；Shift+点击＝只看这一章'
-      : c + ' · 尚未摄入卡片（蒸馏该章后自动出现）';
-    row.innerHTML = `<b>${esc(c)}</b><span>${cnt || '待摄入'}</span>`;
-    if (!cnt) {
-      row.onclick = () => toast(c + ' 还没有卡片 · 该章尚未蒸馏');
-    } else {
-      row.onclick = ev => {
-        // Shift+点击：只看这一章（其余全部隐藏），再按一次恢复
-        if (ev.shiftKey) {
-          const solo = S.hiddenChapters.size === carded.length - 1 && !S.hiddenChapters.has(c);
-          S.hiddenChapters.clear();
-          if (!solo) carded.forEach(x => { if (x !== c) S.hiddenChapters.add(x); });
-          buildFilters(); S.dirty = true; updateStats();
-          toast(solo ? '已恢复全部章节' : '只看 ' + c + ' · ' + cnt + ' 张卡');
-          return;
-        }
-        if (S.hiddenChapters.has(c)) S.hiddenChapters.delete(c); else S.hiddenChapters.add(c);
-        row.classList.toggle('off');
-        S.dirty = true; updateStats();
-      };
-    }
+    row.className = 'row' + (S.hiddenChapters.has(c) ? ' off' : '');
+    row.title = c + ' · ' + cnt + ' 张卡 · 点击切换显示；Shift+点击＝只看这一章';
+    row.innerHTML = `<b>${esc(c)}</b><span>${cnt}</span>`;
+    row.onclick = ev => {
+      // Shift+点击：只看这一章（其余全部隐藏），再按一次恢复
+      if (ev.shiftKey) {
+        const solo = S.hiddenChapters.size === carded.length - 1 && !S.hiddenChapters.has(c);
+        S.hiddenChapters.clear();
+        if (!solo) carded.forEach(x => { if (x !== c) S.hiddenChapters.add(x); });
+        buildFilters(); S.dirty = true; updateStats();
+        toast(solo ? '已恢复全部章节' : '只看 ' + c + ' · ' + cnt + ' 张卡');
+        return;
+      }
+      if (S.hiddenChapters.has(c)) S.hiddenChapters.delete(c); else S.hiddenChapters.add(c);
+      row.classList.toggle('off');
+      S.dirty = true; updateStats();
+    };
     cl.appendChild(row);
     shown++;
   }
