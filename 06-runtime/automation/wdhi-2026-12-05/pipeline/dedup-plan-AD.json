@@ -1,0 +1,2234 @@
+{
+  "rows": [
+    {
+      "kind": "A",
+      "name": "赫伯特·乔治·威尔斯",
+      "keep": "per-0081",
+      "drop": "per-1148",
+      "dir": "persons",
+      "keep_label": "赫伯特·乔治·威尔斯",
+      "drop_label": "赫伯特·乔治·威尔斯",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/总论/full.md 行 57",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 66",
+      "keep_sum": "作者序记赫伯特·乔治·威尔斯(H.G. Wells)与汤因比、麦克内尔等个人同属按自身视角编撰世界历史的早期作者。 依据：行 57",
+      "drop_sum": "本章记作家赫伯特·乔治·威尔斯（H. G. Wells，1866—1946年）与小说家柯南道尔在战时宣传部中发挥了与照片宣传同等重要的作用。 依据：行 66",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "亨利·福特",
+      "keep": "per-0195",
+      "drop": "per-1759",
+      "dir": "persons",
+      "keep_label": "亨利·福特",
+      "drop_label": "亨利·福特",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md 行 83",
+      "drop_src": "2026-margolin-world-design-history-ii 行 143",
+      "keep_sum": "本章记16世纪早期威尼斯军械厂达到顶峰、雇用16000名工人，采用三步工序提高效率，其移动型生产线早于亨利·福特（Henry Ford）数个世纪，在最高效时期能一天交付一艘建成的海军船只。 依据：行 83",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "约瑟夫·霍夫曼",
+      "keep": "per-0540",
+      "drop": "per-1391",
+      "dir": "persons",
+      "keep_label": "约瑟夫·霍夫曼",
+      "drop_label": "约瑟夫·霍夫曼",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 107",
+      "drop_src": "2026-margolin-world-design-history-ii 行 96",
+      "keep_sum": "本章记莫里斯成为新设计师的代表，其公司工作以多样委托与不同产品模型成为其他工作室与车间的先例，如约瑟夫·霍夫曼与卡洛·穆萨成立的「维也纳工作室」。 依据：行 107",
+      "drop_sum": "奥地利建筑师，马莱特-史提文斯的灵感来源之一。 依据：行 96",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "恩斯特·吉姆森",
+      "keep": "per-0568",
+      "drop": "per-1515",
+      "dir": "persons",
+      "keep_label": "恩斯特·吉姆森",
+      "drop_label": "恩斯特·吉姆森",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 208",
+      "drop_src": "2026-margolin-world-design-history-ii 行 19",
+      "keep_sum": "本章记「手工艺行会与学校」虽未维持，科茨沃尔德仍是接受艺术与手工艺理想的手工艺人之家，尤其是恩斯特·吉姆森（1864—1919年）、悉尼·巴恩斯利及其兄恩斯特；行 208 记吉姆森能在橱柜上镶嵌，与肯顿公司继续将木材或珍珠母镶入其设计的配件，并与巴恩斯利以朴素的约曼风格设计餐柜、餐桌与梯背椅，对确立「适宜性」美学有开创性影响。 依据：行 203",
+      "drop_sum": "英国工艺美术运动设计师；其乡村工艺形式为戈登·拉塞尔所崇拜。 依据：行 19",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "爱德华·约翰斯顿",
+      "keep": "per-0600",
+      "drop": "per-1611",
+      "dir": "persons",
+      "keep_label": "爱德华·约翰斯顿",
+      "drop_label": "爱德华·约翰斯顿",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 310",
+      "drop_src": "2026-margolin-world-design-history-ii 行 275",
+      "keep_sum": "书中记爱德华·约翰斯顿1872—1944年，为莱斯比的明星学生，后负责字母班并执教于书籍设计与印刷系。 依据：行 310",
+      "drop_sum": "英国书法家与字体设计者；曾与吉尔同校学习，后为伦敦地铁设计无衬线字体。 依据：行 275",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "温迪·卡普兰",
+      "keep": "per-0613",
+      "drop": "per-1636",
+      "dir": "persons",
+      "keep_label": "温迪·卡普兰",
+      "drop_label": "温迪·卡普兰",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 333",
+      "drop_src": "2026-margolin-world-design-history-ii 行 353",
+      "keep_sum": "本章书目记温迪·卡普兰的《艺术与手工艺运动》，以及其2004年在洛杉矶艺术博物馆策划的展览与相伴随的文集。 依据：行 333",
+      "drop_sum": "美国设计史学者；编辑展览目录《设计现代性》。 依据：行 353",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "保罗·格林哈尔希",
+      "keep": "per-0638",
+      "drop": "per-1553",
+      "dir": "persons",
+      "keep_label": "保罗·格林哈尔希",
+      "drop_label": "保罗·格林哈尔希",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md 行 25",
+      "drop_src": "2026-margolin-world-design-history-ii 行 121",
+      "keep_sum": "本章记历史学家保罗·格林哈尔希指出，1867年博览会对劳动阶级设计的强调将焦点从风格质疑转向设计的社会目的。 依据：行 25",
+      "drop_sum": "英国设计史学家；指出莫里的威治伍德杯虽取现代明快线条，仍有都铎式怀旧感。 依据：行 121",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "查尔斯·波德莱尔",
+      "keep": "per-0770",
+      "drop": "per-1047",
+      "dir": "persons",
+      "keep_label": "查尔斯·波德莱尔",
+      "drop_label": "查尔斯·波德莱尔",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 11",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md 行 9",
+      "keep_sum": "本章记法国诗人查尔斯·波德莱尔在1863年《现代时期的画家》一文中论证美是特定环境的产物，以此挑战传统美学。 依据：行 11",
+      "drop_sum": "本章记这些早期艺术响应查尔斯·波德莱尔的号召去描绘现实生活。 依据：行 9",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "布鲁诺·保罗",
+      "keep": "per-0815",
+      "drop": "per-1439",
+      "dir": "persons",
+      "keep_label": "布鲁诺·保罗",
+      "drop_label": "布鲁诺·保罗",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 271",
+      "drop_src": "2026-margolin-world-design-history-ii 行 197",
+      "keep_sum": "本章列布鲁诺·保罗1874—1968年为《青年》杂志的主要艺术家和插图师之一。 依据：行 271",
+      "drop_sum": "德国设计师，受青春风格影响，早前在邮轮上尝试现代风格内饰。 依据：行 197",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "汉斯·阿尔普",
+      "keep": "per-0823",
+      "drop": "per-1376",
+      "dir": "persons",
+      "keep_label": "汉斯·阿尔普",
+      "drop_label": "汉斯·阿尔普",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 343",
+      "drop_src": "2026-margolin-world-design-history-ii 行 59",
+      "keep_sum": "本章记阿尔萨斯艺术家汉斯·阿尔普1886—1966年，与索菲亚·陶柏结婚并同为合作者。 依据：行 343",
+      "drop_sum": "达达派艺术家；承担黎明宫项目，装饰地下室酒吧与舞厅。 依据：行 59",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "谢尔盖·佳吉列夫",
+      "keep": "per-0832",
+      "drop": "per-1105",
+      "dir": "persons",
+      "keep_label": "谢尔盖·佳吉列夫",
+      "drop_label": "谢尔盖·佳吉列夫",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 459",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 461",
+      "keep_sum": "本章记以亚历山大·贝诺斯和谢尔盖·佳吉列夫1872—1929年为首的《世界艺术》杂志创办人，抱负是消除美术与应用艺术的边界并推动俄罗斯式的为艺术而艺术。 依据：行 459",
+      "drop_sum": "第12章记谢尔盖·佳吉列夫（Sergei Diaghilev，1872—1929年）与亚历山大·贝诺斯为首创办《艺术世界》杂志，主张消除美术与应用艺术边界；其后推出并由其公司上演芭蕾舞，舞台布景服装由巴克斯特等俄国艺术家设计（行461）。 依据：行 459",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "埃托雷·布加蒂",
+      "keep": "per-1417",
+      "drop": "per-0996",
+      "dir": "persons",
+      "keep_label": "埃托雷·布加蒂",
+      "drop_label": "埃托雷·布加蒂",
+      "keep_src": "2026-margolin-world-design-history-ii 行 142",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 54",
+      "keep_sum": "意大利汽车设计师；1905年完成「宝贝」汽车第一版。 依据：行 142",
+      "drop_sum": "图17.03记埃托雷·布加蒂的布加蒂13型赛车（1911年）。 依据：行 54",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "卢西恩·伯恩哈德",
+      "keep": "per-1005",
+      "drop": "per-1170",
+      "dir": "persons",
+      "keep_label": "卢西恩·伯恩哈德",
+      "drop_label": "卢西恩·伯恩哈德",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 198",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 77",
+      "keep_sum": "本章记卢西恩·伯恩哈德1883—1972年提出平面海报的想法，成为「适当的海报派」或「实情招贴」的雏形。 依据：行 198",
+      "drop_sum": "本章记德国战时海报的国家标准由海报之友协会委托的一批设计师确立，宣传海报主要设计师包括卢西恩·伯恩哈德、汉斯·鲁迪·尔特、朱利叶斯·给普开斯、路易斯·奥本海姆与路德维希·霍尔维恩，其在广告领域成就均很突出。 依据：行 77",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "汉斯·鲁迪·尔特",
+      "keep": "per-1006",
+      "drop": "per-1171",
+      "dir": "persons",
+      "keep_label": "汉斯·鲁迪·尔特",
+      "drop_label": "汉斯·鲁迪·尔特",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 204",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 79",
+      "keep_sum": "本章记格罗瓦尔德把伯恩哈德在豪乐鲍姆和施密特工作时的同事组合到一起，其中包括汉斯·鲁迪·尔特1881—1918年，其来柏林前曾在慕尼黑学习实用艺术。 依据：行 204",
+      "drop_sum": "本章记汉斯·鲁迪·尔特为德国宣传海报主要设计师之一（行77）；行79 记其描绘一位U型潜艇船长的一部分身影透过潜望镜凝视，处身巨大U艇之上、击沉并包围敌船。 依据：行 77",
+      "prov_added": 2
+    },
+    {
+      "kind": "A",
+      "name": "路德维希·霍尔维恩",
+      "keep": "per-1009",
+      "drop": "per-1174",
+      "dir": "persons",
+      "keep_label": "路德维希·霍尔维恩",
+      "drop_label": "路德维希·霍尔维恩",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 224",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 87",
+      "keep_sum": "本章记慕尼黑的路德维希·霍尔维恩1874—1949年为德国最高产的海报设计师之一，为服装、酒、香烟、巧克力和茶的生产商与运输商创作大量海报。 依据：行 224",
+      "drop_sum": "本章记路德维希·霍尔维恩为德国宣传海报主要设计师之一（行77），其广告海报继续强调英俊的男性形象、所绘皆为战时士兵（行79）；图19.06 录其为战争致残人员设立的卢顿多夫基金所作海报，1918年（行87）。 依据：行 77",
+      "prov_added": 2
+    },
+    {
+      "kind": "A",
+      "name": "保罗·艾里布",
+      "keep": "per-1018",
+      "drop": "per-1373",
+      "dir": "persons",
+      "keep_label": "保罗·艾里布",
+      "drop_label": "保罗·艾里布",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 287",
+      "drop_src": "2026-margolin-world-design-history-ii 行 195",
+      "keep_sum": "本章记保罗·波烈的服装设计图册《保罗·艾里布讲述保罗·波烈的服装设计》委托艺术家保罗·艾里布1883—1935年设计。 依据：行 287",
+      "drop_sum": "艺术家、设计师；1931年撰《利润与损失》，主张回归手工艺、反对标准化。 依据：行 195",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "罗杰·弗莱",
+      "keep": "per-1022",
+      "drop": "per-1121",
+      "dir": "persons",
+      "keep_label": "罗杰·弗莱",
+      "drop_label": "罗杰·弗莱",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 321",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md 行 371",
+      "keep_sum": "本章记艺术评论家罗杰·弗莱1866—1934年于1913年成立该工艺工作室。 依据：行 321",
+      "drop_sum": "本章记刘易斯虽曾加入罗杰·弗莱的欧米茄工坊，后因认为弗莱的后印象主义美学过于谨慎而离开，并在宣言中表明不同意工艺美术运动传统的适应目标哲学。 依据：行 371",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "约翰·哈索尔",
+      "keep": "per-1024",
+      "drop": "per-1630",
+      "dir": "persons",
+      "keep_label": "约翰·哈索尔",
+      "drop_label": "约翰·哈索尔",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 344",
+      "drop_src": "2026-margolin-world-design-history-ii 行 338",
+      "keep_sum": "图17.19记约翰·哈索尔的斯凯格内斯海报（1909年），其为以商业广告与地铁宣传知名的英国海报艺术家。 依据：行 344",
+      "drop_sum": "英国插画家；将民间风味的幽默插画风格引入招贴与书籍装帧。 依据：行 338",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "阿希尔·莫萨恩",
+      "keep": "per-1029",
+      "drop": "per-1178",
+      "dir": "persons",
+      "keep_label": "阿希尔·莫萨恩",
+      "drop_label": "阿希尔·莫萨恩",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 417",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 83",
+      "keep_sum": "本章记最初专职电影海报的法国艺术家阿希尔·莫萨恩1883—1952年，从法国艺术学校毕业后定居都灵，为意大利无声电影设计大量平面海报，1912年起在米兰工作。 依据：行 417",
+      "drop_sum": "本章记意大利的阿希尔·莫萨恩与达多维奇并列，同为本国海报宣传的推动者。 依据：行 83",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "查尔斯·丹吉布森",
+      "keep": "per-1039",
+      "drop": "per-1159",
+      "dir": "persons",
+      "keep_label": "查尔斯·丹吉布森",
+      "drop_label": "查尔斯·丹吉布森",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 525",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 70",
+      "keep_sum": "本章记查尔斯·丹吉布森1867—1944年与雷恩德克等插画家的作品形成了与众不同的代表人物。 依据：行 525",
+      "drop_sum": "本章记克瑞尔创建绘画宣传部，由著名艺术家查尔斯·丹吉布森领导；其时吉布森正任1901年成立的插画家协会主席，并自该协会招募设计战时海报的艺术家。 依据：行 70",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "罗伯特·德劳内",
+      "keep": "per-1074",
+      "drop": "per-1397",
+      "dir": "persons",
+      "keep_label": "罗伯特·德劳内",
+      "drop_label": "罗伯特·德劳内",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md 行 65",
+      "drop_src": "2026-margolin-world-design-history-ii 行 96",
+      "keep_sum": "本章记综合立体主义阶段的艺术家包括罗伯特·德劳内1885—1941年，其发展出俄耳甫斯主义的颜色研究。 依据：行 65",
+      "drop_sum": "艺术家，与索妮娅共创奥弗斯主义几何色彩抽象画。 依据：行 96",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "布莱斯·桑德拉尔",
+      "keep": "per-1075",
+      "drop": "per-1398",
+      "dir": "persons",
+      "keep_label": "布莱斯·桑德拉尔",
+      "drop_label": "布莱斯·桑德拉尔",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md 行 74",
+      "drop_src": "2026-margolin-world-design-history-ii 行 96",
+      "keep_sum": "本章记1918年费尔南德·莱热开始与诗人布莱斯·桑德拉尔合作，先为其诗《我是凶手》画插图。 依据：行 74",
+      "drop_sum": "作家，与索妮娅·德劳内合作一本书。 依据：行 96",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "阿道夫·迈耶",
+      "keep": "per-1202",
+      "drop": "per-1576",
+      "dir": "persons",
+      "keep_label": "阿道夫·迈耶",
+      "drop_label": "阿道夫·迈耶",
+      "keep_src": "2026-margolin-world-design-history-ii 行 23",
+      "drop_src": "2026-margolin-world-design-history-ii 行 156",
+      "keep_sum": "建筑师，与格罗皮乌斯合作设计德国最早的玻璃幕墙建筑法格斯鞋楦厂。 依据：行 23",
+      "drop_sum": "德国建筑师；在阿尔费尔德开办法古斯工厂。 依据：行 156",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "克里斯汀·戴尔",
+      "keep": "per-1267",
+      "drop": "per-1566",
+      "dir": "persons",
+      "keep_label": "克里斯汀·戴尔",
+      "drop_label": "克里斯汀·戴尔",
+      "keep_src": "2026-margolin-world-design-history-ii 行 276",
+      "drop_src": "2026-margolin-world-design-history-ii 行 144",
+      "keep_sum": "曾任包豪斯金属工作室技术教员；在法兰克福开展类似项目。 依据：行 276",
+      "drop_sum": "包豪斯前教师；早贝斯特莱特一年设计德国Typ K灯具。 依据：行 144",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "夏洛特·贝里安",
+      "keep": "per-1401",
+      "drop": "per-1543",
+      "dir": "persons",
+      "keep_label": "夏洛特·贝里安",
+      "drop_label": "夏洛特·贝里安",
+      "keep_src": "2026-margolin-world-design-history-ii 行 110",
+      "drop_src": "2026-margolin-world-design-history-ii 行 89",
+      "keep_sum": "设计师；在拉·迈特瑞斯学习，后加入勒·柯布西耶工作室，设计钢管躺椅。 依据：行 110",
+      "drop_sum": "法国设计师；与勒·柯布西耶、让纳雷共同参与Venesta的展览。 依据：行 89",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "马丁工作室",
+      "keep": "ins-0293",
+      "drop": "ins-0402",
+      "dir": "institutions",
+      "keep_label": "马丁工作室",
+      "drop_label": "马丁工作室",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 283",
+      "drop_src": "2026-margolin-world-design-history-ii 行 13",
+      "keep_sum": "源文述及马丁工作室，该处原文作：“回到巴黎后，他成立了马丁工作室（Atelier Martine），这是一个装饰艺术工作室，主要由工人家庭的年轻女孩组成”。 依据：行 283",
+      "drop_sum": "保罗·波切利的新艺术运动工作室，法国艺术品公司成员曾在此学习。 依据：行 13",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "美国制造系统",
+      "keep": "trm-0348",
+      "drop": "trm-0596",
+      "dir": "terms",
+      "keep_label": "美国制造系统",
+      "drop_label": "美国制造系统",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md 行 544",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md 行 544",
+      "keep_sum": "原文称惠特尼以通用零部件制造步枪的方法后来被称为\\\"美国制造系统\\\"（American system of manufacture），创造该名词的政治家亨利·克莱希望词条含更广泛的意义，即把具有相同公共诉求的国民群体的资本与资源集中起来建设完整的自上而下产业。 依据：行 544",
+      "drop_sum": "原文称惠特尼为步枪量产改良生产体系，这种使用通用零部件制造的方法后来被称为“美国制造系统”(American system of manufacture)，创造该名词的政治家亨利·克莱希望该词条包含更为广泛的意义。依据：行 544",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "四足动物通史",
+      "keep": "wrk-0149",
+      "drop": "wrk-0450",
+      "dir": "works",
+      "keep_label": "四足动物通史",
+      "drop_label": "四足动物通史",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第8章 欧洲与美国的工业革命/full8.md 行 287",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第13章美国/full13.md 行 445",
+      "keep_sum": "本章记比威克除为众多18世纪作者绘制精巧的书籍插图外，1790年出版发行了自己的巨著《四足动物通史》，并分别在1797年和1804年出版两卷《英国鸟类史》（图 8.09）。 依据：行 287",
+      "drop_sum": "文献综述述及《四足动物通史》，该处原文作：“为在1804年印制美国版的比尤伊克(Bewick)《四足动物通史》（General Historyof Quadrupeds），安德森复制了200多张比尤伊克木版并制作了100多种补白图案花饰”。 依据：行 445",
+      "prov_added": 1
+    },
+    {
+      "kind": "A",
+      "name": "Signs of the Times",
+      "keep": "wrk-0228",
+      "drop": "wrk-0303",
+      "dir": "works",
+      "keep_label": "Signs of the Times",
+      "drop_label": "Signs of the Times",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 409",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 409",
+      "keep_sum": "参考文献列 Carlyle, Thomas 的《Signs of the Times》一条书目，出版项作“(1829 ), in Herbert LeSourd Creek, ed. The Best of Carlyle: Selected Essays and Passages. New York: omas Nelson, 1939.”。 依据：行 409",
+      "drop_sum": "参考文献列 Carlyle, Thomas 的《Signs of the Times》一条书目，出版项作“(1829 ), in Herbert LeSourd Creek, ed. The Best of Carlyle: Selected Essays and Passages. New York: omas Nelson, 1939.”。 依据：行 409",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "UntoThisLast",
+      "keep": "wrk-0233",
+      "drop": "wrk-0295",
+      "dir": "works",
+      "keep_label": "UntoThisLast",
+      "drop_label": "UntoThisLast",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 27",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 27",
+      "keep_sum": "文献综述述及《UntoThisLast》，该处原文作：“这些文章以《给未来者言》（UntoThisLast）为名出版，该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作“我生命的转折点””。 依据：行 27",
+      "drop_sum": "文献综述述及《UntoThisLast》，该处原文作：“这些文章以《给未来者言》（UntoThisLast）为名出版，该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作“我生命的转折点””。 依据：行 27",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "William Morris",
+      "keep": "wrk-0308",
+      "drop": "wrk-0291",
+      "dir": "works",
+      "keep_label": "William Morris",
+      "drop_label": "William Morris",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 381",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 381",
+      "keep_sum": "参考文献列 Parry, Linda, ed 的《William Morris》一条书目，出版项作“New York: Harry N. Abrams, 1996.”。 依据：行 381",
+      "drop_sum": "文献综述述及《William Morris》，该处原文作：“”。 依据：行 381",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "Arts and CraftsEssays",
+      "keep": "wrk-0304",
+      "drop": "wrk-0305",
+      "dir": "works",
+      "keep_label": "Arts and CraftsEssays",
+      "drop_label": "Arts and CraftsEssays",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md 行 170",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md 行 170",
+      "keep_sum": "文献综述述及《Arts and CraftsEssays》，该处原文作：“该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题”。 依据：行 170",
+      "drop_sum": "文献综述述及《Arts and CraftsEssays》，该处原文作：“该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题”。 依据：行 170",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "W. A. S. Benson, Machinery…",
+      "keep": "wrk-0306",
+      "drop": "wrk-0307",
+      "dir": "works",
+      "keep_label": "W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,",
+      "drop_label": "W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 415",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 415",
+      "keep_sum": "参考文献列 Crawford, Alan 的《W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,》一条书目，出版项作“The Journal of Decorative and Propaganda Arts 24 (2002).”。 依据：行 415",
+      "drop_sum": "参考文献列 Crawford, Alan 的《W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,》一条书目，出版项作“The Journal of Decorative and Propaganda Arts 24 (2002).”。 依据：行 415",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "黎明",
+      "keep": "wrk-0338",
+      "drop": "wrk-0758",
+      "dir": "works",
+      "keep_label": "黎明",
+      "drop_label": "黎明",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md 行 347",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md 行 347",
+      "keep_sum": "文献综述述及《黎明》，该处原文作：“希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长”。 依据：行 347",
+      "drop_sum": "文献综述述及《黎明》，该处原文作：“希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长”。 依据：行 347",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "Art Nouveau and Art Deco Lighting",
+      "keep": "wrk-0386",
+      "drop": "wrk-0387",
+      "dir": "works",
+      "keep_label": "Art Nouveau and Art Deco Lighting",
+      "drop_label": "Art Nouveau and Art Deco Lighting",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 540",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 540",
+      "keep_sum": "参考文献列 Duncan, Alastair 的《Art Nouveau and Art Deco Lighting》一条书目，出版项作“London: Thames and Hudson, 1978.”。 依据：行 540",
+      "drop_sum": "参考文献列 Duncan, Alastair 的《Art Nouveau and Art Deco Lighting》一条书目，出版项作“London: Thames and Hudson, 1978.”。 依据：行 540",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "Ruskin and the Art-Workmen…",
+      "keep": "wrk-0564",
+      "drop": "wrk-0608",
+      "dir": "works",
+      "keep_label": "Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,",
+      "drop_label": "Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md 行 458",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第14章 加拿大、澳大利亚和新西兰/full14.md 行 458",
+      "keep_sum": "参考文献列 Davis, Angela E. 的《Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,》一条书目，出版项作“in David Latham, ed. Scarlet Hunters: Pre-Raphaelitism in Canada. Toronto: Archives of Canadian Art and Design, 1998.”。 依据：行 458",
+      "drop_sum": "参考文献列 Davis, Angela E. 的《Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,》一条书目，出版项作“in David Latham, ed. Scarlet Hunters: Pre-Raphaelitism in Canada. Toronto: Archives of Canadian Art and Design, 1998.”。 依据：行 458",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "SemanaIlustrada",
+      "keep": "wrk-0619",
+      "drop": "wrk-0621",
+      "dir": "works",
+      "keep_label": "SemanaIlustrada",
+      "drop_label": "SemanaIlustrada",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md 行 112",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第15章其他各个地区的初步工业化/full15.md 行 112",
+      "keep_sum": "文献综述述及《SemanaIlustrada》，该处原文作：“他的画常常出现在《图画周刊》（SemanaIlustrada）上，这家刊物是巴西首批重要的画报之一，创刊于1860年”。 依据：行 112",
+      "drop_sum": "文献综述述及《SemanaIlustrada》，该处原文作：“他的画常常出现在《图画周刊》（SemanaIlustrada）上，这家刊物是巴西首批重要的画报之一，创刊于1860年”。 依据：行 112",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "Maria Montessori: Her Life and Work",
+      "keep": "wrk-0741",
+      "drop": "wrk-0742",
+      "dir": "works",
+      "keep_label": "Maria Montessori: Her Life and Work",
+      "drop_label": "Maria Montessori: Her Life and Work",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 706",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 706",
+      "keep_sum": "参考文献列 Standing, E. M 的《Maria Montessori: Her Life and Work》一条书目，出版项作“New York and Toronto: New American Library, 1962.”。 依据：行 706",
+      "drop_sum": "参考文献列 Standing, E. M 的《Maria Montessori: Her Life and Work》一条书目，出版项作“New York and Toronto: New American Library, 1962.”。 依据：行 706",
+      "prov_added": 0
+    },
+    {
+      "kind": "A",
+      "name": "The House of Krupp…",
+      "keep": "wrk-0829",
+      "drop": "wrk-0837",
+      "dir": "works",
+      "keep_label": "The House of Krupp: The Steel Dynasty that Armed the Nazis",
+      "drop_label": "The House of Krupp: The Steel Dynasty that Armed the Nazis",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 99",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第19章第一次世界大战/full19.md 行 99",
+      "keep_sum": "参考文献列 Batty, Peter 的《The House of Krupp: The Steel Dynasty that Armed the Nazis》一条书目，出版项作“With a new afterword by the author. New York: Cooper Square Press, 2001(c.1966).”。 依据：行 99",
+      "drop_sum": "参考文献列 Batty, Peter 的《The House of Krupp: The Steel Dynasty that Armed the Nazis》一条书目，出版项作“With a new afterword by the author. New York: Cooper Square Press, 2001(c.1966).”。 依据：行 99",
+      "prov_added": 0
+    },
+    {
+      "kind": "D",
+      "name": "Alexander Rodchenko",
+      "keep": "per-1183",
+      "drop": "per-1356",
+      "dir": "persons",
+      "keep_label": "亚历山大·罗德琴科",
+      "drop_label": "亚历山大·罗德钦科",
+      "keep_src": "2026-margolin-world-design-history-ii 行 87",
+      "drop_src": "2026-margolin-world-design-history-ii 行 23",
+      "keep_sum": "俄国构成主义设计师；参与艺术部、Vkhutemas、广告与出版设计。 依据：行 87",
+      "drop_sum": "苏联构成主义艺术家，设计苏联展厅内的工人俱乐部。 依据：行 23",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "Alexander Rodchenko",
+      "keep": "per-1183",
+      "drop": "per-1774",
+      "dir": "persons",
+      "keep_label": "亚历山大·罗德琴科",
+      "drop_label": "亚历山大·罗钦可",
+      "keep_src": "2026-margolin-world-design-history-ii 行 87",
+      "drop_src": "2026-margolin-world-design-history-ii 行 256",
+      "keep_sum": "俄国构成主义设计师；参与艺术部、Vkhutemas、广告与出版设计。 依据：行 87",
+      "drop_sum": "",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "Amédée Ozenfant",
+      "keep": "per-1378",
+      "drop": "per-1854",
+      "dir": "persons",
+      "keep_label": "阿米蒂·奥泽方",
+      "drop_label": "阿梅德·奥占芳",
+      "keep_src": "2026-margolin-world-design-history-ii 行 67",
+      "drop_src": "2026-margolin-world-design-history-ii 行 463",
+      "keep_sum": "画家；与勒·柯布西耶、德尔梅创办《新精神》，倡纯粹主义。 依据：行 67",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Catherine Beecher",
+      "keep": "per-1276",
+      "drop": "per-1746",
+      "dir": "persons",
+      "keep_label": "凯瑟琳·比彻",
+      "drop_label": "凯瑟琳·毕秋",
+      "keep_src": "2026-margolin-world-design-history-ii 行 306",
+      "drop_src": "2026-margolin-world-design-history-ii 行 122",
+      "keep_sum": "美国人；其家居效率观念激发许特·利霍茨基设计法兰克福厨房。 依据：行 306",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "E. McKnight Kauffer",
+      "keep": "per-1026",
+      "drop": "per-1510",
+      "dir": "persons",
+      "keep_label": "E. 麦克奈特·考夫",
+      "drop_label": "麦克莱特·考福尔",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 354",
+      "drop_src": "2026-margolin-world-design-history-ii 行 7",
+      "keep_sum": "本章记1915年皮克发现刚从巴黎抵达伦敦的年轻美国艺术家E. 麦克奈特·考夫1890—1954年，考夫为地铁制作四幅海报使公司广告更具程式化外观。 依据：行 354",
+      "drop_sum": "美国现代平面设计师，长期在英国工作；为伦敦地铁、壳牌、帝国航空设计招贴，压抑个人风格以适应营销管理局方针。 依据：行 7",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "E. McKnight Kauffer",
+      "keep": "per-1026",
+      "drop": "per-1867",
+      "dir": "persons",
+      "keep_label": "E. 麦克奈特·考夫",
+      "drop_label": "E.麦克纳特·考夫",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 354",
+      "drop_src": "2026-margolin-world-design-history-ii 行 521",
+      "keep_sum": "本章记1915年皮克发现刚从巴黎抵达伦敦的年轻美国艺术家E. 麦克奈特·考夫1890—1954年，考夫为地铁制作四幅海报使公司广告更具程式化外观。 依据：行 354",
+      "drop_sum": "",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "El Lissitzky",
+      "keep": "per-1187",
+      "drop": "per-1219",
+      "dir": "persons",
+      "keep_label": "埃尔·利西茨基",
+      "drop_label": "埃尔·李西茨基",
+      "keep_src": "2026-margolin-world-design-history-ii 行 74",
+      "drop_src": "2026-margolin-world-design-history-ii 行 70",
+      "keep_sum": "俄国/苏联艺术家，1890—1941；Proun与展览设计代表人物。 依据：行 74",
+      "drop_sum": "苏俄艺术家、建筑师；设计《物象》封面与《版式形貌》宣言。 依据：行 70",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Erté",
+      "keep": "per-1459",
+      "drop": "per-1902",
+      "dir": "persons",
+      "keep_label": "埃尔特",
+      "drop_label": "厄特",
+      "keep_src": "2026-margolin-world-design-history-ii 行 227",
+      "drop_src": "2026-margolin-world-design-history-ii 行 605",
+      "keep_sum": "插画家（Erté），为《时尚》等杂志绘时装插图。 依据：行 227",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Ghislaine Wood",
+      "keep": "per-1658",
+      "drop": "per-1962",
+      "dir": "persons",
+      "keep_label": "吉莱纳·伍德",
+      "drop_label": "吉思莲·伍德",
+      "keep_src": "2026-margolin-world-design-history-ii 行 361",
+      "drop_src": "2026-margolin-world-design-history-ii 行 734",
+      "keep_sum": "英国策展人；合编《装饰艺术（1910—1939）》，为V&A大型展览目录。 依据：行 361",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Grete Schütte-Lihotzky",
+      "keep": "per-1275",
+      "drop": "per-1748",
+      "dir": "persons",
+      "keep_label": "玛格丽特·许特·利霍茨基",
+      "drop_label": "格雷特",
+      "keep_src": "2026-margolin-world-design-history-ii 行 306",
+      "drop_src": "2026-margolin-world-design-history-ii 行 122",
+      "keep_sum": "奥地利出身的女建筑师；设计法兰克福厨房，以效率与船上厨房形式为基础。 依据：行 306",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Herbert Bayer",
+      "keep": "per-1242",
+      "drop": "per-1575",
+      "dir": "persons",
+      "keep_label": "赫伯特·拜耳",
+      "drop_label": "赫伯特·拜尔",
+      "keep_src": "2026-margolin-world-design-history-ii 行 156",
+      "drop_src": "2026-margolin-world-design-history-ii 行 154",
+      "keep_sum": "包豪斯学生、后为教员；主持广告与印刷工作室，设计通用字母表。 依据：行 156",
+      "drop_sum": "包豪斯前教师；应里德之请为《艺术与工业》作装帧设计。 依据：行 154",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "Herbert Bayer",
+      "keep": "per-1242",
+      "drop": "per-1865",
+      "dir": "persons",
+      "keep_label": "赫伯特·拜耳",
+      "drop_label": "赫伯特·拜耶",
+      "keep_src": "2026-margolin-world-design-history-ii 行 156",
+      "drop_src": "2026-margolin-world-design-history-ii 行 509",
+      "keep_sum": "包豪斯学生、后为教员；主持广告与印刷工作室，设计通用字母表。 依据：行 156",
+      "drop_sum": "",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "Hin Bredendieck",
+      "keep": "per-1261",
+      "drop": "per-1818",
+      "dir": "persons",
+      "keep_label": "欣·布雷登迪克",
+      "drop_label": "布雷登迪克",
+      "keep_src": "2026-margolin-world-design-history-ii 行 262",
+      "drop_src": "2026-margolin-world-design-history-ii 行 395",
+      "keep_sum": "包豪斯学生；以钢管与胶合板设计折叠椅。 依据：行 262",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Imre Reiner",
+      "keep": "per-1313",
+      "drop": "per-1876",
+      "dir": "persons",
+      "keep_label": "伊姆雷·赖纳",
+      "drop_label": "伊姆雷·莱内尔",
+      "keep_src": "2026-margolin-world-design-history-ii 行 397",
+      "drop_src": "2026-margolin-world-design-history-ii 行 544",
+      "keep_sum": "版式与字体设计师，施耐德勒学生；设计柯文纳斯字体。 依据：行 397",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "J.J.P. Oud",
+      "keep": "per-1725",
+      "drop": "per-1286",
+      "dir": "persons",
+      "keep_label": "J.J.P. 奥德",
+      "drop_label": "J. J.P. 乌德琴",
+      "keep_src": "2026-margolin-world-design-history-ii 行 96",
+      "drop_src": "2026-margolin-world-design-history-ii 行 315",
+      "keep_sum": "",
+      "drop_sum": "荷兰建筑师；为低收入群体设计魏森霍夫联排住宅。 依据：行 315",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Kazimir Malevich",
+      "keep": "per-1186",
+      "drop": "per-1255",
+      "dir": "persons",
+      "keep_label": "卡希米尔·马列维奇",
+      "drop_label": "卡西米尔·马列维奇",
+      "keep_src": "2026-margolin-world-design-history-ii 行 72",
+      "drop_src": "2026-margolin-world-design-history-ii 行 254",
+      "keep_sum": "俄国画家，1878—1935；至上主义发起人。 依据：行 72",
+      "drop_sum": "苏俄至上主义艺术家；著《抽象世界》，列入包豪斯丛书。 依据：行 254",
+      "prov_added": 3
+    },
+    {
+      "kind": "D",
+      "name": "Kazimir Malevich",
+      "keep": "per-1186",
+      "drop": "per-1110",
+      "dir": "persons",
+      "keep_label": "卡希米尔·马列维奇",
+      "drop_label": "卡齐米尔·马勒维奇",
+      "keep_src": "2026-margolin-world-design-history-ii 行 72",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第18章 先锋派的艺术与文学/full18.md 行 346",
+      "keep_sum": "俄国画家，1878—1935；至上主义发起人。 依据：行 72",
+      "drop_sum": "本章记卡齐米尔·马勒维奇（Kazimir Malevich，1878—1935年）为三人中采用立体主义技法最多者；1913年与克鲁乔内赫合作数种书，为诗集《仔猪》作插图（行346）。 依据：行 336",
+      "prov_added": 3
+    },
+    {
+      "kind": "D",
+      "name": "Kenneth Day",
+      "keep": "per-1963",
+      "drop": "per-1671",
+      "dir": "persons",
+      "keep_label": "肯尼斯·戴",
+      "drop_label": "肯尼思·德",
+      "keep_src": "2026-margolin-world-design-history-ii 行 734",
+      "drop_src": "2026-margolin-world-design-history-ii 行 369",
+      "keep_sum": "",
+      "drop_sum": "主编《欧洲与美国的书籍印刷（19151965）》。 依据：行 369",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Leo Marfurt",
+      "keep": "per-1597",
+      "drop": "per-1807",
+      "dir": "persons",
+      "keep_label": "利奥·马弗特",
+      "drop_label": "里奥·马福特",
+      "keep_src": "2026-margolin-world-design-history-ii 行 214",
+      "drop_src": "2026-margolin-world-design-history-ii 行 364",
+      "keep_sum": "瑞士海报画家，1894—1977；为伦敦与东北地区铁路公司作招贴。 依据：行 214",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Max Burchartz",
+      "keep": "per-1775",
+      "drop": "per-1315",
+      "dir": "persons",
+      "keep_label": "麦克斯·布尔查兹",
+      "drop_label": "马克斯·布肖茨",
+      "keep_src": "2026-margolin-world-design-history-ii 行 258",
+      "drop_src": "2026-margolin-world-design-history-ii 行 401",
+      "keep_sum": "",
+      "drop_sum": "画家、图像设计师；与肯尼斯创办广告构造工作室，后任教福克旺学校。 依据：行 401",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Paul Colin",
+      "keep": "per-1406",
+      "drop": "per-1626",
+      "dir": "persons",
+      "keep_label": "保罗·柯林",
+      "drop_label": "保罗·科林",
+      "keep_src": "2026-margolin-world-design-history-ii 行 117",
+      "drop_src": "2026-margolin-world-design-history-ii 行 331",
+      "keep_sum": "平面设计师，现代艺术家联盟成员。 依据：行 117",
+      "drop_sum": "法国设计师；亨利翁曾随其在巴黎学习。 依据：行 331",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Pierre Jeanneret",
+      "keep": "per-1542",
+      "drop": "per-1402",
+      "dir": "persons",
+      "keep_label": "皮埃尔·让纳雷",
+      "drop_label": "皮埃尔·纳雷",
+      "keep_src": "2026-margolin-world-design-history-ii 行 89",
+      "drop_src": "2026-margolin-world-design-history-ii 行 112",
+      "keep_sum": "瑞士建筑师；与勒·柯布西耶、贝里安共同参与Venesta的展览。 依据：行 89",
+      "drop_sum": "设计师，与勒·柯布西耶、贝里安合作开发家具。 依据：行 112",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Rudolf Koch",
+      "keep": "per-0239",
+      "drop": "per-1309",
+      "dir": "persons",
+      "keep_label": "鲁道夫·科赫",
+      "drop_label": "鲁道夫·柯赫",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md 行 293",
+      "drop_src": "2026-margolin-world-design-history-ii 行 390",
+      "keep_sum": "本章记新艺术运动的改革为鲁道夫·科赫(Rudolph Koch)与保罗·瑞纳、简·塔希萧尔特等德国排版师的设计与现代罗马字体工作打下基础。 依据：行 293",
+      "drop_sum": "金世博铸字厂造型设计师；设计卡贝尔、齐柏林、诺伊兰等字体。 依据：行 390",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "Rudolf Koch",
+      "keep": "per-0239",
+      "drop": "per-1614",
+      "dir": "persons",
+      "keep_label": "鲁道夫·科赫",
+      "drop_label": "鲁道夫·科赫",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第6章 欧洲文艺复兴与奥斯曼帝国/full6.md 行 293",
+      "drop_src": "2026-margolin-world-design-history-ii 行 301",
+      "keep_sum": "本章记新艺术运动的改革为鲁道夫·科赫(Rudolph Koch)与保罗·瑞纳、简·塔希萧尔特等德国排版师的设计与现代罗马字体工作打下基础。 依据：行 293",
+      "drop_sum": "德国字体设计者；其厚黑体为沃尔普设计艾伯塔斯时所追摹。 依据：行 301",
+      "prov_added": 2
+    },
+    {
+      "kind": "D",
+      "name": "Sonia Delaunay",
+      "keep": "per-1396",
+      "drop": "per-1744",
+      "dir": "persons",
+      "keep_label": "索妮娅·德劳内",
+      "drop_label": "索尼亚·德劳内",
+      "keep_src": "2026-margolin-world-design-history-ii 行 96",
+      "drop_src": "2026-margolin-world-design-history-ii 行 118",
+      "keep_sum": "艺术家；与丈夫共创奥弗斯主义，将几何色彩用于装饰艺术、时装与纺织品。 依据：行 96",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Sophie Taeuber-Arp",
+      "keep": "per-1377",
+      "drop": "per-1844",
+      "dir": "persons",
+      "keep_label": "索菲·陶伯-阿尔普",
+      "drop_label": "苏菲·陶柏·阿尔普",
+      "keep_src": "2026-margolin-world-design-history-ii 行 59",
+      "drop_src": "2026-margolin-world-design-history-ii 行 447",
+      "keep_sum": "艺术家，阿尔普之妻；设计黎明宫点心店、茶室与酒吧。 依据：行 59",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Victor Bourgeois",
+      "keep": "per-1284",
+      "drop": "per-1795",
+      "dir": "persons",
+      "keep_label": "维克托·布儒瓦",
+      "drop_label": "维克多·布尔热瓦",
+      "keep_src": "2026-margolin-world-design-history-ii 行 315",
+      "drop_src": "2026-margolin-world-design-history-ii 行 323",
+      "keep_sum": "建筑师；参与魏森霍夫国际建筑展住宅设计。 依据：行 315",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Walter Dexel",
+      "keep": "per-1277",
+      "drop": "per-1866",
+      "dir": "persons",
+      "keep_label": "沃尔特·德雷赛尔",
+      "drop_label": "沃尔特·德克赛尔",
+      "keep_src": "2026-margolin-world-design-history-ii 行 310",
+      "drop_src": "2026-margolin-world-design-history-ii 行 507",
+      "keep_sum": "图像设计师、画廊负责人；任新法兰克福设计顾问，主管城市广告与灯光广告位置。 依据：行 310",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "CIAM",
+      "keep": "ins-0415",
+      "drop": "ins-0463",
+      "dir": "institutions",
+      "keep_label": "国际现代建筑协会",
+      "drop_label": "现代建筑国际会议",
+      "keep_src": "2026-margolin-world-design-history-ii 行 117",
+      "drop_src": "2026-margolin-world-design-history-ii 行 91",
+      "keep_sum": "CIAM，在年会上讨论大众住宅与大批量生产议题。 依据：行 117",
+      "drop_sum": "国际现代建筑会议；1929年会议强调室内「极少主义」特征。 依据：行 91",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Bon Marché",
+      "keep": "ins-0123",
+      "drop": "ins-0452",
+      "dir": "institutions",
+      "keep_label": "蓬马歇",
+      "drop_label": "好商佳",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第11章 博览会时代：英国之外的欧洲/full11.md 行 23",
+      "drop_src": "2026-margolin-world-design-history-ii 行 61",
+      "keep_sum": "源文述及蓬马歇，该处原文作：“程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché)、罗浮宫（Louvre)、普兰当（Printemps）等纷纷开业（图11.01）”。 依据：行 23",
+      "drop_sum": "法国百货公司；保罗·福洛在此开设家具与装饰艺术工作室。 依据：行 61",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "La Maison Moderne",
+      "keep": "ins-0174",
+      "drop": "ins-0408",
+      "dir": "institutions",
+      "keep_label": "现代之家",
+      "drop_label": "拉麦森现代",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 133",
+      "drop_src": "2026-margolin-world-design-history-ii 行 17",
+      "keep_sum": "源文述及现代之家，该处原文作：“麦耶-格拉非也成立了一个家具工作室作为他零售店的一部分—“现代之家”(La Maison Moderne)，其外观是由亨利·凡·德·维尔德用他的抽象线形风格所设计的”。 依据：行 133",
+      "drop_sum": "迈耶-格雷夫经营的工作室（La Maison Moderne），杜弗莱纳曾管理。 依据：行 17",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Malik Verlag",
+      "keep": "ins-0337",
+      "drop": "ins-0620",
+      "dir": "institutions",
+      "keep_label": "马利克出版社",
+      "drop_label": "马立克出版社",
+      "keep_src": "2026-margolin-world-design-history-ii 行 35",
+      "drop_src": "2026-margolin-world-design-history-ii 行 487",
+      "keep_sum": "柏林左翼出版社，发行《新青年》《人人足球》等政治出版物。 依据：行 35",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Michelin",
+      "keep": "ins-0288",
+      "drop": "ins-0423",
+      "dir": "institutions",
+      "keep_label": "米其林",
+      "drop_label": "米其林公司",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 38",
+      "drop_src": "2026-margolin-world-design-history-ii 行 170",
+      "keep_sum": "源文述及米其林，该处原文作：“一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）”。 依据：行 38",
+      "drop_sum": "轮胎制造商，收购雪铁龙公司并接管经营。 依据：行 170",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "About Two Squares",
+      "keep": "wrk-1048",
+      "drop": "wrk-1102",
+      "dir": "works",
+      "keep_label": "《两个正方形的故事》",
+      "drop_label": "《关于两个正方形》",
+      "keep_src": "2026-margolin-world-design-history-ii 行 81",
+      "drop_src": "2026-margolin-world-design-history-ii 行 401",
+      "keep_sum": "利西茨基1920年作、1922年由戈斯达特在柏林出版的儿童读物。 依据：行 81",
+      "drop_sum": "李西茨基出版于柏林的革新性专著（About Two Squares），影响奇肖尔德的新版式。 依据：行 401",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "History of Industrial Design",
+      "keep": "wrk-1190",
+      "drop": "wrk-1418",
+      "dir": "works",
+      "keep_label": "《工业设计史，19191990：设计的疆域》",
+      "drop_label": "《丁业设计史19191990：设计至上》",
+      "keep_src": "2026-margolin-world-design-history-ii 行 305",
+      "drop_src": "2026-margolin-world-design-history-ii 行 734",
+      "keep_sum": "法国现代设计通史文献之一（History of Industrial Design, 1919-1990）。 依据：行 305",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Modernism in Design",
+      "keep": "wrk-1299",
+      "drop": "wrk-1420",
+      "dir": "works",
+      "keep_label": "《设计中的现代主义》",
+      "drop_label": "《现代主义设计》",
+      "keep_src": "2026-margolin-world-design-history-ii 行 361",
+      "drop_src": "2026-margolin-world-design-history-ii 行 734",
+      "keep_sum": "格林哈尔希主编的文集；收侯德论英国现代主义之文。 依据：行 361",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Étude sur le mouvement d’art décoratif",
+      "keep": "wrk-0702",
+      "drop": "wrk-1379",
+      "dir": "works",
+      "keep_label": "德国的装饰艺术运动",
+      "drop_label": "《德国装饰艺术运动研究》",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第17章 欧美现代设计/full17.md 行 305",
+      "drop_src": "2026-margolin-world-design-history-ii 行 387",
+      "keep_sum": "文献综述述及《德国的装饰艺术运动》，该处原文作：“勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫…”。 依据：行 305",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Wren's City Churches",
+      "keep": "wrk-0239",
+      "drop": "wrk-0885",
+      "dir": "works",
+      "keep_label": "Wren's City Churches",
+      "drop_label": "雷恩市教堂扉页设计",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 119",
+      "drop_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 119",
+      "keep_sum": "文献综述述及《Wren's City Churches》，该处原文作：“马克穆多卓越的绘图技巧在他1883年设计的《雷恩市教堂》(Wren's City Churches)(图10.05）一书的扉页上彰显无遗”。 依据：行 119",
+      "drop_sum": "源文未给专名，本卡 label 取编者概括名「雷恩市教堂扉页设计」，该处原文作：“马克穆多卓越的绘图技巧在他1883年设计的《雷恩市教堂》(Wren's City Churches)(图10.05）一书的扉页上彰显无遗。”。 依据：行 119",
+      "prov_added": 0
+    },
+    {
+      "kind": "D",
+      "name": "Daily Herald",
+      "keep": "wrk-1246",
+      "drop": "wrk-1262",
+      "dir": "works",
+      "keep_label": "《每日前锋报》",
+      "drop_label": "《每日信使报》",
+      "keep_src": "2026-margolin-world-design-history-ii 行 261",
+      "drop_src": "2026-margolin-world-design-history-ii 行 319",
+      "keep_sum": "英国报纸；考福尔曾以其有棱角的鸟形作招贴，后被李-艾略特改造为帝国航空的鸟形标志。 依据：行 261",
+      "drop_sum": "英国报纸；考福尔为其作招贴，以抽象飞鸟描述，受漩涡派与内文森、刘易斯绘画影响。 依据：行 319",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Flying Scotsman",
+      "keep": "wrk-1237",
+      "drop": "wrk-1376",
+      "dir": "works",
+      "keep_label": "苏格兰火车头飞人",
+      "drop_label": "飞翔的苏格兰人",
+      "keep_src": "2026-margolin-world-design-history-ii 行 216",
+      "drop_src": "2026-margolin-world-design-history-ii 行 364",
+      "keep_sum": "雷斯利A1机车的设计品牌；其字符与图标采用吉尔字体手绘。 依据：行 216",
+      "drop_sum": "",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Bubbles（米莱斯）",
+      "keep": "wrk-0875",
+      "drop": "wrk-1238",
+      "dir": "works",
+      "keep_label": "泡泡",
+      "drop_label": "《泡沫》",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第9章博览会时代：英国/full9.md 行 235",
+      "drop_src": "2026-margolin-world-design-history-ii 行 221",
+      "keep_sum": "源文述及泡泡，该处原文作：“verett Millais)那里购买了-幅内容感性的绘画《泡泡》（Bubbles)，上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景”。 依据：行 235",
+      "drop_sum": "米莱的学院派绘画；被皮尔斯购来为肥皂做广告，标志其广告路径回归19世纪。 依据：行 221",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Red House",
+      "keep": "ach-0027",
+      "drop": "ach-0095",
+      "dir": "architectures",
+      "keep_label": "红屋",
+      "drop_label": "红房子",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第10章手工艺理想与艺术运动：英国及其他地区/full10.md 行 43",
+      "drop_src": "2026-margolin-world-design-history-ii 行 35",
+      "keep_sum": "源文述及红屋，该处原文作：“红屋，贝克斯利希斯，1859年”。源文称其以朴素红砖建造，为莫里斯夫妇第一处私人住所。 依据：行 50",
+      "drop_sum": "菲利普·韦伯为威廉·莫里斯设计的住宅，源文将其列为阿姆斯特丹学派保障性住房之前英国郊区别墅的代表。 依据：行 35",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Hill House",
+      "keep": "ach-0046",
+      "drop": "ach-0097",
+      "dir": "architectures",
+      "keep_label": "希尔住宅",
+      "drop_label": "山丘小屋",
+      "keep_src": "02-sources/2026-margolin-world-design-history-i/第12章 新艺术和装饰的冲动/full12.md 行 255",
+      "drop_src": "2026-margolin-world-design-history-ii 行 35",
+      "keep_sum": "源文述及希尔住宅，该处原文作：“为出版商瓦尔特·布兰奇(WalterBlackie）设计的“希尔住宅”（HillHouse）中”。源文称其为麦金托什为出版人布兰奇设计，外观简洁性与沃塞乡村别墅一致。 依据：行 255",
+      "drop_sum": "马金托什在格拉斯哥城外设计的小屋，源文列为阿姆斯特丹学派住宅群的英国先例之一。 依据：行 35",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "Neue Sachlichkeit",
+      "keep": "trm-0605",
+      "drop": "trm-0626",
+      "dir": "terms",
+      "keep_label": "新写实主义",
+      "drop_label": "新客观主义",
+      "keep_src": "2026-margolin-world-design-history-ii 行 164",
+      "drop_src": "2026-margolin-world-design-history-ii 行 241",
+      "keep_sum": "1920年代德国的理性审美观念（Neue Sachlichkeit），强调简约形式，为进步艺术、设计与建筑的标志性理念。 依据：行 164",
+      "drop_sum": "德国1920年代的客观写实取向，法国广告摄影常与超现实主义混合使用。 依据：行 241",
+      "prov_added": 1
+    },
+    {
+      "kind": "D",
+      "name": "New Typography",
+      "keep": "trm-0639",
+      "drop": "trm-0640",
+      "dir": "terms",
+      "keep_label": "新印刷派",
+      "drop_label": "“新版面”",
+      "keep_src": "2026-margolin-world-design-history-ii 行 151",
+      "drop_src": "2026-margolin-world-design-history-ii 行 238",
+      "keep_sum": "源自德国的排版取向，主张客观、非对称、以摄影与无衬线字体为基础的版面；兹瓦特是其荷兰代表。 依据：行 151",
+      "drop_sum": "奇肖尔德发起的排版运动，受风格派、俄国构成主义与包豪斯影响，主张字体与版面布局采取更客观的方法。 依据：行 238",
+      "prov_added": 1
+    }
+  ],
+  "merges": [
+    {
+      "keep": "per-0081",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "作者序记赫伯特·乔治·威尔斯(H.G. Wells)与汤因比、麦克内尔等个人同属按自身视角编撰世界历史的早期作者。 依据：行 57",
+      "sum_after": "作者序记赫伯特·乔治·威尔斯(H.G. Wells)与汤因比、麦克内尔等个人同属按自身视角编撰世界历史的早期作者。 依据：行 57"
+    },
+    {
+      "keep": "per-0195",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Henry Ford"
+      ],
+      "notes": [],
+      "sum_before": "本章记16世纪早期威尼斯军械厂达到顶峰、雇用16000名工人，采用三步工序提高效率，其移动型生产线早于亨利·福特（Henry Ford）数个世纪，在最高效时期能一天交付一艘建成的海军船只。 依据：行 83",
+      "sum_after": "本章记16世纪早期威尼斯军械厂达到顶峰、雇用16000名工人，采用三步工序提高效率，其移动型生产线早于亨利·福特（Henry Ford）数个世纪，在最高效时期能一天交付一艘建成的海军船只。 依据：行 83"
+    },
+    {
+      "keep": "per-0540",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Josef Hoffmann"
+      ],
+      "notes": [],
+      "sum_before": "本章记莫里斯成为新设计师的代表，其公司工作以多样委托与不同产品模型成为其他工作室与车间的先例，如约瑟夫·霍夫曼与卡洛·穆萨成立的「维也纳工作室」。 依据：行 107",
+      "sum_after": "本章记莫里斯成为新设计师的代表，其公司工作以多样委托与不同产品模型成为其他工作室与车间的先例，如约瑟夫·霍夫曼与卡洛·穆萨成立的「维也纳工作室」。 依据：行 107"
+    },
+    {
+      "keep": "per-0568",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Ernst Gimson"
+      ],
+      "notes": [],
+      "sum_before": "本章记「手工艺行会与学校」虽未维持，科茨沃尔德仍是接受艺术与手工艺理想的手工艺人之家，尤其是恩斯特·吉姆森（1864—1919年）、悉尼·巴恩斯利及其兄恩斯特；行 208 记吉姆森能在橱柜上镶嵌，与肯顿公司继续将木材或珍珠母镶入其设计的配件，并与巴恩斯利以朴素的约曼风格设计餐柜、餐桌与梯背椅，对确立「适宜性」美学有开创性影响。 依据：行 203",
+      "sum_after": "本章记「手工艺行会与学校」虽未维持，科茨沃尔德仍是接受艺术与手工艺理想的手工艺人之家，尤其是恩斯特·吉姆森（1864—1919年）、悉尼·巴恩斯利及其兄恩斯特；行 208 记吉姆森能在橱柜上镶嵌，与肯顿公司继续将木材或珍珠母镶入其设计的配件，并与巴恩斯利以朴素的约曼风格设计餐柜、餐桌与梯背椅，对确立「适宜性」美学有开创性影响。 依据：行 203"
+    },
+    {
+      "keep": "per-0600",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Edward Johnston"
+      ],
+      "notes": [],
+      "sum_before": "书中记爱德华·约翰斯顿1872—1944年，为莱斯比的明星学生，后负责字母班并执教于书籍设计与印刷系。 依据：行 310",
+      "sum_after": "书中记爱德华·约翰斯顿1872—1944年，为莱斯比的明星学生，后负责字母班并执教于书籍设计与印刷系。 依据：行 310"
+    },
+    {
+      "keep": "per-0613",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Wendy Kaplan"
+      ],
+      "notes": [],
+      "sum_before": "本章书目记温迪·卡普兰的《艺术与手工艺运动》，以及其2004年在洛杉矶艺术博物馆策划的展览与相伴随的文集。 依据：行 333",
+      "sum_after": "本章书目记温迪·卡普兰的《艺术与手工艺运动》，以及其2004年在洛杉矶艺术博物馆策划的展览与相伴随的文集。 依据：行 333"
+    },
+    {
+      "keep": "per-0638",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Paul Greenhalgh"
+      ],
+      "notes": [],
+      "sum_before": "本章记历史学家保罗·格林哈尔希指出，1867年博览会对劳动阶级设计的强调将焦点从风格质疑转向设计的社会目的。 依据：行 25",
+      "sum_after": "本章记历史学家保罗·格林哈尔希指出，1867年博览会对劳动阶级设计的强调将焦点从风格质疑转向设计的社会目的。 依据：行 25"
+    },
+    {
+      "keep": "per-0770",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记法国诗人查尔斯·波德莱尔在1863年《现代时期的画家》一文中论证美是特定环境的产物，以此挑战传统美学。 依据：行 11",
+      "sum_after": "本章记法国诗人查尔斯·波德莱尔在1863年《现代时期的画家》一文中论证美是特定环境的产物，以此挑战传统美学。 依据：行 11"
+    },
+    {
+      "keep": "per-0815",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Bruno Paul"
+      ],
+      "notes": [],
+      "sum_before": "本章列布鲁诺·保罗1874—1968年为《青年》杂志的主要艺术家和插图师之一。 依据：行 271",
+      "sum_after": "本章列布鲁诺·保罗1874—1968年为《青年》杂志的主要艺术家和插图师之一。 依据：行 271"
+    },
+    {
+      "keep": "per-0823",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Hans Arp"
+      ],
+      "notes": [],
+      "sum_before": "本章记阿尔萨斯艺术家汉斯·阿尔普1886—1966年，与索菲亚·陶柏结婚并同为合作者。 依据：行 343",
+      "sum_after": "本章记阿尔萨斯艺术家汉斯·阿尔普1886—1966年，与索菲亚·陶柏结婚并同为合作者。 依据：行 343"
+    },
+    {
+      "keep": "per-0832",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记以亚历山大·贝诺斯和谢尔盖·佳吉列夫1872—1929年为首的《世界艺术》杂志创办人，抱负是消除美术与应用艺术的边界并推动俄罗斯式的为艺术而艺术。 依据：行 459",
+      "sum_after": "本章记以亚历山大·贝诺斯和谢尔盖·佳吉列夫1872—1929年为首的《世界艺术》杂志创办人，抱负是消除美术与应用艺术的边界并推动俄罗斯式的为艺术而艺术。 依据：行 459"
+    },
+    {
+      "keep": "per-1417",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Ettore Bugatti"
+      ],
+      "alt_after": [
+        "Ettore Bugatti"
+      ],
+      "notes": [],
+      "sum_before": "意大利汽车设计师；1905年完成「宝贝」汽车第一版。 依据：行 142",
+      "sum_after": "意大利汽车设计师；1905年完成「宝贝」汽车第一版。 依据：行 142"
+    },
+    {
+      "keep": "per-1005",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记卢西恩·伯恩哈德1883—1972年提出平面海报的想法，成为「适当的海报派」或「实情招贴」的雏形。 依据：行 198",
+      "sum_after": "本章记卢西恩·伯恩哈德1883—1972年提出平面海报的想法，成为「适当的海报派」或「实情招贴」的雏形。 依据：行 198"
+    },
+    {
+      "keep": "per-1006",
+      "dir": "persons",
+      "prov_added": 2,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记格罗瓦尔德把伯恩哈德在豪乐鲍姆和施密特工作时的同事组合到一起，其中包括汉斯·鲁迪·尔特1881—1918年，其来柏林前曾在慕尼黑学习实用艺术。 依据：行 204",
+      "sum_after": "本章记格罗瓦尔德把伯恩哈德在豪乐鲍姆和施密特工作时的同事组合到一起，其中包括汉斯·鲁迪·尔特1881—1918年，其来柏林前曾在慕尼黑学习实用艺术。 依据：行 204"
+    },
+    {
+      "keep": "per-1009",
+      "dir": "persons",
+      "prov_added": 2,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记慕尼黑的路德维希·霍尔维恩1874—1949年为德国最高产的海报设计师之一，为服装、酒、香烟、巧克力和茶的生产商与运输商创作大量海报。 依据：行 224",
+      "sum_after": "本章记慕尼黑的路德维希·霍尔维恩1874—1949年为德国最高产的海报设计师之一，为服装、酒、香烟、巧克力和茶的生产商与运输商创作大量海报。 依据：行 224"
+    },
+    {
+      "keep": "per-1018",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Paul Iribe"
+      ],
+      "notes": [],
+      "sum_before": "本章记保罗·波烈的服装设计图册《保罗·艾里布讲述保罗·波烈的服装设计》委托艺术家保罗·艾里布1883—1935年设计。 依据：行 287",
+      "sum_after": "本章记保罗·波烈的服装设计图册《保罗·艾里布讲述保罗·波烈的服装设计》委托艺术家保罗·艾里布1883—1935年设计。 依据：行 287"
+    },
+    {
+      "keep": "per-1022",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记艺术评论家罗杰·弗莱1866—1934年于1913年成立该工艺工作室。 依据：行 321",
+      "sum_after": "本章记艺术评论家罗杰·弗莱1866—1934年于1913年成立该工艺工作室。 依据：行 321"
+    },
+    {
+      "keep": "per-1024",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "John Hassall"
+      ],
+      "notes": [],
+      "sum_before": "图17.19记约翰·哈索尔的斯凯格内斯海报（1909年），其为以商业广告与地铁宣传知名的英国海报艺术家。 依据：行 344",
+      "sum_after": "图17.19记约翰·哈索尔的斯凯格内斯海报（1909年），其为以商业广告与地铁宣传知名的英国海报艺术家。 依据：行 344"
+    },
+    {
+      "keep": "per-1029",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记最初专职电影海报的法国艺术家阿希尔·莫萨恩1883—1952年，从法国艺术学校毕业后定居都灵，为意大利无声电影设计大量平面海报，1912年起在米兰工作。 依据：行 417",
+      "sum_after": "本章记最初专职电影海报的法国艺术家阿希尔·莫萨恩1883—1952年，从法国艺术学校毕业后定居都灵，为意大利无声电影设计大量平面海报，1912年起在米兰工作。 依据：行 417"
+    },
+    {
+      "keep": "per-1039",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [],
+      "notes": [],
+      "sum_before": "本章记查尔斯·丹吉布森1867—1944年与雷恩德克等插画家的作品形成了与众不同的代表人物。 依据：行 525",
+      "sum_after": "本章记查尔斯·丹吉布森1867—1944年与雷恩德克等插画家的作品形成了与众不同的代表人物。 依据：行 525"
+    },
+    {
+      "keep": "per-1074",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Robert Delaunay"
+      ],
+      "notes": [],
+      "sum_before": "本章记综合立体主义阶段的艺术家包括罗伯特·德劳内1885—1941年，其发展出俄耳甫斯主义的颜色研究。 依据：行 65",
+      "sum_after": "本章记综合立体主义阶段的艺术家包括罗伯特·德劳内1885—1941年，其发展出俄耳甫斯主义的颜色研究。 依据：行 65"
+    },
+    {
+      "keep": "per-1075",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "Blaise Cendrars"
+      ],
+      "notes": [],
+      "sum_before": "本章记1918年费尔南德·莱热开始与诗人布莱斯·桑德拉尔合作，先为其诗《我是凶手》画插图。 依据：行 74",
+      "sum_after": "本章记1918年费尔南德·莱热开始与诗人布莱斯·桑德拉尔合作，先为其诗《我是凶手》画插图。 依据：行 74"
+    },
+    {
+      "keep": "per-1202",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Adolf Meyer"
+      ],
+      "alt_after": [
+        "Adolf Meyer"
+      ],
+      "notes": [],
+      "sum_before": "建筑师，与格罗皮乌斯合作设计德国最早的玻璃幕墙建筑法格斯鞋楦厂。 依据：行 23",
+      "sum_after": "建筑师，与格罗皮乌斯合作设计德国最早的玻璃幕墙建筑法格斯鞋楦厂。 依据：行 23"
+    },
+    {
+      "keep": "per-1267",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Christian Dell"
+      ],
+      "alt_after": [
+        "Christian Dell"
+      ],
+      "notes": [],
+      "sum_before": "曾任包豪斯金属工作室技术教员；在法兰克福开展类似项目。 依据：行 276",
+      "sum_after": "曾任包豪斯金属工作室技术教员；在法兰克福开展类似项目。 依据：行 276"
+    },
+    {
+      "keep": "per-1401",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Charlotte Perriand"
+      ],
+      "alt_after": [
+        "Charlotte Perriand"
+      ],
+      "notes": [],
+      "sum_before": "设计师；在拉·迈特瑞斯学习，后加入勒·柯布西耶工作室，设计钢管躺椅。 依据：行 110",
+      "sum_after": "设计师；在拉·迈特瑞斯学习，后加入勒·柯布西耶工作室，设计钢管躺椅。 依据：行 110"
+    },
+    {
+      "keep": "ins-0293",
+      "dir": "institutions",
+      "prov_added": 1,
+      "alt_before": [
+        "Martine工坊与学校（Poiret语境）"
+      ],
+      "alt_after": [
+        "Martine工坊与学校（Poiret语境）"
+      ],
+      "notes": [],
+      "sum_before": "源文述及马丁工作室，该处原文作：“回到巴黎后，他成立了马丁工作室（Atelier Martine），这是一个装饰艺术工作室，主要由工人家庭的年轻女孩组成”。 依据：行 283",
+      "sum_after": "源文述及马丁工作室，该处原文作：“回到巴黎后，他成立了马丁工作室（Atelier Martine），这是一个装饰艺术工作室，主要由工人家庭的年轻女孩组成”。 依据：行 283"
+    },
+    {
+      "keep": "trm-0348",
+      "dir": "terms",
+      "prov_added": 0,
+      "alt_before": [],
+      "alt_after": [
+        "American system of manufacture"
+      ],
+      "notes": [],
+      "sum_before": "原文称惠特尼以通用零部件制造步枪的方法后来被称为\\\"美国制造系统\\\"（American system of manufacture），创造该名词的政治家亨利·克莱希望词条含更广泛的意义，即把具有相同公共诉求的国民群体的资本与资源集中起来建设完整的自上而下产业。 依据：行 544",
+      "sum_after": "原文称惠特尼以通用零部件制造步枪的方法后来被称为\\\"美国制造系统\\\"（American system of manufacture），创造该名词的政治家亨利·克莱希望词条含更广泛的意义，即把具有相同公共诉求的国民群体的资本与资源集中起来建设完整的自上而下产业。 依据：行 544"
+    },
+    {
+      "keep": "wrk-0149",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [],
+      "alt_after": [
+        "四足动物通史（1804美国版）"
+      ],
+      "notes": [],
+      "sum_before": "本章记比威克除为众多18世纪作者绘制精巧的书籍插图外，1790年出版发行了自己的巨著《四足动物通史》，并分别在1797年和1804年出版两卷《英国鸟类史》（图 8.09）。 依据：行 287",
+      "sum_after": "本章记比威克除为众多18世纪作者绘制精巧的书籍插图外，1790年出版发行了自己的巨著《四足动物通史》，并分别在1797年和1804年出版两卷《英国鸟类史》（图 8.09）。 依据：行 287"
+    },
+    {
+      "keep": "wrk-0228",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "时代的标志（Signs of the Times）"
+      ],
+      "alt_after": [
+        "时代的标志（Signs of the Times）"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Carlyle, Thomas 的《Signs of the Times》一条书目，出版项作“(1829 ), in Herbert LeSourd Creek, ed. The Best of Carlyle: Selected Essays and Passages. New York: omas Nelson, 1939.”。 依据：行 409",
+      "sum_after": "参考文献列 Carlyle, Thomas 的《Signs of the Times》一条书目，出版项作“(1829 ), in Herbert LeSourd Creek, ed. The Best of Carlyle: Selected Essays and Passages. New York: omas Nelson, 1939.”。 依据：行 409"
+    },
+    {
+      "keep": "wrk-0233",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "给未来者言（Unto This Last）"
+      ],
+      "alt_after": [
+        "给未来者言（Unto This Last）"
+      ],
+      "notes": [],
+      "sum_before": "文献综述述及《UntoThisLast》，该处原文作：“这些文章以《给未来者言》（UntoThisLast）为名出版，该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作“我生命的转折点””。 依据：行 27",
+      "sum_after": "文献综述述及《UntoThisLast》，该处原文作：“这些文章以《给未来者言》（UntoThisLast）为名出版，该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作“我生命的转折点””。 依据：行 27"
+    },
+    {
+      "keep": "wrk-0308",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "威廉·莫里斯研究期刊（Journal of William Morris Studies）"
+      ],
+      "alt_after": [
+        "威廉·莫里斯（Parry编，1996）"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Parry, Linda, ed 的《William Morris》一条书目，出版项作“New York: Harry N. Abrams, 1996.”。 依据：行 381",
+      "sum_after": "参考文献列 Parry, Linda, ed 的《William Morris》一条书目，出版项作“New York: Harry N. Abrams, 1996.”。 依据：行 381"
+    },
+    {
+      "keep": "wrk-0304",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "印刷（Printing，Morris与Walker）"
+      ],
+      "alt_after": [
+        "艺术与手工艺论文集（Arts and Crafts Essays）"
+      ],
+      "notes": [],
+      "sum_before": "文献综述述及《Arts and CraftsEssays》，该处原文作：“该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题”。 依据：行 170",
+      "sum_after": "文献综述述及《Arts and CraftsEssays》，该处原文作：“该期刊以英国1893年的刊物《工艺美术论集》（Arts and CraftsEssays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题”。 依据：行 170"
+    },
+    {
+      "keep": "wrk-0306",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "本森、机器与英国工艺美术运动"
+      ],
+      "alt_after": [
+        "本森、机器与英国工艺美术运动"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Crawford, Alan 的《W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,》一条书目，出版项作“The Journal of Decorative and Propaganda Arts 24 (2002).”。 依据：行 415",
+      "sum_after": "参考文献列 Crawford, Alan 的《W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,》一条书目，出版项作“The Journal of Decorative and Propaganda Arts 24 (2002).”。 依据：行 415"
+    },
+    {
+      "keep": "wrk-0338",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "黎明（Auge，希腊报纸）"
+      ],
+      "alt_after": [
+        "黎明（Auge，希腊报纸）"
+      ],
+      "notes": [],
+      "sum_before": "文献综述述及《黎明》，该处原文作：“希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长”。 依据：行 347",
+      "sum_after": "文献综述述及《黎明》，该处原文作：“希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长”。 依据：行 347"
+    },
+    {
+      "keep": "wrk-0386",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "Art Nouveau and Art Deco Lighting（Duncan，1978）"
+      ],
+      "alt_after": [
+        "Art Nouveau and Art Deco Lighting（Duncan，1978）"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Duncan, Alastair 的《Art Nouveau and Art Deco Lighting》一条书目，出版项作“London: Thames and Hudson, 1978.”。 依据：行 540",
+      "sum_after": "参考文献列 Duncan, Alastair 的《Art Nouveau and Art Deco Lighting》一条书目，出版项作“London: Thames and Hudson, 1978.”。 依据：行 540"
+    },
+    {
+      "keep": "wrk-0564",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "Encyclopedia Canadiana（1970所列版本）"
+      ],
+      "alt_after": [
+        "Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver（Angela E. Davis，1998章节）"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Davis, Angela E. 的《Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,》一条书目，出版项作“in David Latham, ed. Scarlet Hunters: Pre-Raphaelitism in Canada. Toronto: Archives of Canadian Art and Design, 1998.”。 依据：行 458",
+      "sum_after": "参考文献列 Davis, Angela E. 的《Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,》一条书目，出版项作“in David Latham, ed. Scarlet Hunters: Pre-Raphaelitism in Canada. Toronto: Archives of Canadian Art and Design, 1998.”。 依据：行 458"
+    },
+    {
+      "keep": "wrk-0619",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "图画周刊（Semana Ilustrada）"
+      ],
+      "alt_after": [
+        "图画周刊（Semana Ilustrada）"
+      ],
+      "notes": [],
+      "sum_before": "文献综述述及《SemanaIlustrada》，该处原文作：“他的画常常出现在《图画周刊》（SemanaIlustrada）上，这家刊物是巴西首批重要的画报之一，创刊于1860年”。 依据：行 112",
+      "sum_after": "文献综述述及《SemanaIlustrada》，该处原文作：“他的画常常出现在《图画周刊》（SemanaIlustrada）上，这家刊物是巴西首批重要的画报之一，创刊于1860年”。 依据：行 112"
+    },
+    {
+      "keep": "wrk-0741",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "The Discovery of the Child（Maria Montessori）"
+      ],
+      "alt_after": [
+        "Maria Montessori: Her Life and Work（E. M. Standing）"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Standing, E. M 的《Maria Montessori: Her Life and Work》一条书目，出版项作“New York and Toronto: New American Library, 1962.”。 依据：行 706",
+      "sum_after": "参考文献列 Standing, E. M 的《Maria Montessori: Her Life and Work》一条书目，出版项作“New York and Toronto: New American Library, 1962.”。 依据：行 706"
+    },
+    {
+      "keep": "wrk-0829",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "彼得·巴蒂《克虏伯的房子》"
+      ],
+      "alt_after": [
+        "彼得·巴蒂《克虏伯的房子》"
+      ],
+      "notes": [],
+      "sum_before": "参考文献列 Batty, Peter 的《The House of Krupp: The Steel Dynasty that Armed the Nazis》一条书目，出版项作“With a new afterword by the author. New York: Cooper Square Press, 2001(c.1966).”。 依据：行 99",
+      "sum_after": "参考文献列 Batty, Peter 的《The House of Krupp: The Steel Dynasty that Armed the Nazis》一条书目，出版项作“With a new afterword by the author. New York: Cooper Square Press, 2001(c.1966).”。 依据：行 99"
+    },
+    {
+      "keep": "per-1183",
+      "dir": "persons",
+      "prov_added": 2,
+      "alt_before": [
+        "Alexander Rodchenko"
+      ],
+      "alt_after": [
+        "Alexander Rodchenko"
+      ],
+      "notes": [],
+      "sum_before": "俄国构成主义设计师；参与艺术部、Vkhutemas、广告与出版设计。 依据：行 87",
+      "sum_after": "俄国构成主义设计师；参与艺术部、Vkhutemas、广告与出版设计。 依据：行 87"
+    },
+    {
+      "keep": "per-1378",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Amédée Ozenfant"
+      ],
+      "alt_after": [
+        "Amédée Ozenfant"
+      ],
+      "notes": [],
+      "sum_before": "画家；与勒·柯布西耶、德尔梅创办《新精神》，倡纯粹主义。 依据：行 67",
+      "sum_after": "画家；与勒·柯布西耶、德尔梅创办《新精神》，倡纯粹主义。 依据：行 67"
+    },
+    {
+      "keep": "per-1276",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Catherine Beecher"
+      ],
+      "alt_after": [
+        "Catherine Beecher"
+      ],
+      "notes": [],
+      "sum_before": "美国人；其家居效率观念激发许特·利霍茨基设计法兰克福厨房。 依据：行 306",
+      "sum_after": "美国人；其家居效率观念激发许特·利霍茨基设计法兰克福厨房。 依据：行 306"
+    },
+    {
+      "keep": "per-1026",
+      "dir": "persons",
+      "prov_added": 2,
+      "alt_before": [],
+      "alt_after": [
+        "E. McKnight Kauffer"
+      ],
+      "notes": [],
+      "sum_before": "本章记1915年皮克发现刚从巴黎抵达伦敦的年轻美国艺术家E. 麦克奈特·考夫1890—1954年，考夫为地铁制作四幅海报使公司广告更具程式化外观。 依据：行 354",
+      "sum_after": "本章记1915年皮克发现刚从巴黎抵达伦敦的年轻美国艺术家E. 麦克奈特·考夫1890—1954年，考夫为地铁制作四幅海报使公司广告更具程式化外观。 依据：行 354"
+    },
+    {
+      "keep": "per-1187",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "El Lissitzky"
+      ],
+      "alt_after": [
+        "El Lissitzky"
+      ],
+      "notes": [],
+      "sum_before": "俄国/苏联艺术家，1890—1941；Proun与展览设计代表人物。 依据：行 74",
+      "sum_after": "俄国/苏联艺术家，1890—1941；Proun与展览设计代表人物。 依据：行 74"
+    },
+    {
+      "keep": "per-1459",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Erté"
+      ],
+      "alt_after": [
+        "Erté"
+      ],
+      "notes": [],
+      "sum_before": "插画家（Erté），为《时尚》等杂志绘时装插图。 依据：行 227",
+      "sum_after": "插画家（Erté），为《时尚》等杂志绘时装插图。 依据：行 227"
+    },
+    {
+      "keep": "per-1658",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Ghislaine Wood"
+      ],
+      "alt_after": [
+        "Ghislaine Wood"
+      ],
+      "notes": [],
+      "sum_before": "英国策展人；合编《装饰艺术（1910—1939）》，为V&A大型展览目录。 依据：行 361",
+      "sum_after": "英国策展人；合编《装饰艺术（1910—1939）》，为V&A大型展览目录。 依据：行 361"
+    },
+    {
+      "keep": "per-1275",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Grete Schütte-Lihotzky"
+      ],
+      "alt_after": [
+        "Grete Schütte-Lihotzky"
+      ],
+      "notes": [],
+      "sum_before": "奥地利出身的女建筑师；设计法兰克福厨房，以效率与船上厨房形式为基础。 依据：行 306",
+      "sum_after": "奥地利出身的女建筑师；设计法兰克福厨房，以效率与船上厨房形式为基础。 依据：行 306"
+    },
+    {
+      "keep": "per-1242",
+      "dir": "persons",
+      "prov_added": 2,
+      "alt_before": [
+        "Herbert Bayer"
+      ],
+      "alt_after": [
+        "Herbert Bayer"
+      ],
+      "notes": [],
+      "sum_before": "包豪斯学生、后为教员；主持广告与印刷工作室，设计通用字母表。 依据：行 156",
+      "sum_after": "包豪斯学生、后为教员；主持广告与印刷工作室，设计通用字母表。 依据：行 156"
+    },
+    {
+      "keep": "per-1261",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Hin Bredendieck"
+      ],
+      "alt_after": [
+        "Hin Bredendieck"
+      ],
+      "notes": [],
+      "sum_before": "包豪斯学生；以钢管与胶合板设计折叠椅。 依据：行 262",
+      "sum_after": "包豪斯学生；以钢管与胶合板设计折叠椅。 依据：行 262"
+    },
+    {
+      "keep": "per-1313",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Imre Reiner"
+      ],
+      "alt_after": [
+        "Imre Reiner"
+      ],
+      "notes": [],
+      "sum_before": "版式与字体设计师，施耐德勒学生；设计柯文纳斯字体。 依据：行 397",
+      "sum_after": "版式与字体设计师，施耐德勒学生；设计柯文纳斯字体。 依据：行 397"
+    },
+    {
+      "keep": "per-1725",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "J.J.P. Oud"
+      ],
+      "alt_after": [
+        "J.J.P. Oud"
+      ],
+      "notes": [
+        "summary 继承自撤回卡"
+      ],
+      "sum_before": "",
+      "sum_after": "荷兰建筑师；为低收入群体设计魏森霍夫联排住宅。 依据：行 315"
+    },
+    {
+      "keep": "per-1186",
+      "dir": "persons",
+      "prov_added": 3,
+      "alt_before": [
+        "Kazimir Malevich"
+      ],
+      "alt_after": [
+        "Kazimir Malevich"
+      ],
+      "notes": [],
+      "sum_before": "俄国画家，1878—1935；至上主义发起人。 依据：行 72",
+      "sum_after": "俄国画家，1878—1935；至上主义发起人。 依据：行 72"
+    },
+    {
+      "keep": "per-1963",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Kenneth Day"
+      ],
+      "alt_after": [
+        "Kenneth Day"
+      ],
+      "notes": [
+        "summary 继承自撤回卡"
+      ],
+      "sum_before": "",
+      "sum_after": "主编《欧洲与美国的书籍印刷（19151965）》。 依据：行 369"
+    },
+    {
+      "keep": "per-1597",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Leo Marfurt"
+      ],
+      "alt_after": [
+        "Leo Marfurt"
+      ],
+      "notes": [],
+      "sum_before": "瑞士海报画家，1894—1977；为伦敦与东北地区铁路公司作招贴。 依据：行 214",
+      "sum_after": "瑞士海报画家，1894—1977；为伦敦与东北地区铁路公司作招贴。 依据：行 214"
+    },
+    {
+      "keep": "per-1775",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Max Burchartz"
+      ],
+      "alt_after": [
+        "Max Burchartz"
+      ],
+      "notes": [
+        "summary 继承自撤回卡"
+      ],
+      "sum_before": "",
+      "sum_after": "画家、图像设计师；与肯尼斯创办广告构造工作室，后任教福克旺学校。 依据：行 401"
+    },
+    {
+      "keep": "per-1406",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Paul Colin"
+      ],
+      "alt_after": [
+        "Paul Colin"
+      ],
+      "notes": [],
+      "sum_before": "平面设计师，现代艺术家联盟成员。 依据：行 117",
+      "sum_after": "平面设计师，现代艺术家联盟成员。 依据：行 117"
+    },
+    {
+      "keep": "per-1542",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Pierre Jeanneret"
+      ],
+      "alt_after": [
+        "Pierre Jeanneret"
+      ],
+      "notes": [],
+      "sum_before": "瑞士建筑师；与勒·柯布西耶、贝里安共同参与Venesta的展览。 依据：行 89",
+      "sum_after": "瑞士建筑师；与勒·柯布西耶、贝里安共同参与Venesta的展览。 依据：行 89"
+    },
+    {
+      "keep": "per-0239",
+      "dir": "persons",
+      "prov_added": 2,
+      "alt_before": [],
+      "alt_after": [
+        "Rudolf Koch"
+      ],
+      "notes": [],
+      "sum_before": "本章记新艺术运动的改革为鲁道夫·科赫(Rudolph Koch)与保罗·瑞纳、简·塔希萧尔特等德国排版师的设计与现代罗马字体工作打下基础。 依据：行 293",
+      "sum_after": "本章记新艺术运动的改革为鲁道夫·科赫(Rudolph Koch)与保罗·瑞纳、简·塔希萧尔特等德国排版师的设计与现代罗马字体工作打下基础。 依据：行 293"
+    },
+    {
+      "keep": "per-1396",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Sonia Delaunay"
+      ],
+      "alt_after": [
+        "Sonia Delaunay"
+      ],
+      "notes": [],
+      "sum_before": "艺术家；与丈夫共创奥弗斯主义，将几何色彩用于装饰艺术、时装与纺织品。 依据：行 96",
+      "sum_after": "艺术家；与丈夫共创奥弗斯主义，将几何色彩用于装饰艺术、时装与纺织品。 依据：行 96"
+    },
+    {
+      "keep": "per-1377",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Sophie Taeuber-Arp"
+      ],
+      "alt_after": [
+        "Sophie Taeuber-Arp"
+      ],
+      "notes": [],
+      "sum_before": "艺术家，阿尔普之妻；设计黎明宫点心店、茶室与酒吧。 依据：行 59",
+      "sum_after": "艺术家，阿尔普之妻；设计黎明宫点心店、茶室与酒吧。 依据：行 59"
+    },
+    {
+      "keep": "per-1284",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Victor Bourgeois"
+      ],
+      "alt_after": [
+        "Victor Bourgeois"
+      ],
+      "notes": [],
+      "sum_before": "建筑师；参与魏森霍夫国际建筑展住宅设计。 依据：行 315",
+      "sum_after": "建筑师；参与魏森霍夫国际建筑展住宅设计。 依据：行 315"
+    },
+    {
+      "keep": "per-1277",
+      "dir": "persons",
+      "prov_added": 1,
+      "alt_before": [
+        "Walter Dexel"
+      ],
+      "alt_after": [
+        "Walter Dexel"
+      ],
+      "notes": [],
+      "sum_before": "图像设计师、画廊负责人；任新法兰克福设计顾问，主管城市广告与灯光广告位置。 依据：行 310",
+      "sum_after": "图像设计师、画廊负责人；任新法兰克福设计顾问，主管城市广告与灯光广告位置。 依据：行 310"
+    },
+    {
+      "keep": "ins-0415",
+      "dir": "institutions",
+      "prov_added": 1,
+      "alt_before": [
+        "CIAM"
+      ],
+      "alt_after": [
+        "CIAM"
+      ],
+      "notes": [],
+      "sum_before": "CIAM，在年会上讨论大众住宅与大批量生产议题。 依据：行 117",
+      "sum_after": "CIAM，在年会上讨论大众住宅与大批量生产议题。 依据：行 117"
+    },
+    {
+      "keep": "ins-0123",
+      "dir": "institutions",
+      "prov_added": 1,
+      "alt_before": [
+        "蓬马歇百货（Bon Marché）"
+      ],
+      "alt_after": [
+        "蓬马歇百货（Bon Marché）",
+        "Bon Marché"
+      ],
+      "notes": [],
+      "sum_before": "源文述及蓬马歇，该处原文作：“程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché)、罗浮宫（Louvre)、普兰当（Printemps）等纷纷开业（图11.01）”。 依据：行 23",
+      "sum_after": "源文述及蓬马歇，该处原文作：“程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché)、罗浮宫（Louvre)、普兰当（Printemps）等纷纷开业（图11.01）”。 依据：行 23"
+    },
+    {
+      "keep": "ins-0174",
+      "dir": "institutions",
+      "prov_added": 1,
+      "alt_before": [
+        "现代之家（La Maison Moderne）"
+      ],
+      "alt_after": [
+        "现代之家（La Maison Moderne）",
+        "La Maison Moderne"
+      ],
+      "notes": [],
+      "sum_before": "源文述及现代之家，该处原文作：“麦耶-格拉非也成立了一个家具工作室作为他零售店的一部分—“现代之家”(La Maison Moderne)，其外观是由亨利·凡·德·维尔德用他的抽象线形风格所设计的”。 依据：行 133",
+      "sum_after": "源文述及现代之家，该处原文作：“麦耶-格拉非也成立了一个家具工作室作为他零售店的一部分—“现代之家”(La Maison Moderne)，其外观是由亨利·凡·德·维尔德用他的抽象线形风格所设计的”。 依据：行 133"
+    },
+    {
+      "keep": "ins-0337",
+      "dir": "institutions",
+      "prov_added": 1,
+      "alt_before": [
+        "Malik Verlag"
+      ],
+      "alt_after": [
+        "Malik Verlag"
+      ],
+      "notes": [],
+      "sum_before": "柏林左翼出版社，发行《新青年》《人人足球》等政治出版物。 依据：行 35",
+      "sum_after": "柏林左翼出版社，发行《新青年》《人人足球》等政治出版物。 依据：行 35"
+    },
+    {
+      "keep": "ins-0288",
+      "dir": "institutions",
+      "prov_added": 1,
+      "alt_before": [
+        "米其林（Michelin）"
+      ],
+      "alt_after": [
+        "米其林（Michelin）",
+        "Michelin"
+      ],
+      "notes": [],
+      "sum_before": "源文述及米其林，该处原文作：“一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）”。 依据：行 38",
+      "sum_after": "源文述及米其林，该处原文作：“一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林(Édouard Michelin, 1859—1940 年)和安德烈·米其林（André Michelin，1853—1931年）”。 依据：行 38"
+    },
+    {
+      "keep": "wrk-1048",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "About Two Squares"
+      ],
+      "alt_after": [
+        "About Two Squares"
+      ],
+      "notes": [],
+      "sum_before": "利西茨基1920年作、1922年由戈斯达特在柏林出版的儿童读物。 依据：行 81",
+      "sum_after": "利西茨基1920年作、1922年由戈斯达特在柏林出版的儿童读物。 依据：行 81"
+    },
+    {
+      "keep": "wrk-1190",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "History of Industrial Design, 1919-1990"
+      ],
+      "alt_after": [
+        "History of Industrial Design, 1919-1990",
+        "History of Industrial Design, 1919—1990: The Dominion of Design"
+      ],
+      "notes": [],
+      "sum_before": "法国现代设计通史文献之一（History of Industrial Design, 1919-1990）。 依据：行 305",
+      "sum_after": "法国现代设计通史文献之一（History of Industrial Design, 1919-1990）。 依据：行 305"
+    },
+    {
+      "keep": "wrk-1299",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "Modernism in Design"
+      ],
+      "alt_after": [
+        "Modernism in Design"
+      ],
+      "notes": [],
+      "sum_before": "格林哈尔希主编的文集；收侯德论英国现代主义之文。 依据：行 361",
+      "sum_after": "格林哈尔希主编的文集；收侯德论英国现代主义之文。 依据：行 361"
+    },
+    {
+      "keep": "wrk-0702",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "Étude sur le mouvement d'art décoratif en Allemagne（1912）"
+      ],
+      "alt_after": [
+        "Étude sur le mouvement d'art décoratif en Allemagne（1912）"
+      ],
+      "notes": [],
+      "sum_before": "文献综述述及《德国的装饰艺术运动》，该处原文作：“勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫…”。 依据：行 305",
+      "sum_after": "文献综述述及《德国的装饰艺术运动》，该处原文作：“勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur leMouvement d'Art Décoratif en Allemagne)的书,在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫…”。 依据：行 305"
+    },
+    {
+      "keep": "wrk-0239",
+      "dir": "works",
+      "prov_added": 0,
+      "alt_before": [
+        "雷恩的伦敦城教堂（Wren's City Churches，1883）"
+      ],
+      "alt_after": [
+        "雷恩的伦敦城教堂（Wren's City Churches，1883）"
+      ],
+      "notes": [],
+      "sum_before": "文献综述述及《Wren's City Churches》，该处原文作：“马克穆多卓越的绘图技巧在他1883年设计的《雷恩市教堂》(Wren's City Churches)(图10.05）一书的扉页上彰显无遗”。 依据：行 119",
+      "sum_after": "文献综述述及《Wren's City Churches》，该处原文作：“马克穆多卓越的绘图技巧在他1883年设计的《雷恩市教堂》(Wren's City Churches)(图10.05）一书的扉页上彰显无遗”。 依据：行 119"
+    },
+    {
+      "keep": "wrk-1246",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "Daily Herald"
+      ],
+      "alt_after": [
+        "Daily Herald"
+      ],
+      "notes": [],
+      "sum_before": "英国报纸；考福尔曾以其有棱角的鸟形作招贴，后被李-艾略特改造为帝国航空的鸟形标志。 依据：行 261",
+      "sum_after": "英国报纸；考福尔曾以其有棱角的鸟形作招贴，后被李-艾略特改造为帝国航空的鸟形标志。 依据：行 261"
+    },
+    {
+      "keep": "wrk-1237",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "Flying Scotsman"
+      ],
+      "alt_after": [
+        "Flying Scotsman"
+      ],
+      "notes": [],
+      "sum_before": "雷斯利A1机车的设计品牌；其字符与图标采用吉尔字体手绘。 依据：行 216",
+      "sum_after": "雷斯利A1机车的设计品牌；其字符与图标采用吉尔字体手绘。 依据：行 216"
+    },
+    {
+      "keep": "wrk-0875",
+      "dir": "works",
+      "prov_added": 1,
+      "alt_before": [
+        "泡泡（Bubbles）"
+      ],
+      "alt_after": [
+        "泡泡（Bubbles）",
+        "Bubbles"
+      ],
+      "notes": [],
+      "sum_before": "源文述及泡泡，该处原文作：“verett Millais)那里购买了-幅内容感性的绘画《泡泡》（Bubbles)，上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景”。 依据：行 235",
+      "sum_after": "源文述及泡泡，该处原文作：“verett Millais)那里购买了-幅内容感性的绘画《泡泡》（Bubbles)，上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景”。 依据：行 235"
+    },
+    {
+      "keep": "ach-0027",
+      "dir": "architectures",
+      "prov_added": 1,
+      "alt_before": [
+        "Red House"
+      ],
+      "alt_after": [
+        "Red House"
+      ],
+      "notes": [],
+      "sum_before": "源文述及红屋，该处原文作：“红屋，贝克斯利希斯，1859年”。源文称其以朴素红砖建造，为莫里斯夫妇第一处私人住所。 依据：行 50",
+      "sum_after": "源文述及红屋，该处原文作：“红屋，贝克斯利希斯，1859年”。源文称其以朴素红砖建造，为莫里斯夫妇第一处私人住所。 依据：行 50"
+    },
+    {
+      "keep": "ach-0046",
+      "dir": "architectures",
+      "prov_added": 1,
+      "alt_before": [
+        "山屋",
+        "Hill House"
+      ],
+      "alt_after": [
+        "山屋",
+        "Hill House"
+      ],
+      "notes": [],
+      "sum_before": "源文述及希尔住宅，该处原文作：“为出版商瓦尔特·布兰奇(WalterBlackie）设计的“希尔住宅”（HillHouse）中”。源文称其为麦金托什为出版人布兰奇设计，外观简洁性与沃塞乡村别墅一致。 依据：行 255",
+      "sum_after": "源文述及希尔住宅，该处原文作：“为出版商瓦尔特·布兰奇(WalterBlackie）设计的“希尔住宅”（HillHouse）中”。源文称其为麦金托什为出版人布兰奇设计，外观简洁性与沃塞乡村别墅一致。 依据：行 255"
+    },
+    {
+      "keep": "trm-0605",
+      "dir": "terms",
+      "prov_added": 1,
+      "alt_before": [
+        "Neue Sachlichkeit"
+      ],
+      "alt_after": [
+        "Neue Sachlichkeit"
+      ],
+      "notes": [],
+      "sum_before": "1920年代德国的理性审美观念（Neue Sachlichkeit），强调简约形式，为进步艺术、设计与建筑的标志性理念。 依据：行 164",
+      "sum_after": "1920年代德国的理性审美观念（Neue Sachlichkeit），强调简约形式，为进步艺术、设计与建筑的标志性理念。 依据：行 164"
+    },
+    {
+      "keep": "trm-0639",
+      "dir": "terms",
+      "prov_added": 1,
+      "alt_before": [
+        "New Typography"
+      ],
+      "alt_after": [
+        "New Typography",
+        "新版面"
+      ],
+      "notes": [],
+      "sum_before": "源自德国的排版取向，主张客观、非对称、以摄影与无衬线字体为基础的版面；兹瓦特是其荷兰代表。 依据：行 151",
+      "sum_after": "源自德国的排版取向，主张客观、非对称、以摄影与无衬线字体为基础的版面；兹瓦特是其荷兰代表。 依据：行 151"
+    }
+  ]
+}

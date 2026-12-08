@@ -1,0 +1,101 @@
+{"keep": "per-1330", "drops": ["per-2237"], "ext": ["Kurt Tucholsky"], "why": "同一作家；第24章行442与第25章行640各建一卡，同名同外文名", "src": ["本轮新增"], "keep_label": "库尔特·图霍夫斯基", "drop_labels": ["库尔特·图霍夫斯基"]}
+{"keep": "per-1125", "drops": ["per-2243"], "ext": ["Marcel Janco"], "why": "简科/詹科，同一达达发起人（1895—1985）", "src": ["本轮新增"], "keep_label": "马塞尔·简科", "drop_labels": ["马塞尔·詹科"]}
+{"keep": "per-1822", "drops": ["per-2044"], "ext": ["Paul Jaray"], "why": "亚雷/杰瑞，同一匈牙利流线型工程师（1889—1974）", "src": ["本轮新增"], "keep_label": "保罗·亚雷", "drop_labels": ["保罗·杰瑞"]}
+{"keep": "per-1262", "drops": ["per-2079"], "ext": ["Walter Peterhans"], "why": "佩德汉斯/比特汉斯，同一包豪斯摄影教师", "src": ["本轮新增"], "keep_label": "沃尔特·佩德汉斯", "drop_labels": ["沃尔特·比特汉斯"]}
+{"keep": "per-1657", "drops": ["per-2258"], "ext": ["Tim Benton"], "why": "本顿/本登，同一建筑史学者；第22章与第25章重复", "src": ["本轮新增"], "keep_label": "蒂姆·本顿", "drop_labels": ["蒂姆·本登"]}
+{"keep": "per-1656", "drops": ["per-2257"], "ext": ["Charlotte Benton"], "why": "本顿/本登，同上；合编者", "src": ["本轮新增"], "keep_label": "夏洛特·本顿", "drop_labels": ["卡洛特·本登"]}
+{"keep": "per-1621", "drops": ["per-2131"], "ext": ["Jan Le Witt"], "why": "乐·维特/莱维特（Le Witt / Lewitt），同一波兰裔英国设计师（1907—1991）", "src": ["本轮新增"], "keep_label": "简·乐·维特", "drop_labels": ["扬·莱维特"]}
+{"keep": "per-0697", "drops": ["per-2193"], "ext": ["Kálmán Kandó"], "why": "坎多/康多，同一匈牙利电气铁路工程师（1869—1931）", "src": ["本轮新增"], "keep_label": "卡曼·坎多", "drop_labels": ["卡曼·康多"]}
+{"keep": "per-1014", "drops": ["per-1332"], "ext": ["Walter Tiemann"], "why": "蒂曼，同一莱比锡字体设计师（1876—1951）", "src": ["本轮新增"], "keep_label": "瓦尔特·蒂曼", "drop_labels": ["沃尔特·蒂曼"]}
+{"keep": "per-1276", "drops": ["per-0878", "per-1746"], "ext": ["Catherine Beecher", ""], "why": "比切/比彻/毕秋三张卡，同一美国人；保留标准译名「比彻」，另两张并入（毕秋由旧清单处理）；凯瑟琳·毕秋", "src": ["本轮新增", "旧清单"], "keep_label": "凯瑟琳·比彻", "drop_labels": ["凯瑟琳·比切", "凯瑟琳·毕秋"]}
+{"keep": "per-1697", "drops": ["per-2207"], "ext": ["Benito Mussolini"], "why": "墨索里尼，同一人；第21章全名卡与第25章简称卡", "src": ["本轮新增"], "keep_label": "贝尼托·墨索里尼", "drop_labels": ["墨索里尼"]}
+{"keep": "per-0739", "drops": ["per-1200", "per-2090"], "ext": ["Henry van de Velde"], "why": "维尔德/威尔德/范·德费尔·德三张卡，同一人（1863—1957）；per-2090 为 OCR 破名", "src": ["本轮新增"], "keep_label": "亨利·凡·德·维尔德", "drop_labels": ["亨利·凡·德·威尔德", "亨利·范·德费尔·德"]}
+{"keep": "per-0798", "drops": ["per-1765"], "ext": ["Richard Roland Holst"], "why": "霍斯特/霍尔斯特，同一荷兰画家（1868—1938）", "src": ["本轮新增"], "keep_label": "理查德·尼古拉斯·罗兰·霍斯特", "drop_labels": ["理查德·尼古拉斯·罗兰·霍尔斯特"]}
+{"keep": "per-0806", "drops": ["per-1766"], "ext": ["Chris Lebeau"], "why": "科里斯·勒博/克里斯·勒博，同一荷兰设计师（1878—1945）", "src": ["本轮新增"], "keep_label": "科里斯·勒博", "drop_labels": ["克里斯·勒博"]}
+{"keep": "per-0238", "drops": ["per-1308"], "ext": ["Paul Renner"], "why": "瑞纳/伦纳，同一德国字体设计师（Futura）", "src": ["本轮新增"], "keep_label": "保罗·瑞纳", "drop_labels": ["保罗·伦纳"]}
+{"keep": "per-0078", "drops": ["per-2089"], "ext": ["David Crowley"], "why": "克罗利/克劳利，同一设计史学者", "src": ["本轮新增"], "keep_label": "大卫·克罗利", "drop_labels": ["大卫克劳利"]}
+{"keep": "per-0494", "drops": ["per-0590"], "ext": ["William Pickering"], "why": "皮克林，同一19世纪英国出版商（1796—1854）", "src": ["本轮新增"], "keep_label": "威廉·皮克林", "drop_labels": ["皮克林"]}
+{"keep": "per-1998", "drops": ["per-2001"], "ext": ["Josef Gočár"], "why": "戈恰尔/卡恰尔，同一捷克建筑师（1880—1945）；1925 巴黎博览会捷克馆", "src": ["本轮新增"], "keep_label": "约瑟夫·戈恰尔", "drop_labels": ["约瑟夫·卡恰尔"]}
+{"keep": "ins-0461", "drops": ["ins-0792"], "ext": ["Venesta"], "why": "同一胶合板公司；英文名与音译各建一卡", "src": ["本轮新增"], "keep_label": "Venesta", "drop_labels": ["维涅斯塔"]}
+{"keep": "ins-0598", "drops": ["ins-0689"], "ext": ["wohnbedarf"], "why": "同一苏黎世公司；意译「住宅需求」与音译「沃恩贝达夫」各建一卡", "src": ["本轮新增"], "keep_label": "“住宅需求”", "drop_labels": ["沃恩贝达夫"]}
+{"keep": "wrk-1164", "drops": ["wrk-1466"], "ext": ["L'Esprit Nouveau"], "why": "同一杂志；第21章行67与第25章行58重复", "src": ["本轮新增"], "keep_label": "《新精神》", "drop_labels": ["《新精神》"]}
+{"keep": "wrk-1074", "drops": ["wrk-1496"], "ext": ["Typographische Mitteilungen"], "why": "同一德国期刊；中文一名「印刷信息」、一名「版式设计中的交流」", "src": ["本轮新增"], "keep_label": "《印刷信息》", "drop_labels": ["《版式设计中的交流》"]}
+{"keep": "wrk-1416", "drops": ["wrk-1585"], "ext": ["Art Deco 1910—1939"], "why": "同一文集；两章各建一卡，题名 OCR 作「装饰艺术品」", "src": ["本轮新增"], "keep_label": "《装饰艺术：19101939》", "drop_labels": ["《装饰艺术品19101939》"]}
+{"keep": "wrk-1621", "drops": ["wrk-1622"], "ext": ["Viennese Design and the Wiener Werkstätte"], "why": "同一本书；两卡同引第25章行692，其中一张题名误作《达戈波特·比奇…》", "src": ["本轮新增"], "keep_label": "《维也纳设计师和维纳·维克斯特》", "drop_labels": ["《达戈波特·比奇和沃纳·维克斯塔特》"]}
+{"keep": "per-1009", "drops": ["per-1211", "per-1174"], "ext": ["Ludwig Hohlwein", ""], "why": "旧清单只并 per-1174；per-1211「霍尔韦恩」为第三张；路德维希·霍尔维恩", "src": ["旧组补漏", "旧清单"], "keep_label": "路德维希·霍尔维恩", "drop_labels": ["路德维希·霍尔韦恩", "路德维希·霍尔维恩"]}
+{"keep": "per-1378", "drops": ["per-2008", "per-1854"], "ext": ["Amédée Ozenfant", ""], "why": "旧清单只并 per-1854；per-2008「奥则范特」为第三张；阿梅德·奥占芳", "src": ["旧组补漏", "旧清单"], "keep_label": "阿米蒂·奥泽方", "drop_labels": ["奥则范特", "阿梅德·奥占芳"]}
+{"keep": "per-1658", "drops": ["per-2259", "per-1962"], "ext": ["Ghislaine Wood", ""], "why": "旧清单只并 per-1962；per-2259「吉斯兰·伍德」为第三张；吉思莲·伍德", "src": ["旧组补漏", "旧清单"], "keep_label": "吉莱纳·伍德", "drop_labels": ["吉斯兰·伍德", "吉思莲·伍德"]}
+{"keep": "per-0081", "drops": ["per-1148"], "ext": [""], "why": "赫伯特·乔治·威尔斯", "src": ["旧清单"], "keep_label": "赫伯特·乔治·威尔斯", "drop_labels": ["赫伯特·乔治·威尔斯"]}
+{"keep": "per-0195", "drops": ["per-1759"], "ext": [""], "why": "亨利·福特", "src": ["旧清单"], "keep_label": "亨利·福特", "drop_labels": ["亨利·福特"]}
+{"keep": "per-0540", "drops": ["per-1391"], "ext": [""], "why": "约瑟夫·霍夫曼", "src": ["旧清单"], "keep_label": "约瑟夫·霍夫曼", "drop_labels": ["约瑟夫·霍夫曼"]}
+{"keep": "per-0568", "drops": ["per-1515"], "ext": [""], "why": "恩斯特·吉姆森", "src": ["旧清单"], "keep_label": "恩斯特·吉姆森", "drop_labels": ["恩斯特·吉姆森"]}
+{"keep": "per-0600", "drops": ["per-1611"], "ext": [""], "why": "爱德华·约翰斯顿", "src": ["旧清单"], "keep_label": "爱德华·约翰斯顿", "drop_labels": ["爱德华·约翰斯顿"]}
+{"keep": "per-0613", "drops": ["per-1636"], "ext": [""], "why": "温迪·卡普兰", "src": ["旧清单"], "keep_label": "温迪·卡普兰", "drop_labels": ["温迪·卡普兰"]}
+{"keep": "per-0638", "drops": ["per-1553"], "ext": [""], "why": "保罗·格林哈尔希", "src": ["旧清单"], "keep_label": "保罗·格林哈尔希", "drop_labels": ["保罗·格林哈尔希"]}
+{"keep": "per-0770", "drops": ["per-1047"], "ext": [""], "why": "查尔斯·波德莱尔", "src": ["旧清单"], "keep_label": "查尔斯·波德莱尔", "drop_labels": ["查尔斯·波德莱尔"]}
+{"keep": "per-0815", "drops": ["per-1439"], "ext": [""], "why": "布鲁诺·保罗", "src": ["旧清单"], "keep_label": "布鲁诺·保罗", "drop_labels": ["布鲁诺·保罗"]}
+{"keep": "per-0823", "drops": ["per-1376"], "ext": [""], "why": "汉斯·阿尔普", "src": ["旧清单"], "keep_label": "汉斯·阿尔普", "drop_labels": ["汉斯·阿尔普"]}
+{"keep": "per-0832", "drops": ["per-1105"], "ext": [""], "why": "谢尔盖·佳吉列夫", "src": ["旧清单"], "keep_label": "谢尔盖·佳吉列夫", "drop_labels": ["谢尔盖·佳吉列夫"]}
+{"keep": "per-1417", "drops": ["per-0996"], "ext": [""], "why": "埃托雷·布加蒂", "src": ["旧清单"], "keep_label": "埃托雷·布加蒂", "drop_labels": ["埃托雷·布加蒂"]}
+{"keep": "per-1005", "drops": ["per-1170"], "ext": [""], "why": "卢西恩·伯恩哈德", "src": ["旧清单"], "keep_label": "卢西恩·伯恩哈德", "drop_labels": ["卢西恩·伯恩哈德"]}
+{"keep": "per-1018", "drops": ["per-1373"], "ext": [""], "why": "保罗·艾里布", "src": ["旧清单"], "keep_label": "保罗·艾里布", "drop_labels": ["保罗·艾里布"]}
+{"keep": "per-1022", "drops": ["per-1121"], "ext": [""], "why": "罗杰·弗莱", "src": ["旧清单"], "keep_label": "罗杰·弗莱", "drop_labels": ["罗杰·弗莱"]}
+{"keep": "per-1024", "drops": ["per-1630"], "ext": [""], "why": "约翰·哈索尔", "src": ["旧清单"], "keep_label": "约翰·哈索尔", "drop_labels": ["约翰·哈索尔"]}
+{"keep": "per-1029", "drops": ["per-1178"], "ext": [""], "why": "阿希尔·莫萨恩", "src": ["旧清单"], "keep_label": "阿希尔·莫萨恩", "drop_labels": ["阿希尔·莫萨恩"]}
+{"keep": "per-1039", "drops": ["per-1159"], "ext": [""], "why": "查尔斯·丹吉布森", "src": ["旧清单"], "keep_label": "查尔斯·丹吉布森", "drop_labels": ["查尔斯·丹吉布森"]}
+{"keep": "per-1074", "drops": ["per-1397"], "ext": [""], "why": "罗伯特·德劳内", "src": ["旧清单"], "keep_label": "罗伯特·德劳内", "drop_labels": ["罗伯特·德劳内"]}
+{"keep": "per-1075", "drops": ["per-1398"], "ext": [""], "why": "布莱斯·桑德拉尔", "src": ["旧清单"], "keep_label": "布莱斯·桑德拉尔", "drop_labels": ["布莱斯·桑德拉尔"]}
+{"keep": "per-1202", "drops": ["per-1576"], "ext": [""], "why": "阿道夫·迈耶", "src": ["旧清单"], "keep_label": "阿道夫·迈耶", "drop_labels": ["阿道夫·迈耶"]}
+{"keep": "per-1267", "drops": ["per-1566"], "ext": [""], "why": "克里斯汀·戴尔", "src": ["旧清单"], "keep_label": "克里斯汀·戴尔", "drop_labels": ["克里斯汀·戴尔"]}
+{"keep": "per-1401", "drops": ["per-1543"], "ext": [""], "why": "夏洛特·贝里安", "src": ["旧清单"], "keep_label": "夏洛特·贝里安", "drop_labels": ["夏洛特·贝里安"]}
+{"keep": "ins-0293", "drops": ["ins-0402"], "ext": [""], "why": "马丁工作室", "src": ["旧清单"], "keep_label": "马丁工作室", "drop_labels": ["马丁工作室"]}
+{"keep": "trm-0348", "drops": ["trm-0596"], "ext": [""], "why": "美国制造系统", "src": ["旧清单"], "keep_label": "美国制造系统", "drop_labels": ["美国制造系统"]}
+{"keep": "wrk-0149", "drops": ["wrk-0450"], "ext": [""], "why": "四足动物通史", "src": ["旧清单"], "keep_label": "四足动物通史", "drop_labels": ["四足动物通史"]}
+{"keep": "wrk-0228", "drops": ["wrk-0303"], "ext": [""], "why": "Signs of the Times", "src": ["旧清单"], "keep_label": "Signs of the Times", "drop_labels": ["Signs of the Times"]}
+{"keep": "wrk-0233", "drops": ["wrk-0295"], "ext": [""], "why": "UntoThisLast", "src": ["旧清单"], "keep_label": "UntoThisLast", "drop_labels": ["UntoThisLast"]}
+{"keep": "wrk-0308", "drops": ["wrk-0291"], "ext": [""], "why": "William Morris", "src": ["旧清单"], "keep_label": "William Morris", "drop_labels": ["William Morris"]}
+{"keep": "wrk-0304", "drops": ["wrk-0305"], "ext": [""], "why": "Arts and CraftsEssays", "src": ["旧清单"], "keep_label": "Arts and CraftsEssays", "drop_labels": ["Arts and CraftsEssays"]}
+{"keep": "wrk-0306", "drops": ["wrk-0307"], "ext": [""], "why": "W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,", "src": ["旧清单"], "keep_label": "W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,", "drop_labels": ["W. A. S. Benson, Machinery, and the Arts and Crafts Movement in Britain,"]}
+{"keep": "wrk-0338", "drops": ["wrk-0758"], "ext": [""], "why": "黎明", "src": ["旧清单"], "keep_label": "黎明", "drop_labels": ["黎明"]}
+{"keep": "wrk-0386", "drops": ["wrk-0387"], "ext": [""], "why": "Art Nouveau and Art Deco Lighting", "src": ["旧清单"], "keep_label": "Art Nouveau and Art Deco Lighting", "drop_labels": ["Art Nouveau and Art Deco Lighting"]}
+{"keep": "wrk-0564", "drops": ["wrk-0608"], "ext": [""], "why": "Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,", "src": ["旧清单"], "keep_label": "Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,", "drop_labels": ["Ruskin and the Art-Workmen: Frederick Brigden, Sr., Engraver,"]}
+{"keep": "wrk-0619", "drops": ["wrk-0621"], "ext": [""], "why": "SemanaIlustrada", "src": ["旧清单"], "keep_label": "SemanaIlustrada", "drop_labels": ["SemanaIlustrada"]}
+{"keep": "wrk-0741", "drops": ["wrk-0742"], "ext": [""], "why": "Maria Montessori: Her Life and Work", "src": ["旧清单"], "keep_label": "Maria Montessori: Her Life and Work", "drop_labels": ["Maria Montessori: Her Life and Work"]}
+{"keep": "wrk-0829", "drops": ["wrk-0837"], "ext": [""], "why": "The House of Krupp: The Steel Dynasty that Armed the Nazis", "src": ["旧清单"], "keep_label": "The House of Krupp: The Steel Dynasty that Armed the Nazis", "drop_labels": ["The House of Krupp: The Steel Dynasty that Armed the Nazis"]}
+{"keep": "per-1183", "drops": ["per-1356", "per-1774"], "ext": ["", ""], "why": "亚历山大·罗德钦科；亚历山大·罗钦可", "src": ["旧清单", "旧清单"], "keep_label": "亚历山大·罗德琴科", "drop_labels": ["亚历山大·罗德钦科", "亚历山大·罗钦可"]}
+{"keep": "per-1026", "drops": ["per-1510", "per-1867"], "ext": ["", ""], "why": "麦克莱特·考福尔；E.麦克纳特·考夫", "src": ["旧清单", "旧清单"], "keep_label": "E. 麦克奈特·考夫", "drop_labels": ["麦克莱特·考福尔", "E.麦克纳特·考夫"]}
+{"keep": "per-1187", "drops": ["per-1219"], "ext": [""], "why": "埃尔·李西茨基", "src": ["旧清单"], "keep_label": "埃尔·利西茨基", "drop_labels": ["埃尔·李西茨基"]}
+{"keep": "per-1459", "drops": ["per-1902"], "ext": [""], "why": "厄特", "src": ["旧清单"], "keep_label": "埃尔特", "drop_labels": ["厄特"]}
+{"keep": "per-1275", "drops": ["per-1748"], "ext": [""], "why": "格雷特", "src": ["旧清单"], "keep_label": "玛格丽特·许特·利霍茨基", "drop_labels": ["格雷特"]}
+{"keep": "per-1242", "drops": ["per-1575", "per-1865"], "ext": ["", ""], "why": "赫伯特·拜尔；赫伯特·拜耶", "src": ["旧清单", "旧清单"], "keep_label": "赫伯特·拜耳", "drop_labels": ["赫伯特·拜尔", "赫伯特·拜耶"]}
+{"keep": "per-1261", "drops": ["per-1818"], "ext": [""], "why": "布雷登迪克", "src": ["旧清单"], "keep_label": "欣·布雷登迪克", "drop_labels": ["布雷登迪克"]}
+{"keep": "per-1313", "drops": ["per-1876"], "ext": [""], "why": "伊姆雷·莱内尔", "src": ["旧清单"], "keep_label": "伊姆雷·赖纳", "drop_labels": ["伊姆雷·莱内尔"]}
+{"keep": "per-1725", "drops": ["per-1286"], "ext": [""], "why": "J. J.P. 乌德琴", "src": ["旧清单"], "keep_label": "J.J.P. 奥德", "drop_labels": ["J. J.P. 乌德琴"]}
+{"keep": "per-1186", "drops": ["per-1255", "per-1110"], "ext": ["", ""], "why": "卡西米尔·马列维奇；卡齐米尔·马勒维奇", "src": ["旧清单", "旧清单"], "keep_label": "卡希米尔·马列维奇", "drop_labels": ["卡西米尔·马列维奇", "卡齐米尔·马勒维奇"]}
+{"keep": "per-1963", "drops": ["per-1671"], "ext": [""], "why": "肯尼思·德", "src": ["旧清单"], "keep_label": "肯尼斯·戴", "drop_labels": ["肯尼思·德"]}
+{"keep": "per-1597", "drops": ["per-1807"], "ext": [""], "why": "里奥·马福特", "src": ["旧清单"], "keep_label": "利奥·马弗特", "drop_labels": ["里奥·马福特"]}
+{"keep": "per-1775", "drops": ["per-1315"], "ext": [""], "why": "马克斯·布肖茨", "src": ["旧清单"], "keep_label": "麦克斯·布尔查兹", "drop_labels": ["马克斯·布肖茨"]}
+{"keep": "per-1406", "drops": ["per-1626"], "ext": [""], "why": "保罗·科林", "src": ["旧清单"], "keep_label": "保罗·柯林", "drop_labels": ["保罗·科林"]}
+{"keep": "per-1542", "drops": ["per-1402"], "ext": [""], "why": "皮埃尔·纳雷", "src": ["旧清单"], "keep_label": "皮埃尔·让纳雷", "drop_labels": ["皮埃尔·纳雷"]}
+{"keep": "per-0239", "drops": ["per-1309", "per-1614"], "ext": ["", ""], "why": "鲁道夫·柯赫；鲁道夫·科赫", "src": ["旧清单", "旧清单"], "keep_label": "鲁道夫·科赫", "drop_labels": ["鲁道夫·柯赫", "鲁道夫·科赫"]}
+{"keep": "per-1396", "drops": ["per-1744"], "ext": [""], "why": "索尼亚·德劳内", "src": ["旧清单"], "keep_label": "索妮娅·德劳内", "drop_labels": ["索尼亚·德劳内"]}
+{"keep": "per-1377", "drops": ["per-1844"], "ext": [""], "why": "苏菲·陶柏·阿尔普", "src": ["旧清单"], "keep_label": "索菲·陶伯-阿尔普", "drop_labels": ["苏菲·陶柏·阿尔普"]}
+{"keep": "per-1284", "drops": ["per-1795"], "ext": [""], "why": "维克多·布尔热瓦", "src": ["旧清单"], "keep_label": "维克托·布儒瓦", "drop_labels": ["维克多·布尔热瓦"]}
+{"keep": "per-1277", "drops": ["per-1866"], "ext": [""], "why": "沃尔特·德克赛尔", "src": ["旧清单"], "keep_label": "沃尔特·德雷赛尔", "drop_labels": ["沃尔特·德克赛尔"]}
+{"keep": "ins-0415", "drops": ["ins-0463"], "ext": [""], "why": "现代建筑国际会议", "src": ["旧清单"], "keep_label": "国际现代建筑协会", "drop_labels": ["现代建筑国际会议"]}
+{"keep": "ins-0123", "drops": ["ins-0452"], "ext": [""], "why": "好商佳", "src": ["旧清单"], "keep_label": "蓬马歇", "drop_labels": ["好商佳"]}
+{"keep": "ins-0174", "drops": ["ins-0408"], "ext": [""], "why": "拉麦森现代", "src": ["旧清单"], "keep_label": "现代之家", "drop_labels": ["拉麦森现代"]}
+{"keep": "ins-0337", "drops": ["ins-0620"], "ext": [""], "why": "马立克出版社", "src": ["旧清单"], "keep_label": "马利克出版社", "drop_labels": ["马立克出版社"]}
+{"keep": "ins-0288", "drops": ["ins-0423"], "ext": [""], "why": "米其林公司", "src": ["旧清单"], "keep_label": "米其林", "drop_labels": ["米其林公司"]}
+{"keep": "wrk-1048", "drops": ["wrk-1102"], "ext": [""], "why": "《关于两个正方形》", "src": ["旧清单"], "keep_label": "《两个正方形的故事》", "drop_labels": ["《关于两个正方形》"]}
+{"keep": "wrk-1190", "drops": ["wrk-1418"], "ext": [""], "why": "《丁业设计史19191990：设计至上》", "src": ["旧清单"], "keep_label": "《工业设计史，19191990：设计的疆域》", "drop_labels": ["《丁业设计史19191990：设计至上》"]}
+{"keep": "wrk-1299", "drops": ["wrk-1420"], "ext": [""], "why": "《现代主义设计》", "src": ["旧清单"], "keep_label": "《设计中的现代主义》", "drop_labels": ["《现代主义设计》"]}
+{"keep": "wrk-0702", "drops": ["wrk-1379"], "ext": [""], "why": "《德国装饰艺术运动研究》", "src": ["旧清单"], "keep_label": "德国的装饰艺术运动", "drop_labels": ["《德国装饰艺术运动研究》"]}
+{"keep": "wrk-0239", "drops": ["wrk-0885"], "ext": [""], "why": "雷恩市教堂扉页设计", "src": ["旧清单"], "keep_label": "Wren's City Churches", "drop_labels": ["雷恩市教堂扉页设计"]}
+{"keep": "wrk-1246", "drops": ["wrk-1262"], "ext": [""], "why": "《每日信使报》", "src": ["旧清单"], "keep_label": "《每日前锋报》", "drop_labels": ["《每日信使报》"]}
+{"keep": "wrk-1237", "drops": ["wrk-1376"], "ext": [""], "why": "飞翔的苏格兰人", "src": ["旧清单"], "keep_label": "苏格兰火车头飞人", "drop_labels": ["飞翔的苏格兰人"]}
+{"keep": "wrk-0875", "drops": ["wrk-1238"], "ext": [""], "why": "《泡沫》", "src": ["旧清单"], "keep_label": "泡泡", "drop_labels": ["《泡沫》"]}
+{"keep": "ach-0027", "drops": ["ach-0095"], "ext": [""], "why": "红房子", "src": ["旧清单"], "keep_label": "红屋", "drop_labels": ["红房子"]}
+{"keep": "ach-0046", "drops": ["ach-0097"], "ext": [""], "why": "山丘小屋", "src": ["旧清单"], "keep_label": "希尔住宅", "drop_labels": ["山丘小屋"]}
+{"keep": "trm-0605", "drops": ["trm-0626"], "ext": [""], "why": "新客观主义", "src": ["旧清单"], "keep_label": "新写实主义", "drop_labels": ["新客观主义"]}
+{"keep": "trm-0639", "drops": ["trm-0640"], "ext": [""], "why": "“新版面”", "src": ["旧清单"], "keep_label": "新印刷派", "drop_labels": ["“新版面”"]}

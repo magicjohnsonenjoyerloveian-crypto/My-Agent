@@ -363,7 +363,28 @@ SUBSTRING_TRAPS = {
 # 「Australian Glass Company / Australian Art」里的 Australian 并非该报。
 ALT_TRAPS = {
     "wrk-0548": ("Australian",),
+    # 匈牙利前卫杂志《今天》(Ma) 的两字母缩写 Ma：裸词面会在 Maria / Magazine /
+    # Martin / Machines 等 236 种更长单词内部命中，一度凭空造出 764 条伪边。
+    # 该刊在正文里一律写作《今天》，丢掉别名不影响可核查性。
+    "wrk-1556": ("Ma",),
 }
+
+# 短拉丁名的词边界：五个字母以内的纯拉丁名多是缩写/短名（Ma、Libra、GPO），
+# 汉字文本里又常与英文词紧邻，裸词面匹配会从更长单词内部命中——「天秤体」
+# 的 Libra 有 83 次全部来自「Library of Congress」的版权行，「伯尔尼」的 Bern
+# 全部来自 Bernhard / Bernard 人名。故纯拉丁名长度 ≤5 时，只有左右都不是
+# ASCII 字母才算一次真提及。六个字母以上的完整词（Berlin、Cotswold）保留
+# 复数与派生形式（Berliner、Cotswolds）的既有匹配，不做此收紧。
+ASCII_NAME = re.compile(r"^[A-Za-z][A-Za-z0-9 .&'-]*$")
+ASCII_SHORT_MAX = 5
+
+
+def ascii_embedded(nm, text, i0):
+    if len(nm) > ASCII_SHORT_MAX or not ASCII_NAME.match(nm):
+        return False
+    prev = text[i0 - 1] if i0 > 0 else ""
+    nxt = text[i0 + len(nm)] if i0 + len(nm) < len(text) else ""
+    return (prev.isascii() and prev.isalpha()) or (nxt.isascii() and nxt.isalpha())
 
 
 def trapped_at(uid, nm, text, i0):
@@ -376,12 +397,15 @@ def trapped_at(uid, nm, text, i0):
 
 
 def match_ids(nm, text, i0, ids):
-    """返回本次出现允许建共现边的 unit_id 集合（两道过滤，均按 unit_id 施加）。
+    """返回本次出现允许建共现边的 unit_id 集合（三道过滤，均按 unit_id 施加）。
 
-    1. 子串陷阱：「法家」嵌在「书法家」内部时不认；
-    2. 歧义短名书卡：必须《X》/〈X〉完整书名号成对才算。
+    1. 短拉丁名词内命中：Libra 之于 Library、Ma 之于 Maria，一律不认；
+    2. 子串陷阱：「法家」嵌在「书法家」内部时不认；
+    3. 歧义短名书卡：必须《X》/〈X〉完整书名号成对才算。
     其余情况原样放行，保持既有共现语义不变。
     """
+    if ascii_embedded(nm, text, i0):
+        return set()
     kept = {u for u in ids if not trapped_at(u, nm, text, i0)}
     if not kept:
         return set()

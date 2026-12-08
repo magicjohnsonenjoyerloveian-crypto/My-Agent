@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""第23章 英国 · 批次 B（行 55–131：现代主义开端 / 家具 / BBC / 戈雷尔报告 / 工业艺术传统）"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from mkdec import emit  # noqa: E402
+
+SRC = '02-sources/2026-margolin-world-design-history-ii/第23章英国/full23.md'
+
+ROWS = [
+ (59, 'person', '安布罗斯·希尔', 'Ambrose Heal', '英国家具设计者与制造商，1872—1959；1925年巴黎博览会次年推出黑檀乌木家具系列。', {}),
+ (59, 'institution', '希尔家', 'Heal & Sons', '希尔的家族家具工厂；承工艺美术运动理念，长期专注农村硬木家具。', {'institution_kind': '其他', 'label_alt_extra': ['Heal & Sons']}),
+ (59, 'person', 'J.F.约翰逊', 'J. F. Johnson', '希尔家工厂专责橱柜设计者，生卒不详；将尔曼的轻奢优雅转为沉重块面以迎合英国品位。', {}),
+ (61, 'institution', '华林&吉洛公司', 'Waring & Gillow', '伦敦家具制造商；专为轮船、酒店、使馆与私人供应昂贵家具。', {'institution_kind': '其他'}),
+ (61, 'person', '塞吉·希玛耶夫', 'Serge Chermayeff', '俄国出生设计师，1900—1996；1928年入华林&吉洛主持现代艺术工作室，为英国首位以不锈钢设计室内家具者。', {}),
+ (61, 'institution', '好商佳', 'Bon Marché', '法国百货公司；保罗·福洛在此开设家具与装饰艺术工作室。', {'institution_kind': '其他'}),
+ (63, 'event', '斯德哥尔摩现代展览', None, '1930年斯德哥尔摩举办的现代设计展览；使斯堪的纳维亚家具美学在英国知名。', {'event_kind': '其他', 'occurred_at': '1930'}),
+ (63, 'event', '德国麦森瓷展', None, '源文所载1927年斯图加特举办的展览（译作「麦森瓷展」）；不锈钢家具经此引介给德国公众。', {'event_kind': '其他', 'occurred_at': '1927'}),
+ (65, 'person', '罗伯特·克罗米', 'Robert Cromie', '英国建筑设计师，生卒不详；伦敦医院影院餐厅家具全部采用索耐特钢制家具。', {}),
+ (65, 'architecture', '斯特兰德酒店', 'Strand Hotel', '伦敦酒店；大厅陈设索耐特公司生产的钢制家具。', {'function_primary': '商业', 'condition': '未载', 'construction_phases': [{'period': {'from': None, 'to': None}, 'change_kind': '未载', 'sponsor_ref': 'unresolved: 源文未载', 'evidence_ref': '行 65'}]}),
+ (67, 'institution', '实用家具有限责任公司', 'Practical Equipment Ltd', '英国金属家具制造企业，以「P.E.L」之名著称；为BBC广播大厦供应钢管家具。', {'institution_kind': '其他', 'label_alt_extra': ['P.E.L.']}),
+ (67, 'person', '奥利弗·柏西·伯纳德', 'Oliver Percy Bernard', '英国剧场影院设计师，1881—1939；1931—1933年为P.E.L.设计钢管椅。', {}),
+ (67, 'institution', '勒克哈特兄弟公司', 'Luckhardt brothers', '德国椅架供应企业；P.E.L.的软椅采用其椅架模型。', {'institution_kind': '其他'}),
+ (69, 'person', '乔治·瓦尔·迈尔', 'George Val Myer', '建筑设计师，1883—1959；设计BBC广播大厦并任公司「装饰顾问」，统筹其室内设计。', {}),
+ (69, 'institution', '英国广播公司', 'BBC', '英国公共广播机构；1932年迁入广播大厦，室内家具大量购自P.E.L.。', {'institution_kind': '其他', 'label_alt_extra': ['BBC']}),
+ (69, 'architecture', '广播大厦', 'Broadcasting House', 'BBC新总部大楼，1932年完工；室内由瓦尔·迈尔统筹，希玛耶夫与科茨参与，钢管家具多购自P.E.L.。', {'function_primary': '其他', 'condition': '存', 'construction_phases': [{'period': {'from': None, 'to': 1932}, 'change_kind': '新建', 'sponsor_ref': '@英国广播公司', 'evidence_ref': '行 69'}]}),
+ (69, 'person', '威尔斯·科茨', 'Wells Coates', '英国建筑师与设计师，1895—1958；参与BBC室内设计，后与普里查德创办Isokon。', {}),
+ (69, 'institution', '二十世纪团体', 'Twentieth Century Group', '1930年由瓦尔·迈尔、希玛耶夫与科茨成立；旨在促进英国现代建筑与设计。', {'institution_kind': '其他'}),
+ (71, 'person', '布鲁诺·波洛克', 'Bruno Pollock', '奥地利设计师，生卒不详；其RP6椅版权售予BBC，供其独占使用。', {}),
+ (77, 'work', '设计与现代生活', None, '1933年BBC开办的系列收音机谈话节目；主题自家具、时尚至厨房设计与城市规划，工业设计协会在其中占传播优势。', {'work_kind': '其他'}),
+ (79, 'work', '戈雷尔报告', None, '英国商业部发布的报告《优秀设计与日常用品的生产与展览》，由洛德·戈雷尔主持；力推优秀设计并促成艺术与工业委员会。', {'work_kind': '其他', 'label_alt_extra': ['《优秀设计与日常用品的生产与展览》']}),
+ (79, 'person', '洛德·戈雷尔', 'Lord Gorrell', '英国商业部报告主持人；报告因他而得名「戈雷尔报告」。', {}),
+ (79, 'institution', '艺术与工业委员会', 'Council for Art and Industry', '1933年由英国商业部成立、皮克任主席的设计促进组织；无政府年度资助，以项目申请经费。', {'institution_kind': '官署'}),
+ (81, 'person', '奥利弗·希尔', 'Oliver Hill', '英国建筑师与设计师，1887—1968；为皮尔金顿兄弟公司设计法国现代风格玻璃家具。', {}),
+ (81, 'institution', '皮尔金顿兄弟公司', 'Pilkington Brothers', '英国玻璃制造商；1933年多兰大厅展展出其玻璃家具。', {'institution_kind': '其他'}),
+ (81, 'institution', '皇家艺术研究院', 'Royal Academy', '英国艺术机构；与英国皇家艺术学会共同赞助1935年「工业中的英国艺术」展。', {'institution_kind': '其他'}),
+ (81, 'institution', '英国皇家艺术学会', 'Royal Society of Arts', '英国学会；1935年与皇家艺术研究院共同赞助「工业中的英国艺术」展。', {'institution_kind': '其他'}),
+ (81, 'event', '工业中的英国艺术', None, '1935年在伦敦举行的展览，由皇家艺术研究院与英国皇家艺术学会赞助；批评家认为作品独特但部分构思较差。', {'event_kind': '其他', 'occurred_at': '1935'}),
+ (83, 'event', '多兰大厅展', None, '1933年在伦敦多兰大厅举办的大型英国工业艺术展览；焦点为室内艺术，传播优秀设计概念。', {'event_kind': '其他', 'occurred_at': '1933'}),
+ (83, 'event', '柏林顿宫展', None, '1935年在柏林顿宫举办的展览；与多兰大厅展同被视为优秀设计概念的传播者。', {'event_kind': '其他', 'occurred_at': '1935'}),
+ (83, 'event', '理想家居展', None, '1908年由《每日邮报》发起的年度展览；吸引大众参观，反映公众对新室内风格的趣味。', {'event_kind': '其他', 'occurred_at': '1908'}),
+ (83, 'work', '《每日邮报》', 'Daily Mail', '英国报纸；1908年发起「理想家居展」。', {'work_kind': '其他'}),
+ (89, 'person', '雷蒙德·麦格拉斯', 'Raymond McGrath', '参与BBC室内设计的建筑师之一；后主要转向建筑设计。', {}),
+ (89, 'person', '杰克·普里查德', 'Jack Pritchard', '1899—1992；任Venesta胶合板工厂市场经理时提升现代设计，后与科茨创办Isokon。', {}),
+ (89, 'institution', 'Venesta', 'Venesta', '胶合板工厂；普里查德任市场经理期间举办过勒·柯布西耶等参与的展览。', {'institution_kind': '其他'}),
+ (89, 'person', '皮埃尔·让纳雷', 'Pierre Jeanneret', '瑞士建筑师；与勒·柯布西耶、贝里安共同参与Venesta的展览。', {}),
+ (89, 'person', '夏洛特·贝里安', 'Charlotte Perriand', '法国设计师；与勒·柯布西耶、让纳雷共同参与Venesta的展览。', {}),
+ (91, 'institution', 'Isokon股份有限公司', 'Isokon', '1933年由普里查德与科茨创办的建筑公司；目标为设计标准化房间原型。', {'institution_kind': '其他'}),
+ (91, 'architecture', '朗街公寓', 'Lawn Road Flats', '1934年完成的伦敦钢筋混凝土四层标准化公寓；科茨设计内嵌式家具与厨卫设备，体现「极少主义」。', {'function_primary': '居住', 'condition': '存', 'construction_phases': [{'period': {'from': None, 'to': 1934}, 'change_kind': '新建', 'sponsor_ref': '@Isokon股份有限公司', 'evidence_ref': '行 91'}]}),
+ (91, 'institution', '现代建筑国际会议', 'CIAM', '国际现代建筑会议；1929年会议强调室内「极少主义」特征。', {'institution_kind': '其他', 'label_alt_extra': ['CIAM']}),
+ (93, 'institution', '火星', 'MARS', '现代建筑研究协会，CIAM的英国分部；科茨活跃其中并参加其会议。', {'institution_kind': '其他', 'label_alt_extra': ['MARS']}),
+ (93, 'institution', '第一单元', 'Unit One', '英国画家、雕刻家与建筑师的共同组织；以出版物与展览推广现代主义。', {'institution_kind': '其他'}),
+ (93, 'person', '本·尼克尔森', 'Ben Nicholson', '英国画家，1894—1982；「第一单元」成员。', {}),
+ (93, 'person', '亨利·摩尔', 'Henry Moore', '英国雕刻家，1898—1986；「第一单元」成员。', {}),
+ (93, 'person', '芭芭拉·赫普沃斯', 'Barbara Hepworth', '英国雕刻家，1903—1975；「第一单元」成员，并设计现代地毯。', {}),
+ (93, 'person', '赫伯特·里德', 'Herbert Read', '英国批评家，1893—1968；「第一单元」成员，《艺术与工业》作者。', {}),
+ (101, 'institution', '普兰有限责任公司', 'Plan Ltd', '1932年希玛耶夫成立的英国现代家具零售公司；以聚合多家厂商的销售方案为创新。', {'institution_kind': '其他'}),
+ (104, 'work', '斜躺长椅', 'Isokon Long Chair', '布鲁尔1936年为Isokon设计的胶合板斜躺长椅；产量有限而被称为两战间英国最好的现代家具。', {'work_kind': '其他'}),
+ (106, 'institution', '迈克简易家具股份有限公司', 'Makers of Simple Furniture Ltd.', '1929年萨莫斯成立的英国公司；生产限量版胶合板家具。', {'institution_kind': '其他'}),
+ (106, 'person', '杰拉尔德·萨莫斯', 'Gerald Summers', '英国家具设计师，1899—1967；1934年以单件弯曲胶合板制成曲线沙发椅。', {}),
+ (108, 'person', '贝蒂·乔尔', 'Betty Joel', '英国家具设计师，1894—1985；以殖民地异国情调木材配铬合金与玻璃设计奢侈家具。', {}),
+ (110, 'person', '菲利普·莫顿·尚德', 'Philip Morton Shand', '英国建筑评论家，1895—1960；1934年与邦弗瑞成立芬玛公司销售阿尔托家具。', {}),
+ (112, 'person', '杰弗里·邦弗瑞', 'Geoffrey Boumphrey', '英国批评家，1894—1969；工业设计协会活跃分子，合办芬玛公司。', {}),
+ (112, 'institution', '芬玛有限责任公司', 'Finmar Ltd', '1934年成立，专销芬兰建筑师阿尔瓦·阿尔托设计的家具。', {'institution_kind': '其他'}),
+ (116, 'person', '基思·莫里', 'Keith Murray', '英国建筑师转设计师，1892—1981；为玻璃、金属与陶瓷设计「流畅设计形式」。', {}),
+ (121, 'institution', '史蒂文森&威廉姆斯', 'Stevens & Williams', '英国玻璃工厂；莫里为其设计玻璃水瓶、葡萄酒杯与「爵士时代鸡尾酒系列」。', {'institution_kind': '其他'}),
+ (121, 'institution', '威治伍德陶器', 'Wedgwood', '英国最老的陶瓷制造商；莫里为其设计咖啡器具、陶瓷啤酒杯与水壶。', {'institution_kind': '其他'}),
+ (121, 'person', '保罗·格林哈尔希', 'Paul Greenhalgh', '英国设计史学家；指出莫里的威治伍德杯虽取现代明快线条，仍有都铎式怀旧感。', {}),
+ (123, 'person', '苏西·库珀', 'Susie Cooper', '英国陶瓷设计师，1902—1995；1929年自建陶瓷厂，以平版印刷过度纹饰作彩色表面。', {}),
+ (123, 'person', '克拉里斯·克利夫', 'Clarice Cliff', '英国陶瓷设计师，1899—1972；1928年起为纽波特陶器厂设计「传奇器具」系列。', {}),
+ (123, 'institution', '纽波特陶器厂', 'Newport Pottery', '英国陶瓷厂，属A.J. 威尔金森；克利夫在此开始法国装饰风格彩绘设计。', {'institution_kind': '其他'}),
+ (123, 'person', 'A.J. 威尔金森', 'A. J. Wilkinson', '英国陶瓷企业家；纽波特陶器厂所属公司老板，1930年代初任克利夫为艺术总监。', {}),
+ (123, 'person', '邓肯·格朗特', 'Duncan Grant', '英国画家，1885—1978；欧米茄工作坊成员，为威尔金森公司设计陶瓷。', {}),
+ (123, 'person', '凡奈莎·贝尔', 'Vanessa Bell', '英国画家，1879—1961；欧米茄工作坊成员，为威尔金森公司设计陶瓷。', {}),
+ (123, 'institution', '欧米茄工作坊', 'Omega Workshops', '英国装饰艺术工作坊；格朗特与贝尔皆出自其中。', {'institution_kind': '其他'}),
+ (125, 'architecture', "克莱瑞芝酒店", "Claridge's Hotel", '伦敦酒店；大厅铺设多恩与考福尔的抽象豪华地毯。', {'function_primary': '商业', 'condition': '未载', 'construction_phases': [{'period': {'from': None, 'to': None}, 'change_kind': '未载', 'sponsor_ref': 'unresolved: 源文未载', 'evidence_ref': '行 125'}]}),
+ (127, 'person', '艾希莉·哈文登', 'Ashley Havinden', '英国广告艺术总监与设计师，1903—1973；1922年入W.S.克洛福德，终生任职该公司。', {}),
+ (127, 'person', '弗朗西斯·培根', 'Francis Bacon', '英国画家，1909—1992；亦设计现代地毯。', {}),
+ (129, 'person', '玛丽安·佩普拉', 'Marian Peplar', '英国设计师，1904—1997；设计垫毯、地毯、窗帘与装饰织品，与戈登拉塞尔公司有联系。', {}),
+ (131, 'institution', '威尔顿皇家地毯厂', 'Wilton Royal Carpet Factory', '英国地毯厂；可生产抽象设计的多节地毯。', {'institution_kind': '其他'}),
+ (131, 'institution', '爱丁堡纺织厂', 'Edinburgh Weavers', '英国纺织厂；可生产抽象设计地毯，后为「俄里翁」等轮船供货。', {'institution_kind': '其他'}),
+ (131, 'institution', '赫利俄斯', 'Helios', '英国纺织制造商；斯特劳布在此任首席设计师，推动动力织机上的现代纤维设计。', {'institution_kind': '其他'}),
+]
+
+if __name__ == '__main__':
+    sys.exit(emit('B', ROWS, '第23章英国', SRC))
